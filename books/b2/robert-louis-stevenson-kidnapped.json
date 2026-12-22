@@ -8,60 +8,1172 @@
       "title": "Chapter 1",
       "sentences": [
         {
-          "en": "Or is life more dangerous with him than without him ? ' The house of Shaws ? I said. Why did he want me to go there ? At the time of this story, King George was the king of England, Scotland and ' I don't know,' said Mr Campbell. I think your father came from there. It's the home of the family Balfour of Shaws. Perhaps your father came from that family. He never spoke about it. He was a clever man. Cleverer than most village school teachers.  Mr Campbell put the letter into my hand, and I read on it:' To Ebenezer Robert Louis Balfour of Shaws. My son, David Balfour, will give this letter to him.'",
-          "ru": "Или жизнь с ним опаснее, чем без него? — Дом Шоу? — сказал я. Почему он хотел, чтобы я туда пошел? В то время, когда разворачивается эта история, королем Англии, Шотландии и Ирландии был король Георг. — Не знаю, — сказал мистер Кемпбелл. — Думаю, ваш отец родом оттуда. Это дом семьи Балфур из Шоу. Возможно, ваш отец происходит из этой семьи. Он никогда об этом не говорил. Он был умным человеком. Умнее большинства учителей из деревенской школы. Мистер Кемпбелл положил письмо в мою руку, и я прочитал на нем: «Эбенезеру Роберту Луису Балфур из Шоу. Мой сын, Дэвид Балфур, передаст это письмо ему.»"
+          "en": "Or is life more dangerous with him than without him ?",
+          "ru": "Или жизнь с ним опаснее, чем без него?"
         },
         {
-          "en": "His most famous books are Treasure Island, The Strange Case of Dr Jekyll and Mr Hyde and Kidnapped. They are all Penguin Readers. 'Cramond isn't a long way from Edinburgh,' he answered. ' You can walk there in two days. At the river, Mr Campbell took my hand in his hands. He suddenly looked very sad. 'Goodbye, Davie,' he said. And he turned and went quickly away. I carried my little bag across the river, then started to climb the hill. At the top, I turned and looked back at Essendean village for the last time. Two days later, in the morning, I came to the top of a hill. I could see the city of Edinburgh, and ships on the sea. I started to walk down the hill. After a time I saw a man, and I asked him the way to Cramond. 'It's to the west of the city,' he said. On my way down, I asked two or three more people. Then I came to the Edinburgh to Glasgow road. When I was near Cramond, I began to ask the way to the house of Shaws. People looked at me strangely. 'Is it because of my clothes? I thought. 'I'm a country boy and I'm going to a great house. Do they think that's strange ? Or is there something strange about the house? I changed my question when I spoke to the next man. ' Do you know the house of Shaws ? I asked. ' Yes,' he said. Why ? ' Who is he ? I thought. What is his work here ? ' Is it a big house ? I asked.",
-          "ru": "Его самые известные книги - «Остров сокровищ», «Удивительный случай доктора Джекила и мистера Хайда» и «Похищенные». Все они издаются в серии Penguin Readers. 'Краммонд недалеко от Эдинбурга,' - ответил он. 'Можно дойти туда пешком за два дня. У реки мистер Кэмпбелл взял меня за руки. Вдруг он выглядел очень грустным. 'Прощай, Дэви,' - сказал он. И он повернулся и быстро ушел. Я перетащил свой маленький чемодан через реку, а затем начал подниматься на холм. Вверху я обернулся и последний раз взглянул на деревню Эссендеан. Два дня спустя утром я добрался до вершины холма. Я мог видеть город Эдинбург и корабли на море. Я начал спускаться с холма. Через некоторое время я увидел человека и спросил его дорогу в Краммонд. 'Он находится к западу от города,' - сказал он. По пути вниз я спросил еще двух-трех человек. Затем я вышел на дорогу Эдинбург - Глазго. Когда я был недалеко от Краммонда, я начал спрашивать дорогу к дому Шоу. Люди смотрели на меня странно. 'Может, дело в моей одежде? - подумал я. 'Я деревенский парень и иду в большой дом. Думают ли они, что это странно? Или в доме что-то странное? Я изменил свой вопрос, когда обратился к следующему человеку. 'Вы знаете дом Шоу?' - спросил я. 'Да,' - сказал он. 'Почему?' - Кто он? - подумал я. - Чем он занимается здесь? - Большой ли это дом? - спросил я."
+          "en": "' The house of Shaws ?",
+          "ru": "— Дом Шоу?"
+        },
+        {
+          "en": "I said.",
+          "ru": "— сказал я."
+        },
+        {
+          "en": "Why did he want me to go there ?",
+          "ru": "Почему он хотел, чтобы я туда пошел?"
+        },
+        {
+          "en": "At the time of this story, King George was the king of England, Scotland and",
+          "ru": "В то время, когда разворачивается эта история, королем Англии, Шотландии и"
+        },
+        {
+          "en": "' I don't know,' said Mr Campbell.",
+          "ru": "— Не знаю, — сказал мистер Кемпбелл."
+        },
+        {
+          "en": "I think your father came from there.",
+          "ru": "— Думаю, ваш отец родом оттуда."
+        },
+        {
+          "en": "It's the home of the family Balfour of Shaws.",
+          "ru": "Это дом семьи Балфур из Шоу."
+        },
+        {
+          "en": "Perhaps your father came from that family.",
+          "ru": "Возможно, ваш отец происходит из этой семьи."
+        },
+        {
+          "en": "He never spoke about it.",
+          "ru": "Он никогда об этом не говорил."
+        },
+        {
+          "en": "He was a clever man.",
+          "ru": "Он был умным человеком."
+        },
+        {
+          "en": "Cleverer than most village school teachers.",
+          "ru": "Умнее большинства учителей из деревенской школы."
+        },
+        {
+          "en": "Mr Campbell put the letter into my hand, and I read on it:'",
+          "ru": "Мистер Кемпбелл положил письмо в мою руку, и я прочитал на нем:"
+        },
+        {
+          "en": "To Ebenezer Robert Louis Balfour of Shaws.",
+          "ru": "«Эбенезеру Роберту Луису Балфур из Шоу."
+        },
+        {
+          "en": "My son, David Balfour, will give this letter to him.'",
+          "ru": "Мой сын, Дэвид Балфур, передаст это письмо ему.»"
+        },
+        {
+          "en": "His most famous books are Treasure Island, The Strange Case of Dr Jekyll and Mr Hyde and Kidnapped.",
+          "ru": "Его самые известные книги - «Остров сокровищ», «Удивительный случай доктора Джекила и мистера Хайда» и «Похищенные»."
+        },
+        {
+          "en": "They are all Penguin Readers.",
+          "ru": "Все они издаются в серии Penguin Readers."
+        },
+        {
+          "en": "'Cramond isn't a long way from Edinburgh,' he answered.",
+          "ru": "'Краммонд недалеко от Эдинбурга,' - ответил он."
+        },
+        {
+          "en": "' You can walk there in two days.",
+          "ru": "'Можно дойти туда пешком за два дня."
+        },
+        {
+          "en": "At the river, Mr Campbell took my hand in his hands.",
+          "ru": "У реки мистер Кэмпбелл взял меня за руки."
+        },
+        {
+          "en": "He suddenly looked very sad.",
+          "ru": "Вдруг он выглядел очень грустным."
+        },
+        {
+          "en": "'Goodbye, Davie,' he said.",
+          "ru": "'Прощай, Дэви,' - сказал он."
+        },
+        {
+          "en": "And he turned and went quickly away.",
+          "ru": "И он повернулся и быстро ушел."
+        },
+        {
+          "en": "I carried my little bag across the river, then started to climb the hill.",
+          "ru": "Я перетащил свой маленький чемодан через реку, а затем начал подниматься на холм."
+        },
+        {
+          "en": "At the top, I turned and looked back at Essendean village for the last time.",
+          "ru": "Вверху я обернулся и последний раз взглянул на деревню Эссендеан."
+        },
+        {
+          "en": "Two days later, in the morning, I came to the top of a hill.",
+          "ru": "Два дня спустя утром я добрался до вершины холма."
+        },
+        {
+          "en": "I could see the city of Edinburgh, and ships on the sea.",
+          "ru": "Я мог видеть город Эдинбург и корабли на море."
+        },
+        {
+          "en": "I started to walk down the hill.",
+          "ru": "Я начал спускаться с холма."
+        },
+        {
+          "en": "After a time I saw a man, and I asked him the way to Cramond.",
+          "ru": "Через некоторое время я увидел человека и спросил его дорогу в Краммонд."
+        },
+        {
+          "en": "'It's to the west of the city,' he said.",
+          "ru": "'Он находится к западу от города,' - сказал он."
+        },
+        {
+          "en": "On my way down, I asked two or three more people.",
+          "ru": "По пути вниз я спросил еще двух-трех человек."
+        },
+        {
+          "en": "Then I came to the Edinburgh to Glasgow road.",
+          "ru": "Затем я вышел на дорогу Эдинбург - Глазго."
+        },
+        {
+          "en": "When I was near Cramond, I began to ask the way to the house of Shaws.",
+          "ru": "Когда я был недалеко от Краммонда, я начал спрашивать дорогу к дому Шоу."
+        },
+        {
+          "en": "People looked at me strangely.",
+          "ru": "Люди смотрели на меня странно."
+        },
+        {
+          "en": "'Is it because of my clothes? I thought.",
+          "ru": "'Может, дело в моей одежде? - подумал я."
+        },
+        {
+          "en": "'I'm a country boy and I'm going to a great house.",
+          "ru": "'Я деревенский парень и иду в большой дом."
+        },
+        {
+          "en": "Do they think that's strange ? Or is there something strange about the house? I changed my question when I spoke to the next man.",
+          "ru": "Думают ли они, что это странно? Или в доме что-то странное? Я изменил свой вопрос, когда обратился к следующему человеку."
+        },
+        {
+          "en": "' Do you know the house of Shaws ? I asked.",
+          "ru": "'Вы знаете дом Шоу?' - спросил я."
+        },
+        {
+          "en": "' Yes,' he said.",
+          "ru": "'Да,' - сказал он."
+        },
+        {
+          "en": "Why ? ' Who is he ? I thought.",
+          "ru": "'Почему?' - Кто он? - подумал я."
+        },
+        {
+          "en": "What is his work here ? ' Is it a big house ? I asked.",
+          "ru": "- Чем он занимается здесь? - Большой ли это дом? - спросил я."
         },
         {
           "en": "'Are you hungry?' he asked. 'You can have that food. ' Oh yes. It's big,' he said. ' But it's your dinner,' I said. ' And the people in it ? I said. 'That's all right,' he said. 'I'll have the drink. He drank, then put out his hand. ' People ?' he said. What's wrong with you ? There aren't any people. Give me the letter. ' Oh! I said. Not Mr Ebenezer ? ' The letter isn't for you,' I said. It's for Mr Balfour. ' Oh yes,' he said. He's there. What do you want from him? ' And who do you think I am ?' he said. Give me Alexander's letter. ' Perhaps I can get work,' I said. ' You know my father's name ? I said. ' What! He moved nearer me. ' Listen!' he said. ' Stay away from there. Stay 'Of course,' he said. 'He was my brother. I'm your uncle, Davie. So give me away!' the letter. Then sit down and eat. It was nearly dark when I found the house. I stood and looked at it. I don't I gave him the letter, then ate some food. like it,' I thought. There are walls, but no glass in the windows! I could see the light 'So your father is dead,' he said suddenly. 'Did he tell you anything about me of a little fire in one of the rooms. I went to the thick, heavy door and hit it. ? No answer. Everything was quiet. ' No,' I said. He never said anything about a brother. 'Is somebody listening to me in there? I thought. I could hear a clock when I ' Ah!' he said.",
           "ru": "'Ты голоден?' - спросил он. 'Ты можешь взять эту еду.' - О да. Она большая,' - сказал он. 'Но это твой ужин,' - сказал я. 'А люди в ней?' - спросил я. 'Всё в порядке,' - сказал он. 'Я возьму напиток.' Он выпил, затем протянул руку. 'Люди?' - спросил он. Что с тобой не так? Их здесь нет. Дай мне письмо.' - О! - сказал я. Не мистер Эбенизер? 'Письмо не для тебя,' - сказал я. Это для мистера Балфoura. 'О да,' - сказал он. Он там. Что ты от него хочешь? 'И кто, по-твоему, я?' - сказал он. Дай мне письмо Александра.' - Возможно, я найду работу,' - сказал я. 'Ты знаешь имя моего отца?' - спросил я. 'Что!' - Он подошел ко мне ближе. 'Слушай!' - сказал он. 'Держись подальше оттуда. Держись...' - 'Конечно,' - сказал он. 'Он был моим братом. Я твой дядя, Дэви. Так что дай мне письмо!' Затем сядь и поешь. Когда я нашел дом, было почти темно. Я остановился и посмотрел на него. Я не Я дал ему письмо, а потом съел немного еды. не люблю его,' - подумал я. У него есть стены, но в окнах нет стекла! Я мог видеть свет 'Итак, твой отец умер,' - внезапно сказал он. 'Рассказал ли он тебе что-нибудь обо мне? Нет ответа. Всё было тихо. 'Нет,' - сказал я. Он никогда не говорил о брате. 'Кто-то меня слушает?' - подумал я. Я мог слышать часы, когда я 'Ах!' - сказал он."
         },
         {
-          "en": "I put my ear to the door. I nearly ran away, but suddenly I was angry. I kicked the door and shouted for Mr Balfour. 'I never heard the name,' I said. 'That's strange,' he said. But he smiled. Now it's time for bed. I'll show you the way.' There was a sound above my head. I jumped and looked up — at an old gun, at one of the windows. He took me up some stairs without a light. Then he opened a door. The room inside was dark too. 'I — I'm here with a letter,' I said. 'A letter for Mr Ebenezer Balfour of Shaws. Is he here? ' I want a light,' I told him. 'Put it down outside the door, and go away,' said the man with the gun. 'No lights in this house,' he said. 'I'm afraid of fire. Good night.' And he pushed me into the room. 'And who are you?' was the next question. The room was cold. And the bed — when I found it - was not dry. That night, I slept on the floor. The man was quiet for a minute. Then he said, 'Is your father dead? Yes, of course he's dead — you're here. He stopped and thought. Wait there and I'll come back.' The next morning, breakfast was small. In the room next to the kitchen I found a lot of books.",
-          "ru": "Я приложил ухо к двери. Я чуть не убежал, но вдруг рассердился. Я пнул дверь и закричал: «Мистер Балфур!». «Я никогда не слышал этого имени», — сказал я. «Это странно», — сказал он. Но он улыбнулся. «Сейчас пора спать. Я покажу вам дорогу». Сверху раздался звук. Я вскочил и посмотрел вверх — на старую ружья, на одно из окон. Он поднял меня по лестнице без света. Затем он открыл дверь. Комната внутри тоже была темной. «Я — я здесь с письмом», — сказал я. «Письмо для мистера Эбенизера Балфура из Шоу. Он здесь?» «Мне нужна свет», — сказал я ему. «Положи его за дверь и уходи», — сказал мужчина с ружьем. «В этом доме нет света», — сказал он. «Я боюсь пожара. Спокойной ночи». И он толкнул меня в комнату. «И кто вы?» — был следующий вопрос. Комната была холодной. И кровать — когда я ее нашел — была не сухой. Той ночью я спал на полу. Мужчина был тих в течение минуты. Затем он сказал: «Ваш отец умер? Да, конечно, он умер — вы здесь. Он остановился и подумал. Подождите, я вернусь». На следующее утро завтрак был скромным. В комнате, примыкающей к кухне, я нашел много книг."
+          "en": "I put my ear to the door.",
+          "ru": "Я приложил ухо к двери."
         },
         {
-          "en": "Inside one of them were some words in my father's writing: To down.' my younger brother Ebenezer on his birthday. I couldn't understand it. The writing was my father's, but it was not the writing of a child. So Ebenezer was the younger brother. Then why did he have the family house? Before my father died, he had very little money. What did it mean? After a time, somebody turned a key in the door. Then the door opened a little. I looked at the books, then cleaned the room. It was a hot day, and I thought, 'I moved inside — and it shut quickly after me. There'll be rain and lightning later.' Go into the kitchen,' said the man. That evening at dinner, my uncle spoke very kindly to me. And he turned the key in the door again. ' You can help me with the house and garden, Davie,' he said. 'And I'll help you. But I'll want some papers before I can do that. They're in a box at the top of the large boxes near one wall. Here's the key,' And he pulled a big old key out of his coat. Go in, and up the stairs. A small, grey man came into the kitchen. He was about sixty years old.",
-          "ru": "Внутри одной из них были слова отцовского почерка: «К вниз». Моему младшему брату Езекиилю на день рождения. Я не мог понять. Почерк был отцовский, но это не был почерк ребенка. Так что Езекииль был младшим братом. Тогда почему он имел семейный дом? Прежде чем отец умер, у него было очень мало денег. Что это значило? Через некоторое время кто-то повернул ключ в замке. Затем дверь немного открылась. Я посмотрел на книги, а затем убрал мусор из комнаты. День был жарким, и я подумал: «Я вошел внутрь — и он быстро закрылся за мной. Будет дождь и гроза позже». — «Иди в кухню», — сказал мужчина. Вечером во время ужина мой дядя очень любезно ко мне обратился. И он снова повернул ключ в замке. «Ты можешь помочь мне с домом и садом, Дэви», — сказал он. «И я помогу тебе. Но мне понадобятся некоторые бумаги, прежде чем я смогу это сделать. Они находятся в ящике наверху больших ящиков у одной стены. Вот ключ», — и он вытащил большой старый ключ из своего пальто. «Иди и поднимайся по лестнице». В кухню вошел маленький седой мужчина. Ему было около шестидесяти лет."
+          "en": "I nearly ran away, but suddenly I was angry.",
+          "ru": "Я чуть не убежал, но вдруг рассердился."
         },
         {
-          "en": "He watched me but never looked at my face. I asked, 'Can I have a light, sir?' 'No,' he said. 'No lights in this house.' I first went to sea when I was nine,' he told me. He opened the big door, and I went out into the night. I put my hands on the walls and found my way to the door at the end. The key turned in the door, but not easily. Then I found the stairs inside. I started to climb — higher and higher. I climbed about 120 feet, then the rain began. Suddenly, lightning moved quickly across the sky. And I saw something! I stopped and cried out! There were no more stairs! And it was a long way down! Then everything was dark again. I came down the stairs very carefully.",
-          "ru": "Он наблюдал за мной, но никогда не смотрел мне в лицо. Я спросил: «Не могли бы вы поджечь мне сигарету, сэр?» «Нет», — сказал он. «В этом доме нет света». «Я впервые пошёл в море, когда мне было девять лет», — сказал он мне. Он открыл большую дверь, и я вышел в ночь. Я положил руки на стены и нашел дверь в конце. Ключ повернулся в замке, но не легко. Тогда я нашел лестницу внутри. Я начал подниматься — всё выше и выше. Я поднялся примерно на 36 метров, потом начался дождь. Внезапно молния быстро пронеслась по небу. И я увидел что-то! Я остановился и закричал! Больше не было лестниц! И было очень далеко донизу! Потом всё снова погрузилось во тьму. Я очень осторожно спустился по лестнице."
+          "en": "I kicked the door and shouted for Mr Balfour.",
+          "ru": "Я пнул дверь и закричал: «Мистер Балфур!»."
         },
         {
-          "en": "Sometimes lightning lit the stairs, but long talk with a lot of papers. most of the time it was dark. And dangerous. I came out of the door. Suddenly, lightning showed me my uncle at the other door. He didn't see me. He was afraid of the lightning, and he ran into the house. When I walked into the kitchen, his face went white. ' You — you're all right ?' he said. 'Did you come with Ebenezer?' he asked. 'Yes, thank you!' I said angrily. 'When I look at you, I remember Mr Alexander. He was a good man. I wanted to ask questions but he said,'I'll tell you about it in the morning. I want to go to bed now. I'm ill — very ill. ' Isn't Ebenezer good? I asked. 'No,' said the man from the hotel. He was a fine young man. But he's a bad old man now.' I shut him in his room and turned the key in his door. Then I went back to the kitchen and made a big fire. That night I slept on the boxes. I saw Captain Hoseason go down to the ship's boat and speak to the men. He was a tall man and not the hard man of Ransome's stories. Then he came across to me. ' Sir,' he said, ' Mr Balfour spoke about you. You're a fine young man. Come with me.'",
-          "ru": "Иногда молния освещала лестницу, но в основном это были долгие разговоры с множеством бумаг. Большую часть времени было темно. И опасно. Я вышел из двери. Внезапно молния показала мне моего дядю на другой стороне. Он меня не видел. Он боялся молнии и убежал в дом. Когда я вошел в кухню, его лицо побелело. ' Вы — вы в порядке?' — спросил он. 'Вы приехали с Езекиилем?' — спросил он. 'Да, спасибо!' — сказал я раздраженно. 'Когда я смотрю на вас, я вспоминаю мистера Александра. Он был хорошим человеком. Я хотел задать вопросы, но он сказал: 'Я расскажу вам об этом утром. Я хочу пойти спать. Я болен — очень болен.' — Нехорош ли Езекииль? — спросил я. 'Нет,' — сказал мужчина из гостиницы. Он был прекрасным молодым человеком. Но он плохой старик сейчас.' Я запер его в его комнате и повернул ключ в двери. Потом я вернулся на кухню и развел большой огонь. Той ночью я спал на ящиках. Я видел, как капитан Хосесон спустился к шлюпке и поговорил с мужчинами. Он был высоким и не таким суровым, как в рассказах Рэнсома. Потом он подошел ко мне. 'Сэр,' — сказал он, 'мистер Балфур говорил о вас. Вы прекрасный молодой человек. Идите со мной.'"
+          "en": "'I never heard the name,' I said.",
+          "ru": "«Я никогда не слышал этого имени», — сказал я."
         },
         {
-          "en": "But before he could tell me anything, we heard somebody at the door. I wanted to see the inside of the ship. But was it dangerous? I opened it and found a boy outside. 'I'm here with a letter,' he said. 'And I'm very hungry.' 'Come into the house,' I said. 'I'll give you some food.' When the boy started eating, my uncle read the letter. Then he gave it to me. It said: I am now at the Howes Hotel, and my ship is ready for sea. Do you want to speak to me again ? Tell me today. So I got into the boat with him. My uncle got in and sat next to me. When we arrived at the ship, the captain climbed quickly up. Then he called me and I followed him. He showed me the interesting things on the ship. 'Where is my uncle?' I said suddenly. After I read it, my uncle said,' Hoseason is the captain of a ship, the Covenant.'",
-          "ru": "Но прежде чем он успел мне что-нибудь сказать, мы услышали стук в дверь. Я хотел посмотреть внутрь корабля. Но было ли это опасно? Я открыл дверь и увидел мальчика снаружи. 'Я здесь с письмом,' - сказал он. 'И я очень голоден.' 'Войдите в дом,' - сказал я. 'Я дам вам поесть.' Когда мальчик начал есть, мой дядя прочитал письмо. Затем он передал его мне. В нем было написано: Я сейчас в отеле Хауэс, и мой корабль готов к отплытию. Хотите ли вы снова со мной поговорить? Скажите мне сегодня. Так я сел в лодку с ним. Мой дядя сел рядом со мной. Когда мы прибыли к кораблю, капитан быстро поднялся наверх. Затем он позвал меня, и я последовал за ним. Он показал мне интересные вещи на корабле. 'Где мой дядя?' - внезапно спросил я. После того, как я прочитал письмо, мой дядя сказал: 'Хосесон - капитан корабля 'Завет'."
+          "en": "'That's strange,' he said.",
+          "ru": "«Это странно», — сказал он."
         },
         {
-          "en": "That's a good question,' said Hoseason. He was not friendly now. You and I can go with this boy and see the captain at the Hawes Hotel. I will put my papers. Then we can visit Mr Rankeillor, the lawyer. He knew your boat! It was nearly at the town again! And my uncle was in it! I cried,' Help! Help! So we went. My uncle never said a word all the way. But the boy talked. His name was Ransome. Then strong hands pulled me away. There was a CRASH! I saw a great light — and then everything went black. Day after day and night after night the ship fought its way north in strong winds. I got better and stronger, but I could not leave the room. One night, at about twelve o'clock, a seaman came down for his coat. After some time, the men there began talking. I woke up. It was dark, but I could hear the sounds of a ship in strong winds. ' Shuan hit him too hard this time,' they said. And then I knew. I was somewhere near the bottom of a ship, and we were at sea. Who did Shuan hit? We all knew. We did not have to ask the name. Suddenly, I hated my uncle! He was a bad, dangerous man — I knew that now. Captain Hoseason came into the room. He looked round, and came to me. ' I was stupid! I thought.",
-          "ru": "— Хороший вопрос,— сказал Хосесон. Он больше не был дружелюбен. Мы с тобой можем пойти с этим мальчиком и повидаться с капитаном в отеле «Хоу». Я поставлю свои бумаги. Потом мы можем посетить мистера Ранкеиллора, адвоката. Он знал вашу лодку! Она почти добралась до города! И мой дядя был в ней! Я закричал: «Помогите! Помогите!» Так мы и пошли. Мой дядя ни слова не сказал по дороге. Но мальчик говорил. Его звали Рэнсом. Потом сильные руки оттащили меня. БУМ! Я увидел яркий свет — и потом все потемнело. День за днем, ночь за ночью корабль пробивался на север сильным ветром. Я становился все лучше и сильнее, но не мог покинуть комнату. Однажды ночью, около двенадцати часов, матрос спустился за своей курткой. Через некоторое время мужчины там начали разговаривать. Я проснулся. Было темно, но я слышал звуки корабля в сильном ветре. «Шuan слишком сильно ударил его в этот раз», — сказали они. И тогда я понял. Я был где-то внизу корабля, и мы были в море. Кого Шuan ударил? Мы все знали. Нам не нужно было спрашивать имени. Внезапно я возненавидел своего дядю! Он был плохим, опасным человеком — я это теперь знал. Капитан Хосесон вошел в комнату. Он огляделся и подошел ко мне. «Я был глупцом! — подумал я."
+          "en": "But he smiled.",
+          "ru": "Но он улыбнулся."
         },
         {
-          "en": "What is going to happen to me now? He spoke quite kindly. 'We want you to work in the roundhouse,' he said. Go now. I ran up from the seamen's room. The strong sea came up across the ship and nearly pushed me into the water. Then a kind seaman helped me. He showed me the roundhouse. I couldn't answer. The back of my head hurt, and he looked at it. Then he began to wash it. On my way there I went past two other seamen. They carried Ransome down to my old room. ' It'll hurt for a long time,' he said.'Did you have any food? ' I can't eat anything,' I said. He gave me a drink from a cup, and then went away. When the man came again, the captain came with him. ' Why did you bring me here, Mr Riach ?' the captain asked. 'You can see, sir,' said Riach. 'He's very ill. He can't eat. And there's no light in here. We've got to put him in the seamen's room.",
-          "ru": "Что будет со мной теперь? Он говорил довольно доброжелательно. 'Мы хотим, чтобы ты работал в круглой башне,' - сказал он. Иди сейчас. Я побежал из кают моряков. Крепкое море поднялось на борт корабля и чуть не сбросило меня за борт. Затем добрый моряк помог мне. Он показал мне круглую башню. Я не мог ответить. У меня болела голова, и он посмотрел на нее. Затем он начал мыть ее. По пути туда я прошел мимо двух других моряков. Они несли Рэнсома в мою старую каюту. 'Это будет болеть долго,' - сказал он. 'Ты ел?' - 'Я ничего не могу есть,' - сказал я. Он напоил меня из кружки и ушел. Когда мужчина вернулся, с ним пришел капитан. 'Почему ты привел меня сюда, мистер Риах?' - спросил капитан. 'Вы видите, сэр,' - сказал Риах. 'Он очень болен. Он не может есть. И здесь нет света. Нам нужно положить его в каюту моряков.'"
+          "en": "Now it's time for bed.",
+          "ru": "«Сейчас пора спать."
         },
         {
-          "en": "Captain Hoseason came in. He stood and looked at Shuan. He said nothing. After a time, Mr Riach came in. Riach put a hand on his arm and said,' I'm the second officer on this old ship. ' The boy's dead,' he told the captain. Nobody pays me to murder—' Mr Shuan said nothing. He put out his hand to the bottle. Mr Riach quickly took the bottle away. Shuan jumped up. He wanted to kill Riach, but the captain stopped him. ' What!' shouted Hoseason. 'You know me! I'm a hard man, but I'm not a murderer. Are you saying the boy will die ?' ' Yes, he will,' said Riach. ' Shuan! Hoseason shouted. You murdered the boy! ' All right,' said Hoseason. Move him. Shuan put his head in his hands. He brought me a dirty cup,' he said. Five minutes later, a man carried me up to the seamen's room. There they put me down on a small bed. Then I knew nothing for hours — or days. The murderer cried a little, then he fell asleep. The men tried to be kind to me. They gave me back my money I had to bring the food to the captain and the first and second officers. And I — most of it. had to take them a drink when they wanted one. My bed was on the floor of the roundhouse.",
-          "ru": "Капитан Хосесон вошел. Он остановился и посмотрел на Шуана. Он ничего не сказал. Через некоторое время вошел мистер Риах. Риах положил руку на его руку и сказал: 'Я второй офицер на этом старом корабле. ' Мальчик мертв,' - сказал он капитану. 'Никто не платит мне за убийство' - сказал мистер Шuan. Он ничего не ответил. Он протянул руку к бутылке. Мистер Риах быстро убрал бутылку. Шuan вскочил. Он хотел убить Риаха, но капитан остановил его. ' Что!' - закричал Хосесон. 'Вы меня знаете! Я жесткий человек, но я не убийца. Вы говорите, что мальчик умрет?' ' Да, он умрет,' - сказал Риах. ' Шuan! - закричал Хосесон. - Ты убил мальчика!' ' Хорошо,' - сказал Хосесон. Перемести его. Шuan положил голову на руки. 'Он принес мне грязную чашку,' - сказал он. Через пять минут мужчина поднял меня в каюту матросов. Там они положили меня на маленькую кровать. Потом я ничего не знал в течение нескольких часов - или дней. Убийца немного заплакал, а потом уснул. Мужчины пытались быть добрыми ко мне. Они вернули мне деньги, которые я принес. Мне пришлось приносить еду капитану и первому и второму офицерам. И я - большую часть. Мне приходилось приносить им напитки, когда они этого хотели. Моя кровать была на полу круглой палубы."
+          "en": "I'll show you the way.'",
+          "ru": "Я покажу вам дорогу»."
         },
         {
-          "en": "For ten more days the Covenant fought her way north and then west in strong winds. That was my uncle's plan for me. The ship's boy,  Then the captain turned south and looked for a way round the south of Ransome, came in from the roundhouse Ireland. The wind got weaker after a time. Then there was heavy rain, and we could sometimes. Mr Shuan, the first officer, often hit him and hurt him badly. But not see anything. to the men, Shuan was a fine man. 'The only good seaman on the ship,' they said. It was about ten o'clock at night when the ship hit something. The captain and Mr Riach were in the roundhouse. The two men jumped up. ' We hit a boat!' said Hoseason. The captain was right. And the other boat broke and went down to the bottom of the sea. Only one man on it did not die. The other men went down with the boat.  They told me their plan. Then they sent me with the keys to the drinks and smiled a lot. When he took off his coat, he put two very fine guns on the table.",
-          "ru": "Десять дней корабль «Соглашение» пробивался на север, а затем на запад, в сильный ветер. Так мой дядя планировал использовать меня. Мальчик-палубник. Потом капитан повернул на юг и искал путь вокруг южной части Рэнсома, пришёл из рубки Ирландия. Ветер ослаб с течением времени. Потом начался сильный дождь, и мы иногда. Господин Шuan, первый помощник, часто бил его и жестоко ранил. Но не могли ничего видеть. Для команды Шuan был прекрасным человеком. 'Единственный хороший моряк на корабле,' говорили они. Около десяти часов вечера корабль ударился о что-то. Капитан и мистер Риах были в рубке. Двое мужчин вскочили. 'Мы ударились о лодку!' - сказал Хосесон. Капитан был прав. И другая лодка сломалась и ушла на дно моря. Только один человек на ней не погиб. Остальные мужчины ушли вместе с лодкой. Они рассказали мне свой план. Потом отправили меня с ключами к напиткам и улыбались много. Когда он снял пальто, он положил на стол два очень хорошие пистолета."
+          "en": "There was a sound above my head.",
+          "ru": "Сверху раздался звук."
+        },
+        {
+          "en": "I jumped and looked up — at an old gun, at one of the windows.",
+          "ru": "Я вскочил и посмотрел вверх — на старую ружья, на одно из окон."
+        },
+        {
+          "en": "He took me up some stairs without a light.",
+          "ru": "Он поднял меня по лестнице без света."
+        },
+        {
+          "en": "Then he opened a door.",
+          "ru": "Затем он открыл дверь."
+        },
+        {
+          "en": "The room inside was dark too.",
+          "ru": "Комната внутри тоже была темной."
+        },
+        {
+          "en": "'I — I'm here with a letter,' I said.",
+          "ru": "«Я — я здесь с письмом», — сказал я."
+        },
+        {
+          "en": "'A letter for Mr Ebenezer Balfour of Shaws. Is he here? '",
+          "ru": "«Письмо для мистера Эбенизера Балфура из Шоу. Он здесь?»"
+        },
+        {
+          "en": "'I want a light,' I told him.",
+          "ru": "«Мне нужна свет», — сказал я ему."
+        },
+        {
+          "en": "'Put it down outside the door, and go away,' said the man with the gun.",
+          "ru": "«Положи его за дверь и уходи», — сказал мужчина с ружьем."
+        },
+        {
+          "en": "'No lights in this house,' he said.",
+          "ru": "«В этом доме нет света», — сказал он."
+        },
+        {
+          "en": "'I'm afraid of fire. Good night.'",
+          "ru": "«Я боюсь пожара. Спокойной ночи»."
+        },
+        {
+          "en": "And he pushed me into the room.",
+          "ru": "И он толкнул меня в комнату."
+        },
+        {
+          "en": "'And who are you?' was the next question.",
+          "ru": "«И кто вы?» — был следующий вопрос."
+        },
+        {
+          "en": "The room was cold.",
+          "ru": "Комната была холодной."
+        },
+        {
+          "en": "And the bed — when I found it - was not dry.",
+          "ru": "И кровать — когда я ее нашел — была не сухой."
+        },
+        {
+          "en": "That night, I slept on the floor.",
+          "ru": "Той ночью я спал на полу."
+        },
+        {
+          "en": "The man was quiet for a minute.",
+          "ru": "Мужчина был тих в течение минуты."
+        },
+        {
+          "en": "Then he said, 'Is your father dead? Yes, of course he's dead — you're here.",
+          "ru": "Затем он сказал: «Ваш отец умер? Да, конечно, он умер — вы здесь."
+        },
+        {
+          "en": "He stopped and thought.",
+          "ru": "Он остановился и подумал."
+        },
+        {
+          "en": "Wait there and I'll come back.'",
+          "ru": "Подождите, я вернусь»."
+        },
+        {
+          "en": "The next morning, breakfast was small.",
+          "ru": "На следующее утро завтрак был скромным."
+        },
+        {
+          "en": "In the room next to the kitchen I found a lot of books.",
+          "ru": "В комнате, примыкающей к кухне, я нашел много книг."
+        },
+        {
+          "en": "Inside one of them were some words in my father's writing: To down.' my younger brother Ebenezer on his birthday.",
+          "ru": "Внутри одной из них были слова отцовского почерка: «К вниз». Моему младшему брату Езекиилю на день рождения."
+        },
+        {
+          "en": "I couldn't understand it.",
+          "ru": "Я не мог понять."
+        },
+        {
+          "en": "The writing was my father's, but it was not the writing of a child.",
+          "ru": "Почерк был отцовский, но это не был почерк ребенка."
+        },
+        {
+          "en": "So Ebenezer was the younger brother.",
+          "ru": "Так что Езекииль был младшим братом."
+        },
+        {
+          "en": "Then why did he have the family house?",
+          "ru": "Тогда почему он имел семейный дом?"
+        },
+        {
+          "en": "Before my father died, he had very little money.",
+          "ru": "Прежде чем отец умер, у него было очень мало денег."
+        },
+        {
+          "en": "What did it mean?",
+          "ru": "Что это значило?"
+        },
+        {
+          "en": "After a time, somebody turned a key in the door.",
+          "ru": "Через некоторое время кто-то повернул ключ в замке."
+        },
+        {
+          "en": "Then the door opened a little.",
+          "ru": "Затем дверь немного открылась."
+        },
+        {
+          "en": "I looked at the books, then cleaned the room.",
+          "ru": "Я посмотрел на книги, а затем убрал мусор из комнаты."
+        },
+        {
+          "en": "It was a hot day, and I thought, 'I moved inside — and it shut quickly after me. There'll be rain and lightning later.'",
+          "ru": "День был жарким, и я подумал: «Я вошел внутрь — и он быстро закрылся за мной. Будет дождь и гроза позже»"
+        },
+        {
+          "en": "'Go into the kitchen,' said the man.",
+          "ru": "— «Иди в кухню», — сказал мужчина."
+        },
+        {
+          "en": "That evening at dinner, my uncle spoke very kindly to me.",
+          "ru": "Вечером во время ужина мой дядя очень любезно ко мне обратился."
+        },
+        {
+          "en": "And he turned the key in the door again.",
+          "ru": "И он снова повернул ключ в замке."
+        },
+        {
+          "en": "' You can help me with the house and garden, Davie,' he said.",
+          "ru": "«Ты можешь помочь мне с домом и садом, Дэви», — сказал он."
+        },
+        {
+          "en": "'And I'll help you. But I'll want some papers before I can do that.",
+          "ru": "«И я помогу тебе. Но мне понадобятся некоторые бумаги, прежде чем я смогу это сделать,"
+        },
+        {
+          "en": "They're in a box at the top of the large boxes near one wall. Here's the key,'",
+          "ru": "Они находятся в ящике наверху больших ящиков у одной стены. Вот ключ"
+        },
+        {
+          "en": "And he pulled a big old key out of his coat.",
+          "ru": "— и он вытащил большой старый ключ из своего пальто."
+        },
+        {
+          "en": "Go in, and up the stairs.",
+          "ru": "«Иди и поднимайся по лестнице»"
+        },
+        {
+          "en": "A small, grey man came into the kitchen.",
+          "ru": "В кухню вошел маленький седой мужчина."
+        },
+        {
+          "en": "He was about sixty years old.",
+          "ru": "Ему было около шестидесяти лет."
+        },
+        {
+          "en": "He watched me but never looked at my face.",
+          "ru": "Он наблюдал за мной, но никогда не смотрел мне в лицо."
+        },
+        {
+          "en": "I asked, 'Can I have a light, sir?'",
+          "ru": "Я спросил: «Не могли бы вы поджечь мне сигарету, сэр?»"
+        },
+        {
+          "en": "'No,' he said.",
+          "ru": "«Нет», — сказал он."
+        },
+        {
+          "en": "'No lights in this house.'",
+          "ru": "«В этом доме нет света»"
+        },
+        {
+          "en": "I first went to sea when I was nine,' he told me.",
+          "ru": "«Я впервые пошёл в море, когда мне было девять лет», — сказал он мне."
+        },
+        {
+          "en": "He opened the big door, and I went out into the night.",
+          "ru": "Он открыл большую дверь, и я вышел в ночь."
+        },
+        {
+          "en": "I put my hands on the walls and found my way to the door at the end.",
+          "ru": "Я положил руки на стены и нашел дверь в конце."
+        },
+        {
+          "en": "The key turned in the door, but not easily.",
+          "ru": "Ключ повернулся в замке, но не легко."
+        },
+        {
+          "en": "Then I found the stairs inside.",
+          "ru": "Тогда я нашел лестницу внутри."
+        },
+        {
+          "en": "I started to climb — higher and higher.",
+          "ru": "Я начал подниматься — всё выше и выше."
+        },
+        {
+          "en": "I climbed about 120 feet, then the rain began.",
+          "ru": "Я поднялся примерно на 36 метров, потом начался дождь."
+        },
+        {
+          "en": "Suddenly, lightning moved quickly across the sky.",
+          "ru": "Внезапно молния быстро пронеслась по небу."
+        },
+        {
+          "en": "And I saw something!",
+          "ru": "И я увидел что-то!"
+        },
+        {
+          "en": "I stopped and cried out!",
+          "ru": "Я остановился и закричал!"
+        },
+        {
+          "en": "There were no more stairs!",
+          "ru": "Больше не было лестниц!"
+        },
+        {
+          "en": "And it was a long way down!",
+          "ru": "И было очень далеко донизу!"
+        },
+        {
+          "en": "Then everything was dark again.",
+          "ru": "Потом всё снова погрузилось во тьму."
+        },
+        {
+          "en": "I came down the stairs very carefully.",
+          "ru": "Я очень осторожно спустился по лестнице."
+        },
+        {
+          "en": "Sometimes lightning lit the stairs, but long talk with a lot of papers.",
+          "ru": "Иногда молния освещала лестницу, но в основном это были долгие разговоры с множеством бумаг."
+        },
+        {
+          "en": "most of the time it was dark.",
+          "ru": "Большую часть времени было темно."
+        },
+        {
+          "en": "And dangerous.",
+          "ru": "И опасно."
+        },
+        {
+          "en": "I came out of the door.",
+          "ru": "Я вышел из двери."
+        },
+        {
+          "en": "Suddenly, lightning showed me my uncle at the other door.",
+          "ru": "Внезапно молния показала мне моего дядю на другой стороне."
+        },
+        {
+          "en": "He didn't see me.",
+          "ru": "Он меня не видел."
+        },
+        {
+          "en": "He was afraid of the lightning, and he ran into the house.",
+          "ru": "Он боялся молнии и убежал в дом."
+        },
+        {
+          "en": "When I walked into the kitchen, his face went white.",
+          "ru": "Когда я вошел в кухню, его лицо побелело."
+        },
+        {
+          "en": "' You — you're all right?' he said.",
+          "ru": "' Вы — вы в порядке?' — спросил он."
+        },
+        {
+          "en": "'Did you come with Ebenezer?' he asked.",
+          "ru": "'Вы приехали с Езекиилем?' — спросил он."
+        },
+        {
+          "en": "'Yes, thank you!' I said angrily.",
+          "ru": "'Да, спасибо!' — сказал я раздраженно."
+        },
+        {
+          "en": "'When I look at you, I remember Mr Alexander. He was a good man.",
+          "ru": "'Когда я смотрю на вас, я вспоминаю мистера Александра. Он был хорошим человеком."
+        },
+        {
+          "en": "I wanted to ask questions but he said,'I'll tell you about it in the morning.",
+          "ru": "Я хотел задать вопросы, но он сказал: 'Я расскажу вам об этом утром,"
+        },
+        {
+          "en": "I want to go to bed now.",
+          "ru": "Я хочу пойти спать."
+        },
+        {
+          "en": "I'm ill — very ill. '",
+          "ru": "Я болен — очень болен.'"
+        },
+        {
+          "en": "Isn't Ebenezer good? I asked.",
+          "ru": "— Нехорош ли Езекииль? — спросил я."
+        },
+        {
+          "en": "'No,' said the man from the hotel.",
+          "ru": "'Нет,' — сказал мужчина из гостиницы."
+        },
+        {
+          "en": "He was a fine young man.",
+          "ru": "Он был прекрасным молодым человеком."
+        },
+        {
+          "en": "But he's a bad old man now.'",
+          "ru": "Но он плохой старик сейчас."
+        },
+        {
+          "en": "I shut him in his room and turned the key in his door.",
+          "ru": "Я запер его в его комнате и повернул ключ в двери."
+        },
+        {
+          "en": "Then I went back to the kitchen and made a big fire.",
+          "ru": "Потом я вернулся на кухню и развел большой огонь."
+        },
+        {
+          "en": "That night I slept on the boxes.",
+          "ru": "Той ночью я спал на ящиках."
+        },
+        {
+          "en": "I saw Captain Hoseason go down to the ship's boat and speak to the men.",
+          "ru": "Я видел, как капитан Хосесон спустился к шлюпке и поговорил с мужчинами."
+        },
+        {
+          "en": "He was a tall man and not the hard man of Ransome's stories.",
+          "ru": "Он был высоким и не таким суровым, как в рассказах Рэнсома."
+        },
+        {
+          "en": "Then he came across to me.",
+          "ru": "Потом он подошел ко мне."
+        },
+        {
+          "en": "' Sir,' he said, ' Mr Balfour spoke about you.",
+          "ru": "'Сэр,' — сказал он, 'мистер Балфур говорил о вас,"
+        },
+        {
+          "en": "You're a fine young man.",
+          "ru": "Вы прекрасный молодой человек."
+        },
+        {
+          "en": "Come with me.'",
+          "ru": "Идите со мной."
+        },
+        {
+          "en": "But before he could tell me anything, we heard somebody at the door.",
+          "ru": "Но прежде чем он успел мне что-нибудь сказать, мы услышали стук в дверь."
+        },
+        {
+          "en": "I wanted to see the inside of the ship.",
+          "ru": "Я хотел посмотреть внутрь корабля."
+        },
+        {
+          "en": "But was it dangerous?",
+          "ru": "Но было ли это опасно?"
+        },
+        {
+          "en": "I opened it and found a boy outside.",
+          "ru": "Я открыл дверь и увидел мальчика снаружи."
+        },
+        {
+          "en": "'I'm here with a letter,' he said.",
+          "ru": "'Я здесь с письмом,' - сказал он."
+        },
+        {
+          "en": "'And I'm very hungry.'",
+          "ru": "'И я очень голоден.'"
+        },
+        {
+          "en": "'Come into the house,' I said.",
+          "ru": "'Войдите в дом,' - сказал я."
+        },
+        {
+          "en": "'I'll give you some food.'",
+          "ru": "'Я дам вам поесть'."
+        },
+        {
+          "en": "When the boy started eating, my uncle read the letter.",
+          "ru": "Когда мальчик начал есть, мой дядя прочитал письмо."
+        },
+        {
+          "en": "Then he gave it to me.",
+          "ru": "Затем он передал его мне."
+        },
+        {
+          "en": "It said: I am now at the Howes Hotel, and my ship is ready for sea.",
+          "ru": "В нем было написано: Я сейчас в отеле Хауэс, и мой корабль готов к отплытию."
+        },
+        {
+          "en": "Do you want to speak to me again ?",
+          "ru": "Хотите ли вы снова со мной поговорить?"
+        },
+        {
+          "en": "Tell me today.",
+          "ru": "Скажите мне сегодня."
+        },
+        {
+          "en": "So I got into the boat with him.",
+          "ru": "Так я сел в лодку с ним."
+        },
+        {
+          "en": "My uncle got in and sat next to me.",
+          "ru": "Мой дядя сел рядом со мной."
+        },
+        {
+          "en": "When we arrived at the ship, the captain climbed quickly up.",
+          "ru": "Когда мы прибыли к кораблю, капитан быстро поднялся наверх."
+        },
+        {
+          "en": "Then he called me and I followed him.",
+          "ru": "Затем он позвал меня, и я последовал за ним."
+        },
+        {
+          "en": "He showed me the interesting things on the ship.",
+          "ru": "Он показал мне интересные вещи на корабле."
+        },
+        {
+          "en": "'Where is my uncle?' I said suddenly.",
+          "ru": "'Где мой дядя?' - внезапно спросил я."
+        },
+        {
+          "en": "After I read it, my uncle said,' Hoseason is the captain of a ship, the Covenant.'",
+          "ru": "После того, как я прочитал письмо, мой дядя сказал: 'Хосесон - капитан корабля 'Завет'."
+        },
+        {
+          "en": "That's a good question,' said Hoseason.",
+          "ru": "— Хороший вопрос,— сказал Хосесон."
+        },
+        {
+          "en": "He was not friendly now.",
+          "ru": "Он больше не был дружелюбен."
+        },
+        {
+          "en": "You and I can go with this boy and see the captain at the Hawes Hotel.",
+          "ru": "Мы с тобой можем пойти с этим мальчиком и повидаться с капитаном в отеле «Хоу»."
+        },
+        {
+          "en": "I will put my papers.",
+          "ru": "Я поставлю свои бумаги."
+        },
+        {
+          "en": "Then we can visit Mr Rankeillor, the lawyer.",
+          "ru": "Потом мы можем посетить мистера Ранкеиллора, адвоката."
+        },
+        {
+          "en": "He knew your boat!",
+          "ru": "Он знал вашу лодку!"
+        },
+        {
+          "en": "It was nearly at the town again!",
+          "ru": "Она почти добралась до города!"
+        },
+        {
+          "en": "And my uncle was in it!",
+          "ru": "И мой дядя был в ней!"
+        },
+        {
+          "en": "I cried,' Help! Help!'",
+          "ru": "Я закричал: «Помогите! Помогите!»"
+        },
+        {
+          "en": "So we went.",
+          "ru": "Так мы и пошли."
+        },
+        {
+          "en": "My uncle never said a word all the way.",
+          "ru": "Мой дядя ни слова не сказал по дороге."
+        },
+        {
+          "en": "But the boy talked.",
+          "ru": "Но мальчик говорил."
+        },
+        {
+          "en": "His name was Ransome.",
+          "ru": "Его звали Рэнсом."
+        },
+        {
+          "en": "Then strong hands pulled me away.",
+          "ru": "Потом сильные руки оттащили меня."
+        },
+        {
+          "en": "There was a CRASH!",
+          "ru": "БУМ!"
+        },
+        {
+          "en": "I saw a great light — and then everything went black.",
+          "ru": "Я увидел яркий свет — и потом все потемнело."
+        },
+        {
+          "en": "Day after day and night after night the ship fought its way north in strong winds.",
+          "ru": "День за днем, ночь за ночью корабль пробивался на север сильным ветром."
+        },
+        {
+          "en": "I got better and stronger, but I could not leave the room.",
+          "ru": "Я становился все лучше и сильнее, но не мог покинуть комнату."
+        },
+        {
+          "en": "One night, at about twelve o'clock, a seaman came down for his coat.",
+          "ru": "Однажды ночью, около двенадцати часов, матрос спустился за своей курткой."
+        },
+        {
+          "en": "After some time, the men there began talking.",
+          "ru": "Через некоторое время мужчины там начали разговаривать."
+        },
+        {
+          "en": "I woke up.",
+          "ru": "Я проснулся."
+        },
+        {
+          "en": "It was dark, but I could hear the sounds of a ship in strong winds.",
+          "ru": "Было темно, но я слышал звуки корабля в сильном ветре."
+        },
+        {
+          "en": "' Shuan hit him too hard this time,' they said.",
+          "ru": "«Шuan слишком сильно ударил его в этот раз», — сказали они."
+        },
+        {
+          "en": "And then I knew.",
+          "ru": "И тогда я понял."
+        },
+        {
+          "en": "I was somewhere near the bottom of a ship, and we were at sea.",
+          "ru": "Я был где-то внизу корабля, и мы были в море."
+        },
+        {
+          "en": "Who did Shuan hit?",
+          "ru": "Кого Шuan ударил?"
+        },
+        {
+          "en": "We all knew.",
+          "ru": "Мы все знали."
+        },
+        {
+          "en": "We did not have to ask the name.",
+          "ru": "Нам не нужно было спрашивать имени."
+        },
+        {
+          "en": "Suddenly, I hated my uncle!",
+          "ru": "Внезапно я возненавидел своего дядю!"
+        },
+        {
+          "en": "He was a bad, dangerous man — I knew that now.",
+          "ru": "Он был плохим, опасным человеком — я это теперь знал."
+        },
+        {
+          "en": "Captain Hoseason came into the room.",
+          "ru": "Капитан Хосесон вошел в комнату."
+        },
+        {
+          "en": "He looked round, and came to me.",
+          "ru": "Он огляделся и подошел ко мне."
+        },
+        {
+          "en": "' I was stupid!' I thought.",
+          "ru": "«Я был глупцом! — подумал я."
+        },
+        {
+          "en": "What is going to happen to me now?",
+          "ru": "Что будет со мной теперь?"
+        },
+        {
+          "en": "He spoke quite kindly.",
+          "ru": "Он говорил довольно доброжелательно."
+        },
+        {
+          "en": "'We want you to work in the roundhouse,' he said.",
+          "ru": "'Мы хотим, чтобы ты работал в круглой башне,' - сказал он."
+        },
+        {
+          "en": "Go now.",
+          "ru": "Иди сейчас."
+        },
+        {
+          "en": "I ran up from the seamen's room.",
+          "ru": "Я побежал из кают моряков."
+        },
+        {
+          "en": "The strong sea came up across the ship and nearly pushed me into the water.",
+          "ru": "Крепкое море поднялось на борт корабля и чуть не сбросило меня за борт."
+        },
+        {
+          "en": "Then a kind seaman helped me.",
+          "ru": "Затем добрый моряк помог мне."
+        },
+        {
+          "en": "He showed me the roundhouse.",
+          "ru": "Он показал мне круглую башню."
+        },
+        {
+          "en": "I couldn't answer.",
+          "ru": "Я не мог ответить."
+        },
+        {
+          "en": "The back of my head hurt, and he looked at it.",
+          "ru": "У меня болела голова, и он посмотрел на нее."
+        },
+        {
+          "en": "Then he began to wash it.",
+          "ru": "Затем он начал мыть ее."
+        },
+        {
+          "en": "On my way there I went past two other seamen.",
+          "ru": "По пути туда я прошел мимо двух других моряков."
+        },
+        {
+          "en": "They carried Ransome down to my old room.",
+          "ru": "Они несли Рэнсома в мою старую каюту."
+        },
+        {
+          "en": "' It'll hurt for a long time,' he said.",
+          "ru": "'Это будет болеть долго,' - сказал он."
+        },
+        {
+          "en": "'Did you have any food? '",
+          "ru": "'Ты ел?'"
+        },
+        {
+          "en": "' I can't eat anything,' I said.",
+          "ru": "'Я ничего не могу есть,' - сказал я."
+        },
+        {
+          "en": "He gave me a drink from a cup, and then went away.",
+          "ru": "Он напоил меня из кружки и ушел."
+        },
+        {
+          "en": "When the man came again, the captain came with him.",
+          "ru": "Когда мужчина вернулся, с ним пришел капитан."
+        },
+        {
+          "en": "' Why did you bring me here, Mr Riach ?' the captain asked.",
+          "ru": "'Почему ты привел меня сюда, мистер Риах?' - спросил капитан."
+        },
+        {
+          "en": "'You can see, sir,' said Riach.",
+          "ru": "'Вы видите, сэр,' - сказал Риах."
+        },
+        {
+          "en": "'He's very ill. He can't eat. And there's no light in here. We've got to put him in the seamen's room.'",
+          "ru": "'Он очень болен. Он не может есть. И здесь нет света. Нам нужно положить его в каюту моряков.'"
+        },
+        {
+          "en": "Captain Hoseason came in.",
+          "ru": "Капитан Хосесон вошел."
+        },
+        {
+          "en": "He stood and looked at Shuan.",
+          "ru": "Он остановился и посмотрел на Шуана."
+        },
+        {
+          "en": "He said nothing.",
+          "ru": "Он ничего не сказал."
+        },
+        {
+          "en": "After a time, Mr Riach came in.",
+          "ru": "Через некоторое время вошел мистер Риах."
+        },
+        {
+          "en": "Riach put a hand on his arm and said,' I'm the second officer on this old ship.'",
+          "ru": "Риах положил руку на его руку и сказал: 'Я второй офицер на этом старом корабле."
+        },
+        {
+          "en": "The boy's dead,' he told the captain.",
+          "ru": "'Мальчик мертв,' - сказал он капитану."
+        },
+        {
+          "en": "Nobody pays me to murder—'",
+          "ru": "'Никто не платит мне за убийство' - сказал мистер Шuan."
+        },
+        {
+          "en": "Mr Shuan said nothing.",
+          "ru": "Мистер Шuan ничего не ответил."
+        },
+        {
+          "en": "He put out his hand to the bottle.",
+          "ru": "Он протянул руку к бутылке."
+        },
+        {
+          "en": "Mr Riach quickly took the bottle away.",
+          "ru": "Мистер Риах быстро убрал бутылку."
+        },
+        {
+          "en": "Shuan jumped up.",
+          "ru": "Шuan вскочил."
+        },
+        {
+          "en": "He wanted to kill Riach, but the captain stopped him.",
+          "ru": "Он хотел убить Риаха, но капитан остановил его."
+        },
+        {
+          "en": "' What!' shouted Hoseason.",
+          "ru": "' Что!' - закричал Хосесон."
+        },
+        {
+          "en": "'You know me! I'm a hard man, but I'm not a murderer. Are you saying the boy will die?'",
+          "ru": "'Вы меня знаете! Я жесткий человек, но я не убийца. Вы говорите, что мальчик умрет?'"
+        },
+        {
+          "en": "' Yes, he will,' said Riach.",
+          "ru": "' Да, он умрет,' - сказал Риах."
+        },
+        {
+          "en": "' Shuan! Hoseason shouted. You murdered the boy!'",
+          "ru": "' Шuan! - закричал Хосесон. - Ты убил мальчика!'"
+        },
+        {
+          "en": "' All right,' said Hoseason. Move him.",
+          "ru": "' Хорошо,' - сказал Хосесон. Перемести его."
+        },
+        {
+          "en": "Shuan put his head in his hands.",
+          "ru": "Шuan положил голову на руки."
+        },
+        {
+          "en": "'He brought me a dirty cup,' he said.",
+          "ru": "'Он принес мне грязную чашку,' - сказал он."
+        },
+        {
+          "en": "Five minutes later, a man carried me up to the seamen's room.",
+          "ru": "Через пять минут мужчина поднял меня в каюту матросов."
+        },
+        {
+          "en": "There they put me down on a small bed.",
+          "ru": "Там они положили меня на маленькую кровать."
+        },
+        {
+          "en": "Then I knew nothing for hours — or days.",
+          "ru": "Потом я ничего не знал в течение нескольких часов - или дней."
+        },
+        {
+          "en": "The murderer cried a little, then he fell asleep.",
+          "ru": "Убийца немного заплакал, а потом уснул."
+        },
+        {
+          "en": "The men tried to be kind to me.",
+          "ru": "Мужчины пытались быть добрыми ко мне."
+        },
+        {
+          "en": "They gave me back my money I had to bring the food to the captain and the first and second officers.",
+          "ru": "Они вернули мне деньги, которые я принес."
+        },
+        {
+          "en": "And I — most of it. had to take them a drink when they wanted one.",
+          "ru": "И я - большую часть. Мне приходилось приносить им напитки, когда они этого хотели."
+        },
+        {
+          "en": "My bed was on the floor of the roundhouse.",
+          "ru": "Моя кровать была на полу круглой палубы."
+        },
+        {
+          "en": "For ten more days the Covenant fought her way north and then west in strong winds.",
+          "ru": "Десять дней корабль «Соглашение» пробивался на север, а затем на запад, в сильный ветер."
+        },
+        {
+          "en": "That was my uncle's plan for me.",
+          "ru": "Так мой дядя планировал использовать меня."
+        },
+        {
+          "en": "The ship's boy,",
+          "ru": "Мальчик-палубник."
+        },
+        {
+          "en": "Then the captain turned south and looked for a way round the south of Ransome, came in from the roundhouse Ireland.",
+          "ru": "Потом капитан повернул на юг и искал путь вокруг южной части Рэнсома, пришёл из рубки Ирландия."
+        },
+        {
+          "en": "The wind got weaker after a time.",
+          "ru": "Ветер ослаб с течением времени."
+        },
+        {
+          "en": "Then there was heavy rain, and we could sometimes.",
+          "ru": "Потом начался сильный дождь, и мы иногда."
+        },
+        {
+          "en": "Mr Shuan, the first officer, often hit him and hurt him badly.",
+          "ru": "Господин Шuan, первый помощник, часто бил его и жестоко ранил."
+        },
+        {
+          "en": "But not see anything.",
+          "ru": "Но не могли ничего видеть."
+        },
+        {
+          "en": "To the men, Shuan was a fine man.",
+          "ru": "Для команды Шuan был прекрасным человеком."
+        },
+        {
+          "en": "'The only good seaman on the ship,' they said.",
+          "ru": "'Единственный хороший моряк на корабле,' говорили они."
+        },
+        {
+          "en": "It was about ten o'clock at night when the ship hit something.",
+          "ru": "Около десяти часов вечера корабль ударился о что-то."
+        },
+        {
+          "en": "The captain and Mr Riach were in the roundhouse.",
+          "ru": "Капитан и мистер Риах были в рубке."
+        },
+        {
+          "en": "The two men jumped up.",
+          "ru": "Двое мужчин вскочили."
+        },
+        {
+          "en": "' We hit a boat!' said Hoseason.",
+          "ru": "'Мы ударились о лодку!' - сказал Хосесон."
+        },
+        {
+          "en": "The captain was right.",
+          "ru": "Капитан был прав."
+        },
+        {
+          "en": "And the other boat broke and went down to the bottom of the sea.",
+          "ru": "И другая лодка сломалась и ушла на дно моря."
+        },
+        {
+          "en": "Only one man on it did not die.",
+          "ru": "Только один человек на ней не погиб."
+        },
+        {
+          "en": "The other men went down with the boat.",
+          "ru": "Остальные мужчины ушли вместе с лодкой."
+        },
+        {
+          "en": "They told me their plan.",
+          "ru": "Они рассказали мне свой план."
+        },
+        {
+          "en": "Then they sent me with the keys to the drinks and smiled a lot.",
+          "ru": "Потом отправили меня с ключами к напиткам и улыбались много."
+        },
+        {
+          "en": "When he took off his coat, he put two very fine guns on the table.",
+          "ru": "Когда он снял пальто, он положил на стол два очень хорошие пистолета."
         },
         {
           "en": "And gun room. he had a long sword. The captain looked at the man's clothes. They were very fine clothes for the The man looked up from his food when I went into the roundhouse. I put my roundhouse of the Covenant. hand on his arm and said,' Do you want them to kill you ? 'A beautiful French coat,' said Hoseason. Highlands: the mountains of Scotland. The people there are Highlanders. 'Oh!' said the man. 'You mean-' And he put his hands quickly on his guns. ' Wait!' said the captain. He stood up quickly. What do you mean ?' he asked. ' Oh,' said the man. Are you one of us ? ' They're all murderers on this ship,' I said. They murdered a boy. Now it's ' Am I fighting the king's soldiers ?' said Hoseason. No. But you have you.' problems because you are. That isn't right, and I'm sorry about that. ' Will you help me ?' he asked. ' Are you really ?' asked the man. I don't want to get into the hands of the 'Yes,' I said. I'm not a murderer.' soldiers with red coats. Now, sir, I am trying to get to France. There was a French ' Good,' he said. What's your name ?' ship near here, but we didn't see it in the dark and the rain. I have some money. It is ' David Balfour,' I said. David Balfour of Shaws.' my chieftain's, but I can use some of it. Will you take me to France, captain? ' My name is Stewart — a king's name,' he said. But they call me Alan Breck. ' I can't do that,' said Hoseason.",
           "ru": "И в комнате с оружием он держал длинный меч. Капитан посмотрел на одежду мужчины. Это были очень дорогие одежды. Мужчина поднял голову от еды, когда я вошел в круглую комнату. Я положил руку на его руку и сказал: «Хочешь, чтобы они тебя убили?» «Красивый французский плащ», — сказал Хосесон. «Горные районы: горы Шотландии. Люди там — горцы». «О!» — сказал мужчина. «Ты имеешь в виду?» И он быстро положил руки на свои ружья. «Подождите!» — сказал капитан. Он быстро встал. «Что ты имеешь в виду?» — спросил он. «О», — сказал мужчина. «Ты один из нас?» «Все на этом корабле убийцы», — сказал я. «Они убили мальчика. Теперь это твоя очередь». «Я сражаюсь с солдатами короля?» — спросил Хосесон. «Нет. Но у тебя проблемы, потому что ты это делаешь. Это неправильно, и мне жаль об этом». «Ты поможешь мне?» — спросил он. «Ты действительно?» — спросил мужчина. «Я не хочу попасть в руки солдат в красных мундирах. Сейчас, сэр, я пытаюсь добраться во Францию. Рядом был французский корабль, но мы его не увидели в темноте и под дождем. У меня есть немного денег. Это деньги моего вождя, но я могу использовать часть из них. Ты возьмешь меня во Францию, капитан?» «Меня зовут Стюарт — имя королевское», — сказал он. «Но меня зовут Алан Брек». «Я не могу этого сделать», — сказал Хосесон."
         },
         {
-          "en": "Mr Riach The men outside waited for me, but then the captain came to the open door. said, 'Can't we move him out of the roundhouse ? ' Stop!' said Alan. He had his sword in his hand. ' He's better there,' answered Hoseason. He can't use his sword in there. The captain said nothing. He turned and looked at me with an angry face. I wanted to turn away from these murderers. But I said, ' Captain, the man Then he went away. wants a drink. Can I have the key ? It came suddenly. There was a shout, and then Mr Shuan was at the door. He They all turned round. fought Alan. ' He can get the guns!' said Riach. And then to me:' Can you find the guns, ' Watch your window!' said Alan. And before I turned, his sword went David ?' through the first officer's stomach. I looked quickly through my window. Five men ran to the other door with some heavy wood. I started shooting at them with my first gun. One of them shouted when I hit him. I shot again, but it went over their heads. But they threw down the wood and ran away. Campbells? I couldn't see across the room because of the smoke from my gun. Alan was ' I'm a Stewart from Appin,' said Alan. The Campbells hate us.",
-          "ru": "Мистер Рийч Мужчины снаружи ждали меня, но затем капитан подошел к открытой двери. сказал: 'Не можем ли мы переместить его из круглого дома?' 'Стоп!' - сказал Алан. У него в руке был меч. 'Там ему лучше,' - ответил Хоусесон. Он не может использовать свой меч там. Капитан ничего не сказал. Он повернулся и посмотрел на меня с гневным лицом. Я хотел отвернуться от этих убийц. Но я сказал: 'Капитан, мужчина... Тогда он ушел. хочет выпить. Могу ли я получить ключ?' Внезапно. С криком, и затем мистер Шuan появился у двери. Они все повернулись. Он дрался с Алан. 'Он может взять ружья!' - сказал Рийч. И потом ко мне: 'Ты можешь найти ружья, Дэвид?' 'Смотри в окно!' - сказал Алан. И прежде чем я повернулся, его меч вонзился в живот первого офицера. Я быстро посмотрел в окно. Пять человек побежали к другому двери с некоторым тяжелым деревом. Я начал стрелять по ним своим первым ружьем. Один из них закричал, когда я попал в него. Я выстрелил снова, но пуля пролетела над их головами. Но они бросили дерево и убежали. Кемпбеллы? Я не мог видеть через комнату из-за дыма от моего ружья. Алан был 'Я - Стюарт из Аппина,' - сказал Алан. Кемпбеллы ненавидят нас."
+          "en": "Mr Riach",
+          "ru": "Мистер Рийч"
+        },
+        {
+          "en": "The men outside waited for me, but then the captain came to the open door.",
+          "ru": "Мужчины снаружи ждали меня, но затем капитан подошел к открытой двери."
+        },
+        {
+          "en": "said, 'Can't we move him out of the roundhouse ? '",
+          "ru": "сказал: 'Не можем ли мы переместить его из круглого дома?'"
+        },
+        {
+          "en": "Stop!' said Alan.",
+          "ru": "'Стоп!' - сказал Алан."
+        },
+        {
+          "en": "He had his sword in his hand.",
+          "ru": "У него в руке был меч."
+        },
+        {
+          "en": "' He's better there,' answered Hoseason.",
+          "ru": "'Там ему лучше,' - ответил Хоусесон."
+        },
+        {
+          "en": "He can't use his sword in there.",
+          "ru": "Он не может использовать свой меч там."
+        },
+        {
+          "en": "The captain said nothing.",
+          "ru": "Капитан ничего не сказал."
+        },
+        {
+          "en": "He turned and looked at me with an angry face.",
+          "ru": "Он повернулся и посмотрел на меня с гневным лицом."
+        },
+        {
+          "en": "I wanted to turn away from these murderers.",
+          "ru": "Я хотел отвернуться от этих убийц."
+        },
+        {
+          "en": "But I said, ' Captain, the man",
+          "ru": "Но я сказал: 'Капитан, мужчина"
+        },
+        {
+          "en": "Then he went away.",
+          "ru": "Тогда он ушел."
+        },
+        {
+          "en": "wants a drink. Can I have the key ?",
+          "ru": "хочет выпить. Могу ли я получить ключ?"
+        },
+        {
+          "en": "It came suddenly.",
+          "ru": "Внезапно."
+        },
+        {
+          "en": "There was a shout, and then Mr Shuan was at the door.",
+          "ru": "С криком, и затем мистер Шuan появился у двери."
+        },
+        {
+          "en": "They all turned round.",
+          "ru": "Они все повернулись."
+        },
+        {
+          "en": "He fought Alan.",
+          "ru": "Он дрался с Алан."
+        },
+        {
+          "en": "' He can get the guns!' said Riach.",
+          "ru": "'Он может взять ружья!' - сказал Рийч."
+        },
+        {
+          "en": "And then to me:' Can you find the guns, David ?'",
+          "ru": "И потом ко мне: 'Ты можешь найти ружья, Дэвид?'"
+        },
+        {
+          "en": "' Watch your window!' said Alan.",
+          "ru": "'Смотри в окно!' - сказал Алан."
+        },
+        {
+          "en": "And before I turned, his sword went through the first officer's stomach.",
+          "ru": "И прежде чем я повернулся, его меч вонзился в живот первого офицера."
+        },
+        {
+          "en": "I looked quickly through my window.",
+          "ru": "Я быстро посмотрел в окно."
+        },
+        {
+          "en": "Five men ran to the other door with some heavy wood.",
+          "ru": "Пять человек побежали к другому двери с некоторым тяжелым деревом."
+        },
+        {
+          "en": "I started shooting at them with my first gun.",
+          "ru": "Я начал стрелять по ним своим первым ружьем."
+        },
+        {
+          "en": "One of them shouted when I hit him.",
+          "ru": "Один из них закричал, когда я попал в него."
+        },
+        {
+          "en": "I shot again, but it went over their heads.",
+          "ru": "Я выстрелил снова, но пуля пролетела над их головами."
+        },
+        {
+          "en": "But they threw down the wood and ran away.",
+          "ru": "Но они бросили дерево и убежали."
+        },
+        {
+          "en": "Campbells? I couldn't see across the room because of the smoke from my gun.",
+          "ru": "Кемпбеллы? Я не мог видеть через комнату из-за дыма от моего ружья."
+        },
+        {
+          "en": "Alan was ' I'm a Stewart from Appin,' said Alan.",
+          "ru": "Алан был 'Я - Стюарт из Аппина,' - сказал Алан."
+        },
+        {
+          "en": "The Campbells hate us.",
+          "ru": "Кемпбеллы ненавидят нас."
         },
         {
           "en": "They want our all right, but Mr Shuan was on the floor. lands and houses, and they try everything. They use lawyers - but never a sword. ' They'll be back, David, 'Alan said. Watch from your window. The Campbells make life dangerous for me and my friends. I got my guns ready again. Then I waited. ' But you are going home ? I said. Suddenly some men with swords ran to the open door. Then the window ' Oh yes!' said Alan. I come home every year. I have to see my friends and my above my head broke and a man jumped through. His sword fell from his hand. country. France is a fine place, of course, but I have to see Scotland. And then there's Before he could take it again, I put a gun to his back. But I couldn't shoot. He turned quickly, and put his hands on me. Then I was really afraid, so I shot him in the stomach. He fell to the floor. Then the leg of a second man hit me on the head. I looked up when he came through the window. I quickly took another gun and shot him in the leg. And he hit the money bag hard with his hand.",
@@ -72,52 +1184,1028 @@
           "ru": "'Брат Ардшиля, Джеймс Стюарт, получает ' Давид!' - закричал Алан. Моряк обнял Алана.  Это от людей. Я ношу его. Я взял меч у мертвого человека и побежал к Алан. Но прежде чем я мог сделать что-либо, я подумал о любви клановцев к своему вождю. 'Я понимаю,' - сказал я.  В чем-то, Алан отпрыгнул от мужчины. Он закричал и быстро и гневно использовал свой меч. Моряк и его друзья повернулись и убежали. ' Да, - сказал он. - Ты хороший человек, и ты понимаешь. Но Кемпбеллы Там были четыре мертвых человека внутри круглого дома. Алан и я выбросили их наружу. ' Красный Лис? - сказал я. Кто он? Ничего не происходило долгое время. Один из нас сидел у двери и наблюдал. Другой спал. Около шести часов утра мы сели и позавтракали. Алан ест быстро, но я не был очень голоден. Это был мой первый бой. Алан отрезал блестящую пуговицу от своей куртки."
         },
         {
-          "en": "My father, Duncan Stewart, gave me these buttons,' he said. 'Now I'm giving you one so you will remember last night's work. Show the button anywhere, and Alan Breck's friends will be your friends. ' Yes,' said Alan. But there is a man with red hair, a Campbell -Colin of Glenure—' Mr Riach called from outside. The captain wanted to talk to Alan. ' The Red Fox ? I said. ' What will he do ? ' 'He won't try anything,' Riach answered. He can't. The men won't help him. And I'm afraid, Davie. We want to see the man off this ship. We'll take him to Linnhe Loch.' The nearest way to Linnhe Loch was to the north of the island of Mull. But the captain didn't know that way. So we went down the west of Mull, and came ' It's not difficult,' said Alan.",
-          "ru": "Мой отец, Данкан Стюарт, подарил мне эти пуговицы, - сказал он. - Теперь я даю тебе одну, чтобы ты помнил о работе прошлой ночью. Покажи пуговицу где угодно, и друзья Алана Брека станут твоими друзьями. - Да, - сказал Алан. - Но есть мужчина с рыжими волосами, Кэмпбелл - Колин из Гленюра -  -  крикнул мистер Рийч извне. Капитан хотел поговорить с Алан. - Красная Лиса? - сказал я. - Что он сделает? - Он ничего не предпримет, - ответил Рийч. - Он не может. Мужчины не помогут ему. И я боюсь, Дэви. Мы хотим отправить этого человека с этого корабля. Мы отвезем его к Линне-Лоху. - Ближайший путь к Линне-Лоху был к северу от острова МULL. Но капитан не знал этого пути. Поэтому мы пошли на запад от МULL и пришли - Несложно, - сказал Алан."
+          "en": "My father, Duncan Stewart, gave me these buttons,' he said.",
+          "ru": "Мой отец, Данкан Стюарт, подарил мне эти пуговицы, - сказал он."
         },
         {
-          "en": "But then the wind changed. The sea turned the ship — right on to the rocks! ' He will meet you in his country,' said the man. He told me that. Go through There was a CRASH! Torosay. And he took me into his little house. Mr Riach and some seamen ran to the ship's boat. It was in the middle of the ship. I ran and helped them. After that, I slept well. It was nearly twelve o'clock when I woke up next day. Then the old woman made me breakfast. Suddenly somebody shouted something, and the sea threw the ship right, then left. The sea came over the ship. It pulled me out of the ship and into the water! I tried to pay them, but they didn't want any money. I went down in the water and fought my way up again, many times. And the sea pushed me away from the ship. ' That's the way to Torosay,' he said. There are no roads. You'll have to ask. After a time I found some wood from the ship and put my hands round it. I did ask. There were many people at work on the hills, and with their animals. Their clothes were strange. They could not wear their Highland clothes.",
-          "ru": "Но потом ветер изменился. Море повернуло корабль — прямо на скалы! 'Он встретит вас в своей стране,' сказал мужчина. Он сказал мне это. Пройдите через ...  Вдруг раздался грохот! Торроса. И он взял меня в свой маленький дом. Мистер Риах и несколько моряков побежали к шлюпке. Она была посреди корабля. Я побежал и помог им. После этого я хорошо выспался. Было почти двенадцать часов, когда я проснулся на следующий день. Затем старая женщина приготовила мне завтрак. Вдруг кто-то крикнул что-то, и море швырнуло корабль сначала вправо, потом влево. Море накрыло корабль. Оно вытащило меня из корабля и в воду! Я пытался заплатить им, но они не хотели денег. Я нырнул в воду и много раз боролся, чтобы всплыть. И море оттолкнуло меня от корабля. 'Так ведет в Торроса,' сказал он. Там нет дорог. Вам придется спрашивать. Через некоторое время я нашел немного дерева с корабля и обхватил его руками. Я и спрашивал. На холмах работало много людей, и с их животными. Их одежда была странной. Они не могли носить свою шотландскую одежду."
+          "en": "'Now I'm giving you one so you will remember last night's work.",
+          "ru": "- Теперь я даю тебе одну, чтобы ты помнил о работе прошлой ночью."
         },
         {
-          "en": "Highland clothes showed a man's clan, and the English king wanted to end the clans. I saw land. I am not a good swimmer. But I stayed with the wood and kicked with my legs. After about an hour, I could put my feet on the bottom and walk to the land.  There is a boat every day from Torosay to Kinlochaline. Torosay and Kinlochaline are in the country of the Maclean clan. But Neil Roy Macrob took me on the boat. Macrob was one of the names of Alan's clansmen, so I wanted to talk to Neil Roy. But I couldn't do it with other people in the boat. At Kinlochaline, I talked to him. ' You're one of the Appin men? I said. ' Yes,' he answered. Why ?' I said, 'I'm looking for somebody. His name is Alan Breck Stewart.'",
-          "ru": "Клетки шотландской одежды показывали клан человека, и английский король хотел уничтожить кланы. Я увидел землю. Я не умею хорошо плавать. Но я держался за дерево и бил ногами. Через час я смог поставить ноги на дно и дойти до земли.  С Торросая каждый день ходит лодка в Кинлохалайн. Торросай и Кинлохалайн находятся в стране клана Маклейна. Но Неил Рой Макроб взял меня на лодку. Макроб был одним из имен людей из клана Алана, поэтому я хотел поговорить с Неилом Роем. Но я не мог этого сделать в присутствии других людей на лодке. В Кинлохалайне я поговорил с ним. ' Вы один из людей из Аппина? - спросил я. ' Да, - ответил он. - Почему?' Я сказал: 'Я ищу кого-то. Его зовут Алан Брек Стюарт.'"
+          "en": "Show the button anywhere, and Alan Breck's friends will be your friends. '",
+          "ru": "Покажи пуговицу где угодно, и друзья Алана Брека станут твоими друзьями."
         },
         {
-          "en": "I walked across the small island again and looked for my wood. I carried it across the island and then put it into the water at the nearest place to Mull. I swam across with it. When I climbed up the rocks on Mull, some money fell from my coat.  Most of my money was with the seamen at the bottom of the sea! I left Essendean with more than fifty pounds. Now I only had about three pounds.  I was tired, wet, weak and cold, so I found a place between two rocks. I think I slept. The sun woke me, and I found a very small river. I drank, and then I went to sleep again in the sun, next to the river. It was afternoon when I climbed a hill. I looked at the country from the top. There was smoke to the north-east — smoke from a house.",
-          "ru": "Я снова перешёл по маленькому острову и искал своё дрова. Я нёс их через остров и затем положил в воду в ближайшем месте к Мюлу. Я проплыл через него. Когда я взобрался на скалы Мюла, из моего пальто выпали деньги. Большинство моих денег было у моряков на дне моря! Я ушёл из Эссендеана с более чем пятьюдесятью фунтами. Теперь у меня было только около трёх фунтов. Я был уставшим, мокрым, слабым и холодным, поэтому я нашел место между двумя скалами. Я думаю, я спал. Солнце разбудило меня, и я нашел очень маленький ручей. Я попил, а затем снова уснул на солнце, рядом с рекой. Днем, когда я взобрался на холм, я посмотрел на страну с вершины. В северо-восточном направлении был дым — дым от дома."
+          "en": "Yes,' said Alan.",
+          "ru": "- Да, - сказал Алан."
         },
         {
-          "en": "I was very tired, but I started walking to it. Neil Roy Macrob's brother took me in his boat to a place in Alan's country of Appin. I got out of the boat somewhere near the trees. Behind and above the trees I could see high mountains. There was a small road. I sat down near it and looked round. After a time, I heard men and horses. Two men came along the road. The first man was big with red hair. He was very hot and red in the face. The second man was running in black clothes. 'A lawyer,' I thought. They stopped when they saw me. There were other men behind them. We ran through the trees and round rocks on the mountain. We ran fast. I couldn't think and I couldn't speak. But sometimes Alan stood and looked at the soldiers. Then I understood. He wanted the soldiers to see him! Every time, we heard excited shouts from the soldiers behind us. 'What are you doing here?' asked the man with red hair. 'I'm looking for James of Aucharn,' I said. 'James of Aucharn?' he said. He turned to the lawyer. 'Is he going to fight, do you think?' After a quarter of an hour, Alan stopped. He sat down on the ground and turned to me. 'I don't know, Glenure,' said the lawyer. 'But I'll say this again.'",
-          "ru": "Я был очень уставшим, но начал идти к нему. Брат Нила Роя Макроба отвёз меня на лодке в место в стране Алана в Аппине. Я вышел из лодки где-то около деревьев. За деревьями и над ними я мог видеть высокие горы. Была маленькая дорога. Я сел поближе к ней и огляделся. Через некоторое время я услышал мужчин и лошадей. Двое мужчин шли по дороге. Первый мужчина был большим с рыжими волосами. Он был очень горячим и красным в лицо. Второй мужчина бежал в чёрной одежде. 'Адвокат,' подумал я. Они остановились, когда увидели меня. За ними шли другие мужчины. Мы бежали сквозь деревья и вокруг скал на горе. Мы бежали быстро. Я не мог думать и не мог говорить. Но иногда Алан останавливался и смотрел на солдат. Тогда я понял. Он хотел, чтобы солдаты его увидели! Каждый раз мы слышали взволнованные крики солдат из-за нас. 'Что вы здесь делаете?' спросил мужчина с рыжими волосами. 'Я ищу Джеймса из Оухарна,' сказал я. 'Джеймс из Оухарна?' - сказал он. Он повернулся к адвокату. 'Вы думаете, он собирается сражаться?' Через четверть часа Алан остановился. Он сел на землю и повернулся ко мне. 'Я не знаю, Гленюра,' сказал адвокат. 'Но я скажу это ещё раз.'"
+          "en": "But there is a man with red hair, a Campbell -Colin of Glenure—'",
+          "ru": "- Но есть мужчина с рыжими волосами, Кэмпбелл - Колин из Гленюра -"
+        },
+        {
+          "en": "' Mr Riach called from outside.",
+          "ru": "- крикнул мистер Рийч извне."
+        },
+        {
+          "en": "The captain wanted to talk to Alan.",
+          "ru": "Капитан хотел поговорить с Алан."
+        },
+        {
+          "en": "' The Red Fox ? I said.",
+          "ru": "- Красная Лиса? - сказал я."
+        },
+        {
+          "en": "' What will he do ? '",
+          "ru": "- Что он сделает?"
+        },
+        {
+          "en": "'He won't try anything,' Riach answered.",
+          "ru": "- Он ничего не предпримет, - ответил Рийч."
+        },
+        {
+          "en": "He can't.",
+          "ru": "- Он не может."
+        },
+        {
+          "en": "The men won't help him.",
+          "ru": "Мужчины не помогут ему."
+        },
+        {
+          "en": "And I'm afraid, Davie.",
+          "ru": "И я боюсь, Дэви."
+        },
+        {
+          "en": "We want to see the man off this ship.",
+          "ru": "Мы хотим отправить этого человека с этого корабля."
+        },
+        {
+          "en": "We'll take him to Linnhe Loch.'",
+          "ru": "Мы отвезем его к Линне-Лоху."
+        },
+        {
+          "en": "The nearest way to Linnhe Loch was to the north of the island of Mull.",
+          "ru": "Ближайший путь к Линне-Лоху был к северу от острова МULL."
+        },
+        {
+          "en": "But the captain didn't know that way.",
+          "ru": "Но капитан не знал этого пути."
+        },
+        {
+          "en": "So we went down the west of Mull, and came '",
+          "ru": "Поэтому мы пошли на запад от МULL и пришли -"
+        },
+        {
+          "en": "' It's not difficult,' said Alan.",
+          "ru": "- Несложно, - сказал Алан."
+        },
+        {
+          "en": "But then the wind changed.",
+          "ru": "Но потом ветер изменился."
+        },
+        {
+          "en": "The sea turned the ship — right on to the rocks!",
+          "ru": "Море повернуло корабль — прямо на скалы!"
+        },
+        {
+          "en": "' He will meet you in his country,' said the man.",
+          "ru": "'Он встретит вас в своей стране,' сказал мужчина."
+        },
+        {
+          "en": "He told me that.",
+          "ru": "Он сказал мне это."
+        },
+        {
+          "en": "Go through There was a CRASH! Torosay.",
+          "ru": "Пройдите через ...  Вдруг раздался грохот! Торроса."
+        },
+        {
+          "en": "And he took me into his little house.",
+          "ru": "И он взял меня в свой маленький дом."
+        },
+        {
+          "en": "Mr Riach and some seamen ran to the ship's boat.",
+          "ru": "Мистер Риах и несколько моряков побежали к шлюпке."
+        },
+        {
+          "en": "It was in the middle of the ship.",
+          "ru": "Она была посреди корабля."
+        },
+        {
+          "en": "I ran and helped them.",
+          "ru": "Я побежал и помог им."
+        },
+        {
+          "en": "After that, I slept well.",
+          "ru": "После этого я хорошо выспался."
+        },
+        {
+          "en": "It was nearly twelve o'clock when I woke up next day.",
+          "ru": "Было почти двенадцать часов, когда я проснулся на следующий день."
+        },
+        {
+          "en": "Then the old woman made me breakfast.",
+          "ru": "Затем старая женщина приготовила мне завтрак."
+        },
+        {
+          "en": "Suddenly somebody shouted something, and the sea threw the ship right, then left.",
+          "ru": "Вдруг кто-то крикнул что-то, и море швырнуло корабль сначала вправо, потом влево."
+        },
+        {
+          "en": "The sea came over the ship.",
+          "ru": "Море накрыло корабль."
+        },
+        {
+          "en": "It pulled me out of the ship and into the water!",
+          "ru": "Оно вытащило меня из корабля и в воду!"
+        },
+        {
+          "en": "I tried to pay them, but they didn't want any money.",
+          "ru": "Я пытался заплатить им, но они не хотели денег."
+        },
+        {
+          "en": "I went down in the water and fought my way up again, many times.",
+          "ru": "Я нырнул в воду и много раз боролся, чтобы всплыть."
+        },
+        {
+          "en": "And the sea pushed me away from the ship.",
+          "ru": "И море оттолкнуло меня от корабля."
+        },
+        {
+          "en": "' That's the way to Torosay,' he said.",
+          "ru": "'Так ведет в Торроса,' сказал он."
+        },
+        {
+          "en": "There are no roads. You'll have to ask.",
+          "ru": "Там нет дорог. Вам придется спрашивать."
+        },
+        {
+          "en": "After a time I found some wood from the ship and put my hands round it.",
+          "ru": "Через некоторое время я нашел немного дерева с корабля и обхватил его руками."
+        },
+        {
+          "en": "I did ask.",
+          "ru": "Я и спрашивал."
+        },
+        {
+          "en": "There were many people at work on the hills, and with their animals.",
+          "ru": "На холмах работало много людей, и с их животными."
+        },
+        {
+          "en": "Their clothes were strange.",
+          "ru": "Их одежда была странной."
+        },
+        {
+          "en": "They could not wear their Highland clothes.",
+          "ru": "Они не могли носить свою шотландскую одежду."
+        },
+        {
+          "en": "Highland clothes showed a man's clan, and the English king wanted to end the clans.",
+          "ru": "Клетки шотландской одежды показывали клан человека, и английский король хотел уничтожить кланы."
+        },
+        {
+          "en": "I saw land.",
+          "ru": "Я увидел землю."
+        },
+        {
+          "en": "I am not a good swimmer.",
+          "ru": "Я не умею хорошо плавать."
+        },
+        {
+          "en": "But I stayed with the wood and kicked with my legs.",
+          "ru": "Но я держался за дерево и бил ногами."
+        },
+        {
+          "en": "After about an hour, I could put my feet on the bottom and walk to the land.",
+          "ru": "Через час я смог поставить ноги на дно и дойти до земли."
+        },
+        {
+          "en": "There is a boat every day from Torosay to Kinlochaline.",
+          "ru": "С Торросая каждый день ходит лодка в Кинлохалайн."
+        },
+        {
+          "en": "Torosay and Kinlochaline are in the country of the Maclean clan.",
+          "ru": "Торросай и Кинлохалайн находятся в стране клана Маклейна."
+        },
+        {
+          "en": "But Neil Roy Macrob took me on the boat.",
+          "ru": "Но Неил Рой Макроб взял меня на лодку."
+        },
+        {
+          "en": "Macrob was one of the names of Alan's clansmen, so I wanted to talk to Neil Roy.",
+          "ru": "Макроб был одним из имен людей из клана Алана, поэтому я хотел поговорить с Неилом Роем."
+        },
+        {
+          "en": "But I couldn't do it with other people in the boat.",
+          "ru": "Но я не мог этого сделать в присутствии других людей на лодке."
+        },
+        {
+          "en": "At Kinlochaline, I talked to him.",
+          "ru": "В Кинлохалайне я поговорил с ним."
+        },
+        {
+          "en": "' You're one of the Appin men?' I said.",
+          "ru": "' Вы один из людей из Аппина? - спросил я."
+        },
+        {
+          "en": "' Yes,' he answered.",
+          "ru": "' Да, - ответил он."
+        },
+        {
+          "en": "Why ?' I said",
+          "ru": "- Почему?' Я сказал,"
+        },
+        {
+          "en": "'I'm looking for somebody. His name is Alan Breck Stewart.'",
+          "ru": "'Я ищу кого-то. Его зовут Алан Брек Стюарт.'"
+        },
+        {
+          "en": "I walked across the small island again and looked for my wood.",
+          "ru": "Я снова перешёл по маленькому острову и искал своё дрова."
+        },
+        {
+          "en": "I carried it across the island and then put it into the water at the nearest place to Mull.",
+          "ru": "Я нёс их через остров и затем положил в воду в ближайшем месте к Мюлу."
+        },
+        {
+          "en": "I swam across with it.",
+          "ru": "Я проплыл через него."
+        },
+        {
+          "en": "When I climbed up the rocks on Mull, some money fell from my coat.",
+          "ru": "Когда я взобрался на скалы Мюла, из моего пальто выпали деньги."
+        },
+        {
+          "en": "Most of my money was with the seamen at the bottom of the sea!",
+          "ru": "Большинство моих денег было у моряков на дне моря!"
+        },
+        {
+          "en": "I left Essendean with more than fifty pounds.",
+          "ru": "Я ушёл из Эссендеана с более чем пятьюдесятью фунтами."
+        },
+        {
+          "en": "Now I only had about three pounds.",
+          "ru": "Теперь у меня было только около трёх фунтов."
+        },
+        {
+          "en": "I was tired, wet, weak and cold, so I found a place between two rocks.",
+          "ru": "Я был уставшим, мокрым, слабым и холодным, поэтому я нашел место между двумя скалами."
+        },
+        {
+          "en": "I think I slept.",
+          "ru": "Я думаю, я спал."
+        },
+        {
+          "en": "The sun woke me, and I found a very small river.",
+          "ru": "Солнце разбудило меня, и я нашел очень маленький ручей."
+        },
+        {
+          "en": "I drank, and then I went to sleep again in the sun, next to the river.",
+          "ru": "Я попил, а затем снова уснул на солнце, рядом с рекой."
+        },
+        {
+          "en": "It was afternoon when I climbed a hill.",
+          "ru": "Днем, когда я взобрался на холм, я посмотрел на страну с вершины."
+        },
+        {
+          "en": "I looked at the country from the top.",
+          "ru": "Днем, когда я взобрался на холм, я посмотрел на страну с вершины."
+        },
+        {
+          "en": "There was smoke to the north-east — smoke from a house.",
+          "ru": "В северо-восточном направлении был дым — дым от дома."
+        },
+        {
+          "en": "I was very tired, but I started walking to it.",
+          "ru": "Я был очень уставшим, но начал идти к нему."
+        },
+        {
+          "en": "Neil Roy Macrob's brother took me in his boat to a place in Alan's country of Appin.",
+          "ru": "Брат Нила Роя Макроба отвёз меня на лодке в место в стране Алана в Аппине."
+        },
+        {
+          "en": "I got out of the boat somewhere near the trees.",
+          "ru": "Я вышел из лодки где-то около деревьев."
+        },
+        {
+          "en": "Behind and above the trees I could see high mountains.",
+          "ru": "За деревьями и над ними я мог видеть высокие горы."
+        },
+        {
+          "en": "There was a small road.",
+          "ru": "Была маленькая дорога."
+        },
+        {
+          "en": "I sat down near it and looked round.",
+          "ru": "Я сел поближе к ней и огляделся."
+        },
+        {
+          "en": "After a time, I heard men and horses.",
+          "ru": "Через некоторое время я услышал мужчин и лошадей."
+        },
+        {
+          "en": "Two men came along the road.",
+          "ru": "Двое мужчин шли по дороге."
+        },
+        {
+          "en": "The first man was big with red hair.",
+          "ru": "Первый мужчина был большим с рыжими волосами."
+        },
+        {
+          "en": "He was very hot and red in the face.",
+          "ru": "Он был очень горячим и красным в лицо."
+        },
+        {
+          "en": "The second man was running in black clothes.",
+          "ru": "Второй мужчина бежал в чёрной одежде."
+        },
+        {
+          "en": "'A lawyer,' I thought.",
+          "ru": "'Адвокат,' подумал я."
+        },
+        {
+          "en": "They stopped when they saw me.",
+          "ru": "Они остановились, когда увидели меня."
+        },
+        {
+          "en": "There were other men behind them.",
+          "ru": "За ними шли другие мужчины."
+        },
+        {
+          "en": "We ran through the trees and round rocks on the mountain.",
+          "ru": "Мы бежали сквозь деревья и вокруг скал на горе."
+        },
+        {
+          "en": "We ran fast.",
+          "ru": "Мы бежали быстро."
+        },
+        {
+          "en": "I couldn't think and I couldn't speak.",
+          "ru": "Я не мог думать и не мог говорить."
+        },
+        {
+          "en": "But sometimes Alan stood and looked at the soldiers.",
+          "ru": "Но иногда Алан останавливался и смотрел на солдат."
+        },
+        {
+          "en": "Then I understood.",
+          "ru": "Тогда я понял."
+        },
+        {
+          "en": "He wanted the soldiers to see him!",
+          "ru": "Он хотел, чтобы солдаты его увидели!"
+        },
+        {
+          "en": "Every time, we heard excited shouts from the soldiers behind us.",
+          "ru": "Каждый раз мы слышали взволнованные крики солдат из-за нас."
+        },
+        {
+          "en": "'What are you doing here?' asked the man with red hair.",
+          "ru": "'Что вы здесь делаете?' спросил мужчина с рыжими волосами."
+        },
+        {
+          "en": "'I'm looking for James of Aucharn,' I said.",
+          "ru": "'Я ищу Джеймса из Оухарна,' сказал я."
+        },
+        {
+          "en": "'James of Aucharn?' he said.",
+          "ru": "'Джеймс из Оухарна?' - сказал он."
+        },
+        {
+          "en": "He turned to the lawyer.",
+          "ru": "Он повернулся к адвокату."
+        },
+        {
+          "en": "'Is he going to fight, do you think?'",
+          "ru": "'Вы думаете, он собирается сражаться?'"
+        },
+        {
+          "en": "After a quarter of an hour, Alan stopped.",
+          "ru": "Через четверть часа Алан остановился."
+        },
+        {
+          "en": "He sat down on the ground and turned to me.",
+          "ru": "Он сел на землю и повернулся ко мне."
+        },
+        {
+          "en": "'I don't know, Glenure,' said the lawyer.",
+          "ru": "'Я не знаю, Гленюра,' сказал адвокат."
+        },
+        {
+          "en": "'But I'll say this again.'",
+          "ru": "'Но я скажу это ещё раз.'"
         },
         {
           "en": "Why don't we ' Now,' he said,' this is important. Follow me — for your life!' wait here for the soldiers ? We moved fast, but more carefully. We turned and ran back across the hill.Then Alan suddenly sat down under the trees. I fell down next to him. ' You don't have to be afraid of me,' I said,' I'm not one of James Stewart's men, and I'm not one of yours. I'm nobody's man, only King George's.  Suddenly, there was the sound of a gun from somewhere up on the hill. At the same time, Glenure fell down on the road. ' The soldiers are going away,' he said, when he came back to me. ' I'm dying!' he said. Be careful! I'm dying. 'Alan,' I said, 'we have to go different ways. The lawyer went down and took Glenure in his arms. But he could do nothing for the man with red hair. 'That Campbell man is dead in the road,' I said. 'It was murder, and I don't want- ' For a minute I did nothing. Then I shouted, 'The murderer! I started to run through the trees and up the hill behind them. ' Murder!' cried Alan. Listen, Mr Balfour of Shaws. When I want to kill a man, I won't do it in my country.",
           "ru": "Почему бы нам не подождать здесь солдат? — сказал он. — Сейчас важно. Следуйте за мной — ради вашей жизни! Мы быстро, но осторожно, двинулись вперед. Мы повернули и побежали обратно через холм. Затем Алан внезапно сел под деревьями. Я сел рядом с ним. — Не бойся меня, — сказал я. — Я не из людей Джеймса Стюарта, и не из твоих. Я ничей человек, только короля Георга. Вдруг раздался выстрел где-то на вершине холма. В то же время Гленюр упал на дороге. — Солдаты уходят, — сказал он, вернувшись ко мне. — Я умираю! — сказал он. Будь осторожен! Я умираю. — Алан, — сказал я, — нам нужно идти разными путями. Юрист подошел и обнял Гленюра. Но он ничего не мог сделать для мужчины с рыжими волосами. — Тот человек Кемпбелл мертв на дороге, — сказал я. — Это было убийство, и я не хочу — На минуту я ничего не сделал. Затем я закричал: — Убийца! Я побежал сквозь деревья и вверх по склону за ними. — Убийство! — закричал Алан. Слушай, мистер Балфур из Шоу. Когда я хочу убить человека, я не буду делать этого в своей стране."
         },
         {
-          "en": "But I'm not going to die. And I will take you to Stirling. He shouted to the soldiers, but I heard him. I suddenly understood. 'They think I'm working with the murderer!' I thought. We walked over the hills and mountains. Sometimes we had to move on our stomachs. Then it was dark. After a time, we saw a light. I couldn't move. 'That's James's house,' said Alan. 'It's late for a light. Something's wrong.' He was right. James Stewart knew about the murder. 'And what are we going to do all day?' I asked. Men and women moved quickly. 'The soldiers are coming,' they said. They took guns and swords from under the floor of the house. They carried them outside and put them into the ground. James's wife looked at a large number of papers and put some of them into the fire. 'We have to move,' said Alan. He jumped down to the ground, and I followed him. We sat out of the sun for an hour or two. We were very weak and very thirsty. No soldier came or saw us.",
-          "ru": "Я не собираюсь умирать. И я отведу вас в Стерлинг. Он крикнул солдатам, но я его услышал. Вдруг я понял. 'Они думают, что я работаю с убийцей!' - подумал я. Мы шли по холмам и горам. Иногда нам приходилось передвигаться на животе. Потом наступила темнота. Через некоторое время мы увидели свет. Я не мог двигаться. 'Это дом Джеймса,' - сказал Алан. 'Так поздно для света. Что-то не так.' Он был прав. Джеймс Стюарт знал об убийстве. 'А что мы будем делать целый день?' - спросил я. Мужчины и женщины быстро двигались. 'Солдаты идут,' - сказали они. Они достали из-под пола дома ружья и мечи. Они вынесли их наружу и положили на землю. Жена Джеймса посмотрела на большое количество бумаг и бросила некоторые из них в огонь. 'Нам нужно двигаться,' - сказал Алан. Он прыгнул на землю, и я последовал за ним. Мы сидели на солнце в течение часа или двух. Мы были очень слабы и очень жажды. Ни один солдат не подошел и не увидел нас."
+          "en": "But I'm not going to die.",
+          "ru": "Я не собираюсь умирать."
         },
         {
-          "en": "Out of the sun, we felt a little stronger. So we began to move, very carefully. One of James's sons gave me some clothes and some good Highland shoes. We went from rock to rock across the hill. I followed Alan. Sometimes we went on our stomachs, sometimes we had to run. Alan and I ate quickly, and then James Stewart said,' Now go. It will be light in an hour or two, and the soldiers will come.' When the sun started to go down, we came to a small river. It ran down into the bigger river. It was wonderful. We drank, and we put our heads under the cold water. We stayed there and waited for night. Sometimes we walked; sometimes we ran. When it was light, we ran faster. When night came, we moved again. We were very careful. Then we went very fast, and left the soldiers behind us. ' That rock!' said Alan. 'Over there! The big rock was about half a mile away. 'We'll have to run.' We ran to it. I was very tired and I nearly fell. I call it 'a rock', but it was really two big rocks. 'Help me up,' said Alan. And I pushed him on top of the rocks.",
-          "ru": "Выйдя из-под солнца, мы почувствовали себя немного сильнее. И мы начали двигаться, очень осторожно. Один из сыновей Джеймса дал мне одежду и хорошие шотландские сапоги. Мы переходили с камня на камень через холм. Я следовал за Аланом. Иногда мы ползли, иногда нам приходилось бежать. Алан и я быстро поели, а затем Джеймс Стюарт сказал: «Теперь идите. Света будет через час или два, и солдаты придут». Когда солнце начало садиться, мы пришли к маленькой реке. Она впадала в большую реку. Это было чудесно. Мы выпили и опустили головы под холодную воду. Мы остались там и ждали ночи. Иногда мы шли, иногда бежали. Когда светало, мы бежали быстрее. Когда наступала ночь, мы снова двигались. Мы были очень осторожны. Затем мы пошли очень быстро и оставили солдат позади. «Вот этот камень!» - сказал Алан. «Посмотрите туда! Большой камень был примерно в километре от нас. «Нам придется бежать». Мы побежали к нему. Я был очень уставшим и чуть не упал. Я называю его «камень», но на самом деле это были два больших камня. «Помоги мне подняться», - сказал Алан. И я толкнул его на вершину камней."
+          "en": "And I will take you to Stirling.",
+          "ru": "И я отведу вас в Стерлинг."
         },
         {
-          "en": "Then he put shiny buttons on his coat down and pulled me up. My name wasn't there, because nobody knew my name. I was 'his helper'. It was a good place. We could sleep between the tops of the two rocks.  tall strong boy of about eighteen in an old blue coat . . .' (and my clothes and shoes before I got other clothes from James's son). ' I was stupid,' said Alan suddenly. First I took the wrong road, so we are in a really bad place. And worse, we're going to be here on a long hot summer day without a water-bottle.' After four days, we were very tired. We could not see anybody below us. So we came down from the mountains and on to the open ground below. At about twelve o'clock, we were near the middle of the open ground. We stopped. 'You sleep first,' said Alan. I was tired when he woke me. Alan went to sleep and I began to watch. Perhaps it was the hot sun, but I slept again. At about nine in the morning, I woke up. Alan's hand was across my mouth. I woke up and looked round me. 'Don't speak!' he said very quietly. ' You talked in your sleep. Soldiers!' Oh ? I said. But why did you wake me ? I saw them on their horses and woke Alan. He looked at the soldiers, and then he looked over the rock with one eye, and I did the same.",
-          "ru": "Он настегнул блестящие пуговицы на пальто и поднял меня. Меня не звали, потому что никто не знал моего имени. Я был его помощником. Это было хорошее место. Мы могли спать между верхушками двух скал. Высокий крепкий парень лет восемнадцати в старом синем пальто... (и моя одежда и обувь, прежде чем я получил другую одежду от сына Джеймса). 'Я был глупцом,' внезапно сказал Алан. Сначала я свернул не туда, поэтому мы оказались в ужасном месте. И еще хуже, мы будем здесь целый жаркий летний день без бутылки с водой.' Через четыре дня мы были очень уставшими. Мы не могли видеть никого внизу. Поэтому мы спустились с гор и на открытую местность внизу. Около двенадцати часов мы были где-то посередине открытой местности. Мы остановились. 'Ты спи', - сказал Алан. Я был уставшим, когда он разбудил меня. Алан уснул, а я начал наблюдать. Возможно, это был жаркий солнце, но я снова уснул. Около девяти утра я проснулся. Рука Алана лежала на моей губе. Я проснулся и огляделся. 'Не говори!' - сказал он очень тихо. 'Ты говорил во сне. Солдаты!' - О? - сказал я. - Но почему ты разбудил меня? Я увидел их на лошадях и разбудил Алана. Он посмотрел на солдат, а затем посмотрел на меня одним глазом, и я сделал то же самое."
+          "en": "He shouted to the soldiers, but I heard him.",
+          "ru": "Он крикнул солдатам, но я его услышал."
         },
         {
-          "en": "He didn't say, 'You were asleep,' but he knew it. and the sky was blue. A river ran between the mountains. Less than half a mile up ' Do you see that mountain ?' he said. It's Ben Alder. There are a lot of good places up there. Let's go.' There were more soldiers next to the river. Some were on horses. They stood and sat round a fire. Near them there was another rock. It was as high as ours. On the top was a man with a gun. He started to move across the ground on his stomach, very quickly. I followed him. We did it for hour after hour. Alan said, very quietly,' They're watching the river. We're all right up here, but we don't want them to come up the hill. They'll see us. There are not many of them at the widest place on the river. So when night comes, we'll try to get past them there.' When it started to get dark, I said,' I'm nearly dead. Can't we stop ?' ' No,' said Alan. Before day comes, you and I have to find a place on Ben Alder.'",
-          "ru": "Он и не сказал: 'Ты спал', но знал об этом. Небо было голубым. Река текла между горами. В полукилометре вверх ' Видишь эту гору? '- сказал он. Это Бен Элдер. Там много хороших мест. Давай пойдем.' Рядом с рекой стояли еще солдаты. Некоторые были на лошадях. Они сидели и стояли вокруг костра. Рядом с ними была еще одна скала. Она была такой же высокой, как наша. На вершине сидел мужчина с ружьем. Он быстро начал ползти по земле. Я последовал за ним. Мы делали это час за часом. Алан тихо сказал: 'Они следят за рекой. Нам здесь хорошо, но мы не хотим, чтобы они поднялись на холм. Они увидят нас. Их немного в самом широком месте реки. Так что когда наступит ночь, мы попробуем пройти мимо них.' Когда стемнело, я сказал: 'Я почти умер. Нельзя ли нам остановиться?' 'Нет,' - сказал Алан. 'До наступления дня тебе и мне нужно найти место на Бен Элдере.'"
+          "en": "I suddenly understood.",
+          "ru": "Вдруг я понял."
         },
         {
-          "en": "Can I tell you about it in the house? ' he said. Then we do not have to use the law. We can take the house and the other things. They are yours. And we won't have to ask Mr Thomson for his story'. We went into the house, and into a room with many books and papers. Mr Rankeillor asked me a lot of questions. Mr Rankeillor called the man in the next office. The man worked for Mr Rankeillor. Then we went to Shaws. On the way, I ran into the trees and told Alan our plan. He laughed and came with me. After a time, he took a small book out of a cupboard and looked at it.'Did you know a man with the name of Hoseason?' he asked. ' He kidnapped me,' I said. And I told him about it. He listened carefully. The ship went on the rocks. It was dark when we came to the house of Shaws. We looked, but we could see no lights anywhere in the house. ' My uncle is in bed,' I said quietly. ' Yes,' Mr Rankeillor said. But the ship went down ...",
-          "ru": "— Могу ли я рассказать тебе об этом дома? — сказал он. Тогда нам не придется использовать закон. Мы можем забрать дом и другие вещи. Они ваши. И мы не будем просить мистера Томсона рассказать свою историю. Мы вошли в дом и в комнату с множеством книг и бумаг. Мистер Ранкеиллор задал мне много вопросов. Мистер Ранкеиллор вызвал мужчину из соседнего кабинета. Мужчина работал на мистера Ранкеиллора. Затем мы поехали в Шоу. По дороге я побежал в деревья и рассказал Алан нашему плану. Он рассмеялся и пошел со мной. Через некоторое время он достал из шкафа маленькую книгу и посмотрел на нее. — Вы знаете человека по имени Хосесон? — спросил он. — Он похитил меня, — сказал я. И я рассказал ему об этом. Он внимательно слушал. Корабль сел на мель. Когда мы пришли к дому Шоу, было темно. Мы посмотрели, но нигде в доме не было света. — Мой дядя в постели, — тихо сказал я. — Да, — сказал мистер Ранкеиллор. Но корабль затонул..."
+          "en": "'They think I'm working with the murderer!' I thought.",
+          "ru": "'Они думают, что я работаю с убийцей!' - подумал я."
         },
         {
-          "en": "He looked at Mr Rankeillor and his man and I went across to the house and stood near the wall. Alan waited, then he went to the front door. He hit it hard. Minutes later, Mr Rankeillor had to help him into the kitchen. We followed them and after some minutes, I heard a noise. Ebenezer opened a window. He had his gun. ' Now, Mr Ebenezer,' said Rankeillor. 'We will not be difficult. Give us the key to your wine cupboard and we'll get a bottle of wine. This is a happy day'. But Alan was not afraid of the gun. 'Who is it ?' he called down. 'I have my gun! And I'll shoot!' Now Mr Rankeillor turned to me. Then he smiled. 'Be careful with that gun,' he said. 'They are dangerous things.' 'Mr David,' he said. 'I hope you will be happy here, in your house. In your house.' 'What do you want ?' called Ebenezer. 'Who are you ?' 'I'm here about David,' shouted Alan. 'In my house,' I said happily. 'Be quiet!' said Ebenezer. 'Don't shout. Which David are you talking about?' Alan stopped shouting, but he said, loudly, 'David Balfour. Now come down, and we will talk.' Ebenezer came down slowly and opened the front door of the house. Then he spoke. 'Yes?' he said. 'David Balfour,' Alan said again. 'We've got him. Now, do you like the boy? You can pay us and we'll bring him home again.'",
-          "ru": "Он посмотрел на мистера Ранкеиллора и его человека, и я подошел к дому и остановился у стены. Алан ждал, потом пошел к передней двери. Он сильно ударил по ней. Через несколько минут мистер Ранкеиллор помог ему войти в кухню. Мы последовали за ними, и через несколько минут я услышал шум. Езекииль открыл окно. У него была ружьё. «Теперь, мистер Езекииль», сказал Ранкеиллор. «Мы не будем трудными. Дайте нам ключ к вашей винной кладовой, и мы возьмем бутылку вина. Сегодня счастливый день». Но Алан не боялся ружья. «Кто это?» — крикнул он вниз. «У меня ружье! И я выстрелю!» Тогда мистер Ранкеиллор обратился ко мне. Потом он улыбнулся. «Будьте осторожны с этим ружьем», — сказал он. «Это опасные вещи». «Мистер Дэвид», — сказал он. «Я надеюсь, что вы будете счастливы здесь, в вашем доме. В вашем доме». «Что вы хотите?» — крикнул Езекииль. «Кто вы?» «Я здесь из-за Дэвида», — закричал Алан. «В моем доме», — сказал я счастливо. «Тише!» — сказал Езекииль. «Не кричите. О каком Дэвиде вы говорите?» Алан прекратил кричать, но громко сказал: «Дэвид Балфур. Теперь спускайтесь, и мы поговорим». Езекииль медленно спустился и открыл переднюю дверь дома. Потом он сказал: «Да?» «Дэвид Балфур», — снова сказал Алан. «Мы его взяли. Теперь, вам нравится мальчик? Вы можете заплатить нам, и мы вернем его домой снова»."
+          "en": "We walked over the hills and mountains.",
+          "ru": "Мы шли по холмам и горам."
+        },
+        {
+          "en": "Sometimes we had to move on our stomachs.",
+          "ru": "Иногда нам приходилось передвигаться на животе."
+        },
+        {
+          "en": "Then it was dark.",
+          "ru": "Потом наступила темнота."
+        },
+        {
+          "en": "After a time, we saw a light.",
+          "ru": "Через некоторое время мы увидели свет."
+        },
+        {
+          "en": "I couldn't move.",
+          "ru": "Я не мог двигаться."
+        },
+        {
+          "en": "'That's James's house,' said Alan.",
+          "ru": "'Это дом Джеймса,' - сказал Алан."
+        },
+        {
+          "en": "'It's late for a light. Something's wrong.'",
+          "ru": "'Так поздно для света. Что-то не так.'"
+        },
+        {
+          "en": "He was right.",
+          "ru": "Он был прав."
+        },
+        {
+          "en": "James Stewart knew about the murder.",
+          "ru": "Джеймс Стюарт знал об убийстве."
+        },
+        {
+          "en": "'And what are we going to do all day?' I asked.",
+          "ru": "'А что мы будем делать целый день?' - спросил я."
+        },
+        {
+          "en": "Men and women moved quickly.",
+          "ru": "Мужчины и женщины быстро двигались."
+        },
+        {
+          "en": "'The soldiers are coming,' they said.",
+          "ru": "'Солдаты идут,' - сказали они."
+        },
+        {
+          "en": "They took guns and swords from under the floor of the house.",
+          "ru": "Они достали из-под пола дома ружья и мечи."
+        },
+        {
+          "en": "They carried them outside and put them into the ground.",
+          "ru": "Они вынесли их наружу и положили на землю."
+        },
+        {
+          "en": "James's wife looked at a large number of papers and put some of them into the fire.",
+          "ru": "Жена Джеймса посмотрела на большое количество бумаг и бросила некоторые из них в огонь."
+        },
+        {
+          "en": "'We have to move,' said Alan.",
+          "ru": "'Нам нужно двигаться,' - сказал Алан."
+        },
+        {
+          "en": "He jumped down to the ground, and I followed him.",
+          "ru": "Он прыгнул на землю, и я последовал за ним."
+        },
+        {
+          "en": "We sat out of the sun for an hour or two.",
+          "ru": "Мы сидели на солнце в течение часа или двух."
+        },
+        {
+          "en": "We were very weak and very thirsty.",
+          "ru": "Мы были очень слабы и очень жажды."
+        },
+        {
+          "en": "No soldier came or saw us.",
+          "ru": "Ни один солдат не подошел и не увидел нас."
+        },
+        {
+          "en": "Out of the sun, we felt a little stronger.",
+          "ru": "Выйдя из-под солнца, мы почувствовали себя немного сильнее."
+        },
+        {
+          "en": "So we began to move, very carefully.",
+          "ru": "И мы начали двигаться, очень осторожно."
+        },
+        {
+          "en": "One of James's sons gave me some clothes and some good Highland shoes.",
+          "ru": "Один из сыновей Джеймса дал мне одежду и хорошие шотландские сапоги."
+        },
+        {
+          "en": "We went from rock to rock across the hill.",
+          "ru": "Мы переходили с камня на камень через холм."
+        },
+        {
+          "en": "I followed Alan.",
+          "ru": "Я следовал за Аланом."
+        },
+        {
+          "en": "Sometimes we went on our stomachs, sometimes we had to run.",
+          "ru": "Иногда мы ползли, иногда нам приходилось бежать."
+        },
+        {
+          "en": "Alan and I ate quickly, and then James Stewart said,' Now go. It will be light in an hour or two, and the soldiers will come.'",
+          "ru": "Алан и я быстро поели, а затем Джеймс Стюарт сказал: «Теперь идите. Света будет через час или два, и солдаты придут»."
+        },
+        {
+          "en": "When the sun started to go down, we came to a small river.",
+          "ru": "Когда солнце начало садиться, мы пришли к маленькой реке."
+        },
+        {
+          "en": "It ran down into the bigger river.",
+          "ru": "Она впадала в большую реку."
+        },
+        {
+          "en": "It was wonderful.",
+          "ru": "Это было чудесно."
+        },
+        {
+          "en": "We drank, and we put our heads under the cold water.",
+          "ru": "Мы выпили и опустили головы под холодную воду."
+        },
+        {
+          "en": "We stayed there and waited for night.",
+          "ru": "Мы остались там и ждали ночи."
+        },
+        {
+          "en": "Sometimes we walked; sometimes we ran.",
+          "ru": "Иногда мы шли, иногда бежали."
+        },
+        {
+          "en": "When it was light, we ran faster.",
+          "ru": "Когда светало, мы бежали быстрее."
+        },
+        {
+          "en": "When night came, we moved again.",
+          "ru": "Когда наступала ночь, мы снова двигались."
+        },
+        {
+          "en": "We were very careful.",
+          "ru": "Мы были очень осторожны."
+        },
+        {
+          "en": "Then we went very fast, and left the soldiers behind us.",
+          "ru": "Затем мы пошли очень быстро и оставили солдат позади."
+        },
+        {
+          "en": "' That rock!' said Alan.",
+          "ru": "«Вот этот камень!» - сказал Алан."
+        },
+        {
+          "en": "'Over there! The big rock was about half a mile away.",
+          "ru": "«Посмотрите туда! Большой камень был примерно в километре от нас."
+        },
+        {
+          "en": "'We'll have to run.'",
+          "ru": "«Нам придется бежать»."
+        },
+        {
+          "en": "We ran to it.",
+          "ru": "Мы побежали к нему."
+        },
+        {
+          "en": "I was very tired and I nearly fell.",
+          "ru": "Я был очень уставшим и чуть не упал."
+        },
+        {
+          "en": "I call it 'a rock', but it was really two big rocks.",
+          "ru": "Я называю его «камень», но на самом деле это были два больших камня."
+        },
+        {
+          "en": "'Help me up,' said Alan.",
+          "ru": "«Помоги мне подняться», - сказал Алан."
+        },
+        {
+          "en": "And I pushed him on top of the rocks.",
+          "ru": "И я толкнул его на вершину камней."
+        },
+        {
+          "en": "Then he put shiny buttons on his coat down and pulled me up.",
+          "ru": "Он настегнул блестящие пуговицы на пальто и поднял меня."
+        },
+        {
+          "en": "My name wasn't there, because nobody knew my name.",
+          "ru": "Меня не звали, потому что никто не знал моего имени."
+        },
+        {
+          "en": "I was 'his helper'.",
+          "ru": "Я был его помощником."
+        },
+        {
+          "en": "It was a good place.",
+          "ru": "Это было хорошее место."
+        },
+        {
+          "en": "We could sleep between the tops of the two rocks.",
+          "ru": "Мы могли спать между верхушками двух скал."
+        },
+        {
+          "en": "tall strong boy of about eighteen in an old blue coat . . .' (and my clothes and shoes before I got other clothes from James's son).",
+          "ru": "Высокий крепкий парень лет восемнадцати в старом синем пальто... (и моя одежда и обувь, прежде чем я получил другую одежду от сына Джеймса)."
+        },
+        {
+          "en": "'I was stupid,' said Alan suddenly.",
+          "ru": "'Я был глупцом,' внезапно сказал Алан."
+        },
+        {
+          "en": "First I took the wrong road, so we are in a really bad place.",
+          "ru": "Сначала я свернул не туда, поэтому мы оказались в ужасном месте."
+        },
+        {
+          "en": "And worse, we're going to be here on a long hot summer day without a water-bottle.'",
+          "ru": "И еще хуже, мы будем здесь целый жаркий летний день без бутылки с водой.'"
+        },
+        {
+          "en": "After four days, we were very tired.",
+          "ru": "Через четыре дня мы были очень уставшими."
+        },
+        {
+          "en": "We could not see anybody below us.",
+          "ru": "Мы не могли видеть никого внизу."
+        },
+        {
+          "en": "So we came down from the mountains and on to the open ground below.",
+          "ru": "Поэтому мы спустились с гор и на открытую местность внизу."
+        },
+        {
+          "en": "At about twelve o'clock, we were near the middle of the open ground.",
+          "ru": "Около двенадцати часов мы были где-то посередине открытой местности."
+        },
+        {
+          "en": "We stopped.",
+          "ru": "Мы остановились."
+        },
+        {
+          "en": "'You sleep first,' said Alan.",
+          "ru": "'Ты спи', - сказал Алан."
+        },
+        {
+          "en": "I was tired when he woke me.",
+          "ru": "Я был уставшим, когда он разбудил меня."
+        },
+        {
+          "en": "Alan went to sleep and I began to watch.",
+          "ru": "Алан уснул, а я начал наблюдать."
+        },
+        {
+          "en": "Perhaps it was the hot sun, but I slept again.",
+          "ru": "Возможно, это был жаркий солнце, но я снова уснул."
+        },
+        {
+          "en": "At about nine in the morning, I woke up.",
+          "ru": "Около девяти утра я проснулся."
+        },
+        {
+          "en": "Alan's hand was across my mouth.",
+          "ru": "Рука Алана лежала на моей губе."
+        },
+        {
+          "en": "I woke up and looked round me.",
+          "ru": "Я проснулся и огляделся."
+        },
+        {
+          "en": "'Don't speak!' he said very quietly.",
+          "ru": "'Не говори!' - сказал он очень тихо."
+        },
+        {
+          "en": "' You talked in your sleep. Soldiers!'",
+          "ru": "'Ты говорил во сне. Солдаты!'"
+        },
+        {
+          "en": "Oh ? I said.",
+          "ru": "- О? - сказал я."
+        },
+        {
+          "en": "But why did you wake me ?",
+          "ru": "- Но почему ты разбудил меня?"
+        },
+        {
+          "en": "I saw them on their horses and woke Alan.",
+          "ru": "Я увидел их на лошадях и разбудил Алана."
+        },
+        {
+          "en": "He looked at the soldiers, and then he looked over the rock with one eye, and I did the same.",
+          "ru": "Он посмотрел на солдат, а затем посмотрел на меня одним глазом, и я сделал то же самое."
+        },
+        {
+          "en": "He didn't say, 'You were asleep,' but he knew it.",
+          "ru": "Он и не сказал: 'Ты спал', но знал об этом."
+        },
+        {
+          "en": "and the sky was blue.",
+          "ru": "Небо было голубым."
+        },
+        {
+          "en": "A river ran between the mountains.",
+          "ru": "Река текла между горами."
+        },
+        {
+          "en": "Less than half a mile up ' Do you see that mountain ?' he said.",
+          "ru": "В полукилометре вверх ' Видишь эту гору? '- сказал он."
+        },
+        {
+          "en": "It's Ben Alder.",
+          "ru": "Это Бен Элдер."
+        },
+        {
+          "en": "There are a lot of good places up there.",
+          "ru": "Там много хороших мест."
+        },
+        {
+          "en": "Let's go.'",
+          "ru": "Давай пойдем.'"
+        },
+        {
+          "en": "There were more soldiers next to the river.",
+          "ru": "Рядом с рекой стояли еще солдаты."
+        },
+        {
+          "en": "Some were on horses.",
+          "ru": "Некоторые были на лошадях."
+        },
+        {
+          "en": "They stood and sat round a fire.",
+          "ru": "Они сидели и стояли вокруг костра."
+        },
+        {
+          "en": "Near them there was another rock.",
+          "ru": "Рядом с ними была еще одна скала."
+        },
+        {
+          "en": "It was as high as ours.",
+          "ru": "Она была такой же высокой, как наша."
+        },
+        {
+          "en": "On the top was a man with a gun.",
+          "ru": "На вершине сидел мужчина с ружьем."
+        },
+        {
+          "en": "He started to move across the ground on his stomach, very quickly.",
+          "ru": "Он быстро начал ползти по земле."
+        },
+        {
+          "en": "I followed him.",
+          "ru": "Я последовал за ним."
+        },
+        {
+          "en": "We did it for hour after hour.",
+          "ru": "Мы делали это час за часом."
+        },
+        {
+          "en": "Alan said, very quietly,' They're watching the river.",
+          "ru": "Алан тихо сказал: 'Они следят за рекой,"
+        },
+        {
+          "en": "We're all right up here, but we don't want them to come up the hill.",
+          "ru": "Нам здесь хорошо, но мы не хотим, чтобы они поднялись на холм,"
+        },
+        {
+          "en": "They'll see us.",
+          "ru": "Они увидят нас."
+        },
+        {
+          "en": "There are not many of them at the widest place on the river.",
+          "ru": "Их немного в самом широком месте реки."
+        },
+        {
+          "en": "So when night comes, we'll try to get past them there.'",
+          "ru": "Так что когда наступит ночь, мы попробуем пройти мимо них."
+        },
+        {
+          "en": "When it started to get dark, I said,' I'm nearly dead.",
+          "ru": "Когда стемнело, я сказал: 'Я почти умер,"
+        },
+        {
+          "en": "Can't we stop ?'",
+          "ru": "Нельзя ли нам остановиться?'"
+        },
+        {
+          "en": "' No,' said Alan.",
+          "ru": "'Нет,' - сказал Алан."
+        },
+        {
+          "en": "Before day comes, you and I have to find a place on Ben Alder.'",
+          "ru": "До наступления дня тебе и мне нужно найти место на Бен Элдере."
+        },
+        {
+          "en": "Can I tell you about it in the house?",
+          "ru": "— Могу ли я рассказать тебе об этом дома? — сказал он."
+        },
+        {
+          "en": "Then we do not have to use the law.",
+          "ru": "Тогда нам не придется использовать закон."
+        },
+        {
+          "en": "We can take the house and the other things.",
+          "ru": "Мы можем забрать дом и другие вещи."
+        },
+        {
+          "en": "They are yours.",
+          "ru": "Они ваши."
+        },
+        {
+          "en": "And we won't have to ask Mr Thomson for his story.'",
+          "ru": "И мы не будем просить мистера Томсона рассказать свою историю."
+        },
+        {
+          "en": "We went into the house, and into a room with many books and papers.",
+          "ru": "Мы вошли в дом и в комнату с множеством книг и бумаг."
+        },
+        {
+          "en": "Mr Rankeillor asked me a lot of questions.",
+          "ru": "Мистер Ранкеиллор задал мне много вопросов."
+        },
+        {
+          "en": "Mr Rankeillor called the man in the next office.",
+          "ru": "Мистер Ранкеиллор вызвал мужчину из соседнего кабинета."
+        },
+        {
+          "en": "The man worked for Mr Rankeillor.",
+          "ru": "Мужчина работал на мистера Ранкеиллора."
+        },
+        {
+          "en": "Then we went to Shaws.",
+          "ru": "Затем мы поехали в Шоу."
+        },
+        {
+          "en": "On the way, I ran into the trees and told Alan our plan.",
+          "ru": "По дороге я побежал в деревья и рассказал Алан нашему плану."
+        },
+        {
+          "en": "He laughed and came with me.",
+          "ru": "Он рассмеялся и пошел со мной."
+        },
+        {
+          "en": "After a time, he took a small book out of a cupboard and looked at it.",
+          "ru": "Через некоторое время он достал из шкафа маленькую книгу и посмотрел на нее."
+        },
+        {
+          "en": "'Did you know a man with the name of Hoseason?' he asked.",
+          "ru": "— Вы знаете человека по имени Хосесон? — спросил он."
+        },
+        {
+          "en": "' He kidnapped me,' I said.",
+          "ru": "— Он похитил меня, — сказал я."
+        },
+        {
+          "en": "And I told him about it.",
+          "ru": "И я рассказал ему об этом."
+        },
+        {
+          "en": "He listened carefully.",
+          "ru": "Он внимательно слушал."
+        },
+        {
+          "en": "The ship went on the rocks.",
+          "ru": "Корабль сел на мель."
+        },
+        {
+          "en": "It was dark when we came to the house of Shaws.",
+          "ru": "Когда мы пришли к дому Шоу, было темно."
+        },
+        {
+          "en": "We looked, but we could see no lights anywhere in the house.",
+          "ru": "Мы посмотрели, но нигде в доме не было света."
+        },
+        {
+          "en": "' My uncle is in bed,' I said quietly.",
+          "ru": "— Мой дядя в постели, — тихо сказал я."
+        },
+        {
+          "en": "' Yes,' Mr Rankeillor said.",
+          "ru": "— Да, — сказал мистер Ранкеиллор."
+        },
+        {
+          "en": "But the ship went down ...",
+          "ru": "Но корабль затонул..."
+        },
+        {
+          "en": "He looked at Mr Rankeillor and his man and I went across to the house and stood near the wall.",
+          "ru": "Он посмотрел на мистера Ранкеиллора и его человека, и я подошел к дому и остановился у стены."
+        },
+        {
+          "en": "Alan waited, then he went to the front door.",
+          "ru": "Алан ждал, потом пошел к передней двери."
+        },
+        {
+          "en": "He hit it hard.",
+          "ru": "Он сильно ударил по ней."
+        },
+        {
+          "en": "Minutes later, Mr Rankeillor had to help him into the kitchen.",
+          "ru": "Через несколько минут мистер Ранкеиллор помог ему войти в кухню."
+        },
+        {
+          "en": "We followed them and after some minutes, I heard a noise.",
+          "ru": "Мы последовали за ними, и через несколько минут я услышал шум."
+        },
+        {
+          "en": "Ebenezer opened a window.",
+          "ru": "Езекииль открыл окно."
+        },
+        {
+          "en": "He had his gun.",
+          "ru": "У него была ружьё."
+        },
+        {
+          "en": "' Now, Mr Ebenezer,' said Rankeillor. 'We will not be difficult. Give us the key to your wine cupboard and we'll get a bottle of wine. This is a happy day'.",
+          "ru": "'Теперь, мистер Езекииль», сказал Ранкеиллор. «Мы не будем трудными. Дайте нам ключ к вашей винной кладовой, и мы возьмем бутылку вина. Сегодня счастливый день'."
+        },
+        {
+          "en": "But Alan was not afraid of the gun.",
+          "ru": "Но Алан не боялся ружья."
+        },
+        {
+          "en": "'Who is it ?' he called down.",
+          "ru": "'Кто это?» — крикнул он вниз."
+        },
+        {
+          "en": "'I have my gun! And I'll shoot!'",
+          "ru": "'У меня ружье! И я выстрелю!'"
+        },
+        {
+          "en": "Now Mr Rankeillor turned to me.",
+          "ru": "Тогда мистер Ранкеиллор обратился ко мне."
+        },
+        {
+          "en": "Then he smiled.",
+          "ru": "Потом он улыбнулся."
+        },
+        {
+          "en": "'Be careful with that gun,' he said. 'They are dangerous things.'",
+          "ru": "'Будьте осторожны с этим ружьем», — сказал он. «Это опасные вещи'."
+        },
+        {
+          "en": "'Mr David,' he said. 'I hope you will be happy here, in your house. In your house.'",
+          "ru": "'Мистер Дэвид», — сказал он. «Я надеюсь, что вы будете счастливы здесь, в вашем доме. В вашем доме'."
+        },
+        {
+          "en": "'What do you want ?' called Ebenezer.",
+          "ru": "'Что вы хотите?» — крикнул Езекииль."
+        },
+        {
+          "en": "'Who are you ?'",
+          "ru": "'Кто вы?'"
+        },
+        {
+          "en": "'I'm here about David,' shouted Alan.",
+          "ru": "'Я здесь из-за Дэвида», — закричал Алан."
+        },
+        {
+          "en": "'In my house,' I said happily.",
+          "ru": "'В моем доме», — сказал я счастливо."
+        },
+        {
+          "en": "'Be quiet!' said Ebenezer.",
+          "ru": "'Тише!» — сказал Езекииль."
+        },
+        {
+          "en": "'Don't shout. Which David are you talking about?'",
+          "ru": "'Не кричите. О каком Дэвиде вы говорите?'"
+        },
+        {
+          "en": "Alan stopped shouting, but he said, loudly, 'David Balfour. Now come down, and we will talk.'",
+          "ru": "Алан прекратил кричать, но громко сказал: «Дэвид Балфур. Теперь спускайтесь, и мы поговорим'."
+        },
+        {
+          "en": "Ebenezer came down slowly and opened the front door of the house.",
+          "ru": "Езекииль медленно спустился и открыл переднюю дверь дома."
+        },
+        {
+          "en": "Then he spoke.",
+          "ru": "Потом он сказал."
+        },
+        {
+          "en": "'Yes?' he said.",
+          "ru": "'Да?» — сказал он."
+        },
+        {
+          "en": "'David Balfour,' Alan said again.",
+          "ru": "'Дэвид Балфур», — снова сказал Алан."
+        },
+        {
+          "en": "'We've got him. Now, do you like the boy? You can pay us and we'll bring him home again.'",
+          "ru": "'Мы его взяли. Теперь, вам нравится мальчик? Вы можете заплатить нам, и мы вернем его домой снова'."
         },
         {
           "en": "Or don't you want him? You can pay us and we'll lose him for you. What do you think? My uncle did not speak. ' Answer, before I take my sword to you!' shouted Alan. 'Wh-what!' said my uncle. 'What's wrong with you? I'm trying to think. ' Then try quickly!' said Alan. ' What do you want me to pay?' my uncle asked. 'What did you pay Hoseason?' asked Alan. ' What do you mean?' said Ebenezer. 'When he kidnapped David,' said Alan. ' How do you know about Hoseason?' said my uncle. ' I work with Hoseason,' said Alan. We're friends. You'll pay us a hundred pounds and we'll lose the boy for you. Is that right? ' No, that's not right!' said Ebenezer. I only gave Hoseason twenty pounds. Not a penny more. He can get more when he sells the boy in the Carolinas, but not a penny more from me. No. I can't give him more than twenty pounds. 'Thank you, Mr Balfour,' said Rankeillor. He moved away from the wall, and now Ebenezer could see him. ' What- !' began my uncle. 'We know everything now,' said Rankeillor. 'I have some papers here. You will put your name to them. My man will put his name to them, too, because he heard everything. Rankeillor's man moved away from the wall. 'And Mr David Balfour is here, too,' Rankeillor told my uncle. I came out from my place by the wall of the house. My uncle could not speak. He looked at me, and his eyes opened wide. Some",
