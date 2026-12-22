@@ -8,12 +8,120 @@
       "title": "CHAPTER ONE",
       "sentences": [
         {
-          "en": "Tom Canty was very poor. He and his family were paupers. There were a great many paupers in London in the year 1547. Sometimes the father of the family couldn't work, and they were paupers for that reason. But Tom Canty's father didn't want to work. He and his wife and his mother and his three children all lived in one room in an old house in the poorest part of London. The children had no beds; they slept on the floor. There were two girls, Bet and Nan, and one boy, Tom. Canty never did any work: every day he sent out his three children to beg for money in the streets. They had to stand at the side of the road and say, \"Please give a penny to a poor child!\" If they didn't bring money to John Canty in the evening he beat them and gave them no food. It was a very unhappy life for the children. Father Andrew lived in the same house. He had a little room at the back of the house. He was a very learned man. Tom went to sit with Father Andrew every day, and Father Andrew told him stories about kings and princes. Tom said, \"I want to be like a prince. I want to speak nicely, as princes do; and I want to learn Latin, because princes learn Latin. So Father Andrew taught Tom how to speak nicely and how to be like a prince, and he taught him Latin. When Tom was with other boys he played at being a prince.",
-          "ru": "Том Кэнти был очень беден. Он и его семья были нищими. В Лондоне в 1547 году было очень много нищих. Иногда отец семьи не мог работать, и они становились нищими по этой причине. Но отец Тома Кэнти не хотел работать. Он, его жена, его мать и его трое детей жили в одной комнате в старом доме в беднейшем районе Лондона. Дети не имели кроватей; они спали на полу. Были две девочки, Бет и Нэн, и один мальчик, Том. Кэнти никогда не работал: каждый день он посылал своих троих детей просить денег на улицах. Им приходилось стоять у обочины дороги и говорить: «Пожалуйста, дайте пенни бедным детям!». Если они не приносили деньги Джону Кэнти вечером, он их бил и не давал им еды. Жизнь детей была очень несчастной. Отец Андрей жил в том же доме. У него была маленькая комната в задней части дома. Он был очень образованным человеком. Том каждый день приходил сидеть с отцом Андреем, и отец Андрей рассказывал ему истории о королях и принцах. Том сказал: «Я хочу быть похожим на принца. Я хочу говорить красиво, как принцы; и я хочу выучить латынь, потому что принцы учат латынь». Так что отец Андрей научил Тома говорить красиво и быть похожим на принца, и он научил его латыни. Когда Том играл с другими мальчиками, он играл в принца."
+          "en": "Tom Canty was very poor.",
+          "ru": "Том Кэнти был очень беден."
         },
         {
-          "en": "Sometimes the boys laughed at him and called him Prince Tom, but they liked him. They played by the river and went swimming in the water. Tom could swim very well. The King of England at that time was King Henry the Eighth. He had one son, Edward. Prince Edward would be king when his father died. King Henry the Eighth lived in Westminster Palace in London. Father Andrew said to Tom: \"You should go to Westminster Palace and see a real prince. Prince Edward is the king's son. He lives there, and perhaps one day you would see him.\"",
-          "ru": "Иногда мальчики смеялись над ним и называли его Принцем Томом, но они его любили. Они играли у реки и плавали в воде. Том очень хорошо плавал. В то время королем Англии был король Генрих VIII. У него был один сын, Эдвард. Принц Эдвард станет королем, когда его отец умрет. Король Генрих VIII жил в Вестминстерском дворце в Лондоне. Отец Андрей сказал Тому: «Ты должен отправиться в Вестминстерский дворец и увидеть настоящего принца. Принц Эдвард — сын короля. Он там живет, и, возможно, однажды ты его увидишь.»"
+          "en": "He and his family were paupers.",
+          "ru": "Он и его семья были нищими."
+        },
+        {
+          "en": "There were a great many paupers in London in the year 1547.",
+          "ru": "В Лондоне в 1547 году было очень много нищих."
+        },
+        {
+          "en": "Sometimes the father of the family couldn't work, and they were paupers for that reason.",
+          "ru": "Иногда отец семьи не мог работать, и они становились нищими по этой причине."
+        },
+        {
+          "en": "But Tom Canty's father didn't want to work.",
+          "ru": "Но отец Тома Кэнти не хотел работать."
+        },
+        {
+          "en": "He and his wife and his mother and his three children all lived in one room in an old house in the poorest part of London.",
+          "ru": "Он, его жена, его мать и его трое детей жили в одной комнате в старом доме в беднейшем районе Лондона."
+        },
+        {
+          "en": "The children had no beds; they slept on the floor.",
+          "ru": "Дети не имели кроватей; они спали на полу."
+        },
+        {
+          "en": "There were two girls, Bet and Nan, and one boy, Tom.",
+          "ru": "Были две девочки, Бет и Нэн, и один мальчик, Том."
+        },
+        {
+          "en": "Canty never did any work: every day he sent out his three children to beg for money in the streets.",
+          "ru": "Кэнти никогда не работал: каждый день он посылал своих троих детей просить денег на улицах."
+        },
+        {
+          "en": "They had to stand at the side of the road and say, \"Please give a penny to a poor child!\"",
+          "ru": "Им приходилось стоять у обочины дороги и говорить: «Пожалуйста, дайте пенни бедным детям!»."
+        },
+        {
+          "en": "If they didn't bring money to John Canty in the evening he beat them and gave them no food.",
+          "ru": "Если они не приносили деньги Джону Кэнти вечером, он их бил и не давал им еды."
+        },
+        {
+          "en": "It was a very unhappy life for the children.",
+          "ru": "Жизнь детей была очень несчастной."
+        },
+        {
+          "en": "Father Andrew lived in the same house.",
+          "ru": "Отец Андрей жил в том же доме."
+        },
+        {
+          "en": "He had a little room at the back of the house.",
+          "ru": "У него была маленькая комната в задней части дома."
+        },
+        {
+          "en": "He was a very learned man.",
+          "ru": "Он был очень образованным человеком."
+        },
+        {
+          "en": "Tom went to sit with Father Andrew every day, and Father Andrew told him stories about kings and princes.",
+          "ru": "Том каждый день приходил сидеть с отцом Андреем, и отец Андрей рассказывал ему истории о королях и принцах."
+        },
+        {
+          "en": "Tom said, \"I want to be like a prince. I want to speak nicely, as princes do; and I want to learn Latin, because princes learn Latin.",
+          "ru": "Том сказал: «Я хочу быть похожим на принца. Я хочу говорить красиво, как принцы; и я хочу выучить латынь, потому что принцы учат латынь"
+        },
+        {
+          "en": "So Father Andrew taught Tom how to speak nicely and how to be like a prince, and he taught him Latin.",
+          "ru": "Так что отец Андрей научил Тома говорить красиво и быть похожим на принца, и он научил его латыни."
+        },
+        {
+          "en": "When Tom was with other boys he played at being a prince.",
+          "ru": "Когда Том играл с другими мальчиками, он играл в принца."
+        },
+        {
+          "en": "Sometimes the boys laughed at him and called him Prince Tom, but they liked him.",
+          "ru": "Иногда мальчики смеялись над ним и называли его Принцем Томом, но они его любили."
+        },
+        {
+          "en": "They played by the river and went swimming in the water.",
+          "ru": "Они играли у реки и плавали в воде."
+        },
+        {
+          "en": "Tom could swim very well.",
+          "ru": "Том очень хорошо плавал."
+        },
+        {
+          "en": "The King of England at that time was King Henry the Eighth.",
+          "ru": "В то время королем Англии был король Генрих VIII."
+        },
+        {
+          "en": "He had one son, Edward.",
+          "ru": "У него был один сын, Эдвард."
+        },
+        {
+          "en": "Prince Edward would be king when his father died.",
+          "ru": "Принц Эдвард станет королем, когда его отец умрет."
+        },
+        {
+          "en": "King Henry the Eighth lived in Westminster Palace in London.",
+          "ru": "Король Генрих VIII жил в Вестминстерском дворце в Лондоне."
+        },
+        {
+          "en": "Father Andrew said to Tom: \"You should go to Westminster Palace and see a real prince.",
+          "ru": "Отец Андрей сказал Тому: «Ты должен отправиться в Вестминстерский дворец и увидеть настоящего принца,"
+        },
+        {
+          "en": "Prince Edward is the king's son.",
+          "ru": "Принц Эдвард — сын короля."
+        },
+        {
+          "en": "He lives there, and perhaps one day you would see him.\"",
+          "ru": "Он там живет, и, возможно, однажды ты его увидишь.»"
         }
       ]
     },
@@ -39,16 +147,292 @@
       "title": "CHAPTER FOUR",
       "sentences": [
         {
-          "en": "Tom was alone in the prince's room in Westminster Palace. He stood in front of the big glass on the wall and looked at his beautiful clothes. Then he walked up and down, still thinking how beautiful he looked. He put his hand on the sword at his side and drew it out. He played at fighting some unseen person with it. Then he sat down and thought: \"What a story I'll have to tell my sisters when I get home!\" A bell sounded. One whole hour had passed: the prince was a long time away. \"When will he come back?\" Tom wondered. He walked round the room looking at all the beautiful things in it - the finely- made chairs and tables, and the pictures on the walls. There were pictures of kings and princes, of queens and princesses, all in beautiful clothes with jewels, looking down on him with solemn eyes. There was a suit of armour near the door. Tom stood and looked at it. Then he took one of the arm-pieces and put it on. It was a small suit of armour and it was not too big for him. He took the other arm-piece. A heavy round thing fell out of it. He put on the other pieces and looked at himself in the glass. Then he put everything back as he had found it. He did not know what the round thing was, but he put it back in-side the arm-piece. Another hour! Torn began to feel afraid. \"Someone will come and find me here and say: 'Who are you?'",
-          "ru": "Том был один в комнате принца в Вестминстерском дворце. Он стоял перед большим зеркалом на стене и смотрел на свои красивые одежды. Потом он ходил туда-сюда, всё ещё думая, как он хорошо выглядит. Он положил руку на меч у своего бока и вынул его. Он играл в бой с невидимым противником. Потом он сел и подумал: «Какую историю я должен буду рассказать своим сестрам, когда вернусь домой!» Звонок раздался. Прошло целое час: принц был очень долго отсутствует. «Когда он вернётся?» - подумал Том. Он обошёл комнату, рассматривая все красивые вещи в ней - изящные стулья и столы, и картины на стенах. Там были картины королей и принцев, королев и принцесс, все в красивых одеждах с драгоценностями, глядящие на него с серьёзными глазами. Рядом с дверью стояла доспехи. Том встал и посмотрел на них. Потом он взял одну из наплечников и надел её. Это были маленькие доспехи, и они ему не были велики. Он взял другую наплечник. Из неё выпал тяжелый круглый предмет. Он надел остальные части и посмотрел на себя в зеркале. Потом он всё вернул на место, как нашёл. Он не знал, что это был за круглый предмет, но он положил его обратно в наплечник. Еще час! Том начал бояться. «Кто-нибудь придёт и найдёт меня здесь и скажет: 'Кто ты?'"
+          "en": "Tom was alone in the prince's room in Westminster Palace.",
+          "ru": "Том был один в комнате принца в Вестминстерском дворце."
         },
         {
-          "en": "What are you doing here? And the prince won't be here to tell them the truth and they won't believe what I say. What shall I do? I must get out of here! Then he thought: \"Perhaps there is no one in the next room. If I walk quickly and people don't see my face I may reach the gate, and the soldiers will let me out. So he opened the door. There were four gentlemen standing outside, two on each side of the door. They bowed low. \"Oh! Oh! Oh!\" cried Tom and he ran back into the room and shut the door. The gentlemen looked at each other. \"I think Prince Edward is ill,\" said one. \"Yes, perhaps he is,\" said another. \"We should ask one of his sisters to go to him,\" said the third. \"Lady Jane!\" said the fourth. \"I'll go to Lady Jane. The door of the prince's room opened. Tom ran back to the far end of the room. He saw a beautiful girl standing at the door. Her face was kind. He fell on his knees. \"What's the matter, my dear brother?\" said Lady Jane. \"Why are you on your knees? \"Save me! Save me!\" cried Tom. \"I'm not your brother. I'm not the prince. I'm only a poor boy, Tom Canty of Pudding Lane. She took his hand. \"Come,\" she said. \"Send for the prince and ask him to give me back my clothes!\" cried Tom. \"Come,\" said Lady Jane. \"Your father wants to see you. \"My father? Is John Canty here? But Lady Jane led him through one great room after another.",
-          "ru": "Что ты здесь делаешь? И принц не будет здесь, чтобы сказать им правду, и они не поверят мне. Что мне делать? Мне нужно отсюда уйти! Тогда он подумал: «Возможно, в следующей комнате никого нет. Если я быстро пройду и люди не увидят моего лица, я смогу добраться до ворот, и солдаты выпустят меня». И он открыл дверь. За дверью стояли четыре джентльмена, по два с каждой стороны. Они поклонились низко. «О! О! О!» — закричал Том, и он побежал обратно в комнату и закрыл дверь. Джентльмены посмотрели друг на друга. «Я думаю, принц Эдвард болен», — сказал один. «Да, возможно, он болен», — сказал другой. «Нам следует попросить одну из его сестер, чтобы она пошла к нему», — сказал третий. «Леди Джейн!» — сказал четвертый. «Я пойду к Леди Джейн». Дверь в комнату принца открылась. Том побежал к дальнему концу комнаты. Он увидел красивую девушку, стоящую у двери. Ее лицо было добрым. Он упал на колени. «Что случилось, дорогой брат?» — спросила Леди Джейн. «Почему ты на коленях?» «Спасай меня! Спасай меня!» — закричал Том. «Я не твой брат. Я не принц. Я просто бедный мальчик, Том Кэнти из Пудинг Лэна». Она взяла его за руку. «Иди», — сказала она. «Пошли и попроси принца вернуть мне мои вещи!» — крикнул Том. «Иди», — сказала Леди Джейн. «Твой отец хочет тебя видеть». «Мой отец? Здесь Джон Кэнти?» Но Леди Джейн привела его через одну большую комнату за другой."
+          "en": "He stood in front of the big glass on the wall and looked at his beautiful clothes.",
+          "ru": "Он стоял перед большим зеркалом на стене и смотрел на свои красивые одежды."
         },
         {
-          "en": "One of the gentlemen had told the king that Prince Edward was ill. Tom was led into a very big room. There was a bed in it, and on the bed he saw a fat man with a white face. King Henry the Eighth was very ill: he had not long to live. \"Come, Edward, tell your father the king: what is the matter?\" \"Are you the king?\" said Tom. \"Yes, of course I'm the king, and I'm your father. What are you afraid of?\" \"Sir, I am not your son! I'm not the prince. I'm poor Tom.\" The king looked at him angrily. \"Stop this foolishness? You are the prince, and if you say that you are not the prince, I shall be very angry. And do you know what I do to people when I am angry? Do you?\" \"Yes, sir,\" said Tom. \"Now go! Let me hear no more of this foolish talk. You've been reading too many books and they have turned your head. Lord Hertford go with the prince. He must rest before going to the city banquet tonight. Many great men will be there to meet the prince who will be king when I am dead. Then come back. Tom was led away to the prince's room. After a short time Lord Hertford came back to King Henry. \"My lord,\" said the king, \"I know that I have not long to live: but the work must be carried on. Orders must be given and laws must be made even when I am too ill to write my name or put my seal on them to make them a law. You must hold the Great Seal and use it for me. \"Yes, Your Majesty.\"",
-          "ru": "Один из джентльменов сказал королю, что принц Эдвард болен. Тома привели в очень большую комнату. В ней была кровать, и на кровати он увидел толстого мужчину с бледным лицом. Король Генрих VIII был очень болен: ему осталось недолго жить. «Эдвард, расскажи отцу, королю: что случилось?» «Вы король?» - сказал Том. «Да, конечно, я король, и я твой отец. Чего ты боишься?» «Сэр, я не ваш сын! Я не принц. Я бедный Том». Король посмотрел на него гневно. «Хватит глупостей! Ты принц, и если ты скажешь, что ты не принц, я очень рассержусь. А знаешь ли ты, что я делаю с людьми, когда я злюсь? Знаешь?» «Да, сэр», - сказал Том. «Теперь уходи! Не хочу больше слышать этих глупых разговоров. Ты слишком много читал, и это сбило тебя с толку. Лорд Херфорд, пошли с принцем. Ему нужно отдохнуть перед ужином в городе сегодня вечером. Там будет много великих людей, чтобы встретить принца, который станет королем, когда я умру. А потом вернись». Тома увели в комнату принца. Через некоторое время Лорд Херфорд вернулся к королю Генриху. «Мой господин», - сказал король, «я знаю, что мне осталось недолго жить: но работа должна продолжаться. Нужно давать приказы и издавать законы, даже когда я буду слишком болен, чтобы писать свое имя или ставить свою печать, чтобы сделать их законом. Ты должен держать Большую печать и использовать ее для меня». «Да, Ваше Величество»."
+          "en": "Then he walked up and down, still thinking how beautiful he looked.",
+          "ru": "Потом он ходил туда-сюда, всё ещё думая, как он хорошо выглядит."
+        },
+        {
+          "en": "He put his hand on the sword at his side and drew it out.",
+          "ru": "Он положил руку на меч у своего бока и вынул его."
+        },
+        {
+          "en": "He played at fighting some unseen person with it.",
+          "ru": "Он играл в бой с невидимым противником."
+        },
+        {
+          "en": "Then he sat down and thought: \"What a story I'll have to tell my sisters when I get home!\"",
+          "ru": "Потом он сел и подумал: «Какую историю я должен буду рассказать своим сестрам, когда вернусь домой!»"
+        },
+        {
+          "en": "A bell sounded.",
+          "ru": "Звонок раздался."
+        },
+        {
+          "en": "One whole hour had passed: the prince was a long time away.",
+          "ru": "Прошло целое час: принц был очень долго отсутствует."
+        },
+        {
+          "en": "\"When will he come back?\" Tom wondered.",
+          "ru": "«Когда он вернётся?» - подумал Том."
+        },
+        {
+          "en": "He walked round the room looking at all the beautiful things in it - the finely- made chairs and tables, and the pictures on the walls.",
+          "ru": "Он обошёл комнату, рассматривая все красивые вещи в ней - изящные стулья и столы, и картины на стенах."
+        },
+        {
+          "en": "There were pictures of kings and princes, of queens and princesses, all in beautiful clothes with jewels, looking down on him with solemn eyes.",
+          "ru": "Там были картины королей и принцев, королев и принцесс, все в красивых одеждах с драгоценностями, глядящие на него с серьёзными глазами."
+        },
+        {
+          "en": "There was a suit of armour near the door.",
+          "ru": "Рядом с дверью стояла доспехи."
+        },
+        {
+          "en": "Tom stood and looked at it.",
+          "ru": "Том встал и посмотрел на них."
+        },
+        {
+          "en": "Then he took one of the arm-pieces and put it on.",
+          "ru": "Потом он взял одну из наплечников и надел её."
+        },
+        {
+          "en": "It was a small suit of armour and it was not too big for him.",
+          "ru": "Это были маленькие доспехи, и они ему не были велики."
+        },
+        {
+          "en": "He took the other arm-piece.",
+          "ru": "Он взял другую наплечник."
+        },
+        {
+          "en": "A heavy round thing fell out of it.",
+          "ru": "Из неё выпал тяжелый круглый предмет."
+        },
+        {
+          "en": "He put on the other pieces and looked at himself in the glass.",
+          "ru": "Он надел остальные части и посмотрел на себя в зеркале."
+        },
+        {
+          "en": "Then he put everything back as he had found it.",
+          "ru": "Потом он всё вернул на место, как нашёл."
+        },
+        {
+          "en": "He did not know what the round thing was, but he put it back in-side the arm-piece.",
+          "ru": "Он не знал, что это был за круглый предмет, но он положил его обратно в наплечник."
+        },
+        {
+          "en": "Another hour! Torn began to feel afraid.",
+          "ru": "Еще час! Том начал бояться."
+        },
+        {
+          "en": "\"Someone will come and find me here and say: 'Who are you?'",
+          "ru": "«Кто-нибудь придёт и найдёт меня здесь и скажет: 'Кто ты?'"
+        },
+        {
+          "en": "What are you doing here?",
+          "ru": "Что ты здесь делаешь?"
+        },
+        {
+          "en": "And the prince won't be here to tell them the truth and they won't believe what I say.",
+          "ru": "И принц не будет здесь, чтобы сказать им правду, и они не поверят мне."
+        },
+        {
+          "en": "What shall I do?",
+          "ru": "Что мне делать?"
+        },
+        {
+          "en": "I must get out of here!",
+          "ru": "Мне нужно отсюда уйти!"
+        },
+        {
+          "en": "Then he thought: 'Perhaps there is no one in the next room.",
+          "ru": "Тогда он подумал: «Возможно, в следующей комнате никого нет."
+        },
+        {
+          "en": "If I walk quickly and people don't see my face I may reach the gate, and the soldiers will let me out.",
+          "ru": "Если я быстро пройду и люди не увидят моего лица, я смогу добраться до ворот, и солдаты выпустят меня»."
+        },
+        {
+          "en": "So he opened the door.",
+          "ru": "И он открыл дверь."
+        },
+        {
+          "en": "There were four gentlemen standing outside, two on each side of the door.",
+          "ru": "За дверью стояли четыре джентльмена, по два с каждой стороны."
+        },
+        {
+          "en": "They bowed low.",
+          "ru": "Они поклонились низко."
+        },
+        {
+          "en": "'Oh! Oh! Oh!' cried Tom and he ran back into the room and shut the door.",
+          "ru": "«О! О! О!» — закричал Том, и он побежал обратно в комнату и закрыл дверь."
+        },
+        {
+          "en": "The gentlemen looked at each other.",
+          "ru": "Джентльмены посмотрели друг на друга."
+        },
+        {
+          "en": "'I think Prince Edward is ill,' said one.",
+          "ru": "«Я думаю, принц Эдвард болен», — сказал один."
+        },
+        {
+          "en": "'Yes, perhaps he is,' said another.",
+          "ru": "«Да, возможно, он болен», — сказал другой."
+        },
+        {
+          "en": "'We should ask one of his sisters to go to him,' said the third.",
+          "ru": "«Нам следует попросить одну из его сестер, чтобы она пошла к нему», — сказал третий."
+        },
+        {
+          "en": "'Lady Jane!' said the fourth.",
+          "ru": "«Леди Джейн!» — сказал четвертый."
+        },
+        {
+          "en": "'I'll go to Lady Jane.'",
+          "ru": "«Я пойду к Леди Джейн»."
+        },
+        {
+          "en": "The door of the prince's room opened.",
+          "ru": "Дверь в комнату принца открылась."
+        },
+        {
+          "en": "Tom ran back to the far end of the room.",
+          "ru": "Том побежал к дальнему концу комнаты."
+        },
+        {
+          "en": "He saw a beautiful girl standing at the door.",
+          "ru": "Он увидел красивую девушку, стоящую у двери."
+        },
+        {
+          "en": "Her face was kind.",
+          "ru": "Ее лицо было добрым."
+        },
+        {
+          "en": "He fell on his knees.",
+          "ru": "Он упал на колени."
+        },
+        {
+          "en": "'What's the matter, my dear brother?' said Lady Jane.",
+          "ru": "«Что случилось, дорогой брат?» — спросила Леди Джейн."
+        },
+        {
+          "en": "'Why are you on your knees?'",
+          "ru": "«Почему ты на коленях?»"
+        },
+        {
+          "en": "'Save me! Save me!' cried Tom.",
+          "ru": "«Спасай меня! Спасай меня!» — закричал Том."
+        },
+        {
+          "en": "'I'm not your brother.",
+          "ru": "«Я не твой брат."
+        },
+        {
+          "en": "I'm not the prince.",
+          "ru": "Я не принц."
+        },
+        {
+          "en": "I'm only a poor boy, Tom Canty of Pudding Lane.'",
+          "ru": "Я просто бедный мальчик, Том Кэнти из Пудинг Лэна»."
+        },
+        {
+          "en": "She took his hand.",
+          "ru": "Она взяла его за руку."
+        },
+        {
+          "en": "'Come,' she said.",
+          "ru": "«Иди», — сказала она."
+        },
+        {
+          "en": "'Send for the prince and ask him to give me back my clothes!' cried Tom.",
+          "ru": "«Пошли и попроси принца вернуть мне мои вещи!» — крикнул Том."
+        },
+        {
+          "en": "'Come,' said Lady Jane.",
+          "ru": "«Иди», — сказала Леди Джейн."
+        },
+        {
+          "en": "'Your father wants to see you.'",
+          "ru": "«Твой отец хочет тебя видеть»."
+        },
+        {
+          "en": "'My father? Is John Canty here?'",
+          "ru": "«Мой отец? Здесь Джон Кэнти?»"
+        },
+        {
+          "en": "But Lady Jane led him through one great room after another.",
+          "ru": "Но Леди Джейн привела его через одну большую комнату за другой."
+        },
+        {
+          "en": "One of the gentlemen had told the king that Prince Edward was ill.",
+          "ru": "Один из джентльменов сказал королю, что принц Эдвард болен."
+        },
+        {
+          "en": "Tom was led into a very big room.",
+          "ru": "Тома привели в очень большую комнату."
+        },
+        {
+          "en": "There was a bed in it, and on the bed he saw a fat man with a white face.",
+          "ru": "В ней была кровать, и на кровати он увидел толстого мужчину с бледным лицом."
+        },
+        {
+          "en": "King Henry the Eighth was very ill: he had not long to live.",
+          "ru": "Король Генрих VIII был очень болен: ему осталось недолго жить."
+        },
+        {
+          "en": "“Come, Edward, tell your father the king: what is the matter?”",
+          "ru": "«Эдвард, расскажи отцу, королю: что случилось?»"
+        },
+        {
+          "en": "\"Are you the king?\" said Tom.",
+          "ru": "\"Вы король?» - сказал Том."
+        },
+        {
+          "en": "\"Yes, of course I'm the king, and I'm your father. What are you afraid of?\"",
+          "ru": "\"Да, конечно, я король, и я твой отец. Чего ты боишься?\""
+        },
+        {
+          "en": "\"Sir, I am not your son! I'm not the prince. I'm poor Tom.\"",
+          "ru": "\"Сэр, я не ваш сын! Я не принц. Я бедный Том»."
+        },
+        {
+          "en": "The king looked at him angrily.",
+          "ru": "Король посмотрел на него гневно."
+        },
+        {
+          "en": "\"Stop this foolishness? You are the prince, and if you say that you are not the prince, I shall be very angry. And do you know what I do to people when I am angry? Do you?\"",
+          "ru": "\"Хватит глупостей! Ты принц, и если ты скажешь, что ты не принц, я очень рассержусь. А знаешь ли ты, что я делаю с людьми, когда я злюсь? Знаешь?\""
+        },
+        {
+          "en": "\"Yes, sir,\" said Tom.",
+          "ru": "\"Да, сэр», - сказал Том."
+        },
+        {
+          "en": "\"Now go! Let me hear no more of this foolish talk. You've been reading too many books and they have turned your head. Lord Hertford go with the prince. He must rest before going to the city banquet tonight. Many great men will be there to meet the prince who will be king when I am dead. Then come back.\"",
+          "ru": "\"Теперь уходи! Не хочу больше слышать этих глупых разговоров. Ты слишком много читал, и это сбило тебя с толку. Лорд Херфорд, пошли с принцем. Ему нужно отдохнуть перед ужином в городе сегодня вечером. Там будет много великих людей, чтобы встретить принца, который станет королем, когда я умру. А потом вернись»."
+        },
+        {
+          "en": "Tom was led away to the prince's room.",
+          "ru": "Тома увели в комнату принца."
+        },
+        {
+          "en": "After a short time Lord Hertford came back to King Henry.",
+          "ru": "Через некоторое время Лорд Херфорд вернулся к королю Генриху."
+        },
+        {
+          "en": "\"My lord,\" said the king, \"I know that I have not long to live: but the work must be carried on. Orders must be given and laws must be made even when I am too ill to write my name or put my seal on them to make them a law. You must hold the Great Seal and use it for me.\"",
+          "ru": "\"Мой господин», - сказал король, «я знаю, что мне осталось недолго жить: но работа должна продолжаться. Нужно давать приказы и издавать законы, даже когда я буду слишком болен, чтобы писать свое имя или ставить свою печать, чтобы сделать их законом. Ты должен держать Большую печать и использовать ее для меня»."
+        },
+        {
+          "en": "\"Yes, Your Majesty.\"",
+          "ru": "\"Да, Ваше Величество»."
         }
       ]
     },
@@ -56,8 +440,60 @@
       "title": "CHAPTER FIVE",
       "sentences": [
         {
-          "en": "There were long steps going down from the Palace of Westminster to the river. The royal barge was a big boat in which the king travelled on the river. On each side of the steps soldiers stood waiting for their prince to come out. The great doors at the top of the steps opened. An order was given and the soldiers stood up very straight. Lord Hertford and other great gentlemen came out and stood on each side. Then they all bowed low as Tom was seen in the doorway. He was dressed in white. He stood there looking down at the river where in happier days he had played and gone swimming but now he must be a prince. The king had ordered it. He walked slowly down the steps and got into the royal barge. The royal barge moved out from the side. It moved down the river to the Guildhall - a hall in the city where the banquet was to be. In the Guildhall all the great and rich men of London sat waiting for their prince to come.",
-          "ru": "Спускались длинные ступени от Вестминстерского дворца к реке. Королевская баржа была большой лодкой, на которой король путешествовал по реке. С обеих сторон ступеней солдаты стояли, ожидая, пока их принц не выйдет. Великие двери наверху ступеней открылись. Дaн приказ, и солдаты выпрямились. Лорд Херфорд и другие знатные господа вышли и встали по обе стороны. Затем все они глубоко поклонились, когда Том появился в дверях. Он был одет в белое. Он стоял там, глядя вниз по реке, где в более счастливые времена он играл и плавал, но теперь ему нужно было быть принцем. Король приказал. Он медленно спустился по ступенькам и сел в королевскую баржу. Королевская баржа отчалила от берега. Она двинулась по реке к Гильдьхолу - залу в городе, где должен был состояться банкет. В Гильдьхоле все великие и богатые люди Лондона сидели, ожидая своего принца."
+          "en": "There were long steps going down from the Palace of Westminster to the river.",
+          "ru": "Спускались длинные ступени от Вестминстерского дворца к реке."
+        },
+        {
+          "en": "The royal barge was a big boat in which the king travelled on the river.",
+          "ru": "Королевская баржа была большой лодкой, на которой король путешествовал по реке."
+        },
+        {
+          "en": "On each side of the steps soldiers stood waiting for their prince to come out.",
+          "ru": "С обеих сторон ступеней солдаты стояли, ожидая, пока их принц не выйдет."
+        },
+        {
+          "en": "The great doors at the top of the steps opened.",
+          "ru": "Великие двери наверху ступеней открылись."
+        },
+        {
+          "en": "An order was given and the soldiers stood up very straight.",
+          "ru": "Дан приказ, и солдаты выпрямились."
+        },
+        {
+          "en": "Lord Hertford and other great gentlemen came out and stood on each side.",
+          "ru": "Лорд Херфорд и другие знатные господа вышли и встали по обе стороны."
+        },
+        {
+          "en": "Then they all bowed low as Tom was seen in the doorway.",
+          "ru": "Затем все они глубоко поклонились, когда Том появился в дверях."
+        },
+        {
+          "en": "He was dressed in white.",
+          "ru": "Он был одет в белое."
+        },
+        {
+          "en": "He stood there looking down at the river where in happier days he had played and gone swimming but now he must be a prince.",
+          "ru": "Он стоял там, глядя вниз по реке, где в более счастливые времена он играл и плавал, но теперь ему нужно было быть принцем."
+        },
+        {
+          "en": "The king had ordered it.",
+          "ru": "Король приказал."
+        },
+        {
+          "en": "He walked slowly down the steps and got into the royal barge.",
+          "ru": "Он медленно спустился по ступенькам и сел в королевскую баржу."
+        },
+        {
+          "en": "The royal barge moved out from the side.",
+          "ru": "Королевская баржа отчалила от берега."
+        },
+        {
+          "en": "It moved down the river to the Guildhall - a hall in the city where the banquet was to be.",
+          "ru": "Она двинулась по реке к Гильдьхолу - залу в городе, где должен был состояться банкет."
+        },
+        {
+          "en": "In the Guildhall all the great and rich men of London sat waiting for their prince to come.",
+          "ru": "В Гильдьхоле все великие и богатые люди Лондона сидели, ожидая своего принца."
         }
       ]
     },
@@ -69,8 +505,80 @@
           "ru": "Джон Кэнти тащил Эдварда к своему дому на Пудинг Лен. Люди следовали за ними, смеясь над мальчиком и его отцом. \"Вот так!\" - воскликнула старая женщина. - \"Научи мальчика слушаться!\" Когда они подошли к дому, вышел старый мужчина. \"Отпусти его!\" - крикнул он. \"Отпусти мальчика!\" Джон Кэнти ударил старика по голове. Тот упал и лежал там. Люди прошли мимо него, следуя за Джоном. Старик все еще лежал там: он был мертв. Джон Кэнти распахнул дверь своей комнаты. \"Вот!\" - сказал он своей жене. \"Вот твой сын. Он не принес домой ни единого пенни! И он сумасшедший!\" Мать Тома бросилась к Эдварду. \"О, мой мальчик! Мой бедный мальчик!\" Бабушка рассмеялась. \"Твой бедный мальчик! Бедный бесполезный мальчик! Мы - бедные. \"Если ты не принесешь домой денег, ты не получишь еды,\" - сказал Джон Кэнти, бросив Эдварда на пол. За дверью раздался голос. \"Джон Кэнти! Поторопись! Открой дверь. \"Что случилось?\" - спросил Кэнти. \"Я твой друг Нед. Ты ударил старика на улице, не так ли?\" \"Да,\" - сказал Кэнти. \"Он пытался забрать моего сына. \"Это был Отец Андрю, - и он мертв. Ты его убил. Тебе лучше быстро уйти отсюда. \"Мертв!\" - сказал Джон. Затем он повернулся к своей жене и матери. \"Это плохо! Многие видели, как я бил старика. Они скажут судье, и меня казнит. Мы должны уйти! Возьмите девочек и встретьтесь со мной на Лондонском мосту."
         },
         {
-          "en": "I'll go by another road with the boy. Canty took Edward by the arm and led him through little streets and dark ways until they came near the river. Then he saw a crowd of people standing and looking out over the river. Some were sitting at tables and drinking. On the banks of the river he saw fires and coloured lights. \"What's all this?\" Canty asked a man. \"What are you all waiting for?\" \"We're waiting to see Prince Edward in the royal barge. He's going to a banquet at the Guildhall. Here, take this, drink it and shout: 'God save Prince Edward!\"' Canty put out his hands to take the large pot of drink. So he let go of Edward's arm. Edward quickly ran away between the men's legs. Canty looked down. \"Where's the boy? Catch him!\" But Edward was lost in the darkness. 'To the Guildhall!\" he told himself as he ran along the riverside. \"There I can find Tom and be myself again.'",
-          "ru": "Я пойду другим путем с мальчиком. Кэнти схватил Эдварда за руку и повел его по узким улочкам и темным переулкам, пока они не оказались около реки. Тогда он увидел толпу людей, стоящих и глядящих на реку. Некоторые сидели за столами и пили. На берегу реки он увидел костры и разноцветные огни. «Что это такое?» — спросил Кэнти у человека. «За что вы все ждете?» «Мы ждем, чтобы увидеть принца Эдварда на королевской барке. Он идет на банкет в Гильдию. Вот, возьми это, выпей и кричи: «Да здравствует принц Эдвард!» Кэнти протянул руки, чтобы взять большой кувшин с напитком. Так он отпустил Эдварда за руку. Эдвард быстро убежал между ногами мужчин. Кэнти оглянулся вниз. «Где мальчик? Схватить его!» Но Эдвард потерялся в темноте. «В Гильдию!» — сказал он сам себе, бегая вдоль реки. «Там я найду Тома и снова стану самим собой»."
+          "en": "I'll go by another road with the boy.",
+          "ru": "Я пойду другим путем с мальчиком."
+        },
+        {
+          "en": "Canty took Edward by the arm and led him through little streets and dark ways until they came near the river.",
+          "ru": "Кэнти схватил Эдварда за руку и повел его по узким улочкам и темным переулкам, пока они не оказались около реки."
+        },
+        {
+          "en": "Then he saw a crowd of people standing and looking out over the river.",
+          "ru": "Тогда он увидел толпу людей, стоящих и глядящих на реку."
+        },
+        {
+          "en": "Some were sitting at tables and drinking.",
+          "ru": "Некоторые сидели за столами и пили."
+        },
+        {
+          "en": "On the banks of the river he saw fires and coloured lights.",
+          "ru": "На берегу реки он увидел костры и разноцветные огни."
+        },
+        {
+          "en": "What's all this?",
+          "ru": "«Что это такое?»"
+        },
+        {
+          "en": "Canty asked a man.",
+          "ru": "— спросил Кэнти у человека."
+        },
+        {
+          "en": "What are you all waiting for?",
+          "ru": "— За что вы все ждете?"
+        },
+        {
+          "en": "We're waiting to see Prince Edward in the royal barge.",
+          "ru": "Мы ждем, чтобы увидеть принца Эдварда на королевской барке."
+        },
+        {
+          "en": "He's going to a banquet at the Guildhall.",
+          "ru": "Он идет на банкет в Гильдию."
+        },
+        {
+          "en": "Here, take this, drink it and shout: 'God save Prince Edward!'",
+          "ru": "Вот, возьми это, выпей и кричи: «Да здравствует принц Эдвард!»"
+        },
+        {
+          "en": "Canty put out his hands to take the large pot of drink.",
+          "ru": "Кэнти протянул руки, чтобы взять большой кувшин с напитком."
+        },
+        {
+          "en": "So he let go of Edward's arm.",
+          "ru": "Так он отпустил Эдварда за руку."
+        },
+        {
+          "en": "Edward quickly ran away between the men's legs.",
+          "ru": "Эдвард быстро убежал между ногами мужчин."
+        },
+        {
+          "en": "Canty looked down.",
+          "ru": "Кэнти оглянулся вниз."
+        },
+        {
+          "en": "Where's the boy? Catch him!",
+          "ru": "«Где мальчик? Схватить его!»"
+        },
+        {
+          "en": "But Edward was lost in the darkness.",
+          "ru": "Но Эдвард потерялся в темноте."
+        },
+        {
+          "en": "'To the Guildhall!' he told himself as he ran along the riverside.",
+          "ru": "'В Гильдию!' — сказал он сам себе, бегая вдоль реки."
+        },
+        {
+          "en": "There I can find Tom and be myself again.'",
+          "ru": "Там я найду Тома и снова стану самим собой'."
         }
       ]
     },
@@ -78,12 +586,208 @@
       "title": "CHAPTER SEVEN",
       "sentences": [
         {
-          "en": "At the Guildhall All the richest and greatest men of the city of London sat at the long tables in the Guildhall. As Tom came into the hall everyone stood up. He took his place at the top table: they sat down. The banquet began. Servants brought in rich foods and set them on the tables. There was a great deal of talk and laughter. Singers came in and sang, and a company of dancers danced for them. Edward at last reached the Guildhall. Soldiers were standing at the door, but he cried: \"I am Prince Edward! Open the door and let me pass!\" The soldiers laughed at him. \"I ordered you to open the door,\" cried Edward. \"Do as I order! At once!\" \"Don't be a fool,\" said one of the soldiers. \"Stand back. But Edward went on shouting at the soldiers. The people in the crowd began to be angry. \"Send the boy away. He's mad,\" they said. \"We want to see the prince come out when the banquet is ended. Go away, boy! Go home!\" \"I won't go! I tell you I am Prince Edward. I have no friends and no one to help me, but what I say is true. The crowd began to look dangerous, but Edward wouldn't move. Then a man stepped out and stood by Edward's side. \"I don't know whether you are the prince, or not; I don't care whether you are mad or not; but you're a brave boy and I'll help you,\" The man's name was Miles Hendon. He had just come back from the war and was on his way to his house in the country.",
-          "ru": "В зале Гильдии Самые богатые и знатные люди города Лондона сидели за длинными столами в зале Гильдии. Когда Том вошел в зал, все встали. Он занял свое место за главным столом: все сели. Начался банкет. Слуги принесли богатые блюда и поставили их на столы. Было много разговоров и смеха. Пришли певцы и пели, а компания танцоров танцевала для них. Эдвард наконец добрался до зала Гильдии. Солдаты стояли у двери, но он закричал: «Я принц Эдвард! Откройте дверь и пустите меня! » Солдаты рассмеялись над ним. «Я приказал вам открыть дверь», - закричал Эдвард. «Делайте, как я прикажу! Сразу! » «Не будь дураком», - сказал один из солдат. «Отступи назад». Но Эдвард продолжал кричать на солдат. Толпа людей начала злиться. «Отведите этого мальчика. Он сумасшедший», - говорили они. «Мы хотим увидеть, как принц выйдет, когда банкет закончится. Иди домой, мальчик! » «Я не пойду! Я говорю вам, что я принц Эдвард. У меня нет друзей и никто не поможет мне, но то, что я говорю, правда. Толпа начала выглядеть опасной, но Эдвард не сдвинулся с места. Тогда один человек вышел и встал рядом с Эдвардом. «Я не знаю, являетесь ли вы принцем или нет; мне все равно, сумасшедший вы или нет; но вы храбрый мальчик, и я помогу вам», - сказал человек. Имя этого человека было Майлс Хендон. Он только что вернулся с войны и направлялся в свой дом в деревню."
+          "en": "At the Guildhall All the richest and greatest men of the city of London sat at the long tables in the Guildhall.",
+          "ru": "В зале Гильдии Самые богатые и знатные люди города Лондона сидели за длинными столами в зале Гильдии."
         },
         {
-          "en": "The crowd moved nearer. In those days a London crowd could be very dangerous. \"Stand back!\" cried Miles. The people were now very angry. Miles had to draw his sword. He hit a man with the side of it. \"Kill them!\" cried a voice from the back of the crowd. Stones were thrown. A stone hit Edward and he fell. Miles stood over him and fought to keep him safe from the feet of the angry crowd. But there seemed to be little hope. They were so many, and Miles was only one. Miles laughed as he fought. \"Who would have thought that I would live through seven years of war in France and then be killed by a crowd in London!\" There was the sound of horsemen, and a voice cried: \"Way! Way for the king's First Lord! The horsemen drove the crowd away and their leader went into the Guildhall. Lord Hertford walked up the hall to the place where Tom sat. Then he went down on his knees. \"Sir, your father the king is dead. Then he stood up and cried out to the people: \"King Henry is dead. Long live King Edward,\" and all the people in the hall shouted: \"Long live our king! Miles didn't wait; he quickly led Edward away in the darkness.",
-          "ru": "Толпа приближалась. В те времена толпа в Лондоне могла быть очень опасной. «Отступайте!» — крикнул Милз. Люди были теперь очень разгневаны. Милзу пришлось вытащить свой меч. Он ударил мужчину боковой стороной меча. «Убийте их!» — крикнул голос из глубины толпы. Начали бросать камни. Камень попал в Эдварда, и он упал. Милз встал над ним и сражался, чтобы защитить его от ног разъяренной толпы. Но надежды было мало. Их было так много, а Милз был только один. Милз смеялся, сражаясь. «Кто бы мог подумать, что я переживу семь лет войны во Франции, а затем буду убит толпой в Лондоне!» Звук коней, и голос крикнул: «Путь! Путь для первого лорда короля! Всадники разогнали толпу, и их лидер вошел в Гильдию. Лорд Хертфорд прошел по залу к месту, где сидел Том. Затем он упал на колени. «Сэр, ваш отец, король, умер». Затем он поднялся и крикнул народу: «Король Генри умер. Да здравствует король Эдвард!», и все люди в зале закричали: «Да здравствует наш король! Милз не стал ждать; он быстро увел Эдварда в темноте."
+          "en": "As Tom came into the hall everyone stood up.",
+          "ru": "Когда Том вошел в зал, все встали."
+        },
+        {
+          "en": "He took his place at the top table: they sat down.",
+          "ru": "Он занял свое место за главным столом: все сели."
+        },
+        {
+          "en": "The banquet began.",
+          "ru": "Начался банкет."
+        },
+        {
+          "en": "Servants brought in rich foods and set them on the tables.",
+          "ru": "Слуги принесли богатые блюда и поставили их на столы."
+        },
+        {
+          "en": "There was a great deal of talk and laughter.",
+          "ru": "Было много разговоров и смеха."
+        },
+        {
+          "en": "Singers came in and sang, and a company of dancers danced for them.",
+          "ru": "Пришли певцы и пели, а компания танцоров танцевала для них."
+        },
+        {
+          "en": "Edward at last reached the Guildhall.",
+          "ru": "Эдвард наконец добрался до зала Гильдии."
+        },
+        {
+          "en": "Soldiers were standing at the door, but he cried: \"I am Prince Edward! Open the door and let me pass!\"",
+          "ru": "Солдаты стояли у двери, но он закричал: «Я принц Эдвард! Откройте дверь и пустите меня! »"
+        },
+        {
+          "en": "The soldiers laughed at him.",
+          "ru": "Солдаты рассмеялись над ним."
+        },
+        {
+          "en": "\"I ordered you to open the door,\" cried Edward.",
+          "ru": "«Я приказал вам открыть дверь», - закричал Эдвард."
+        },
+        {
+          "en": "\"Do as I order! At once!\"",
+          "ru": "«Делайте, как я прикажу! Сразу! »"
+        },
+        {
+          "en": "\"Don't be a fool,\" said one of the soldiers.",
+          "ru": "«Не будь дураком», - сказал один из солдат."
+        },
+        {
+          "en": "\"Stand back. But Edward went on shouting at the soldiers.",
+          "ru": "«Отступи назад». Но Эдвард продолжал кричать на солдат."
+        },
+        {
+          "en": "The people in the crowd began to be angry.",
+          "ru": "Толпа людей начала злиться."
+        },
+        {
+          "en": "\"Send the boy away. He's mad,\" they said.",
+          "ru": "«Отведите этого мальчика. Он сумасшедший», - говорили они."
+        },
+        {
+          "en": "\"We want to see the prince come out when the banquet is ended. Go away, boy! Go home!\"",
+          "ru": "«Мы хотим увидеть, как принц выйдет, когда банкет закончится. Иди домой, мальчик! »"
+        },
+        {
+          "en": "\"I won't go! I tell you I am Prince Edward. I have no friends and no one to help me, but what I say is true.",
+          "ru": "«Я не пойду! Я говорю вам, что я принц Эдвард. У меня нет друзей и никто не поможет мне, но то, что я говорю, правда."
+        },
+        {
+          "en": "The crowd began to look dangerous, but Edward wouldn't move.",
+          "ru": "Толпа начала выглядеть опасной, но Эдвард не сдвинулся с места."
+        },
+        {
+          "en": "Then a man stepped out and stood by Edward's side.",
+          "ru": "Тогда один человек вышел и встал рядом с Эдвардом."
+        },
+        {
+          "en": "\"I don't know whether you are the prince, or not; I don't care whether you are mad or not; but you're a brave boy and I'll help you,\"",
+          "ru": "«Я не знаю, являетесь ли вы принцем или нет; мне все равно, сумасшедший вы или нет; но вы храбрый мальчик, и я помогу вам», - сказал человек."
+        },
+        {
+          "en": "The man's name was Miles Hendon.",
+          "ru": "Имя этого человека было Майлс Хендон."
+        },
+        {
+          "en": "He had just come back from the war and was on his way to his house in the country.",
+          "ru": "Он только что вернулся с войны и направлялся в свой дом в деревню."
+        },
+        {
+          "en": "The crowd moved nearer.",
+          "ru": "Толпа приближалась."
+        },
+        {
+          "en": "In those days a London crowd could be very dangerous.",
+          "ru": "В те времена толпа в Лондоне могла быть очень опасной."
+        },
+        {
+          "en": "\"Stand back!\"",
+          "ru": "\"Отступайте!\""
+        },
+        {
+          "en": "cried Miles.",
+          "ru": "— крикнул Милз."
+        },
+        {
+          "en": "The people were now very angry.",
+          "ru": "Люди были теперь очень разгневаны."
+        },
+        {
+          "en": "Miles had to draw his sword.",
+          "ru": "Милзу пришлось вытащить свой меч."
+        },
+        {
+          "en": "He hit a man with the side of it.",
+          "ru": "Он ударил мужчину боковой стороной меча."
+        },
+        {
+          "en": "\"Kill them!\"",
+          "ru": "\"Убийте их!\""
+        },
+        {
+          "en": "cried a voice from the back of the crowd.",
+          "ru": "— крикнул голос из глубины толпы."
+        },
+        {
+          "en": "Stones were thrown.",
+          "ru": "Начали бросать камни."
+        },
+        {
+          "en": "A stone hit Edward and he fell.",
+          "ru": "Камень попал в Эдварда, и он упал."
+        },
+        {
+          "en": "Miles stood over him and fought to keep him safe from the feet of the angry crowd.",
+          "ru": "Милз встал над ним и сражался, чтобы защитить его от ног разъяренной толпы."
+        },
+        {
+          "en": "But there seemed to be little hope.",
+          "ru": "Но надежды было мало."
+        },
+        {
+          "en": "They were so many, and Miles was only one.",
+          "ru": "Их было так много, а Милз был только один."
+        },
+        {
+          "en": "Miles laughed as he fought.",
+          "ru": "Милз смеялся, сражаясь."
+        },
+        {
+          "en": "\"Who would have thought that I would live through seven years of war in France and then be killed by a crowd in London!\"",
+          "ru": "\"Кто бы мог подумать, что я переживу семь лет войны во Франции, а затем буду убит толпой в Лондоне!"
+        },
+        {
+          "en": "There was the sound of horsemen,",
+          "ru": "Звук коней,"
+        },
+        {
+          "en": "and a voice cried:",
+          "ru": "и голос крикнул:"
+        },
+        {
+          "en": "\"Way! Way for the king's First Lord!\"",
+          "ru": "\"Путь! Путь для первого лорда короля!"
+        },
+        {
+          "en": "The horsemen drove the crowd away and their leader went into the Guildhall.",
+          "ru": "Всадники разогнали толпу, и их лидер вошел в Гильдию."
+        },
+        {
+          "en": "Lord Hertford walked up the hall to the place where Tom sat.",
+          "ru": "Лорд Хертфорд прошел по залу к месту, где сидел Том."
+        },
+        {
+          "en": "Then he went down on his knees.",
+          "ru": "Затем он упал на колени."
+        },
+        {
+          "en": "\"Sir, your father the king is dead.",
+          "ru": "\"Сэр, ваш отец, король, умер."
+        },
+        {
+          "en": "Then he stood up and cried out to the people:",
+          "ru": "Затем он поднялся и крикнул народу:"
+        },
+        {
+          "en": "\"King Henry is dead. Long live King Edward,\"",
+          "ru": "\"Король Генри умер. Да здравствует король Эдвард!,"
+        },
+        {
+          "en": "and all the people in the hall shouted:",
+          "ru": "и все люди в зале закричали:"
+        },
+        {
+          "en": "\"Long live our king!\"",
+          "ru": "\"Да здравствует наш король!"
+        },
+        {
+          "en": "Miles didn't wait; he quickly led Edward away in the darkness.",
+          "ru": "Милз не стал ждать; он быстро увел Эдварда в темноте."
         }
       ]
     },
@@ -91,8 +795,104 @@
       "title": "CHAPTER EIGHT",
       "sentences": [
         {
-          "en": "At the Inn As soon as they were safely away from the crowd, Miles began to lead Edward to his inn near the river. As they passed through the streets they heard the sound of shouting behind them. People came running past them. Then the words of the shouting were heard: \"King Henry is dead! Long live King Edward!\" Edward stopped. \"What's the matter?\" asked Miles. \"So I am now the king!\" \"Prince or king,\" said Miles, \"it's all the same to me. You're a brave boy and I'll take care of you. Come along to my room near London Bridge and we'll get some food. After that fighting I need a good meal. Miles had a room in an inn near the bridge. As they came near to the inn, Edward heard a voice that he knew too well! \"So you have come at last,\" said John Canty. \"I'll give you a good beating for keeping me waiting so long. He put out a hand to take Edward's arm. Miles Hendon put Edward behind him and stood face to face with Canty. \"Who are you?\" he said, \"and what is this boy to you?\" \"He's my son. \"That's not true!\" cried Edward. \"Do you want to go to this man?\" said Miles. \"No! No! No!\" cried Edward. \"He isn't my father. I'll die before I go to him. \"Then you shall not go to him,\" said Miles. \"But I say that he will!\" cried Canty, and put out his hand again. Miles put his hand to his sword. \"If you come any nearer I shall put this sword through your body! Now go! Let me see no more of you!\"",
-          "ru": "В гостинице Как только они оказались в безопасности, подальше от толпы, Милз начал вести Эдварда к своей гостинице, расположенной недалеко от реки. Проходя по улицам, они услышали крики позади себя. Люди бежали мимо них. Затем раздались слова криков: «Король Генри мертв! Да здравствует король Эдвард!». Эдвард остановился. «Что случилось?», - спросил Милз. «Теперь я король!». «Принц или король», - сказал Милз, - «для меня это все равно. Ты храбрый мальчик, и я позабочусь о тебе. Иди ко мне в комнату возле Лондонского моста, и мы пообедаем. После этой схватки мне нужна хорошая еда». Милз имел комнату в гостинице возле моста. Когда они приблизились к гостинице, Эдвард услышал голос, который он знал слишком хорошо! «Так вы наконец пришли», - сказал Джон Кэнти. «Я дам тебе хорошую трепку за то, что так долго заставил меня ждать». Он протянул руку, чтобы взять Эдварда за руку. Милз Хендон поставил Эдварда за себя и встал лицом к лицу с Кэнти. «Кто вы?», - спросил он, - «и что этот мальчик значит для вас?». «Это мой сын». «Это неправда!», - закричал Эдвард. «Ты хочешь пойти к этому человеку?», - спросил Милз. «Нет! Нет! Нет!», - крикнул Эдвард. «Он не мой отец. Я умру, прежде чем пойду к нему». «Тогда ты не пойдешь к нему», - сказал Милз. «Но я говорю, что он пойдет!», - закричал Кэнти, и снова протянул руку. Милз положил руку на меч. «Если ты подойдешь ближе, я пропущу этот меч через твое тело! Иди! Больше не показывайся мне!»"
+          "en": "At the Inn",
+          "ru": "В гостинице"
+        },
+        {
+          "en": "As soon as they were safely away from the crowd, Miles began to lead Edward to his inn near the river.",
+          "ru": "Как только они оказались в безопасности, подальше от толпы, Милз начал вести Эдварда к своей гостинице, расположенной недалеко от реки."
+        },
+        {
+          "en": "As they passed through the streets they heard the sound of shouting behind them.",
+          "ru": "Проходя по улицам, они услышали крики позади себя."
+        },
+        {
+          "en": "People came running past them.",
+          "ru": "Люди бежали мимо них."
+        },
+        {
+          "en": "Then the words of the shouting were heard: \"King Henry is dead! Long live King Edward!\"",
+          "ru": "Затем раздались слова криков: «Король Генри мертв! Да здравствует король Эдвард!»."
+        },
+        {
+          "en": "Edward stopped.",
+          "ru": "Эдвард остановился."
+        },
+        {
+          "en": "\"What's the matter?\" asked Miles.",
+          "ru": "«Что случилось?», - спросил Милз."
+        },
+        {
+          "en": "\"So I am now the king!\"",
+          "ru": "«Теперь я король!»."
+        },
+        {
+          "en": "\"Prince or king,\" said Miles, \"it's all the same to me. You're a brave boy and I'll take care of you. Come along to my room near London Bridge and we'll get some food. After that fighting I need a good meal.",
+          "ru": "\"Принц или король\", - сказал Милз, - «для меня это все равно. Ты храбрый мальчик, и я позабочусь о тебе. Иди ко мне в комнату возле Лондонского моста, и мы пообедаем. После этой схватки мне нужна хорошая еда."
+        },
+        {
+          "en": "Miles had a room in an inn near the bridge.",
+          "ru": "Милз имел комнату в гостинице возле моста."
+        },
+        {
+          "en": "As they came near to the inn, Edward heard a voice that he knew too well!",
+          "ru": "Когда они приблизились к гостинице, Эдвард услышал голос, который он знал слишком хорошо!"
+        },
+        {
+          "en": "\"So you have come at last,\" said John Canty.",
+          "ru": "\"Так вы наконец пришли\", - сказал Джон Кэнти."
+        },
+        {
+          "en": "\"I'll give you a good beating for keeping me waiting so long.",
+          "ru": "«Я дам тебе хорошую трепку за то, что так долго заставил меня ждать."
+        },
+        {
+          "en": "He put out a hand to take Edward's arm.",
+          "ru": "Он протянул руку, чтобы взять Эдварда за руку."
+        },
+        {
+          "en": "Miles Hendon put Edward behind him and stood face to face with Canty.",
+          "ru": "Милз Хендон поставил Эдварда за себя и встал лицом к лицу с Кэнти."
+        },
+        {
+          "en": "\"Who are you?\" he said, \"and what is this boy to you?\"",
+          "ru": "«Кто вы?», - спросил он, - «и что этот мальчик значит для вас?»."
+        },
+        {
+          "en": "\"He's my son.\"",
+          "ru": "«Это мой сын»."
+        },
+        {
+          "en": "\"That's not true!\" cried Edward.",
+          "ru": "«Это неправда!», - закричал Эдвард."
+        },
+        {
+          "en": "\"Do you want to go to this man?\" said Miles.",
+          "ru": "«Ты хочешь пойти к этому человеку?», - спросил Милз."
+        },
+        {
+          "en": "\"No! No! No!\" cried Edward.",
+          "ru": "«Нет! Нет! Нет!», - крикнул Эдвард."
+        },
+        {
+          "en": "\"He isn't my father. I'll die before I go to him.",
+          "ru": "«Он не мой отец. Я умру, прежде чем пойду к нему."
+        },
+        {
+          "en": "\"Then you shall not go to him,\" said Miles.",
+          "ru": "«Тогда ты не пойдешь к нему», - сказал Милз."
+        },
+        {
+          "en": "\"But I say that he will!\" cried Canty, and put out his hand again.",
+          "ru": "«Но я говорю, что он пойдет!», - закричал Кэнти, и снова протянул руку."
+        },
+        {
+          "en": "Miles put his hand to his sword.",
+          "ru": "Милз положил руку на меч."
+        },
+        {
+          "en": "\"If you come any nearer I shall put this sword through your body! Now go! Let me see no more of you!\"",
+          "ru": "«Если ты подойдешь ближе, я пропущу этот меч через твое тело! Иди! Больше не показывайся мне!»"
         },
         {
           "en": "Give me your sword. Go down on your knees... Rise, Sir Miles Hendon! Miles did as he was told. When he stood up again he laughed and said: \"So now I am Sir Miles!\" \"You are Sir Miles Hendon,\" said Edward. \"I have made you one of my own men.\"",
@@ -103,8 +903,36 @@
           "ru": "Когда они поели, Эдвард уснул с головой на столе. Майлз поднял его и положил на кровать. \"Бедный мальчик!\" - сказал он. \"Ему нужен сон. Может быть, после долгого сна он снова поправится и перестанет думать, что он принц или король, а будет самим собой. Майлз спал на полу. Когда наступило утро, Майлз проснулся. Он посмотрел на мальчика, спящего на кровати, и увидел, как плохо его одежда. Школьники бросили Эдварда в грязную воду, а толпа в Гильдии чуть не сняла с него одежду. \"Мне нужно купить одежду для моего принца,\" - сказал он и вышел."
         },
         {
-          "en": "One hour later Miles came back carrying the clothes that he had bought. He opened the door of his room and looked at the bed. Edward was not there! Miles ran down and asked the servant of the inn: \"Where's the boy?\" A young man named Hugo came to the inn and said: 'Tell the boy to meet Miles Hendon at Southwark Bridge'; and the boy went. \"That man!\" Miles thought. \"That man who said that the boy is his son! He sent the young man! Miles gathered his things together, paid the inn, and set out to find the boy.",
-          "ru": "Через час Майлз вернулся, неся одежду, которую купил. Он открыл дверь своей комнаты и посмотрел на кровать. Эдварда там не было! Майлз побежал вниз и спросил слугу гостиницы: \"Где мальчик?\" Молодой человек по имени Хьюго пришел в гостиницу и сказал: 'Скажите мальчику встретиться с Майлзом Хендоном на мосту Саутворк'; и мальчик пошел. \"Этот человек!\" - подумал Майлз. \"Этот человек, который сказал, что мальчик его сын! Он послал этого молодого человека! Майлз собрал свои вещи, заплатил за гостиницу и отправился искать мальчика."
+          "en": "One hour later Miles came back carrying the clothes that he had bought.",
+          "ru": "Через час Майлз вернулся, неся одежду, которую купил."
+        },
+        {
+          "en": "He opened the door of his room and looked at the bed.",
+          "ru": "Он открыл дверь своей комнаты и посмотрел на кровать."
+        },
+        {
+          "en": "Edward was not there!",
+          "ru": "Эдварда там не было!"
+        },
+        {
+          "en": "Miles ran down and asked the servant of the inn: \"Where's the boy?\"",
+          "ru": "Майлз побежал вниз и спросил слугу гостиницы: \"Где мальчик?\""
+        },
+        {
+          "en": "A young man named Hugo came to the inn and said: 'Tell the boy to meet Miles Hendon at Southwark Bridge'; and the boy went.",
+          "ru": "Молодой человек по имени Хьюго пришел в гостиницу и сказал: 'Скажите мальчику встретиться с Майлзом Хендоном на мосту Саутворк'; и мальчик пошел."
+        },
+        {
+          "en": "That man!",
+          "ru": "Этот человек!"
+        },
+        {
+          "en": "That man who said that the boy is his son! He sent the young man!",
+          "ru": "Этот человек, который сказал, что мальчик его сын! Он послал этого молодого человека!"
+        },
+        {
+          "en": "Miles gathered his things together, paid the inn, and set out to find the boy.",
+          "ru": "Майлз собрал свои вещи, заплатил за гостиницу и отправился искать мальчика."
         }
       ]
     },
@@ -112,12 +940,152 @@
       "title": "CHAPTER NINE",
       "sentences": [
         {
-          "en": "In Westminster Palace Tom was in bed. It was morning. Two gentlemen stood by the side of the prince's bed. \"Your Majesty!\" said the first gentleman. \"It is eight o'clock, Your Majesty,\" said the second gentleman. At first Tom thought that he was in the room in Pudding Lane and that his mother was calling him to get up. Then he opened his eyes and saw the two gentlemen standing by the side of his bed. \"Your Majesty,\" said the first gentleman. \"What?\" said Tom. \"Does Your Majesty wish to rise?\" \"Do you mean: 'Do I want to get up?'\" \"Yes, Your Majesty.\" \"Yes,\" said Tom. \"I do. Bring my clothes.\" One gentleman brought Tom's underclothes into the room and gave them to a second gentleman, and the second gentleman gave them to a third gentleman, and the third gentleman helped Tom to get into his underclothes. Then the first gentleman brought his shirt and gave it to the second gentleman and the second gentleman gave it to the third gentleman and the third gentleman put the shirt on Tom. And this was done with each thing. Tom went into another room to have his breakfast. One servant brought the food into the room and gave it to a second servant, and the second servant gave it to a third servant, and the third servant put it on the table. A fourth servant and a fifth servant just stood behind Tom's chair and did nothing.",
-          "ru": "В Вестминстерском дворце Том спал в постели. Утром двое джентльменов стояли у изголовья принца. \"Ваше Величество!\" - сказал первый джентльмен. \"Восемь часов, Ваше Величество,\" - сказал второй джентльмен. Сначала Том подумал, что он в комнате на Пудинг-Лейн и что его мать зовет его встать. Потом он открыл глаза и увидел двух джентльменов, стоящих у изголовья его кровати. \"Ваше Величество,\" - сказал первый джентльмен. \"Что?\" - спросил Том. \"Хотите ли Вы подняться?\" \"Вы имеете в виду: 'Хотел бы я встать'?\" \"Да, Ваше Величество.\" \"Да,\" - сказал Том. \"Да, я хочу. Принесите мою одежду.\" Один джентльмен принес Том нижнее белье в комнату и передал его второму джентльмену, а второй джентльмен передал его третьему джентльмену, и третий джентльмен помог Тому надеть нижнее белье. Затем первый джентльмен принес его рубашку и передал ее второму джентльмену, а второй джентльмен передал ее третьему джентльмену, и третий джентльмен наделал Тому рубашку. И так было с каждой вещью. Том пошел в другую комнату, чтобы позавтракать. Один слуга принес еду в комнату и передал ее второму слуге, а второй слуга передал ее третьему слуге, и третий слуга поставил ее на стол. Четвертый и пятый слуги просто стояли позади стула Тома и ничего не делали."
+          "en": "In Westminster Palace Tom was in bed.",
+          "ru": "В Вестминстерском дворце Том спал в постели."
         },
         {
-          "en": "After breakfast a gentleman came and said, \"Lord Hertford wishes to speak with the king.\". Then Lord Hertford asked if His Majesty was ready to go to the Council Chamber - a big room where meetings were held. Tom sat in a high chair covered with gold at the end of the room. Men came and bowed, and kissed his hand and read from long pieces of paper. This went on for hour after hour. \"When will this end?\" he thought. \"I wish I could go and play ball or go for a swim in the river!\" At last Tom learnt that it was time for dinner. He went into another great hall. It was nearly as big as the Guildhall and there were as many servants. Tom thought that the dinner would never end! \"After this,\" he thought. \"I can go and play or swim.\". But after dinner he had to go and write \"Edward\" on one paper after another. He didn't know what was written in the papers and he didn't care. He saw how the real Edward had written his name and he made his writing just the same. In the evening there was another great dinner. When at last Tom went to bed he said to himself: \"The clothes are beautiful and it's a beautiful house, and the food is nice, but I don't like being king. I wish I could go back to Pudding Lane and play with the other boys and swim in the river.\"",
-          "ru": "После завтрака к нему подошел джентльмен и сказал: «Лорд Херфорд желает поговорить с королем». Затем лорд Херфорд спросил, не готов ли Его Величество отправиться в Советскую палату — большой зал, где проходили заседания. Том сидел на высоком золотом стуле в конце комнаты. Мужчины подходили, кланялись, целовали его руку и читали с длинных листов бумаги. Так продолжалось час за часом. «Когда это закончится?» — думал он. «Я бы хотел поиграть в мяч или поплавать в реке!» Наконец Том узнал, что пора ужинать. Он вошел в еще один большой зал. Он был почти так же велик, как Гильдь-холл, и там было столько же слуг. Том думал, что ужин никогда не закончится! «После этого», — подумал он. «Я смогу поиграть или поплавать». Но после ужина ему пришлось писать «Эдвард» на одном листе бумаги за другим. Он не знал, что было написано в бумагах, и ему было все равно. Он увидел, как настоящий Эдвард написал свое имя, и он сделал свою надпись такой же. Вечером был еще один большой ужин. Когда, наконец, Том пошел спать, он сказал себе: «Одежда красивая, и дом красивый, и еда вкусная, но мне не нравится быть королем. Я хотел бы вернуться на Пудинг-Лейн и играть с другими мальчиками и плавать в реке»."
+          "en": "It was morning.",
+          "ru": "Утром"
+        },
+        {
+          "en": "Two gentlemen stood by the side of the prince's bed.",
+          "ru": "двое джентльменов стояли у изголовья принца."
+        },
+        {
+          "en": "\"Your Majesty!\" said the first gentleman.",
+          "ru": "\"Ваше Величество!\" - сказал первый джентльмен."
+        },
+        {
+          "en": "\"It is eight o'clock, Your Majesty,\" said the second gentleman.",
+          "ru": "\"Восемь часов, Ваше Величество,\" - сказал второй джентльмен."
+        },
+        {
+          "en": "At first Tom thought that he was in the room in Pudding Lane and that his mother was calling him to get up.",
+          "ru": "Сначала Том подумал, что он в комнате на Пудинг-Лейн и что его мать зовет его встать."
+        },
+        {
+          "en": "Then he opened his eyes and saw the two gentlemen standing by the side of his bed.",
+          "ru": "Потом он открыл глаза и увидел двух джентльменов, стоящих у изголовья его кровати."
+        },
+        {
+          "en": "\"Your Majesty,\" said the first gentleman.",
+          "ru": "\"Ваше Величество,\" - сказал первый джентльмен."
+        },
+        {
+          "en": "\"What?\" said Tom.",
+          "ru": "\"Что?\" - спросил Том."
+        },
+        {
+          "en": "\"Does Your Majesty wish to rise?\" \"Do you mean: 'Do I want to get up?'\"",
+          "ru": "\"Хотите ли Вы подняться?\" \"Вы имеете в виду: 'Хотел бы я встать'?"
+        },
+        {
+          "en": "\"Yes, Your Majesty.\"",
+          "ru": "\"Да, Ваше Величество."
+        },
+        {
+          "en": "\"Yes,\" said Tom.",
+          "ru": "\"Да,\" - сказал Том."
+        },
+        {
+          "en": "\"I do. Bring my clothes.\"",
+          "ru": "\"Да, я хочу. Принесите мою одежду."
+        },
+        {
+          "en": "One gentleman brought Tom's underclothes into the room and gave them to a second gentleman, and the second gentleman gave them to a third gentleman, and the third gentleman helped Tom to get into his underclothes.",
+          "ru": "Один джентльмен принес Том нижнее белье в комнату и передал его второму джентльмену, а второй джентльмен передал его третьему джентльмену, и третий джентльмен помог Тому надеть нижнее белье."
+        },
+        {
+          "en": "Then the first gentleman brought his shirt and gave it to the second gentleman and the second gentleman gave it to the third gentleman and the third gentleman put the shirt on Tom.",
+          "ru": "Затем первый джентльмен принес его рубашку и передал ее второму джентльмену, а второй джентльмен передал ее третьему джентльмену, и третий джентльмен наделал Тому рубашку."
+        },
+        {
+          "en": "And this was done with each thing.",
+          "ru": "И так было с каждой вещью."
+        },
+        {
+          "en": "Tom went into another room to have his breakfast.",
+          "ru": "Том пошел в другую комнату, чтобы позавтракать."
+        },
+        {
+          "en": "One servant brought the food into the room and gave it to a second servant, and the second servant gave it to a third servant, and the third servant put it on the table.",
+          "ru": "Один слуга принес еду в комнату и передал ее второму слуге, а второй слуга передал ее третьему слуге, и третий слуга поставил ее на стол."
+        },
+        {
+          "en": "A fourth servant and a fifth servant just stood behind Tom's chair and did nothing.",
+          "ru": "Четвертый и пятый слуги просто стояли позади стула Тома и ничего не делали."
+        },
+        {
+          "en": "After breakfast a gentleman came and said, \"Lord Hertford wishes to speak with the king.\"",
+          "ru": "После завтрака к нему подошел джентльмен и сказал: «Лорд Херфорд желает поговорить с королем»."
+        },
+        {
+          "en": "Then Lord Hertford asked if His Majesty was ready to go to the Council Chamber - a big room where meetings were held.",
+          "ru": "Затем лорд Херфорд спросил, не готов ли Его Величество отправиться в Советскую палату — большой зал, где проходили заседания."
+        },
+        {
+          "en": "Tom sat in a high chair covered with gold at the end of the room.",
+          "ru": "Том сидел на высоком золотом стуле в конце комнаты."
+        },
+        {
+          "en": "Men came and bowed, and kissed his hand and read from long pieces of paper.",
+          "ru": "Мужчины подходили, кланялись, целовали его руку и читали с длинных листов бумаги."
+        },
+        {
+          "en": "This went on for hour after hour.",
+          "ru": "Так продолжалось час за часом."
+        },
+        {
+          "en": "\"When will this end?\" he thought.",
+          "ru": "«Когда это закончится?» — думал он."
+        },
+        {
+          "en": "\"I wish I could go and play ball or go for a swim in the river!\"",
+          "ru": "«Я бы хотел поиграть в мяч или поплавать в реке!»"
+        },
+        {
+          "en": "At last Tom learnt that it was time for dinner.",
+          "ru": "Наконец Том узнал, что пора ужинать."
+        },
+        {
+          "en": "He went into another great hall.",
+          "ru": "Он вошел в еще один большой зал."
+        },
+        {
+          "en": "It was nearly as big as the Guildhall and there were as many servants.",
+          "ru": "Он был почти так же велик, как Гильдь-холл, и там было столько же слуг."
+        },
+        {
+          "en": "Tom thought that the dinner would never end!",
+          "ru": "Том думал, что ужин никогда не закончится!"
+        },
+        {
+          "en": "\"After this,\" he thought. \"I can go and play or swim.\"",
+          "ru": "«После этого», — подумал он. «Я смогу поиграть или поплавать»."
+        },
+        {
+          "en": "But after dinner he had to go and write \"Edward\" on one paper after another.",
+          "ru": "Но после ужина ему пришлось писать «Эдвард» на одном листе бумаги за другим."
+        },
+        {
+          "en": "He didn't know what was written in the papers and he didn't care.",
+          "ru": "Он не знал, что было написано в бумагах, и ему было все равно."
+        },
+        {
+          "en": "He saw how the real Edward had written his name and he made his writing just the same.",
+          "ru": "Он увидел, как настоящий Эдвард написал свое имя, и он сделал свою надпись такой же."
+        },
+        {
+          "en": "In the evening there was another great dinner.",
+          "ru": "Вечером был еще один большой ужин."
+        },
+        {
+          "en": "When at last Tom went to bed he said to himself: \"The clothes are beautiful and it's a beautiful house, and the food is nice, but I don't like being king.",
+          "ru": "Когда, наконец, Том пошел спать, он сказал себе: «Одежда красивая, и дом красивый, и еда вкусная, но мне не нравится быть королем,"
+        },
+        {
+          "en": "I wish I could go back to Pudding Lane and play with the other boys and swim in the river.\"",
+          "ru": "Я хотел бы вернуться на Пудинг-Лейн и играть с другими мальчиками и плавать в реке»."
         }
       ]
     },
@@ -125,8 +1093,164 @@
       "title": "CHAPTER TEN",
       "sentences": [
         {
-          "en": "Thief! Thief! Edward looked at the young man: he didn't like him. He was dirty and his eyes looked from side to side, never straight at Edward. \"Who sent you?\" \"Miles Hendon.\" \"What is your name?\" \"My name is Hugo.\" \"What did Sir Miles say?\" \"He said, 'Tell the boy to come to me.'\" \"Tell!\" Edward was surprised and rather angry. \"I am his king.\" \"He is wounded. He asks you to come and help him.\" \"Ah,\" said Edward. \"Then I'll go. He is my true servant and I will help him. The young man led Edward out into the country. They went on, and on, and on. \"Where is Sir Miles?\" said Edward. \"Not far from here,\" said the young man. \"He's there in that wood.\" They went into the wood. There was a hut in the wood, hidden among the trees. Hugo opened the door and Edward went in. \"So you have come at last!\" said John Canty. \"You have come to help your dear father who is hiding here because he killed a foolish old man. \"Where is Sir Miles?\" said Edward. \"Take me to him.\" \"I don't know where your friend is, but you seemed to love him so much that I told Hugo to use his name. Now you'll go out with Hugo and get money and food for your dear father. You know how to beg, and Hugo will see that you don't run away. Hugo led Edward out into the road on the other side of the wood. \"Stand here!\" he said. \"I'm your brother and I'm very ill. Soon someone will come along the road.",
-          "ru": "Вор! Вор! Эдвард посмотрел на молодого человека: он ему не нравился. Он был грязным, и его глаза метались из стороны в сторону, никогда не глядя прямо на Эдварда. — Кто тебя послал? — Милз Хендон. — Как тебя зовут? — Меня зовут Хуго. — Что сказал сэр Милз? — Он сказал: «Скажи мальчику, чтобы он пришел ко мне». — Скажи! Эдвард был удивлен и немного рассержен. — Я его король. — Он ранен. Он просит тебя прийти и помочь ему. — Ах, — сказал Эдвард. — Тогда я пойду. Он мой верный слуга, и я помогу ему. Молодой человек повел Эдварда за город. Они шли и шли, и шли. — Где сэр Милз? — спросил Эдвард. — Недалеко отсюда, — сказал молодой человек. — Он там, в том лесу. Они вошли в лес. В лесу была хижина, спрятанная среди деревьев. Хуго открыл дверь, и Эдвард вошел. — Так ты наконец пришел! — сказал Джон Кэнти. — Ты пришел помочь своему дорогому отцу, который прячется здесь, потому что убил глупого старика. — Где сэр Милз? — спросил Эдвард. — Веди меня к нему. — Я не знаю, где твой друг, но ты так сильно любил его, что я сказал Хуго использовать его имя. Теперь ты пойдешь с Хуго и получишь деньги и еду для своего дорогого отца. Ты знаешь, как просить милостыню, и Хуго позаботится о том, чтобы ты не убежал. Хуго повел Эдварда на другую сторону леса по дороге. — Стоять здесь! — сказал он. — Я твой брат, и я очень болен. Вскоре кто-нибудь пройдет по дороге."
+          "en": "Thief! Thief!",
+          "ru": "Вор! Вор!"
+        },
+        {
+          "en": "Edward looked at the young man: he didn't like him.",
+          "ru": "Эдвард посмотрел на молодого человека: он ему не нравился."
+        },
+        {
+          "en": "He was dirty and his eyes looked from side to side, never straight at Edward.",
+          "ru": "Он был грязным, и его глаза метались из стороны в сторону, никогда не глядя прямо на Эдварда."
+        },
+        {
+          "en": "Who sent you?",
+          "ru": "Кто тебя послал?"
+        },
+        {
+          "en": "Miles Hendon.",
+          "ru": "Милз Хендон."
+        },
+        {
+          "en": "What is your name?",
+          "ru": "Как тебя зовут?"
+        },
+        {
+          "en": "My name is Hugo.",
+          "ru": "Меня зовут Хуго."
+        },
+        {
+          "en": "What did Sir Miles say?",
+          "ru": "Что сказал сэр Милз?"
+        },
+        {
+          "en": "He said, 'Tell the boy to come to me.'",
+          "ru": "Он сказал: «Скажи мальчику, чтобы он пришел ко мне»."
+        },
+        {
+          "en": "Tell!",
+          "ru": "Скажи!"
+        },
+        {
+          "en": "Edward was surprised and rather angry.",
+          "ru": "Эдвард был удивлен и немного рассержен."
+        },
+        {
+          "en": "I am his king.",
+          "ru": "Я его король."
+        },
+        {
+          "en": "He is wounded. He asks you to come and help him.",
+          "ru": "Он ранен. Он просит тебя прийти и помочь ему."
+        },
+        {
+          "en": "Ah,",
+          "ru": "Ах,"
+        },
+        {
+          "en": "said Edward.",
+          "ru": "сказал Эдвард."
+        },
+        {
+          "en": "Then I'll go. He is my true servant and I will help him.",
+          "ru": "Тогда я пойду. Он мой верный слуга, и я помогу ему."
+        },
+        {
+          "en": "The young man led Edward out into the country.",
+          "ru": "Молодой человек повел Эдварда за город."
+        },
+        {
+          "en": "They went on, and on, and on.",
+          "ru": "Они шли и шли, и шли."
+        },
+        {
+          "en": "Where is Sir Miles?",
+          "ru": "Где сэр Милз?"
+        },
+        {
+          "en": "said Edward.",
+          "ru": "спросил Эдвард."
+        },
+        {
+          "en": "Not far from here,",
+          "ru": "Недалеко отсюда,"
+        },
+        {
+          "en": "said the young man.",
+          "ru": "сказал молодой человек."
+        },
+        {
+          "en": "He's there in that wood.",
+          "ru": "Он там, в том лесу."
+        },
+        {
+          "en": "They went into the wood.",
+          "ru": "Они вошли в лес."
+        },
+        {
+          "en": "There was a hut in the wood, hidden among the trees.",
+          "ru": "В лесу была хижина, спрятанная среди деревьев."
+        },
+        {
+          "en": "Hugo opened the door and Edward went in.",
+          "ru": "Хуго открыл дверь, и Эдвард вошел."
+        },
+        {
+          "en": "So you have come at last!",
+          "ru": "Так ты наконец пришел!"
+        },
+        {
+          "en": "said John Canty.",
+          "ru": "сказал Джон Кэнти."
+        },
+        {
+          "en": "You have come to help your dear father who is hiding here because he killed a foolish old man.",
+          "ru": "Ты пришел помочь своему дорогому отцу, который прячется здесь, потому что убил глупого старика."
+        },
+        {
+          "en": "Where is Sir Miles?",
+          "ru": "Где сэр Милз?"
+        },
+        {
+          "en": "said Edward.",
+          "ru": "спросил Эдвард."
+        },
+        {
+          "en": "Take me to him.",
+          "ru": "Веди меня к нему."
+        },
+        {
+          "en": "I don't know where your friend is, but you seemed to love him so much that I told Hugo to use his name.",
+          "ru": "Я не знаю, где твой друг, но ты так сильно любил его, что я сказал Хуго использовать его имя."
+        },
+        {
+          "en": "Now you'll go out with Hugo and get money and food for your dear father.",
+          "ru": "Теперь ты пойдешь с Хуго и получишь деньги и еду для своего дорогого отца."
+        },
+        {
+          "en": "You know how to beg, and Hugo will see that you don't run away.",
+          "ru": "Ты знаешь, как просить милостыню, и Хуго позаботится о том, чтобы ты не убежал."
+        },
+        {
+          "en": "Hugo led Edward out into the road on the other side of the wood.",
+          "ru": "Хуго повел Эдварда на другую сторону леса по дороге."
+        },
+        {
+          "en": "Stand here!",
+          "ru": "Стоять здесь!"
+        },
+        {
+          "en": "he said.",
+          "ru": "сказал он."
+        },
+        {
+          "en": "I'm your brother and I'm very ill.",
+          "ru": "Я твой брат, и я очень болен."
+        },
+        {
+          "en": "Soon someone will come along the road.",
+          "ru": "Вскоре кто-нибудь пройдет по дороге."
         },
         {
           "en": "There were a great many people in the street buying and selling. A woman passed by, carrying a basket. In the basket there was a fine fat hen ready for cooking. Hugo took up a heavy stone from the ground, then he walked along behind the woman. He put the stone in her basket and took out the hen. Then he ran quickly and put the hen in Edward's arms. He shouted: \"Thief! Thief!\", and went off along the street. The woman turned. She saw Edward holding her fat hen. \"There's the thief!\" she cried. \"Constable! Call the constable!\" An angry crowd gathered round Edward. \"We won't wait for the constable,\" said a big man. \"There are too many thieves in this place. Let's put an end to him ourselves. Edward heard the sound of a horse. He looked up and saw Miles Hendon making his way through the crowd. \"Sir Miles!\" he cried. \"Sir Miles! Help me!\" Miles made his way through the crowd. \"So I've found you at last!\" he said. \"Now what's the matter?\" \"That woman says that I stole her hen. \"He took it out of my basket, and there it is!\"Ah,\" said Miles, \"that's a nice fat bird: just what I ordered you to get for me. But you should have asked the woman if she would sell it. Miles took the woman's arm and led her to one side. \"My servant is rather foolish,\" he said. \"He's a mad boy who thinks that he's the king; so you won't be unkind to him, will you?",
@@ -147,24 +1271,252 @@
       "title": "CHAPTER TWELVE",
       "sentences": [
         {
-          "en": "Prison Miles and Edward were in prison. \"How long do you think we shall be here?\" asked Edward. \"We shall be kept here in prison until the judge comes. Then he will hear what Arthur has to say and he will give judgement. \"What judgement?\" said Edward. \"Perhaps he will think that you and I are both mad and will order us to be beaten and sent away. \"Beat me? The king?\" said Edward. They heard a sound at the door. It opened and a man came in. He put some food down on the table. Then, as he turned to go away, he looked at Miles's face, and stopped. \"Basil!\" cried Miles. \"Basil! You used to work in the garden when my father was alive. \"Why! Yes!\" said the man. \"It's Mister Miles. No: it can't be, Mr Miles was killed in the war. \"He wasn't killed, Basil. My brother Arthur wrote a letter himself to say that I load been killed because he wanted my land and Lady Edith. Now I have come home. \"Mister Miles, I'm glad to see you again. Your brother Arthur is a bad man. He sent all the old servants away. I'll toll everyone that you are back again. \"No! No!\" said Miles, \"You mustn't tell anyone that I'm here. If my brother thinks that anyone knows me, he'll send men to kill me when I get out of prison. \"Yes,\" said Basil. \"He would do that. \"When I am set free from here,\" said Miles, \"I shall go to London, where I have friends.",
-          "ru": "Милз и Эдвард сидели в тюрьме. «Как долго, по-твоему, мы будем здесь?» — спросил Эдвард. «Мы будем здесь, пока не придёт судья. Потом он услышит, что скажет Артур, и вынесет приговор». «Какой приговор?» — спросил Эдвард. «Возможно, он сочтёт, что и ты, и я оба безумны, и приказал бы нас побить и сослать». «Побить меня? Короля?» — сказал Эдвард. В дверь раздался звук. Она открылась, и вошёл человек. Он положил на стол немного еды. Затем, собираясь уходить, он посмотрел на лицо Милза и остановился. «Базил!» — воскликнул Милз. «Базил! Ты раньше работал в саду, когда мой отец был жив». «Да! Конечно!» — сказал человек. «Это господин Милз. Нет, это не может быть, господин Милз был убит в войне». «Он не был убит, Базил. Мой брат Артур сам написал письмо, чтобы сказать, что я погиб, потому что он хотел мою землю и леди Эдит. Теперь я вернулся домой». «Господин Милз, я рад вас видеть. Ваш брат Артур — плохой человек. Он отправил всех старых слуг. Я всем расскажу, что вы вернулись». «Нет! Нет!» — сказал Милз. «Ты не должен никому говорить, что я здесь. Если мой брат узнает, что кто-то меня знает, он пришлет людей убить меня, когда я выйду из тюрьмы». «Да», — сказал Базил. «Он так и сделает». «Когда я буду освобождён отсюда», — сказал Милз, — «я поеду в Лондон, где у меня есть друзья»"
+          "en": "Prison Miles and Edward were in prison.",
+          "ru": "Милз и Эдвард сидели в тюрьме."
         },
         {
-          "en": "Sir Humphrey Marlow is captain of the soldiers at Westminster Palace, and he was with me in France. He knows that I wasn't killed in the war. And there are others. I'll go to them, and they'll go to the king. The king will give me back my home and my land. Say nothing, Basil, till I come here again. Edward laughed. \"The king!\" he said. \"Ask him who is king now.\". \"King Henry is dead,\" said Basil. \"Men say that the young Prince Edward is not crowned yet, but he will be crowned soon, and he will be our king. \"We must escape from this prison!\" cried Edward. \"I must go to London to be crowned.\"",
-          "ru": "Сэр Х Humphrey Marlow был капитаном солдат в Вестминстерском дворце, и он был со мной во Франции. Он знает, что я не погиб в войне. И есть ещё другие. Я пойду к ним, и они пойдут к королю. Король вернёт мне мой дом и землю. Не говори ни слова, Базил, пока я не вернусь. Эдвард рассмеялся. «Король!» — сказал он. «Спроси его, кто сейчас король». «Король Генрих умер», — сказал Базил. «Говорят, что молодого принца Эдварда ещё не короновали, но он будет коронован вскоре, и он будет нашим королём. «Мы должны бежать из этой тюрьмы!» — крикнул Эдвард. «Я должен отправиться в Лондон, чтобы быть коронованным."
+          "en": "“How long do you think we shall be here?” asked Edward.",
+          "ru": "«Как долго, по-твоему, мы будем здесь?» — спросил Эдвард."
         },
         {
-          "en": "With him were Lord Hertford and Lord Somerset and the rulers of the land. At the door stood Sir Humphrey Marlow waiting to give the order to the soldiers who were to march with the prince to the abbey. There was a noise at the gate, shouting and sounds of fighting. Sir Humphrey turned to one of his men: \"Go and see what is happening.\" In a short time the man came back. \"There's a man there - and a boy with him. The man says that he is Miles Hendon, and the boy says that he has a letter for the king. I think he's mad. He says that he is the king!\" \"Miles Hendon!\" said Sir Humphrey. \"He's a brave man and a good soldier. What is he doing in a fight at the palace gates?\" Tom stepped forward \"Did you say a boy? - with a letter?\" \"Yes, Your Majesty.\" \"Bring them here.\" \"But, Your Majesty -\" said Sir Humphrey. \"I order it! Bring them at once!\" So Miles and Edward were led into the room where Tom and all the great men were gathered. As Edward came in through the door, Tom ran and threw himself down on his knees. \"Your Majesty!\" he cried. 'You have come just in time!\" The madness has come on him again,\" said Lord Hertford. \"What shall we do?\" Edward had raised Tom up, and they stood side by side. \"Take hold of that boy!\" cried Sir Humphrey, pointing to Edward. Then he turned to Miles. \"Miles, what are you doing here?\" \"Stop!\" cried Lord Hertford. \"Look at those two faces.\"",
-          "ru": "С ним были лорд Херфорд, лорд Сомерсет и правители страны. У двери стоял сэр Х Humphrey Марлоу, ожидая, чтобы дать приказ солдатам, которые должны были идти с принцем в аббатство. У ворот раздался шум, крики и звуки битвы. Сэр Х Humphrey обратился к одному из своих людей: «Иди и посмотри, что происходит». Через короткое время человек вернулся. «Там есть мужчина - и мальчик с ним. Мужчина говорит, что он Милз Хендон, а мальчик говорит, что у него есть письмо для короля. Я думаю, он с ума сошел. Он говорит, что он король!» «Милз Хендон!» - сказал сэр Х Humphrey. «Он храбрый человек и хороший солдат. Что он делает в битве у ворот дворца?» Том шагнул вперед «Ты сказал мальчик? - с письмом?» «Да, Ваше Величество». «Приведи их сюда». «Но, Ваше Величество» - сказал сэр Х Humphrey. «Я приказываю! Приведи их немедленно!» Так Милз и Эдвард были приведены в комнату, где собрались Том и все великие люди. Когда Эдвард вошел в комнату, Том бросился на колени. «Ваше Величество!» - закричал он. 'Вы приехали вовремя!' «Безумие снова на него напало», - сказал лорд Херфорд. «Что нам делать?» Эдвард поднял Тома, и они стояли бок о бок. «Хватит этого мальчика!» - крикнул сэр Х Humphrey, указывая на Эдварда. Затем он повернулся к Милзу. «Милз, что ты здесь делаешь?» «Хватит!» - крикнул лорд Херфорд. «Посмотрите на эти два лица.»"
+          "en": "“We shall be kept here in prison until the judge comes. Then he will hear what Arthur has to say and he will give judgement.”",
+          "ru": "«Мы будем здесь, пока не придёт судья. Потом он услышит, что скажет Артур, и вынесет приговор»."
+        },
+        {
+          "en": "“What judgement?” said Edward.",
+          "ru": "«Какой приговор?» — спросил Эдвард."
+        },
+        {
+          "en": "“Perhaps he will think that you and I are both mad and will order us to be beaten and sent away.”",
+          "ru": "«Возможно, он сочтёт, что и ты, и я оба безумны, и приказал бы нас побить и сослать»."
+        },
+        {
+          "en": "“Beat me? The king?” said Edward.",
+          "ru": "«Побить меня? Короля?» — сказал Эдвард."
+        },
+        {
+          "en": "They heard a sound at the door.",
+          "ru": "В дверь раздался звук."
+        },
+        {
+          "en": "It opened and a man came in.",
+          "ru": "Она открылась, и вошёл человек."
+        },
+        {
+          "en": "He put some food down on the table.",
+          "ru": "Он положил на стол немного еды."
+        },
+        {
+          "en": "Then, as he turned to go away, he looked at Miles's face, and stopped.",
+          "ru": "Затем, собираясь уходить, он посмотрел на лицо Милза и остановился."
+        },
+        {
+          "en": "“Basil!” cried Miles.",
+          "ru": "«Базил!» — воскликнул Милз."
+        },
+        {
+          "en": "“Basil! You used to work in the garden when my father was alive.”",
+          "ru": "«Базил! Ты раньше работал в саду, когда мой отец был жив»."
+        },
+        {
+          "en": "“Why! Yes!” said the man.",
+          "ru": "«Да! Конечно!» — сказал человек."
+        },
+        {
+          "en": "“It's Mister Miles. No: it can't be, Mr Miles was killed in the war.”",
+          "ru": "«Это господин Милз. Нет, это не может быть, господин Милз был убит в войне»."
+        },
+        {
+          "en": "“He wasn't killed, Basil. My brother Arthur wrote a letter himself to say that I load been killed because he wanted my land and Lady Edith. Now I have come home.”",
+          "ru": "«Он не был убит, Базил. Мой брат Артур сам написал письмо, чтобы сказать, что я погиб, потому что он хотел мою землю и леди Эдит. Теперь я вернулся домой»."
+        },
+        {
+          "en": "“Mister Miles, I'm glad to see you again. Your brother Arthur is a bad man. He sent all the old servants away. I'll toll everyone that you are back again.”",
+          "ru": "«Господин Милз, я рад вас видеть. Ваш брат Артур — плохой человек. Он отправил всех старых слуг. Я всем расскажу, что вы вернулись»."
+        },
+        {
+          "en": "“No! No!” said Miles, “You mustn't tell anyone that I'm here. If my brother thinks that anyone knows me, he'll send men to kill me when I get out of prison.”",
+          "ru": "«Нет! Нет!» — сказал Милз. «Ты не должен никому говорить, что я здесь. Если мой брат узнает, что кто-то меня знает, он пришлет людей убить меня, когда я выйду из тюрьмы»."
+        },
+        {
+          "en": "“Yes,” said Basil. “He would do that.”",
+          "ru": "«Да», — сказал Базил. «Он так и сделает»."
+        },
+        {
+          "en": "“When I am set free from here,” said Miles, “I shall go to London, where I have friends.”",
+          "ru": "«Когда я буду освобождён отсюда», — сказал Милз, — «я поеду в Лондон, где у меня есть друзья»."
+        },
+        {
+          "en": "Sir Humphrey Marlow is captain of the soldiers at Westminster Palace, and he was with me in France.",
+          "ru": "Сэр Х Humphrey Marlow был капитаном солдат в Вестминстерском дворце, и он был со мной во Франции."
+        },
+        {
+          "en": "He knows that I wasn't killed in the war.",
+          "ru": "Он знает, что я не погиб в войне."
+        },
+        {
+          "en": "And there are others.",
+          "ru": "И есть ещё другие."
+        },
+        {
+          "en": "I'll go to them, and they'll go to the king.",
+          "ru": "Я пойду к ним, и они пойдут к королю."
+        },
+        {
+          "en": "The king will give me back my home and my land.",
+          "ru": "Король вернёт мне мой дом и землю."
+        },
+        {
+          "en": "Say nothing, Basil, till I come here again.",
+          "ru": "Не говори ни слова, Базил, пока я не вернусь."
+        },
+        {
+          "en": "Edward laughed.",
+          "ru": "Эдвард рассмеялся."
+        },
+        {
+          "en": "\"The king!\" he said.",
+          "ru": "\"Король!\" — сказал он."
+        },
+        {
+          "en": "\"Ask him who is king now.\"",
+          "ru": "\"Спроси его, кто сейчас король\""
+        },
+        {
+          "en": "\"King Henry is dead,\" said Basil.",
+          "ru": "\"Король Генрих умер\", — сказал Базил."
+        },
+        {
+          "en": "\"Men say that the young Prince Edward is not crowned yet, but he will be crowned soon, and he will be our king.",
+          "ru": "«Говорят, что молодого принца Эдварда ещё не короновали, но он будет коронован вскоре, и он будет нашим королём."
+        },
+        {
+          "en": "\"We must escape from this prison!\" cried Edward.",
+          "ru": "\"Мы должны бежать из этой тюрьмы!» — крикнул Эдвард."
+        },
+        {
+          "en": "\"I must go to London to be crowned.\"",
+          "ru": "\"Я должен отправиться в Лондон, чтобы быть коронованным."
+        },
+        {
+          "en": "With him were Lord Hertford and Lord Somerset and the rulers of the land.",
+          "ru": "С ним были лорд Херфорд, лорд Сомерсет и правители страны."
+        },
+        {
+          "en": "At the door stood Sir Humphrey Marlow waiting to give the order to the soldiers who were to march with the prince to the abbey.",
+          "ru": "У двери стоял сэр Х Humphrey Марлоу, ожидая, чтобы дать приказ солдатам, которые должны были идти с принцем в аббатство."
+        },
+        {
+          "en": "There was a noise at the gate, shouting and sounds of fighting.",
+          "ru": "У ворот раздался шум, крики и звуки битвы."
+        },
+        {
+          "en": "Sir Humphrey turned to one of his men: \"Go and see what is happening.\"",
+          "ru": "Сэр Х Humphrey обратился к одному из своих людей: «Иди и посмотри, что происходит»."
+        },
+        {
+          "en": "In a short time the man came back.",
+          "ru": "Через короткое время человек вернулся."
+        },
+        {
+          "en": "\"There's a man there - and a boy with him. The man says that he is Miles Hendon, and the boy says that he has a letter for the king. I think he's mad. He says that he is the king!\"",
+          "ru": "\"Там есть мужчина - и мальчик с ним. Мужчина говорит, что он Милз Хендон, а мальчик говорит, что у него есть письмо для короля. Я думаю, он с ума сошел. Он говорит, что он король!»"
+        },
+        {
+          "en": "\"Miles Hendon!\" said Sir Humphrey.",
+          "ru": "\"Милз Хендон!» - сказал сэр Х Humphrey."
+        },
+        {
+          "en": "He's a brave man and a good soldier. What is he doing in a fight at the palace gates?",
+          "ru": "Он храбрый человек и хороший солдат. Что он делает в битве у ворот дворца?"
+        },
+        {
+          "en": "Tom stepped forward \"Did you say a boy? - with a letter?\"",
+          "ru": "Том шагнул вперед «Ты сказал мальчик? - с письмом?»"
+        },
+        {
+          "en": "\"Yes, Your Majesty.\"",
+          "ru": "\"Да, Ваше Величество\""
+        },
+        {
+          "en": "\"Bring them here.\"",
+          "ru": "\"Приведи их сюда\""
+        },
+        {
+          "en": "\"But, Your Majesty -\" said Sir Humphrey.",
+          "ru": "\"Но, Ваше Величество» - сказал сэр Х Humphrey."
+        },
+        {
+          "en": "\"I order it! Bring them at once!\"",
+          "ru": "\"Я приказываю! Приведи их немедленно!»"
+        },
+        {
+          "en": "So Miles and Edward were led into the room where Tom and all the great men were gathered.",
+          "ru": "Так Милз и Эдвард были приведены в комнату, где собрались Том и все великие люди."
+        },
+        {
+          "en": "As Edward came in through the door, Tom ran and threw himself down on his knees.",
+          "ru": "Когда Эдвард вошел в комнату, Том бросился на колени."
+        },
+        {
+          "en": "\"Your Majesty!\" he cried. 'You have come just in time!'",
+          "ru": "\"Ваше Величество!» - закричал он. 'Вы приехали вовремя!'"
+        },
+        {
+          "en": "The madness has come on him again,\" said Lord Hertford.",
+          "ru": "Безумие снова на него напало», - сказал лорд Херфорд."
+        },
+        {
+          "en": "What shall we do?",
+          "ru": "Что нам делать?"
+        },
+        {
+          "en": "Edward had raised Tom up, and they stood side by side.",
+          "ru": "Эдвард поднял Тома, и они стояли бок о бок."
+        },
+        {
+          "en": "\"Take hold of that boy!\" cried Sir Humphrey, pointing to Edward.",
+          "ru": "\"Хватит этого мальчика!» - крикнул сэр Х Humphrey, указывая на Эдварда."
+        },
+        {
+          "en": "Then he turned to Miles.",
+          "ru": "Затем он повернулся к Милзу."
+        },
+        {
+          "en": "\"Miles, what are you doing here?\"",
+          "ru": "\"Милз, что ты здесь делаешь?"
+        },
+        {
+          "en": "\"Stop!\" cried Lord Hertford.",
+          "ru": "\"Хватит!» - крикнул лорд Херфорд."
+        },
+        {
+          "en": "Look at those two faces.",
+          "ru": "Посмотрите на эти два лица."
         },
         {
           "en": "They are so like each other, I could almost believe... I don't know what to think. Perhaps our prince here was not mad: perhaps he is not the real prince. \"Is there any question that we could ask the boy which would help us?\" said Lord Somerset. Lord Hertford turned to Edward and asked him question after question - about King Henry, about Edward's mother, about the palace and those who worked in it. Edward answered all the questions. \"But,\" said Lord Somerset, \"he might know all those things but not be the real prince. \"What is in that letter?\" said Tom. Lord Hertford took the paper and read: Where is The Great Seal? He turned to Tom. \"I asked you. Your Majesty, many days ago, but you didn't tell me. \"I don't know what the Great Seal is, and I don't know where it is,\" said Tom. \"Look inside the arm-piece of the suit of armour in my room,\" said Edward, \"and you'll find it. \"Oh that\" cried Tom. \"That round heavy thing! I -\" \"What did you do with it?\" cried Lord Hertford. \"Tell me! \"I used it to crack nuts. \"He used it to crack nuts! The great lords and rulers of the land laughed and laughed.",
           "ru": "Они так похожи друг на друга, я мог бы почти поверить... Я не знаю, что думать. Возможно, наш принц здесь не был безумен: возможно, он не настоящий принц. \"Есть ли какой-нибудь вопрос, который мы могли бы задать мальчику, чтобы это нам помогло?\" - сказал лорд Сомерсет. Лорд Хертфорд обратился к Эдварду и задал ему вопрос за вопросом - о короле Генри, о матери Эдварда, о дворце и о людях, работающих в нем. Эдвард ответил на все вопросы. \"Но,\" сказал лорд Сомерсет, \"он мог знать все эти вещи, но не быть настоящим принцем. \"Что написано в этом письме?\" - сказал Том. Лорд Хертфорд взял бумагу и прочитал: \"Где находится Большая печать?\" Он обратился к Тому. \"Я спрашивал вас. Ваше величество, много дней назад, но вы не сказали мне. \"Я не знаю, что такое Большая печать, и я не знаю, где она находится,\" - сказал Том. \"Посмотрите внутрь наплечника доспеха в моей комнате,\" - сказал Эдвард, \"и вы его найдете. \"О, это\" - воскликнул Том. \"То круглая тяжелая вещь! Я -\" \"Что вы с ней сделали?\" - крикнул лорд Хертфорд. \"Скажите мне! \"Я использовал ее для того, чтобы ломать орехи. \"Он использовал ее для того, чтобы ломать орехи! Великие лорды и правители страны смеялись и смеялись."
         },
         {
-          "en": "Sir Miles got his home and his land again and married Lady Edith. King Edward often went and visited him at Hendon Hall, where Basil was working as head gardener. John Canty was never seen again, but Tom gave his mother and his two sisters a very nice house in the country. King Edward did not live very long. When he died, Tom went and lived with his mother and sisters, and he wrote this story telling how Tom, the pauper, was for a few days King of England.",
-          "ru": "Сэр Майлз снова получил свой дом и землю и женился на леди Эдит. Король Эдвард часто навещал его в Хендон Холле, где Базил работал главным садовником. Джон Кэнти больше никогда не появлялся, но Том подарил своей матери и двум сестрам очень хороший дом за городом. Король Эдвард не прожил долго. Когда он умер, Том пошел жить с матерью и сестрами и написал эту историю, рассказывая о том, как Том, бедняк, был на несколько дней королем Англии."
+          "en": "Sir Miles got his home and his land again and married Lady Edith.",
+          "ru": "Сэр Майлз снова получил свой дом и землю и женился на леди Эдит."
+        },
+        {
+          "en": "King Edward often went and visited him at Hendon Hall, where Basil was working as head gardener.",
+          "ru": "Король Эдвард часто навещал его в Хендон Холле, где Базил работал главным садовником."
+        },
+        {
+          "en": "John Canty was never seen again, but Tom gave his mother and his two sisters a very nice house in the country.",
+          "ru": "Джон Кэнти больше никогда не появлялся, но Том подарил своей матери и двум сестрам очень хороший дом за городом."
+        },
+        {
+          "en": "King Edward did not live very long.",
+          "ru": "Король Эдвард не прожил долго."
+        },
+        {
+          "en": "When he died, Tom went and lived with his mother and sisters, and he wrote this story telling how Tom, the pauper, was for a few days King of England.",
+          "ru": "Когда он умер, Том пошел жить с матерью и сестрами и написал эту историю, рассказывая о том, как Том, бедняк, был на несколько дней королем Англии."
         }
       ]
     }
