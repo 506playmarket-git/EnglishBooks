@@ -12,12 +12,152 @@
           "ru": "Привет, Стив! Слушай, в городе появилась новая девушка! Новая девушка? Расскажи мне больше. Она высокая, с рыжими волосами и милой улыбкой, и... что?.. Да, я думаю, ее зовут Мариетта... Где я могу найти эту девушку? Ну же, Джо: расскажи мне. Я твой лучший друг. Кто знает? Слушай, мне пора идти. Мы уезжаем на два или три дня, и мой отец ждет меня в машине. Надеюсь, она будет здесь, когда я вернусь! Отец Стива, Нед Райт, является редактором еженедельной газеты «Cado Star». Тед Сеймур болен. Он не может работать на этой неделе. Ой, как жаль! И он твой единственный репортер. Может быть, ты найдешь что-нибудь интересное для газеты на этой неделе. Может быть, ты найдешь что-нибудь для меня, Стив. Что? О, да, может быть. Где я могу найти хорошие фотографии? Что-нибудь, что я могу продать газете, может быть. Мне это не нравится. Мои джинсы все мокрые! Мне нужна бензина. Могу ли я сделать несколько снимков? Да, это нормально! Может быть, ты сможешь продать их «Cado Star». Что такое «Cado Star»? Это еженедельная газета «Cado». Вот она! Что она делает? Это интересно. Это хорошая фотография!"
         },
         {
-          "en": "Now, where can I get a drink? There’s a cafe across the street. I can get a drink there.  How can I get to the Cado Star offices? Are they far away? They’re in the next street. About five minutes’ walk. Good morning. Can I help you? Do you buy photographs for the newspaper? Yes, but they must be interesting. Why? Do you have some? When do you need them for this week’s newspaper? She’s coming out of Dad’s office! Read this about my old school friend, Bud Ritchie. He’s a writer. People tell me Bud is back in Cado. He’s living in the old Potter house. I want to phone him later. Maybe he can come and tell me all about his time away. Maybe I can write about Bud Ritchie’s return. I must try and make Dad happy. Oh, that’s interesting! I can remember that. And now I’m back in dear old Cado again. Excuse me, are you Mr Ritchie? Yes, of course. What are you?",
-          "ru": "Теперь, где я могу взять напиток? В переулке есть кафе. Я могу взять там напиток. Как мне добраться до офисов Cado Star? Далеко ли они? Они находятся в следующем переулке. Пять минут ходьбы. Доброе утро. Могу я чем-нибудь помочь? Вы покупаете фотографии для газеты? Да, но они должны быть интересными. Почему? У вас есть какие-нибудь? Когда вам нужны фотографии для газеты этой недели? Она выходит из кабинета папы! Почитайте об моем старом школьном друге, Баде Ричи. Он писатель. Люди говорят мне, что Бад вернулся в Кадо. Он живет в старом доме Поттера. Я хочу позвонить ему позже. Может быть, он сможет рассказать мне обо всем, что происходило в его отсутствие. Может быть, я могу написать о возвращении Бада Ричи. Я должен постараться обрадовать папу. О, это интересно! Я помню это. И теперь я снова в дорогом старом Кадо. Извините, вы господин Ричи?"
+          "en": "Now, where can I get a drink?",
+          "ru": "Теперь, где я могу взять напиток?"
         },
         {
-          "en": "Steve asks Mr Ritchie for paper and pen, and then Mr Ritchie begins to tell him about his time away. Across the street, a cat is climbing up a tree.  Excuse me, Mr Ritchie, but there’s a cat in that tree. It can’t get down. It’s OK, I can get it down. Be careful! Oh no! I’m falling!",
-          "ru": "Стив просит у мистера Ричи бумагу и ручку, а затем мистер Ричи начинает рассказывать ему о своем путешествии. Напротив улицы кошка забирается на дерево. — Извините, мистер Ричи, но кошка застряла на дереве. Она не может спуститься. — Не волнуйтесь, я ее спущу. Будьте осторожны! О нет! Я падаю!"
+          "en": "There’s a cafe across the street.",
+          "ru": "В переулке есть кафе."
+        },
+        {
+          "en": "I can get a drink there.",
+          "ru": "Я могу взять там напиток."
+        },
+        {
+          "en": "How can I get to the Cado Star offices?",
+          "ru": "Как мне добраться до офисов Cado Star?"
+        },
+        {
+          "en": "Are they far away?",
+          "ru": "Далеко ли они?"
+        },
+        {
+          "en": "They’re in the next street.",
+          "ru": "Они находятся в следующем переулке."
+        },
+        {
+          "en": "About five minutes’ walk.",
+          "ru": "Пять минут ходьбы."
+        },
+        {
+          "en": "Good morning.",
+          "ru": "Доброе утро."
+        },
+        {
+          "en": "Can I help you?",
+          "ru": "Могу я чем-нибудь помочь?"
+        },
+        {
+          "en": "Do you buy photographs for the newspaper?",
+          "ru": "Вы покупаете фотографии для газеты?"
+        },
+        {
+          "en": "Yes, but they must be interesting.",
+          "ru": "Да, но они должны быть интересными."
+        },
+        {
+          "en": "Why?",
+          "ru": "Почему?"
+        },
+        {
+          "en": "Do you have some?",
+          "ru": "У вас есть какие-нибудь?"
+        },
+        {
+          "en": "When do you need them for this week’s newspaper?",
+          "ru": "Когда вам нужны фотографии для газеты этой недели?"
+        },
+        {
+          "en": "She’s coming out of Dad’s office!",
+          "ru": "Она выходит из кабинета папы!"
+        },
+        {
+          "en": "Read this about my old school friend, Bud Ritchie.",
+          "ru": "Почитайте об моем старом школьном друге, Баде Ричи."
+        },
+        {
+          "en": "He’s a writer.",
+          "ru": "Он писатель."
+        },
+        {
+          "en": "People tell me Bud is back in Cado.",
+          "ru": "Люди говорят мне, что Бад вернулся в Кадо."
+        },
+        {
+          "en": "He’s living in the old Potter house.",
+          "ru": "Он живет в старом доме Поттера."
+        },
+        {
+          "en": "I want to phone him later.",
+          "ru": "Я хочу позвонить ему позже."
+        },
+        {
+          "en": "Maybe he can come and tell me all about his time away.",
+          "ru": "Может быть, он сможет рассказать мне обо всем, что происходило в его отсутствие."
+        },
+        {
+          "en": "Maybe I can write about Bud Ritchie’s return.",
+          "ru": "Может быть, я могу написать о возвращении Бада Ричи."
+        },
+        {
+          "en": "I must try and make Dad happy.",
+          "ru": "Я должен постараться обрадовать папу."
+        },
+        {
+          "en": "Oh, that’s interesting!",
+          "ru": "О, это интересно!"
+        },
+        {
+          "en": "I can remember that.",
+          "ru": "Я помню это."
+        },
+        {
+          "en": "And now I’m back in dear old Cado again.",
+          "ru": "И теперь я снова в дорогом старом Кадо."
+        },
+        {
+          "en": "Excuse me, are you Mr Ritchie?",
+          "ru": "Извините, вы господин Ричи?"
+        },
+        {
+          "en": "Yes, of course.",
+          "ru": "Да, конечно."
+        },
+        {
+          "en": "What are you?",
+          "ru": "Что вы?"
+        },
+        {
+          "en": "Steve asks Mr Ritchie for paper and pen, and then Mr Ritchie begins to tell him about his time away.",
+          "ru": "Стив просит у мистера Ричи бумагу и ручку, а затем мистер Ричи начинает рассказывать ему о своем путешествии."
+        },
+        {
+          "en": "Across the street, a cat is climbing up a tree.",
+          "ru": "Напротив улицы кошка забирается на дерево."
+        },
+        {
+          "en": "Excuse me, Mr Ritchie, but there’s a cat in that tree.",
+          "ru": "— Извините, мистер Ричи, но кошка застряла на дереве."
+        },
+        {
+          "en": "It can’t get down.",
+          "ru": "Она не может спуститься."
+        },
+        {
+          "en": "It’s OK, I can get it down.",
+          "ru": "— Не волнуйтесь, я ее спущу."
+        },
+        {
+          "en": "Be careful!",
+          "ru": "Будьте осторожны!"
+        },
+        {
+          "en": "Oh no!",
+          "ru": "О нет!"
+        },
+        {
+          "en": "I’m falling!",
+          "ru": "Я падаю!"
         }
       ]
     }
