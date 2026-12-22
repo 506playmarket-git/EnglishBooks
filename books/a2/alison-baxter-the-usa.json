@@ -8,104 +8,836 @@
       "title": "Chapter 1",
       "sentences": [
         {
-          "en": "Think of a big, beautiful, empty land with mountains, forests, lakes, animals and fish, but no people. This was America 30,000 years ago. Around that time, the first people probably arrived in Alaska from Asia. They travelled south and after that, they brought workers - became the North American Indians, slaves - from Africa. Large numbers and the Aztecs, Mayas and Incas and other peoples of Central and South America. Later came the Inuit (Eskimos) of Canada and the Arctic. But there are only a few of these early people, speaking different languages and with different ideas. There are just three countries now in North America: Canada, Mexico and the USA. But there were nearly several more. The 'United States of America' was not always united. The 252 million people who live in its fifty states are not all the same. So how was the USA born? How did it grow? And what sort of country is it now?",
-          "ru": "Представь себе большую, красивую, пустую землю с горами, лесами, озерами, животными и рыбой, но без людей. Такой была Америка 30 000 лет назад. Около этого времени первые люди, вероятно, прибыли в Аляску из Азии. Они отправились на юг, и после этого привезли рабов - стали индейцами Северной Америки, рабов - из Африки. Крупные группы и ацтеков, майя и инков, а также другие народы Центральной и Южной Америки. Позже пришли эскимосы (инуиты) Канады и Арктики. Но сегодня в Америке осталось только несколько из этих ранних людей, говорящих на разных языках и имеющих разные идеи. Сейчас в Северной Америке всего три страны: Канада, Мексика и США. Но было почти несколько больше. Соединенные Штаты Америки не всегда были объединены. 252 миллиона человек, проживающих в его пятидесяти штатах, не все одинаковы. Так как же родились США? Как они росли? И какой страной они стали сейчас?"
+          "en": "Think of a big, beautiful, empty land with mountains, forests, lakes, animals and fish, but no people.",
+          "ru": "Представь себе большую, красивую, пустую землю с горами, лесами, озерами, животными и рыбой, но без людей."
         },
         {
-          "en": "The Vikings visited Canada from Scandinavia around AD 1000, but did not stay. Then, in 1492, a brave Italian sailor called Christopher Columbus reached the Caribbean, while he was looking for a sea route from Europe to India. Columbus did not stay either. It was only in the sixteenth century that the French, the Spanish, and the British all started to come and live in North America. In the early seventeenth century, two very different groups of English people made the dangerous journey across the Atlantic. In 1607, a group of farmers began the colony of Jamestown, in Virginia. They fought with the Indians, and many died because they were ill and did not have enough to eat. But Pocahontas, the daughter of an Indian chief, became a friend of Captain John Smith and helped him and the other English people. In 1620, another group of 101 English men, women and children arrived in Plymouth, Massachusetts. We know these people, who had very strong ideas about religion, as the 'Pilgrims', or 'Pilgrim Fathers'.",
-          "ru": "Викинги посетили Канаду из Скандинавии около 1000 года нашей эры, но не остались. Затем, в 1492 году, храбрый итальянский моряк по имени Христофор Колумб достиг Карибского моря, пытаясь найти морской путь из Европы в Индию. Колумб тоже не остался. Лишь в XVI веке французы, испанцы и англичане начали приезжать и жить в Северной Америке. В начале XVII века две очень разные группы англичан предприняли опасное путешествие через Атлантический океан. В 1607 году группа фермеров основала колонию Джеймстаун в Вирджинии. Они сражались с индейцами, и многие умерли от болезней и голода. Но Поcahontas, дочь индейского вождя, стала подругой капитана Джона Смита и помогла ему и другим англичанам. В 1620 году еще одна группа из 101 англичанина, женщин и детей прибыла в Плимут, штат Массачусетс. Мы знаем этих людей, которые имели очень сильные религиозные убеждения, как «пуритан» или «отцы-пуритане»."
+          "en": "This was America 30,000 years ago.",
+          "ru": "Такой была Америка 30 000 лет назад."
         },
         {
-          "en": "She and her family did not agree with the Church of England, so they sailed to America on a ship called the Mayflower. They became not only farmers, but also businessmen who bought and sold animal skins. They thought that all men were equal and so they did not have slaves. The Pilgrims too were often ill and hungry, and nearly half of them died in the first year. But they were helped by friendly Indians, who showed them how to grow corn. In the autumn of 1621, the Pilgrims had a big dinner to give thanks for the first food that they had grown themselves. This day became known as Thanksgiving.",
-          "ru": "Она и ее семья не соглашались с Церковью Англии, поэтому они отправились в Америку на корабле, названном Мэйфлауэр. Они стали не только фермерами, но и торговцами, которые покупали и продавали шкуры животных. Они считали, что все люди равны, и поэтому не имели рабов. Первопроходцы тоже часто болели и голодали, и почти половина из них умерла в первый год. Но они получили помощь дружелюбных индейцев, которые показали им, как выращивать кукурузу. Осенью 1621 года первопроходцы устроили большой ужин, чтобы поблагодарить за первую еду, которую они вырастили сами. Этот день стал известен как День благодарения."
+          "en": "Around that time, the first people probably arrived in Alaska from Asia.",
+          "ru": "Около этого времени первые люди, вероятно, прибыли в Аляску из Азии."
         },
         {
-          "en": "By 1770, there were thirteen colonies along the east coast of North America, governed by Britain. But Britain was a long way away, and the people of the colonies became angry at the high taxes that the government made them pay. In December 1773 a group of men threw 342 boxes of tea into the sea at Boston because they did not want to pay the British tax on it. This was the 'Boston Tea Party'. The British government was now angry too, and in April 1775 some Americans fought a group of British soldiers. A farmer from Virginia, George Washington, became the leader of the American army. But the colonies did not say that they wanted to be fully independent until the summer of 1776. Thomas Jefferson wrote the famous 'Declaration of Independence', where he said that the king, George III, had broken his agreement with his people, because he had not let them have their rights: rights to life, freedom and happiness. The day of the Declaration of Independence is another important American holiday, celebrated each year on July 4. The Americans finally won the war five years later, in October 1781, and two years after that, they were free to govern themselves. In 1788 they made George Washington their first president.",
-          "ru": "К 1770 году вдоль восточного побережья Северной Америки существовало тринадцать колоний, управляемых Британией. Но Британия находилась далеко, и жители колоний возмутились из-за высоких налогов, которые правительство вынуждало их платить. В декабре 1773 года группа мужчин бросила 342 ящика чая в море в Бостоне, потому что не хотела платить британский налог на него. Это было событие, известное как «Борьба за чай в Бостоне». Британское правительство было теперь также рассержено, и в апреле 1775 года некоторые американцы вступили в бой с группой британских солдат. Фермер из Вирджинии, Джордж Вашингтон, стал лидером американской армии. Но колонии не заявили о своем желании полной независимости до лета 1776 года. Томас Джефферсон написал знаменитую «Декларацию независимости», где он заявил, что король Георг III нарушил свое соглашение с народом, потому что не позволил им иметь свои права: право на жизнь, свободу и счастье. День Декларации независимости — еще один важный американский праздник, который отмечается ежегодно 4 июля. Американцы наконец выиграли войну спустя пять лет, в октябре 1781 года, и через два года они получили право управлять собой. В 1788 году они сделали Джорджа Вашингтона своим первым президентом."
+          "en": "They travelled south and after that, they brought workers - became the North American Indians, slaves - from Africa.",
+          "ru": "Они отправились на юг, и после этого привезли рабов - стали индейцами Северной Америки, рабов - из Африки."
         },
         {
-          "en": "Lexington and Concord, in The thirteen colonies, which Massachusetts. A few months later, became known as 'states', grew by adding land to the south and west. In 1803, Jefferson, the third president, bought a piece of rich farmland in the mid-west from France; it was five times as big as France itself, and it only cost $15 million. In 1819, the USA bought Florida from Spain. The United States was now twice as big as it had been in 1781. And by 1848, after winning Texas and the West from Mexico, it had grown again so that it reached all the way from the Atlantic to the Pacific, over 5,000 kilometres.",
-          "ru": "Легсингтон и Конкорд находились в тринадцати колониях, которые впоследствии стали известны как 'государства'. Массачусетс. Через несколько месяцев после битвы при Бункер-Хилл, неподалеку от Бостона, стало ясно, что Британия ведет войну с ее американскими колониями. В 1803 году Джефферсон, третий президент, купил у Франции участок богатой сельскохозяйственной земли в центральной части страны; он был в пять раз больше Франции и стоил всего 15 миллионов долларов. В 1819 году США купили у Испании Флориду. Соединенные Штаты в два раза увеличились в размерах по сравнению с 1781 годом. А к 1848 году, после победы над Мексикой в Техасе и на Западе, они снова выросли, охватывая весь путь от Атлантики до Тихого океана, более чем на 5000 километров."
+          "en": "Large numbers and the Aztecs, Mayas and Incas and other peoples of Central and South America.",
+          "ru": "Крупные группы и ацтеков, майя и инков, а также другие народы Центральной и Южной Америки."
         },
         {
-          "en": "The war was fought to keep the United States united. It began because the slaves working in the cotton fields of the southern states kept slaves to work in the cotton fields. Slaves were not allowed in the North, and the two sides argued about whether they should allow them in the new lands of the West. In 1860, Abraham Lincoln, who belonged to the Republican party, which was against keeping slaves, was elected president. On December 24, South Carolina said that it wanted to be independent and the other southern states soon followed; they called themselves the 'Confederate States of America'. The fighting began on April 12, 1861, at Fort Sumter. The Battle of Gettysburg was enough to bring the North and the South together. Anger and arguments,",
-          "ru": "Война была развязана для сохранения единства Соединенных Штатов. Она началась потому, что рабы, работавшие на хлопковых плантациях южных штатов, держали рабов, чтобы они работали на хлопковых плантациях. Рабов не допускали в Север, и обе стороны спорили о том, должны ли они позволить им поселиться в новых землях Запада. В 1860 году Авраам Линкольн, принадлежавший к Республиканской партии, которая выступала против рабства, был избран президентом. 24 декабря Южная Каролина заявила о своем желании быть независимой, и другие южные штаты вскоре последовали ее примеру; они назвали себя «Конфедеративными Штатами Америки». Бои начались 12 апреля 1861 года у форта Самтер. Битва при Геттисберге была достаточно сильной, чтобы объединить Север и Юг. Гнев и споры,"
+          "en": "Later came the Inuit (Eskimos) of Canada and the Arctic.",
+          "ru": "Позже пришли эскимосы (инуиты) Канады и Арктики."
         },
         {
-          "en": "Grant was the mostly about the rights of black man who represented the North at people, continued. Appomattox in 1865, when the South, under Lee, accepted that they USA fact had lost the war. Grant was very fair to Lee's soldiers, who did not have to go to prison. Some years later, in 1868, he became president. Sadly, in April 1865, just after the end of the war, Lincoln was shot at the theatre by a man called John Wilkes Booth. After Lincoln's death, the new president was not strong. The Wild West During the nineteenth century, more and more people went to live in the West. Most of us have seen the 'Wild West' in films and on television, and so we think that it was full of cowboys and fighting. But in fact there were very few cowboys - no more than 40,000 - and real cowboys did not shoot each other very often. They were hard-working men, and at least a quarter of them were black or Mexican.",
-          "ru": "Грант говорил о правах чернокожих, которые представляли Север. Он продолжал: «В 1865 году в Аппоматтоксе Юг, под командованием Ли, признал, что проиграл войну. Грант был очень справедлив к солдатам Ли, которым не пришлось идти в тюрьму. Спустя несколько лет, в 1868 году, он стал президентом. К сожалению, в апреле 1865 года, сразу после окончания войны, Линкольн был застрелен в театре человеком по имени Джон Вилькс Буч. После смерти Линкольна новым президентом стал человек, который не был сильным. Дикий Запад В девятнадцатом веке все больше людей стали жить на Западе. Большинство из нас видели «Дикий Запад» в фильмах и на телевидении, и поэтому думаем, что он был полон ковбоев и драк. Но на самом деле было очень мало ковбоев - не более 40 000 - и настоящие ковбои не стреляли друг в друга очень часто. Они были трудолюбивыми мужчинами, и по крайней мере четверть из них были чернокожими или мексиканцами."
+          "en": "But there are only a few of these early people, speaking different languages and with different ideas.",
+          "ru": "Но сегодня в Америке осталось только несколько из этих ранних людей, говорящих на разных языках и имеющих разные идеи."
         },
         {
-          "en": "They took other crops instead of keeping cows. Cows from Texas were driven up to the railway. The farms were very lonely, but towns in Kansas and Missouri were soon to be built. The railways helped to bring people together. In 1869, the railway line from the East met the line from the West in Utah, so it was possible for Americans to travel right across the USA by train. From 1862 to 1900, more than half a million farmers came to live in the West, where they grew corn and wheat. There were about two million Native Americans (or 'Indians') in America in the fifteenth century, when the Europeans started to colonize the country. They lived by hunting buffalo and farming, and when they got horses from the Europeans, they used them to hunt buffalo. There were about 60 million buffalo and the Indians needed them for food, clothes, houses, knives, etc. Sadly, the Europeans also brought diseases which killed the Indians. They fought and killed the Indians too, because they wanted to take their land for farms or railways. They shot millions of buffalo, so that it is said that by 1900 there were less than a thousand animals left in all of the USA - and less than 250,000 Native Americans.",
-          "ru": "Они стали выращивать другие культуры вместо того, чтобы разводить коров. Коров из Техаса доставляли по железной дороге. Фермы были очень одинокими, но в Канзасе и Миссури скоро стали строиться города. Железные дороги помогли объединить людей. В 1869 году железнодорожная линия из Восточной части страны встретилась с линией из Западной части в штате Юта, поэтому американцам стало возможно путешествовать по всей территории США на поезде. С 1862 по 1900 год более чем полмиллиона фермеров переехали на Запад, где выращивали кукурузу и пшеницу. В пятнадцатом веке в Америке проживало около двух миллионов коренных американцев (или «индейцев»), когда европейцы начали колонизировать страну. Они жили, охотясь на бизонов и занимаясь земледелием, и когда получили от европейцев лошадей, они использовали их для охоты на бизонов. Было около 60 миллионов бизонов, и индейцам они были нужны для еды, одежды, жилищ, ножей и т. д. К сожалению, европейцы также привезли болезни, которые убивали индейцев. Они сражались и убивали индейцев, потому что хотели забрать их земли для ферм или железных дорог. Они застрелили миллионы бизонов, поэтому говорят, что к 1900 году в всей территории США осталось менее тысячи животных - и менее 250 000 коренных американцев."
+          "en": "There are just three countries now in North America: Canada, Mexico and the USA.",
+          "ru": "Сейчас в Северной Америке всего три страны: Канада, Мексика и США."
         },
         {
-          "en": "The Indian wars ended in 1890 with the Battle of Wounded Knee, when many Sioux men, women and children were killed by American soldiers. After this, Indians had to live in special places called 'reservations'. Even today, many of the Native Americans live on reservations; they are often very poor and a lot of them do not have jobs. One very well-known rider was Buffalo Bill Cody. He later became a soldier and a hunter; they say that he shot 4,280 buffalo in one year! In the 1880s, Buffalo Bill started his Wild West Show, a kind of travelling theatre, with the famous cowgirl Annie Oakley.",
-          "ru": "Войны с индейцами закончились в 1890 году битвой при Вуэнд-Кни, когда многие мужчины, женщины и дети сиу были убиты американскими солдатами. После этого индейцам пришлось жить в специальных местах, называемых «резервациями». Даже сегодня многие коренные американцы живут на резервациях; они часто очень бедны, и многие из них не имеют работы. Одним из самых известных всадников был Билл Коди. Позже он стал солдатом и охотником; говорят, что он за один год застрелил 4280 бизонов! В 1880-х годах Билл Коди начал свой «Дикий Запад шоу», вид театрального представления, с участием знаменитой ковбоя Энни Окли."
+          "en": "But there were nearly several more.",
+          "ru": "Но было почти несколько больше."
         },
         {
-          "en": "America kept an 'open door' until 1924 and about 27 million people arrived between 1880 and 1930. They were often poor, had different religions, and had not been to school for very long; there was a lot of prejudice against them. The Chinese immigrants in the West also met with prejudice. Many people came to live in California after gold was found there in 1848, and among them were 300,000 Chinese. Many of the Chinese stayed to work building the new railways. Like black people and Native Americans, the Chinese had no civil rights and after 1882, they were no longer allowed to enter the USA. Immigrants from Europe arrived at Ellis Island in New York, where they were checked for illness and other problems. The Irish, Italians and Eastern Europeans usually stayed in the big cities of the East or the Mid-West, like New York, Boston or Chicago, and worked in the factories.",
-          "ru": "Америка держала 'открытые двери' до 1924 года, и между 1880 и 1930 годами прибыло около 27 миллионов человек. Они часто были бедными, исповедовали разные религии и не учились долго; против них было много предубеждений. Китайские иммигранты на Западе также сталкивались с предубеждениями. Многие люди приехали жить в Калифорнию после того, как там в 1848 году был найден золото, и среди них было 300 000 китайцев. Многие китайцы остались работать на строительстве новых железных дорог. Как и черные американцы и коренные жители, китайцы не имели гражданских прав, и после 1882 года им было запрещено въезжать в США. Иммигранты из Европы прибывали в Нью-Йорк на остров Эллис, где их проверяли на наличие болезней и других проблем. Ирландцы, итальянцы и выходцы из Восточной Европы обычно оставались в больших городах Востока или Среднего Запада, таких как Нью-Йорк, Бостон или Чикаго, и работали на фабриках."
+          "en": "The 'United States of America' was not always united.",
+          "ru": "Соединенные Штаты Америки не всегда были объединены."
         },
         {
-          "en": "Today, the biggest number of immigrants to the USA come from Spanish-speaking countries such as Mexico and Puerto Rico. More than six million have arrived since 1980 and Spanish has become the second language of the United States. The Statue of Liberty Immigrants arriving at Ellis Island  Black Americans Today about 30 million of the 252 million people in the USA are black. They used to live mostly in the South, working in the cotton and tobacco fields. After the Civil War, white Southerners were angry that they had lost the war and angry that slaves were now free. They showed a lot of prejudice against black people. Some whites joined the Ku Klux Klan, groups of men who dressed in white, covered their heads so that no one so there are now more black people in the North than in the South.",
-          "ru": "Сегодня большинство иммигрантов в США прибывают из испаноязычных стран, таких как Мексика и Пуэрто-Рико. С 1980 года в страну прибыло более шести миллионов человек, и испанский стал вторым языком Соединенных Штатов. Статуя Свободы Иммигранты, прибывающие на остров Эллис  Черные американцы Сегодня около 30 миллионов из 252 миллионов человек в США — чернокожие. Раньше они жили в основном на Юге, работая на хлопковых и табачных плантациях. После Гражданской войны белые южане были рассержены тем, что проиграли войну и тем, что рабы теперь свободны. Они проявляли много предубеждений по отношению к чернокожим. Некоторые белые присоединились к Ку-клукс-клану, группам мужчин, которые одевались в белое, накрывали головы, чтобы никто их не узнал, и выходили из дома, чтобы избивать и убивать чернокожих."
+          "en": "The 252 million people who live in its fifty states are not all the same.",
+          "ru": "252 миллиона человек, проживающих в его пятидесяти штатах, не все одинаковы."
         },
         {
-          "en": "Black men could not vote until 1870, and even when they got the right to vote, they had to sit separately on buses and often did not use it because they were frightened. Until 1954, they also had to go to separate schools. Then in the 1950s, a churchman called Dr Martin Luther King began to travel to the cities of the North and later, to California, to look for work. Groups of black people started to break the law, but not in a violent way; they refused to use buses, so that the bus companies lost money. They also went into 'whites only' restaurants. In August 1963, 200,000 people met in Washington for a Civil Rights march and heard Dr King speak about the need for black people to be equal.",
-          "ru": "Черные мужчины не могли голосовать до 1870 года, и даже когда они получили право голоса, им приходилось сидеть отдельно в автобусах и часто не пользовались им, потому что они боялись. До 1954 года им также приходилось ходить в отдельные школы. Затем в 1950-х годах пастор по имени доктор Мартин Лютер Кинг начал путешествовать по городам на севере и позже, в Калифорнию, чтобы искать работу. Группы чернокожих людей начали нарушать закон, но не насилием; они отказывались пользоваться автобусами, чтобы автобусные компании потеряли деньги. Они также заходили в рестораны «только для белых». В августе 1963 года 200 000 человек собрались в Вашингтоне на марш за гражданские права и услышали речь доктора Кинга о необходимости равенства для чернокожих."
+          "en": "So how was the USA born?",
+          "ru": "Так как же родились США?"
         },
         {
-          "en": "Harriet Tubman and Frederick Douglass were famous slaves who helped many other slaves escape from the South to the North using a route called the 'underground railroad'. In 1964, a law was passed giving black people their civil rights and Dr King was given the Nobel Peace Prize. But in 1968, Dr King was murdered in Memphis, and fighting broke out in more than a hundred cities. During the 1970s and 1980s, prejudice against black people slowly began to become less important, and many black people now have good jobs in business and government.",
-          "ru": "Гарриет Тьюбман и Фредерик Дуглас были знаменитыми рабами, которые помогли многим другим рабам бежать с Юга на Север по маршруту, называемому «подпольной железной дорогой». В 1964 году был принят закон, предоставивший чернокожим гражданам гражданские права, и Др. Кинг был удостоен Нобелевской премии мира. Но в 1968 году Др. Кинг был убит в ممфисе, и беспорядки вспыхнули более чем в ста городах. В 1970-х и 1980-х годах предрассудки против чернокожих людей постепенно стали менее значимыми, и многие чернокожие теперь имеют хорошие рабочие места в бизнесе и правительстве."
+          "en": "How did it grow?",
+          "ru": "Как они росли?"
         },
         {
-          "en": "There are a hundred elected for four years, and can only be people in the Senate (two from each state) and they are elected twice. He can say 'no' to laws passed by Congress (but Congress can also say 'no' to him), and he chooses the judges for the Supreme Court. He lives and works in the White House in Washington DC. The Supreme Court is the most important court in the country and has nine judges; their job is to decide what the laws mean. They can also say that Congress has made a law which is wrong, or that the President has done something wrong. The USA is a union of fifty states, and as well as the national government in Washington, each state has its own government. Laws can be very different from one state to the next. They say very different things about, for example, how old you must be to vote, get married, leave school or drive a car. Different states have different laws.",
-          "ru": "В Сенате есть сто избранных на четыре года, и они могут быть только людьми из каждого штата (по два от каждого штата) и избираются дважды. Он может сказать «нет» законам, принятым Конгрессом (но Конгресс также может сказать ему «нет»), и он выбирает судей Верховного суда. Он живет и работает в Белом доме в Вашингтоне. Верховный суд - самый важный суд в стране и имеет девять судей; их работа заключается в том, чтобы решить, что означают законы. Они также могут сказать, что Конгресс принял закон, который неверен, или что Президент сделал что-то неверное. США - союз из пятидесяти штатов, и помимо национального правительства в Вашингтоне, у каждого штата есть свое собственное правительство. Законы могут быть очень разными в разных штатах. В них говорится о разных вещах, например, о том, в каком возрасте вы должны иметь право голоса, жениться, покинуть школу или водить машину. В разных штатах действуют разные законы."
+          "en": "And what sort of country is it now?",
+          "ru": "И какой страной они стали сейчас?"
         },
         {
-          "en": "But the states punish criminals differently. The difference between the two is not always clear and it is not always easy to say that one party is on the 'left' or on the 'right' of the other.  Living in the USA Most Americans who have jobs live more comfortably than people in any other country in the world. They usually work a forty-hour week and they have two weeks' holiday a year. The USA has no official religion, but over 60% of Americans belong to a Christian church. In 60% of families, both the husband and wife go out to work. Although more than 40% of the land is farmed, not many people work as farmers, and fewer Americans work in factories than in the past. Most jobs are now in hospitals, banks, hotels, shops, etc.",
-          "ru": "В разных штатах преступников наказывает по-разному. Разница между ними не всегда ясна, и не всегда легко сказать, что одна сторона находится «на левой» или «на правой» стороне другой. Жизнь в США Большинство американцев, имеющих работу, живут более комфортно, чем люди в любой другой стране мира. Они обычно работают 40 часов в неделю и имеют две недели отпуска в год. В США нет официальной религии, но более 60% американцев принадлежат к христианской церкви. В 60% семей муж и жена работают. Хотя более 40% территории обрабатывается, не так много людей работают фермерами, и меньше американцев работают на фабриках, чем раньше. Большинство рабочих мест сейчас находятся в больницах, банках, отелях, магазинах и т. д."
+          "en": "The Vikings visited Canada from Scandinavia around AD 1000, but did not stay.",
+          "ru": "Викинги посетили Канаду из Скандинавии около 1000 года нашей эры, но не остались."
         },
         {
-          "en": "And at least all over the world, and in many 85% of families have a car. They can use it to go to 'drive-in' restaurants, cinemas, banks, and even churches - A suburban street countries people watch the news on CNN. Few newspapers cover all the USA, but you can buy papers like the New York Times and the Washington Post everywhere, as well as the magazines Time and Newsweek. Most Americans enjoy sports, And, of course, Americans love to shop; the supermarket first appeared in America, and now many shops are open twenty-four hours a day. In the 1990s, Americans were spending twelve hours a month in indoor shopping centres; some of the biggest shopping centres in the world are in the USA - Mall of America in Minneapolis covers half a million square metres! Americans have to pay if they are ill and visit a doctor or foods with them. And go to hospital, but they more and more people do not usually pay to go to school.",
-          "ru": "По крайней мере во всем мире, и в большинстве семей есть автомобиль. Они могут использовать его, чтобы ездить в рестораны с автосервисом, кинотеатры, банки и даже церкви - в пригородах люди смотрят новости по CNN. Немногие газеты охватывают всю территорию США, но вы можете купить газеты, такие как «Нью-Йорк Таймс» и «Вашингтон Пост», повсюду, а также журналы «Тайм» и «Ньюсвик». Большинство американцев любят спорт, и, конечно же, американцы любят торговать; первый супермаркет появился в Америке, и теперь многие магазины открыты круглосуточно. В 1990-х годах американцы тратили двенадцать часов в месяц в крытых торговых центрах; некоторые из самых больших торговых центров мира находятся в США - Mall of America в Миннеаполисе занимает площадь в полмиллиона квадратных метров! Американцам приходится платить, если они заболеют и пойдут к врачу или за едой. И идут в больницу, но все больше людей обычно не платят за учебу."
+          "en": "Then, in 1492, a brave Italian sailor called Christopher Columbus reached the Caribbean, while he was looking for a sea route from Europe to India.",
+          "ru": "Затем, в 1492 году, храбрый итальянский моряк по имени Христофор Колумб достиг Карибского моря, пытаясь найти морской путь из Европы в Индию."
         },
         {
-          "en": "What do Americans eat? In the past, America gave a number of different foods to the rest of the world: potatoes, tomatoes, chocolate and corn, for example. Today, American 'fast' food is sold in restaurants in almost every country of the world. The most famous examples are probably hamburgers and hot dogs, eaten with french fries. But if you visit the USA you can also eat all kinds of tasty food from different countries: Chinese, for example.",
-          "ru": "Что едят американцы? В прошлом Америка дарила миру множество разных продуктов: картофель, помидоры, шоколад и кукурузу, например. Сегодня американская «быстрая» еда продается в ресторанах практически во всех странах мира. Наиболее известные примеры, вероятно, это гамбургеры и хот-доги, которые едят с картофелем фри. Но если вы посетите США, вы также сможете отведать всевозможные вкусные блюда из разных стран: например, китайскую."
+          "en": "Columbus did not stay either.",
+          "ru": "Колумб тоже не остался."
+        },
+        {
+          "en": "It was only in the sixteenth century that the French, the Spanish, and the British all started to come and live in North America.",
+          "ru": "Лишь в XVI веке французы, испанцы и англичане начали приезжать и жить в Северной Америке."
+        },
+        {
+          "en": "In the early seventeenth century, two very different groups of English people made the dangerous journey across the Atlantic.",
+          "ru": "В начале XVII века две очень разные группы англичан предприняли опасное путешествие через Атлантический океан."
+        },
+        {
+          "en": "In 1607, a group of farmers began the colony of Jamestown, in Virginia.",
+          "ru": "В 1607 году группа фермеров основала колонию Джеймстаун в Вирджинии."
+        },
+        {
+          "en": "They fought with the Indians, and many died because they were ill and did not have enough to eat.",
+          "ru": "Они сражались с индейцами, и многие умерли от болезней и голода."
+        },
+        {
+          "en": "But Pocahontas, the daughter of an Indian chief, became a friend of Captain John Smith and helped him and the other English people.",
+          "ru": "Но Поcahontas, дочь индейского вождя, стала подругой капитана Джона Смита и помогла ему и другим англичанам."
+        },
+        {
+          "en": "In 1620, another group of 101 English men, women and children arrived in Plymouth, Massachusetts.",
+          "ru": "В 1620 году еще одна группа из 101 англичанина, женщин и детей прибыла в Плимут, штат Массачусетс."
+        },
+        {
+          "en": "We know these people, who had very strong ideas about religion, as the 'Pilgrims', or 'Pilgrim Fathers'.",
+          "ru": "Мы знаем этих людей, которые имели очень сильные религиозные убеждения, как «пуритан» или «отцы-пуритане»."
+        },
+        {
+          "en": "She and her family did not agree with the Church of England, so they sailed to America on a ship called the Mayflower.",
+          "ru": "Она и ее семья не соглашались с Церковью Англии, поэтому они отправились в Америку на корабле, названном Мэйфлауэр."
+        },
+        {
+          "en": "They became not only farmers, but also businessmen who bought and sold animal skins.",
+          "ru": "Они стали не только фермерами, но и торговцами, которые покупали и продавали шкуры животных."
+        },
+        {
+          "en": "They thought that all men were equal and so they did not have slaves.",
+          "ru": "Они считали, что все люди равны, и поэтому не имели рабов."
+        },
+        {
+          "en": "The Pilgrims too were often ill and hungry, and nearly half of them died in the first year.",
+          "ru": "Первопроходцы тоже часто болели и голодали, и почти половина из них умерла в первый год."
+        },
+        {
+          "en": "But they were helped by friendly Indians, who showed them how to grow corn.",
+          "ru": "Но они получили помощь дружелюбных индейцев, которые показали им, как выращивать кукурузу."
+        },
+        {
+          "en": "In the autumn of 1621, the Pilgrims had a big dinner to give thanks for the first food that they had grown themselves.",
+          "ru": "Осенью 1621 года первопроходцы устроили большой ужин, чтобы поблагодарить за первую еду, которую они вырастили сами."
+        },
+        {
+          "en": "This day became known as Thanksgiving.",
+          "ru": "Этот день стал известен как День благодарения."
+        },
+        {
+          "en": "By 1770, there were thirteen colonies along the east coast of North America, governed by Britain.",
+          "ru": "К 1770 году вдоль восточного побережья Северной Америки существовало тринадцать колоний, управляемых Британией."
+        },
+        {
+          "en": "But Britain was a long way away, and the people of the colonies became angry at the high taxes that the government made them pay.",
+          "ru": "Но Британия находилась далеко, и жители колоний возмутились из-за высоких налогов, которые правительство вынуждало их платить."
+        },
+        {
+          "en": "In December 1773 a group of men threw 342 boxes of tea into the sea at Boston because they did not want to pay the British tax on it.",
+          "ru": "В декабре 1773 года группа мужчин бросила 342 ящика чая в море в Бостоне, потому что не хотела платить британский налог на него."
+        },
+        {
+          "en": "This was the 'Boston Tea Party'.",
+          "ru": "Это было событие, известное как «Борьба за чай в Бостоне»."
+        },
+        {
+          "en": "The British government was now angry too, and in April 1775 some Americans fought a group of British soldiers.",
+          "ru": "Британское правительство было теперь также рассержено, и в апреле 1775 года некоторые американцы вступили в бой с группой британских солдат."
+        },
+        {
+          "en": "A farmer from Virginia, George Washington, became the leader of the American army.",
+          "ru": "Фермер из Вирджинии, Джордж Вашингтон, стал лидером американской армии."
+        },
+        {
+          "en": "But the colonies did not say that they wanted to be fully independent until the summer of 1776.",
+          "ru": "Но колонии не заявили о своем желании полной независимости до лета 1776 года."
+        },
+        {
+          "en": "Thomas Jefferson wrote the famous 'Declaration of Independence', where he said that the king, George III, had broken his agreement with his people, because he had not let them have their rights: rights to life, freedom and happiness.",
+          "ru": "Томас Джефферсон написал знаменитую «Декларацию независимости», где он заявил, что король Георг III нарушил свое соглашение с народом, потому что не позволил им иметь свои права: право на жизнь, свободу и счастье."
+        },
+        {
+          "en": "The day of the Declaration of Independence is another important American holiday, celebrated each year on July 4.",
+          "ru": "День Декларации независимости — еще один важный американский праздник, который отмечается ежегодно 4 июля."
+        },
+        {
+          "en": "The Americans finally won the war five years later, in October 1781, and two years after that, they were free to govern themselves.",
+          "ru": "Американцы наконец выиграли войну спустя пять лет, в октябре 1781 года, и через два года они получили право управлять собой."
+        },
+        {
+          "en": "In 1788 they made George Washington their first president.",
+          "ru": "В 1788 году они сделали Джорджа Вашингтона своим первым президентом."
+        },
+        {
+          "en": "Lexington and Concord, in The thirteen colonies, which Massachusetts.",
+          "ru": "Легсингтон и Конкорд находились в тринадцати колониях, которые впоследствии стали известны как 'государства'. Массачусетс."
+        },
+        {
+          "en": "A few months later, became known as 'states', grew by adding land to the south and west.",
+          "ru": "Через несколько месяцев после битвы при Бункер-Хилл, неподалеку от Бостона, стало ясно, что Британия ведет войну с ее американскими колониями."
+        },
+        {
+          "en": "In 1803, Jefferson, the third president, bought a piece of rich farmland in the mid-west from France; it was five times as big as France itself, and it only cost $15 million.",
+          "ru": "В 1803 году Джефферсон, третий президент, купил у Франции участок богатой сельскохозяйственной земли в центральной части страны; он был в пять раз больше Франции и стоил всего 15 миллионов долларов."
+        },
+        {
+          "en": "In 1819, the USA bought Florida from Spain.",
+          "ru": "В 1819 году США купили у Испании Флориду."
+        },
+        {
+          "en": "The United States was now twice as big as it had been in 1781.",
+          "ru": "Соединенные Штаты в два раза увеличились в размерах по сравнению с 1781 годом."
+        },
+        {
+          "en": "And by 1848, after winning Texas and the West from Mexico, it had grown again so that it reached all the way from the Atlantic to the Pacific, over 5,000 kilometres.",
+          "ru": "А к 1848 году, после победы над Мексикой в Техасе и на Западе, они снова выросли, охватывая весь путь от Атлантики до Тихого океана, более чем на 5000 километров."
+        },
+        {
+          "en": "The war was fought to keep the United States united.",
+          "ru": "Война была развязана для сохранения единства Соединенных Штатов."
+        },
+        {
+          "en": "It began because the slaves working in the cotton fields of the southern states kept slaves to work in the cotton fields.",
+          "ru": "Она началась потому, что рабы, работавшие на хлопковых плантациях южных штатов, держали рабов, чтобы они работали на хлопковых плантациях."
+        },
+        {
+          "en": "Slaves were not allowed in the North, and the two sides argued about whether they should allow them in the new lands of the West.",
+          "ru": "Рабов не допускали в Север, и обе стороны спорили о том, должны ли они позволить им поселиться в новых землях Запада."
+        },
+        {
+          "en": "In 1860, Abraham Lincoln, who belonged to the Republican party, which was against keeping slaves, was elected president.",
+          "ru": "В 1860 году Авраам Линкольн, принадлежавший к Республиканской партии, которая выступала против рабства, был избран президентом."
+        },
+        {
+          "en": "On December 24, South Carolina said that it wanted to be independent and the other southern states soon followed; they called themselves the 'Confederate States of America'.",
+          "ru": "24 декабря Южная Каролина заявила о своем желании быть независимой, и другие южные штаты вскоре последовали ее примеру; они назвали себя «Конфедеративными Штатами Америки»."
+        },
+        {
+          "en": "The fighting began on April 12, 1861, at Fort Sumter.",
+          "ru": "Бои начались 12 апреля 1861 года у форта Самтер."
+        },
+        {
+          "en": "The Battle of Gettysburg was enough to bring the North and the South together.",
+          "ru": "Битва при Геттисберге была достаточно сильной, чтобы объединить Север и Юг."
+        },
+        {
+          "en": "Anger and arguments,",
+          "ru": "Гнев и споры,"
+        },
+        {
+          "en": "Grant was the mostly about the rights of black man who represented the North at people, continued.",
+          "ru": "Грант говорил о правах чернокожих, которые представляли Север."
+        },
+        {
+          "en": "Appomattox in 1865, when the South, under Lee, accepted that they USA fact had lost the war.",
+          "ru": "Он продолжал: «В 1865 году в Аппоматтоксе Юг, под командованием Ли, признал, что проиграл войну."
+        },
+        {
+          "en": "Grant was very fair to Lee's soldiers, who did not have to go to prison.",
+          "ru": "Грант был очень справедлив к солдатам Ли, которым не пришлось идти в тюрьму."
+        },
+        {
+          "en": "Some years later, in 1868, he became president.",
+          "ru": "Спустя несколько лет, в 1868 году, он стал президентом."
+        },
+        {
+          "en": "Sadly, in April 1865, just after the end of the war, Lincoln was shot at the theatre by a man called John Wilkes Booth.",
+          "ru": "К сожалению, в апреле 1865 года, сразу после окончания войны, Линкольн был застрелен в театре человеком по имени Джон Вилькс Буч."
+        },
+        {
+          "en": "After Lincoln's death, the new president was not strong.",
+          "ru": "После смерти Линкольна новым президентом стал человек, который не был сильным."
+        },
+        {
+          "en": "The Wild West During the nineteenth century, more and more people went to live in the West.",
+          "ru": "Дикий Запад В девятнадцатом веке все больше людей стали жить на Западе."
+        },
+        {
+          "en": "Most of us have seen the 'Wild West' in films and on television, and so we think that it was full of cowboys and fighting.",
+          "ru": "Большинство из нас видели «Дикий Запад» в фильмах и на телевидении, и поэтому думаем, что он был полон ковбоев и драк."
+        },
+        {
+          "en": "But in fact there were very few cowboys - no more than 40,000 - and real cowboys did not shoot each other very often.",
+          "ru": "Но на самом деле было очень мало ковбоев - не более 40 000 - и настоящие ковбои не стреляли друг в друга очень часто."
+        },
+        {
+          "en": "They were hard-working men, and at least a quarter of them were black or Mexican.",
+          "ru": "Они были трудолюбивыми мужчинами, и по крайней мере четверть из них были чернокожими или мексиканцами."
+        },
+        {
+          "en": "They took other crops instead of keeping cows.",
+          "ru": "Они стали выращивать другие культуры вместо того, чтобы разводить коров."
+        },
+        {
+          "en": "Cows from Texas were driven up to the railway.",
+          "ru": "Коров из Техаса доставляли по железной дороге."
+        },
+        {
+          "en": "The farms were very lonely, but towns in Kansas and Missouri were soon to be built.",
+          "ru": "Фермы были очень одинокими, но в Канзасе и Миссури скоро стали строиться города."
+        },
+        {
+          "en": "The railways helped to bring people together.",
+          "ru": "Железные дороги помогли объединить людей."
+        },
+        {
+          "en": "In 1869, the railway line from the East met the line from the West in Utah, so it was possible for Americans to travel right across the USA by train.",
+          "ru": "В 1869 году железнодорожная линия из Восточной части страны встретилась с линией из Западной части в штате Юта, поэтому американцам стало возможно путешествовать по всей территории США на поезде."
+        },
+        {
+          "en": "From 1862 to 1900, more than half a million farmers came to live in the West, where they grew corn and wheat.",
+          "ru": "С 1862 по 1900 год более чем полмиллиона фермеров переехали на Запад, где выращивали кукурузу и пшеницу."
+        },
+        {
+          "en": "There were about two million Native Americans (or 'Indians') in America in the fifteenth century, when the Europeans started to colonize the country.",
+          "ru": "В пятнадцатом веке в Америке проживало около двух миллионов коренных американцев (или «индейцев»), когда европейцы начали колонизировать страну."
+        },
+        {
+          "en": "They lived by hunting buffalo and farming, and when they got horses from the Europeans, they used them to hunt buffalo.",
+          "ru": "Они жили, охотясь на бизонов и занимаясь земледелием, и когда получили от европейцев лошадей, они использовали их для охоты на бизонов."
+        },
+        {
+          "en": "There were about 60 million buffalo and the Indians needed them for food, clothes, houses, knives, etc.",
+          "ru": "Было около 60 миллионов бизонов, и индейцам они были нужны для еды, одежды, жилищ, ножей и т. д."
+        },
+        {
+          "en": "Sadly, the Europeans also brought diseases which killed the Indians.",
+          "ru": "К сожалению, европейцы также привезли болезни, которые убивали индейцев."
+        },
+        {
+          "en": "They fought and killed the Indians too, because they wanted to take their land for farms or railways.",
+          "ru": "Они сражались и убивали индейцев, потому что хотели забрать их земли для ферм или железных дорог."
+        },
+        {
+          "en": "They shot millions of buffalo, so that it is said that by 1900 there were less than a thousand animals left in all of the USA - and less than 250,000 Native Americans.",
+          "ru": "Они застрелили миллионы бизонов, поэтому говорят, что к 1900 году в всей территории США осталось менее тысячи животных - и менее 250 000 коренных американцев."
+        },
+        {
+          "en": "The Indian wars ended in 1890 with the Battle of Wounded Knee, when many Sioux men, women and children were killed by American soldiers.",
+          "ru": "Войны с индейцами закончились в 1890 году битвой при Вуэнд-Кни, когда многие мужчины, женщины и дети сиу были убиты американскими солдатами."
+        },
+        {
+          "en": "After this, Indians had to live in special places called 'reservations'.",
+          "ru": "После этого индейцам пришлось жить в специальных местах, называемых «резервациями»."
+        },
+        {
+          "en": "Even today, many of the Native Americans live on reservations; they are often very poor and a lot of them do not have jobs.",
+          "ru": "Даже сегодня многие коренные американцы живут на резервациях; они часто очень бедны, и многие из них не имеют работы."
+        },
+        {
+          "en": "One very well-known rider was Buffalo Bill Cody.",
+          "ru": "Одним из самых известных всадников был Билл Коди."
+        },
+        {
+          "en": "He later became a soldier and a hunter; they say that he shot 4,280 buffalo in one year!",
+          "ru": "Позже он стал солдатом и охотником; говорят, что он за один год застрелил 4280 бизонов!"
+        },
+        {
+          "en": "In the 1880s, Buffalo Bill started his Wild West Show, a kind of travelling theatre, with the famous cowgirl Annie Oakley.",
+          "ru": "В 1880-х годах Билл Коди начал свой «Дикий Запад шоу», вид театрального представления, с участием знаменитой ковбоя Энни Окли."
+        },
+        {
+          "en": "America kept an 'open door' until 1924 and about 27 million people arrived between 1880 and 1930.",
+          "ru": "Америка держала 'открытые двери' до 1924 года, и между 1880 и 1930 годами прибыло около 27 миллионов человек."
+        },
+        {
+          "en": "They were often poor, had different religions, and had not been to school for very long; there was a lot of prejudice against them.",
+          "ru": "Они часто были бедными, исповедовали разные религии и не учились долго; против них было много предубеждений."
+        },
+        {
+          "en": "The Chinese immigrants in the West also met with prejudice.",
+          "ru": "Китайские иммигранты на Западе также сталкивались с предубеждениями."
+        },
+        {
+          "en": "Many people came to live in California after gold was found there in 1848, and among them were 300,000 Chinese.",
+          "ru": "Многие люди приехали жить в Калифорнию после того, как там в 1848 году был найден золото, и среди них было 300 000 китайцев."
+        },
+        {
+          "en": "Many of the Chinese stayed to work building the new railways.",
+          "ru": "Многие китайцы остались работать на строительстве новых железных дорог."
+        },
+        {
+          "en": "Like black people and Native Americans, the Chinese had no civil rights and after 1882, they were no longer allowed to enter the USA.",
+          "ru": "Как и черные американцы и коренные жители, китайцы не имели гражданских прав, и после 1882 года им было запрещено въезжать в США."
+        },
+        {
+          "en": "Immigrants from Europe arrived at Ellis Island in New York, where they were checked for illness and other problems.",
+          "ru": "Иммигранты из Европы прибывали в Нью-Йорк на остров Эллис, где их проверяли на наличие болезней и других проблем."
+        },
+        {
+          "en": "The Irish, Italians and Eastern Europeans usually stayed in the big cities of the East or the Mid-West, like New York, Boston or Chicago, and worked in the factories.",
+          "ru": "Ирландцы, итальянцы и выходцы из Восточной Европы обычно оставались в больших городах Востока или Среднего Запада, таких как Нью-Йорк, Бостон или Чикаго, и работали на фабриках."
+        },
+        {
+          "en": "Today, the biggest number of immigrants to the USA come from Spanish-speaking countries such as Mexico and Puerto Rico.",
+          "ru": "Сегодня большинство иммигрантов в США прибывают из испаноязычных стран, таких как Мексика и Пуэрто-Рико."
+        },
+        {
+          "en": "More than six million have arrived since 1980 and Spanish has become the second language of the United States.",
+          "ru": "С 1980 года в страну прибыло более шести миллионов человек, и испанский стал вторым языком Соединенных Штатов."
+        },
+        {
+          "en": "The Statue of Liberty Immigrants arriving at Ellis Island",
+          "ru": "Статуя Свободы Иммигранты, прибывающие на остров Эллис"
+        },
+        {
+          "en": "Black Americans",
+          "ru": "Черные американцы"
+        },
+        {
+          "en": "Today about 30 million of the 252 million people in the USA are black.",
+          "ru": "Сегодня около 30 миллионов из 252 миллионов человек в США — чернокожие."
+        },
+        {
+          "en": "They used to live mostly in the South, working in the cotton and tobacco fields.",
+          "ru": "Раньше они жили в основном на Юге, работая на хлопковых и табачных плантациях."
+        },
+        {
+          "en": "After the Civil War, white Southerners were angry that they had lost the war and angry that slaves were now free.",
+          "ru": "После Гражданской войны белые южане были рассержены тем, что проиграли войну и тем, что рабы теперь свободны."
+        },
+        {
+          "en": "They showed a lot of prejudice against black people.",
+          "ru": "Они проявляли много предубеждений по отношению к чернокожим."
+        },
+        {
+          "en": "Some whites joined the Ku Klux Klan, groups of men who dressed in white, covered their heads so that no one so there are now more black people in the North than in the South.",
+          "ru": "Некоторые белые присоединились к Ку-клукс-клану, группам мужчин, которые одевались в белое, накрывали головы, чтобы никто их не узнал, и выходили из дома, чтобы избивать и убивать чернокожих. Теперь в Северной части страны проживает больше чернокожих, чем на Юге."
+        },
+        {
+          "en": "Black men could not vote until 1870, and even when they got the right to vote, they had to sit separately on buses and often did not use it because they were frightened.",
+          "ru": "Черные мужчины не могли голосовать до 1870 года, и даже когда они получили право голоса, им приходилось сидеть отдельно в автобусах и часто не пользовались им, потому что они боялись."
+        },
+        {
+          "en": "Until 1954, they also had to go to separate schools.",
+          "ru": "До 1954 года им также приходилось ходить в отдельные школы."
+        },
+        {
+          "en": "Then in the 1950s, a churchman called Dr Martin Luther King began to travel to the cities of the North and later, to California, to look for work.",
+          "ru": "Затем в 1950-х годах пастор по имени доктор Мартин Лютер Кинг начал путешествовать по городам на севере и позже, в Калифорнию, чтобы искать работу."
+        },
+        {
+          "en": "Groups of black people started to break the law, but not in a violent way; they refused to use buses, so that the bus companies lost money.",
+          "ru": "Группы чернокожих людей начали нарушать закон, но не насилием; они отказывались пользоваться автобусами, чтобы автобусные компании потеряли деньги."
+        },
+        {
+          "en": "They also went into 'whites only' restaurants.",
+          "ru": "Они также заходили в рестораны «только для белых»."
+        },
+        {
+          "en": "In August 1963, 200,000 people met in Washington for a Civil Rights march and heard Dr King speak about the need for black people to be equal.",
+          "ru": "В августе 1963 года 200 000 человек собрались в Вашингтоне на марш за гражданские права и услышали речь доктора Кинга о необходимости равенства для чернокожих."
+        },
+        {
+          "en": "Harriet Tubman and Frederick Douglass were famous slaves who helped many other slaves escape from the South to the North using a route called the 'underground railroad'.",
+          "ru": "Гарриет Тьюбман и Фредерик Дуглас были знаменитыми рабами, которые помогли многим другим рабам бежать с Юга на Север по маршруту, называемому «подпольной железной дорогой»."
+        },
+        {
+          "en": "In 1964, a law was passed giving black people their civil rights and Dr King was given the Nobel Peace Prize.",
+          "ru": "В 1964 году был принят закон, предоставивший чернокожим гражданам гражданские права, и Др. Кинг был удостоен Нобелевской премии мира."
+        },
+        {
+          "en": "But in 1968, Dr King was murdered in Memphis, and fighting broke out in more than a hundred cities.",
+          "ru": "Но в 1968 году Др. Кинг был убит в ممфисе, и беспорядки вспыхнули более чем в ста городах."
+        },
+        {
+          "en": "During the 1970s and 1980s, prejudice against black people slowly began to become less important, and many black people now have good jobs in business and government.",
+          "ru": "В 1970-х и 1980-х годах предрассудки против чернокожих людей постепенно стали менее значимыми, и многие чернокожие теперь имеют хорошие рабочие места в бизнесе и правительстве."
+        },
+        {
+          "en": "There are a hundred elected for four years, and can only be people in the Senate (two from each state) and they are elected twice.",
+          "ru": "В Сенате есть сто избранных на четыре года, и они могут быть только людьми из каждого штата (по два от каждого штата) и избираются дважды."
+        },
+        {
+          "en": "He can say 'no' to laws passed by Congress (but Congress can also say 'no' to him), and he chooses the judges for the Supreme Court.",
+          "ru": "Он может сказать «нет» законам, принятым Конгрессом (но Конгресс также может сказать ему «нет»), и он выбирает судей Верховного суда."
+        },
+        {
+          "en": "He lives and works in the White House in Washington DC.",
+          "ru": "Он живет и работает в Белом доме в Вашингтоне."
+        },
+        {
+          "en": "The Supreme Court is the most important court in the country and has nine judges; their job is to decide what the laws mean.",
+          "ru": "Верховный суд - самый важный суд в стране и имеет девять судей; их работа заключается в том, чтобы решить, что означают законы."
+        },
+        {
+          "en": "They can also say that Congress has made a law which is wrong, or that the President has done something wrong.",
+          "ru": "Они также могут сказать, что Конгресс принял закон, который неверен, или что Президент сделал что-то неверное."
+        },
+        {
+          "en": "The USA is a union of fifty states, and as well as the national government in Washington, each state has its own government.",
+          "ru": "США - союз из пятидесяти штатов, и помимо национального правительства в Вашингтоне, у каждого штата есть свое собственное правительство."
+        },
+        {
+          "en": "Laws can be very different from one state to the next.",
+          "ru": "Законы могут быть очень разными в разных штатах."
+        },
+        {
+          "en": "They say very different things about, for example, how old you must be to vote, get married, leave school or drive a car.",
+          "ru": "В них говорится о разных вещах, например, о том, в каком возрасте вы должны иметь право голоса, жениться, покинуть школу или водить машину."
+        },
+        {
+          "en": "Different states have different laws.",
+          "ru": "В разных штатах действуют разные законы."
+        },
+        {
+          "en": "But the states punish criminals differently.",
+          "ru": "В разных штатах преступников наказывает по-разному."
+        },
+        {
+          "en": "The difference between the two is not always clear and it is not always easy to say that one party is on the 'left' or on the 'right' of the other.",
+          "ru": "Разница между ними не всегда ясна, и не всегда легко сказать, что одна сторона находится «на левой» или «на правой» стороне другой."
+        },
+        {
+          "en": "Living in the USA",
+          "ru": "Жизнь в США"
+        },
+        {
+          "en": "Most Americans who have jobs live more comfortably than people in any other country in the world.",
+          "ru": "Большинство американцев, имеющих работу, живут более комфортно, чем люди в любой другой стране мира."
+        },
+        {
+          "en": "They usually work a forty-hour week and they have two weeks' holiday a year.",
+          "ru": "Они обычно работают 40 часов в неделю и имеют две недели отпуска в год."
+        },
+        {
+          "en": "The USA has no official religion, but over 60% of Americans belong to a Christian church.",
+          "ru": "В США нет официальной религии, но более 60% американцев принадлежат к христианской церкви."
+        },
+        {
+          "en": "In 60% of families, both the husband and wife go out to work.",
+          "ru": "В 60% семей муж и жена работают."
+        },
+        {
+          "en": "Although more than 40% of the land is farmed, not many people work as farmers, and fewer Americans work in factories than in the past.",
+          "ru": "Хотя более 40% территории обрабатывается, не так много людей работают фермерами, и меньше американцев работают на фабриках, чем раньше."
+        },
+        {
+          "en": "Most jobs are now in hospitals, banks, hotels, shops, etc.",
+          "ru": "Большинство рабочих мест сейчас находятся в больницах, банках, отелях, магазинах и т. д."
+        },
+        {
+          "en": "And at least all over the world, and in many 85% of families have a car.",
+          "ru": "По крайней мере во всем мире, и в большинстве семей есть автомобиль."
+        },
+        {
+          "en": "They can use it to go to 'drive-in' restaurants, cinemas, banks, and even churches - A suburban street countries people watch the news on CNN.",
+          "ru": "Они могут использовать его, чтобы ездить в рестораны с автосервисом, кинотеатры, банки и даже церкви - в пригородах люди смотрят новости по CNN."
+        },
+        {
+          "en": "Few newspapers cover all the USA, but you can buy papers like the New York Times and the Washington Post everywhere, as well as the magazines Time and Newsweek.",
+          "ru": "Немногие газеты охватывают всю территорию США, но вы можете купить газеты, такие как «Нью-Йорк Таймс» и «Вашингтон Пост», повсюду, а также журналы «Тайм» и «Ньюсвик»."
+        },
+        {
+          "en": "Most Americans enjoy sports, And, of course, Americans love to shop;",
+          "ru": "Большинство американцев любят спорт, и, конечно же, американцы любят торговать;"
+        },
+        {
+          "en": "the supermarket first appeared in America, and now many shops are open twenty-four hours a day.",
+          "ru": "первый супермаркет появился в Америке, и теперь многие магазины открыты круглосуточно."
+        },
+        {
+          "en": "In the 1990s, Americans were spending twelve hours a month in indoor shopping centres; some of the biggest shopping centres in the world are in the USA - Mall of America in Minneapolis covers half a million square metres!",
+          "ru": "В 1990-х годах американцы тратили двенадцать часов в месяц в крытых торговых центрах; некоторые из самых больших торговых центров мира находятся в США - Mall of America в Миннеаполисе занимает площадь в полмиллиона квадратных метров!"
+        },
+        {
+          "en": "Americans have to pay if they are ill and visit a doctor or foods with them.",
+          "ru": "Американцам приходится платить, если они заболеют и пойдут к врачу или за едой."
+        },
+        {
+          "en": "And go to hospital, but they more and more people do not usually pay to go to school.",
+          "ru": "И идут в больницу, но все больше людей обычно не платят за учебу."
+        },
+        {
+          "en": "What do Americans eat?",
+          "ru": "Что едят американцы?"
+        },
+        {
+          "en": "In the past, America gave a number of different foods to the rest of the world: potatoes, tomatoes, chocolate and corn, for example.",
+          "ru": "В прошлом Америка дарила миру множество разных продуктов: картофель, помидоры, шоколад и кукурузу, например."
+        },
+        {
+          "en": "Today, American 'fast' food is sold in restaurants in almost every country of the world.",
+          "ru": "Сегодня американская «быстрая» еда продается в ресторанах практически во всех странах мира."
+        },
+        {
+          "en": "The most famous examples are probably hamburgers and hot dogs, eaten with french fries.",
+          "ru": "Наиболее известные примеры, вероятно, это гамбургеры и хот-доги, которые едят с картофелем фри."
+        },
+        {
+          "en": "But if you visit the USA you can also eat all kinds of tasty food from different countries: Chinese, for example.",
+          "ru": "Но если вы посетите США, вы также сможете отведать всевозможные вкусные блюда из разных стран: например, китайскую."
         },
         {
           "en": "Mexican, Italian . . . the immigrants who came to the USA Fast food brought their own favourite 10 Cities, lakes and rivers Boston, where the fight for independence began in the eighteenth century, is one of the oldest cities in the USA. In neighbouring Cambridge is the oldest university in the USA, Harvard, which was opened in 1636, as well as the famous Massachusetts Institute of Technology (MIT). Perhaps the most well-known family in twentieth-century Boston was the Kennedy family. Like many Harvard University other Boston families, they came from Ireland. They became very rich, your country He and his beautiful and John F Kennedy, a Democrat, wife Jacqueline were young and became President of popular, but sadly, in 1963, the United States in 'JFK' was shot and killed 1960. At that time in Dallas, Texas. he said '. . . ask not Everyone knows New what your country can do for you, but what you can do for the United States. New York, the biggest city in the USA. It is a great place for theatre, shopping and restaurants. It is also the home of the United Nations, whose offices are in a beautiful glass skyscraper. In fact, when you think of New York, you probably think that the skyscraper was born here.",
           "ru": "Мексиканцы, итальянцы... иммигранты, которые приехали в США. Фаст-фуд привёз свои любимые блюда. 10 Города, озёра и реки Бостон, где борьба за независимость началась в XVIII веке, является одним из старейших городов США. В соседнем Кембридже находится старейший университет США, Гарвард, который был открыт в 1636 году, а также знаменитый Массачусетский технологический институт (MIT). Возможно, самая известная семья в Бостоне XX века - семья Кеннеди. Как и многие другие семьи Бостона, они приехали из Ирландии. Они стали очень богатыми, ваш страна Он и его красивая жена Джеклин, Джеклин были молодыми и стали президентом популярными, но к сожалению, в 1963 году президент Соединенных Штатов был убит в Далласе, штат Техас. В то время он сказал: «... не спрашивайте, что ваша страна может сделать для вас, а то, что вы можете сделать для вашей страны». Все знают Нью-Йорк, самый большой город в США. Это прекрасное место для театра, шопинга и ресторанов. Это также дом Организации Объединенных Наций, чьи офисы находятся в красивом стеклянном небоскребе. Фактически, когда вы думаете о Нью-Йорке, вы, вероятно, думаете, что небоскреб родился здесь."
         },
         {
-          "en": "Henry Ford, who made the famous Ford cars, was born in Michigan, near Detroit. His 'Model T' (1908) was the first car cheap enough for ordinary people to buy. 'Anyone can drive a Ford,' they said.  Lying between Canada and the USA, the five Great Lakes are an important route for ships travelling from the Atlantic, along the St Lawrence Seaway, to the Mid-West. Detroit, on Lake Erie, is where cars are made. The 244,108 square kilometres of Lakes Erie, Ontario, Huron, Michigan, and Superior cover more area than any other group of lakes in the world. If you go there in the summer, it is almost like going to the sea; you can lie on the beach or sail a boat. But in winter it is very cold. Chicago is sometimes known as the 'windy city' because of the cold winds that blow in from Lake Michigan. Thousands of kilometres south of the Great Lakes is the state of Louisiana, which used to be French.",
-          "ru": "Генри Форд, который создал знаменитые автомобили Ford, родился в Мичигане, неподалеку от Детройта. Его «Модель Т» (1908) стала первым автомобилем, который был достаточно дешевым для обычных людей. «Каждый может водить Ford», — говорили они. Расположенные между Канадой и США, пять Великих озер являются важным маршрутом для судов, следующих из Атлантики по Сент-Лоуренсскому каналу в Средний Запад. Детройт, на озере Эри, — это то место, где производятся автомобили. Площадь Великих озер — Эри, Онтарио, Гурон, Мичиган и Верхнего — составляет 244 108 квадратных километров, что больше, чем у любой другой группы озер в мире. Если вы туда поедете летом, это будет почти как поездка к морю; вы можете лежать на пляже или кататься на лодке. Но зимой там очень холодно. Чикаго иногда называют «ветреным городом» из-за холодных ветров, дующих с озера Мичиган. В тысячи километров к югу от Великих озер находится штат Луизиана, который раньше принадлежал Франции."
+          "en": "Henry Ford, who made the famous Ford cars, was born in Michigan, near Detroit.",
+          "ru": "Генри Форд, который создал знаменитые автомобили Ford, родился в Мичигане, неподалеку от Детройта."
         },
         {
-          "en": "The city of New Orleans, on the great Mississippi river, is famous for its food, which is like French and African food together, and for Mardi Gras, when people celebrate by dressing in colourful clothes and walking or dancing through the streets, playing music. New Orleans is also the home of jazz, which was first played by black musicians like Louis Armstrong in the 1920s. The Mississippi river is 3,778 kilometres long and in the nineteenth century was an important way of travelling from north to south. Mark Twain wrote wonderful stories about life on and around the river: The Adventures of Tom Sawyer (1876), and Huckleberry Finn (1884).",
-          "ru": "Город Новый Орлеан, расположенный на великой реке Миссисипи, знаменит своей кухней, которая представляет собой сочетание французской и африканской кухонь, а также карнавалом, когда люди празднуют, одеваясь в яркие одежды и гуляя или танцуя по улицам, играя музыку. Новый Орлеан также является родиной джаза, который впервые был исполнен чернокожими музыкантами, такими как Луи Армстронг, в 1920-х годах. Река Миссисипи протянулась на 3778 километров и в XIX веке была важным путем сообщения с севера на юг. Марк Твен написал замечательные рассказы о жизни на и вокруг реки: «Приключения Тома Сойера» (1876) и «Приключения Гекльберри Финна» (1884)."
+          "en": "His 'Model T' (1908) was the first car cheap enough for ordinary people to buy.",
+          "ru": "Его «Модель Т» (1908) стала первым автомобилем, который был достаточно дешевым для обычных людей."
         },
         {
-          "en": "The USA has some of the biggest cities in the world, and more than three quarters of its people live in cities or towns. This means that there are also some very empty places, which have not changed much since the first Europeans arrived. The government has kept some of them as National Parks, where people are not allowed to build houses or factories. The wonderful Rocky Mountains are great for holidays. Visitors like to go there for walking, climbing, fishing, hunting, or horseriding. You can also go skiing in winter at towns like Aspen. The only big city in the Rockies is Denver, which is one mile (1.6 kilometres) above the sea. The air is so thin there that it can make your head hurt when you first arrive. South of the Rockies lies the desert state of Arizona, where the land has fantastic colours: not just brown and green, but red, pink, orange and blue. The most famous place in Arizona is the Grand Canyon. This deep river valley was made by the Colorado river cutting through the rock many thousands of years ago. Today it is 2,000 metres deep, 349 kilometres long, and between six and twenty-nine kilometres wide.",
-          "ru": "США имеют некоторые из самых больших городов в мире, и более чем три четверти населения проживают в городах или поселках. Это означает, что есть также некоторые очень пустые места, которые не изменились с тех пор, как туда прибыли первые европейцы. Правительство сохранило некоторые из них в качестве национальных парков, где людям запрещено строить дома или фабрики. Чудесные Рокки-горы отлично подходят для отдыха. Туристы любят туда ходить пешком, заниматься альпинизмом, рыбалкой, охотой или верховой ездой. Зимой можно покататься на лыжах в таких городах, как Аспен. Единственный большой город в Рокки-горах - Денвер, который находится на одной миле (2,6 километров) выше уровня моря. Воздух там настолько разрежен, что может болеть голова при первом прибытии. Южнее Рокки-горы находится пустынная штат Аризона, где земля имеет фантастические цвета: не только коричневый и зеленый, но и красный, розовый, оранжевый и синий. Самое известное место в Аризоне - это Большой каньон. Эта глубокая долина реки была образована рекой Колорадо, прорезавшей скалу за многие тысячи лет. Сегодня она имеет глубину 2000 метров, длину 349 километров и ширину от шести до двадцати девяти километров."
+          "en": "'Anyone can drive a Ford,' they said.",
+          "ru": "«Каждый может водить Ford», — говорили они."
         },
         {
-          "en": "You can walk down to the river, but it will take you two days to get there and back, and you must take plenty of water to drink. You can also fly over it, and see the extraordinary shapes of the rocks.  Next to Arizona, the desert state of Nevada, is a centre for gambling. People make and lose thousands of dollars there, playing cards or other games. The Black Hills of Dakota are famous for Mount Rushmore, where the faces of four American presidents: Washington, Jefferson, Lincoln, and Theodore Roosevelt were cut in the rock. It took fourteen years, from 1927 to 1941. Yellowstone Park in Wyoming and Montana is famous for the hot water geyser that shoots up into the air, up to 115 metres high. Salt Lake City, the chief city of Utah, is next to a lake that is much saltier than the sea. Even if you haven't learned to swim, you could probably swim in this lake!",
-          "ru": "Можно пройти к реке, но туда и обратно займет два дня, и вам нужно взять много воды. Вы также можете лететь над ней и увидеть необычные формы скал. Рядом с Аризоной, штат Невада, является центром азартных игр. Люди там зарабатывают и проигрывают тысячи долларов, играя в карты или другие игры. Черные холмы Дакоты славятся горой Рашмор, где на скале высечены лица четырех американских президентов: Вашингтона, Джефферсона, Линкольна и Теодора Рузвельта. Это заняло четырнадцать лет, с 1927 по 1941 год. Национальный парк Йеллоустон в штатах Вайоминг и Монтана знаменит горячим гейзером, который бьет фонтаном в воздух, до 115 метров в высоту. Солт-Лейк-Сити, главный город штата Юта, находится рядом с озером, которое намного соленое, чем море. Даже если вы не умеете плавать, вы могли бы поплавать в этом озере!"
+          "en": "Lying between Canada and the USA, the five Great Lakes are an important route for ships travelling from the Atlantic, along the St Lawrence Seaway, to the Mid-West.",
+          "ru": "Расположенные между Канадой и США, пять Великих озер являются важным маршрутом для судов, следующих из Атлантики по Сент-Лоуренсскому каналу в Средний Запад."
         },
         {
-          "en": "California is a state of differences. It was hit by an earthquake and the fire which followed it in 1906. There was a big earthquake in 1989 and everyone knows that one day, perhaps very soon, there will be another, but they continue living in San Francisco because life there is fun. Los Angeles is the second biggest city in the USA. It can take hours to drive from one side to the other - and people almost always drive! The number of cars means that the city has a problem with dirty air; it also has a lot of violence. But visitors still come to see Disneyland, Hollywood, where films are made, and Beverley Hills, where you can look at the houses of famous film stars. San Francisco is, many people think, one of the most beautiful cities in the world. It was nearly destroyed by an earthquake and the fire which followed it in 1906.",
-          "ru": "Калифорния - штат контрастов. В 1906 году ее потряс землетрясение, за которым последовал пожар. В 1989 году произошло еще одно сильное землетрясение, и все знают, что однажды, возможно, очень скоро, произойдет еще одно, но люди продолжают жить в Сан-Франциско, потому что жизнь там весела. Лос-Анджелес - второй по величине город в США. Чтобы проехать из одной его части в другую, может уйти несколько часов - и люди почти всегда ездят на машинах! Из-за большого количества автомобилей город столкнулся с проблемой загрязнения воздуха; в нем также много насилия. Но туристы все равно приезжают, чтобы посмотреть на Диснейленд, Голливуд, где снимаются фильмы, и Беверли-Хиллз, где можно полюбоваться домами знаменитых кинозвезд. Многие считают Сан-Франциско одним из самых красивых городов мира. Он был почти разрушен землетрясением и пожаром, последовавшим за ним в 1906 году."
+          "en": "Detroit, on Lake Erie, is where cars are made.",
+          "ru": "Детройт, на озере Эри, — это то место, где производятся автомобили."
         },
         {
-          "en": "A Californian redwood tree San Francisco 13 North and South, East and West Travelling north Olympic Games from California, were held there you come to in 1996. There Oregon and then are plenty of Washington. jobs, and people These states are think that, like cool and wet, Seattle, it is a but very comfortable city beautiful, with Charleston to live in. It is big forests and very different high mountains. Since the 1980s, Seattle has become one of the most popular cities in America; it is the home of new music and coffee bars selling lots of different types of coffee; films and TV programmes are made about people who live in Seattle. A city that was once quiet is becoming crowded and expensive. Away across the country is another city which has changed a lot in the last twenty years: Atlanta, Georgia. It is big and modern, with one of the busiest airports in the world",
-          "ru": "В Калифорнии, в Сан-Франциско, есть огромные секвойные деревья. Путешествуя на север, к Олимпийским играм, которые проходили в Калифорнии в 1996 году, вы попадете в Орегон, а затем в Вашингтон. В этих штатах много работы, и люди считают, что там, как и в Сиэтле, очень комфортно жить. Это красивый город с большими лесами и высокими горами. С 1980-х годов Сиэтл стал одним из самых популярных городов в Америке; он является родиной новой музыки и кофеен, где продают множество различных сортов кофе; о людях, живущих в Сиэтле, снимают фильмы и телепередачи. Город, который когда-то был тихим, становится переполненным и дорогим. В другом конце страны находится еще один город, который сильно изменился за последние двадцать лет: Атланта, штат Джорджия. Это большой и современный город с одним из самых загруженных аэропортов в мире."
+          "en": "The 244,108 square kilometres of Lakes Erie, Ontario, Huron, Michigan, and Superior cover more area than any other group of lakes in the world.",
+          "ru": "Площадь Великих озер — Эри, Онтарио, Гурон, Мичиган и Верхнего — составляет 244 108 квадратных километров, что больше, чем у любой другой группы озер в мире."
         },
         {
-          "en": "Cold, lonely Alaska is the largest state in the USA and is separated from the other states by Canada. The American government bought it from Russia in 1867 for $7.2 million and it became a state in 1959. People used to make money from fishing and hunting, and gold was found there too. But today, it is important for its oil. North Nearly 4,000 kilometres Texas is the America's west of California lies Hawaii. second biggest highest This group of beautiful islands state after Alaska. There are still cowboys who work with cattle, but the modern state of Texas, like is in Alaska, is rich because of its oil. The states of Maine, New Hampshire, Vermont, Massachusetts, Connecticut and Rhode Island are known as New England. Visitors go there to see the beautiful colours of the trees, which turn red, yellow and gold in the autumn. Florida is known as the 'Sunshine State' because it is so warm and sunny. Many Americans choose to live in Florida when they retire. Oranges grow there, and visitors come to enjoy beach holidays. They can also visit Disneyworld and the Kennedy Space Center.",
-          "ru": "Холодная и одинокая Аляска — самый большой штат в США и отделена от других штатов Канадой. Американское правительство купило ее у России в 1867 году за 7,2 миллиона долларов, и она стала штатом в 1959 году. Раньше люди зарабатывали на жизнь рыболовством и охотой, а также там находили золото. Но сегодня она важна благодаря своим нефтяным месторождениям. Северная Тексас, почти в 4000 километрах к западу от Калифорнии, находится рядом с Гавайями. Этот штат — второй по величине в США после Аляски. Этот архипелаг из красивых островов стал пятидесятым штатом США в 1959 году. Сегодня, помимо ковбоев, которые работают с рогатым скотом, штат Техас, как и Аляска, богат благодаря нефти. Штаты Мэн, Нью-Гэмпшир, Вермонт, Массачусетс, Коннектикут и Род-Айленд известны как Новая Англия. Туристы приезжают туда, чтобы увидеть красивые цвета деревьев, которые осенью меняют свой цвет на красный, желтый и золотой. Флорида известна как «Солнечный штат» потому что там так тепло и солнечно. Многие американцы предпочитают жить во Флориде после выхода на пенсию. Там растут апельсины, и туристы приезжают, чтобы насладиться пляжным отдыхом. Они также могут посетить Диснейленд и Космический центр Кеннеди."
+          "en": "If you go there in the summer, it is almost like going to the sea; you can lie on the beach or sail a boat.",
+          "ru": "Если вы туда поедете летом, это будет почти как поездка к морю; вы можете лежать на пляже или кататься на лодке."
+        },
+        {
+          "en": "But in winter it is very cold.",
+          "ru": "Но зимой там очень холодно."
+        },
+        {
+          "en": "Chicago is sometimes known as the 'windy city' because of the cold winds that blow in from Lake Michigan.",
+          "ru": "Чикаго иногда называют «ветреным городом» из-за холодных ветров, дующих с озера Мичиган."
+        },
+        {
+          "en": "Thousands of kilometres south of the Great Lakes is the state of Louisiana, which used to be French.",
+          "ru": "В тысячи километров к югу от Великих озер находится штат Луизиана, который раньше принадлежал Франции."
+        },
+        {
+          "en": "The city of New Orleans, on the great Mississippi river, is famous for its food, which is like French and African food together, and for Mardi Gras, when people celebrate by dressing in colourful clothes and walking or dancing through the streets, playing music.",
+          "ru": "Город Новый Орлеан, расположенный на великой реке Миссисипи, знаменит своей кухней, которая представляет собой сочетание французской и африканской кухонь, а также карнавалом, когда люди празднуют, одеваясь в яркие одежды и гуляя или танцуя по улицам, играя музыку."
+        },
+        {
+          "en": "New Orleans is also the home of jazz, which was first played by black musicians like Louis Armstrong in the 1920s.",
+          "ru": "Новый Орлеан также является родиной джаза, который впервые был исполнен чернокожими музыкантами, такими как Луи Армстронг, в 1920-х годах."
+        },
+        {
+          "en": "The Mississippi river is 3,778 kilometres long and in the nineteenth century was an important way of travelling from north to south.",
+          "ru": "Река Миссисипи протянулась на 3778 километров и в XIX веке была важным путем сообщения с севера на юг."
+        },
+        {
+          "en": "Mark Twain wrote wonderful stories about life on and around the river: The Adventures of Tom Sawyer (1876), and Huckleberry Finn (1884).",
+          "ru": "Марк Твен написал замечательные рассказы о жизни на и вокруг реки: «Приключения Тома Сойера» (1876) и «Приключения Гекльберри Финна» (1884)."
+        },
+        {
+          "en": "The USA has some of the biggest cities in the world, and more than three quarters of its people live in cities or towns.",
+          "ru": "США имеют некоторые из самых больших городов в мире, и более чем три четверти населения проживают в городах или поселках."
+        },
+        {
+          "en": "This means that there are also some very empty places, which have not changed much since the first Europeans arrived.",
+          "ru": "Это означает, что есть также некоторые очень пустые места, которые не изменились с тех пор, как туда прибыли первые европейцы."
+        },
+        {
+          "en": "The government has kept some of them as National Parks, where people are not allowed to build houses or factories.",
+          "ru": "Правительство сохранило некоторые из них в качестве национальных парков, где людям запрещено строить дома или фабрики."
+        },
+        {
+          "en": "The wonderful Rocky Mountains are great for holidays.",
+          "ru": "Чудесные Рокки-горы отлично подходят для отдыха."
+        },
+        {
+          "en": "Visitors like to go there for walking, climbing, fishing, hunting, or horseriding.",
+          "ru": "Туристы любят туда ходить пешком, заниматься альпинизмом, рыбалкой, охотой или верховой ездой."
+        },
+        {
+          "en": "You can also go skiing in winter at towns like Aspen.",
+          "ru": "Зимой можно покататься на лыжах в таких городах, как Аспен."
+        },
+        {
+          "en": "The only big city in the Rockies is Denver, which is one mile (1.6 kilometres) above the sea.",
+          "ru": "Единственный большой город в Рокки-горах - Денвер, который находится на одной миле (2,6 километров) выше уровня моря."
+        },
+        {
+          "en": "The air is so thin there that it can make your head hurt when you first arrive.",
+          "ru": "Воздух там настолько разрежен, что может болеть голова при первом прибытии."
+        },
+        {
+          "en": "South of the Rockies lies the desert state of Arizona, where the land has fantastic colours: not just brown and green, but red, pink, orange and blue.",
+          "ru": "Южнее Рокки-горы находится пустынная штат Аризона, где земля имеет фантастические цвета: не только коричневый и зеленый, но и красный, розовый, оранжевый и синий."
+        },
+        {
+          "en": "The most famous place in Arizona is the Grand Canyon.",
+          "ru": "Самое известное место в Аризоне - это Большой каньон."
+        },
+        {
+          "en": "This deep river valley was made by the Colorado river cutting through the rock many thousands of years ago.",
+          "ru": "Эта глубокая долина реки была образована рекой Колорадо, прорезавшей скалу за многие тысячи лет."
+        },
+        {
+          "en": "Today it is 2,000 metres deep, 349 kilometres long, and between six and twenty-nine kilometres wide.",
+          "ru": "Сегодня она имеет глубину 2000 метров, длину 349 километров и ширину от шести до двадцати девяти километров."
+        },
+        {
+          "en": "You can walk down to the river, but it will take you two days to get there and back, and you must take plenty of water to drink.",
+          "ru": "Можно пройти к реке, но туда и обратно займет два дня, и вам нужно взять много воды."
+        },
+        {
+          "en": "You can also fly over it, and see the extraordinary shapes of the rocks.",
+          "ru": "Вы также можете лететь над ней и увидеть необычные формы скал."
+        },
+        {
+          "en": "Next to Arizona, the desert state of Nevada, is a centre for gambling.",
+          "ru": "Рядом с Аризоной, штат Невада, является центром азартных игр."
+        },
+        {
+          "en": "People make and lose thousands of dollars there, playing cards or other games.",
+          "ru": "Люди там зарабатывают и проигрывают тысячи долларов, играя в карты или другие игры."
+        },
+        {
+          "en": "The Black Hills of Dakota are famous for Mount Rushmore, where the faces of four American presidents: Washington, Jefferson, Lincoln, and Theodore Roosevelt were cut in the rock.",
+          "ru": "Черные холмы Дакоты славятся горой Рашмор, где на скале высечены лица четырех американских президентов: Вашингтона, Джефферсона, Линкольна и Теодора Рузвельта."
+        },
+        {
+          "en": "It took fourteen years, from 1927 to 1941.",
+          "ru": "Это заняло четырнадцать лет, с 1927 по 1941 год."
+        },
+        {
+          "en": "Yellowstone Park in Wyoming and Montana is famous for the hot water geyser that shoots up into the air, up to 115 metres high.",
+          "ru": "Национальный парк Йеллоустон в штатах Вайоминг и Монтана знаменит горячим гейзером, который бьет фонтаном в воздух, до 115 метров в высоту."
+        },
+        {
+          "en": "Salt Lake City, the chief city of Utah, is next to a lake that is much saltier than the sea.",
+          "ru": "Солт-Лейк-Сити, главный город штата Юта, находится рядом с озером, которое намного соленое, чем море."
+        },
+        {
+          "en": "Even if you haven't learned to swim, you could probably swim in this lake!",
+          "ru": "Даже если вы не умеете плавать, вы могли бы поплавать в этом озере!"
+        },
+        {
+          "en": "California is a state of differences.",
+          "ru": "Калифорния - штат контрастов."
+        },
+        {
+          "en": "It was hit by an earthquake and the fire which followed it in 1906.",
+          "ru": "В 1906 году ее потряс землетрясение, за которым последовал пожар."
+        },
+        {
+          "en": "There was a big earthquake in 1989 and everyone knows that one day, perhaps very soon, there will be another, but they continue living in San Francisco because life there is fun.",
+          "ru": "В 1989 году произошло еще одно сильное землетрясение, и все знают, что однажды, возможно, очень скоро, произойдет еще одно, но люди продолжают жить в Сан-Франциско, потому что жизнь там весела."
+        },
+        {
+          "en": "Los Angeles is the second biggest city in the USA.",
+          "ru": "Лос-Анджелес - второй по величине город в США."
+        },
+        {
+          "en": "It can take hours to drive from one side to the other - and people almost always drive!",
+          "ru": "Чтобы проехать из одной его части в другую, может уйти несколько часов - и люди почти всегда ездят на машинах!"
+        },
+        {
+          "en": "The number of cars means that the city has a problem with dirty air; it also has a lot of violence.",
+          "ru": "Из-за большого количества автомобилей город столкнулся с проблемой загрязнения воздуха; в нем также много насилия."
+        },
+        {
+          "en": "But visitors still come to see Disneyland, Hollywood, where films are made, and Beverley Hills, where you can look at the houses of famous film stars.",
+          "ru": "Но туристы все равно приезжают, чтобы посмотреть на Диснейленд, Голливуд, где снимаются фильмы, и Беверли-Хиллз, где можно полюбоваться домами знаменитых кинозвезд."
+        },
+        {
+          "en": "San Francisco is, many people think, one of the most beautiful cities in the world.",
+          "ru": "Многие считают Сан-Франциско одним из самых красивых городов мира."
+        },
+        {
+          "en": "It was nearly destroyed by an earthquake and the fire which followed it in 1906.",
+          "ru": "Он был почти разрушен землетрясением и пожаром, последовавшим за ним в 1906 году."
+        },
+        {
+          "en": "A Californian redwood tree San Francisco 13 North and South, East and West Travelling north Olympic Games from California, were held there you come to in 1996.",
+          "ru": "В Калифорнии, в Сан-Франциско, есть огромные секвойные деревья."
+        },
+        {
+          "en": "There Oregon and then are plenty of Washington.",
+          "ru": "Путешествуя на север, к Олимпийским играм, которые проходили в Калифорнии в 1996 году, вы попадете в Орегон, а затем в Вашингтон."
+        },
+        {
+          "en": "jobs, and people These states are think that, like cool and wet, Seattle, it is a but very comfortable city beautiful, with Charleston to live in.",
+          "ru": "В этих штатах много работы, и люди считают, что там, как и в Сиэтле, очень комфортно жить."
+        },
+        {
+          "en": "It is big forests and very different high mountains.",
+          "ru": "Это красивый город с большими лесами и высокими горами."
+        },
+        {
+          "en": "Since the 1980s, Seattle has become one of the most popular cities in America; it is the home of new music and coffee bars selling lots of different types of coffee; films and TV programmes are made about people who live in Seattle.",
+          "ru": "С 1980-х годов Сиэтл стал одним из самых популярных городов в Америке; он является родиной новой музыки и кофеен, где продают множество различных сортов кофе; о людях, живущих в Сиэтле, снимают фильмы и телепередачи."
+        },
+        {
+          "en": "A city that was once quiet is becoming crowded and expensive.",
+          "ru": "Город, который когда-то был тихим, становится переполненным и дорогим."
+        },
+        {
+          "en": "Away across the country is another city which has changed a lot in the last twenty years: Atlanta, Georgia.",
+          "ru": "В другом конце страны находится еще один город, который сильно изменился за последние двадцать лет: Атланта, штат Джорджия."
+        },
+        {
+          "en": "It is big and modern, with one of the busiest airports in the world",
+          "ru": "Это большой и современный город с одним из самых загруженных аэропортов в мире."
+        },
+        {
+          "en": "Cold, lonely Alaska is the largest state in the USA and is separated from the other states by Canada.",
+          "ru": "Холодная и одинокая Аляска — самый большой штат в США и отделена от других штатов Канадой."
+        },
+        {
+          "en": "The American government bought it from Russia in 1867 for $7.2 million and it became a state in 1959.",
+          "ru": "Американское правительство купило ее у России в 1867 году за 7,2 миллиона долларов, и она стала штатом в 1959 году."
+        },
+        {
+          "en": "People used to make money from fishing and hunting, and gold was found there too.",
+          "ru": "Раньше люди зарабатывали на жизнь рыболовством и охотой, а также там находили золото."
+        },
+        {
+          "en": "But today, it is important for its oil.",
+          "ru": "Но сегодня она важна благодаря своим нефтяным месторождениям."
+        },
+        {
+          "en": "North Nearly 4,000 kilometres Texas is the America's west of California lies Hawaii.",
+          "ru": "Северная Тексас, почти в 4000 километрах к западу от Калифорнии, находится рядом с Гавайями."
+        },
+        {
+          "en": "This group of beautiful islands state after Alaska.",
+          "ru": "Этот архипелаг из красивых островов стал пятидесятым штатом США в 1959 году."
+        },
+        {
+          "en": "There are still cowboys who work with cattle, but the modern state of Texas, like is in Alaska, is rich because of its oil.",
+          "ru": "Сегодня, помимо ковбоев, которые работают с рогатым скотом, штат Техас, как и Аляска, богат благодаря нефти."
+        },
+        {
+          "en": "The states of Maine, New Hampshire, Vermont, Massachusetts, Connecticut and Rhode Island are known as New England.",
+          "ru": "Штаты Мэн, Нью-Гэмпшир, Вермонт, Массачусетс, Коннектикут и Род-Айленд известны как Новая Англия."
+        },
+        {
+          "en": "Visitors go there to see the beautiful colours of the trees, which turn red, yellow and gold in the autumn.",
+          "ru": "Туристы приезжают туда, чтобы увидеть красивые цвета деревьев, которые осенью меняют свой цвет на красный, желтый и золотой."
+        },
+        {
+          "en": "Florida is known as the 'Sunshine State' because it is so warm and sunny.",
+          "ru": "Флорида известна как «Солнечный штат» потому что там так тепло и солнечно."
+        },
+        {
+          "en": "Many Americans choose to live in Florida when they retire.",
+          "ru": "Многие американцы предпочитают жить во Флориде после выхода на пенсию."
+        },
+        {
+          "en": "Oranges grow there, and visitors come to enjoy beach holidays.",
+          "ru": "Там растут апельсины, и туристы приезжают, чтобы насладиться пляжным отдыхом."
+        },
+        {
+          "en": "They can also visit Disneyworld and the Kennedy Space Center.",
+          "ru": "Они также могут посетить Диснейленд и Космический центр Кеннеди."
         }
       ]
     }
