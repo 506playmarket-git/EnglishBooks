@@ -8,12 +8,112 @@
       "title": "CHAPTER ONE",
       "sentences": [
         {
-          "en": "James Cameron won the Oscar for Best Picture for his 1997 movie Titanic.  The movie also won ten other Oscars. Cameron said, \"I'm the king of the world!\"  He later joked that \"size does matter.\" Cameron had dreamed of making this movie for a long time. He loved history and was always interested in the story of the Titanic. Cameron's earlier movies, like The Terminator and Aliens, were full of action. Titanic had plenty of action, too, but the heart of the movie was a love story. Cameron chose two young actors to play the lovers: Leonardo DiCaprio as Jack Dawson and Kate Winslet as Rose. DiCaprio was born in 1974 and became famous in the 1990s with movies like What's Eating Gilbert Grape? and This Boy's Life.  Winslet was also born in 1974 and wanted to act in the theater.  While Cameron was making the movie, not everyone was sure it would be a success. It took a long time to make, and the cost kept going up. It finally cost between $185,000,000 and $200,000,000.",
-          "ru": "Джеймс Кэмерон получил премию «Оскар» за лучшую картину за свой фильм 1997 года «Титаник». Фильм также получил десять других «Оскаров». Кэмерон сказал: «Я король мира!». Позже он пошутил: «Размер имеет значение». Кэмерон мечтал снять этот фильм долгое время. Он любил историю и всегда был заинтересован в истории «Титаника». Ранние фильмы Кэмерона, такие как «Терминатор» и «Чужие», были полны действия. «Титаник» тоже был полон действия, но сердце фильма было любовной историей. Кэмерон выбрал двух молодых актеров, чтобы сыграть влюбленных: Леонардо ДиКаприо в роли Джека Доусона и Кейт Уинслет в роли Роуз. ДиКаприо родился в 1974 году и стал знаменитым в 1990-х годах с фильмами, такими как «Что съедает Гилберт Грейп?» и «Эта жизнь мальчика». Уинслет также родилась в 1974 году и хотела сниматься в театре. Пока Кэмерон снимал фильм, не все были уверены в его успехе. Съемки заняли много времени, и стоимость постоянно увеличивалась. В конечном итоге она составила от 185 до 200 миллионов долларов."
+          "en": "James Cameron won the Oscar for Best Picture for his 1997 movie Titanic.",
+          "ru": "Джеймс Кэмерон получил премию «Оскар» за лучшую картину за свой фильм 1997 года «Титаник»."
         },
         {
-          "en": "The movie's opening was changed from summer of 1997 to December. Many newspapers and magazines wrote stories about the movie like \"Titanic Sinks\". Titanic was more expensive than any other movie: For the first part, Cameron filmed the real Titanic at the bottom of the ocean. He had to go down to the ship in a submarine twelve times. Cameron filmed most of the movie on a model that was almost as big as the Titanic. He wanted everything on the ship to be like the real Titanic. Clothes, furniture, machines - everything had to be exactly right. Not all newspapers and magazines liked the movie. One called it \"dead in the water\". But people around the world loved it. The world's most expensive movie became the biggest success. It earned over $1,600,000,000!",
-          "ru": "Премьера фильма была перенесена с лета 1997 года на декабрь. Многие газеты и журналы писали о фильме, например, «Титаник тонет». «Титаник» был дороже любого другого фильма: для первой части Кэмерон снимал настоящий «Титаник» на дне океана. Ему пришлось спускаться к кораблю в подводной лодке двенадцать раз. Кэмерон снял большую часть фильма на макете, который был почти таким же большим, как «Титаник». Он хотел, чтобы все на корабле было похоже на настоящий «Титаник». Одежда, мебель, машины - все должно было быть точно так же. Не все газеты и журналы понравились фильму. Один назвал его «мертвым в воде». Но люди по всему миру его любили. Самый дорогой фильм в мире стал самым большим успехом. Он заработал более 1 600 000 000 долларов!"
+          "en": "The movie also won ten other Oscars.",
+          "ru": "Фильм также получил десять других «Оскаров»."
+        },
+        {
+          "en": "Cameron said, \"I'm the king of the world!\"",
+          "ru": "Кэмерон сказал: «Я король мира!»."
+        },
+        {
+          "en": "He later joked that \"size does matter.\"",
+          "ru": "Позже он пошутил: «Размер имеет значение»."
+        },
+        {
+          "en": "Cameron had dreamed of making this movie for a long time.",
+          "ru": "Кэмерон мечтал снять этот фильм долгое время."
+        },
+        {
+          "en": "He loved history and was always interested in the story of the Titanic.",
+          "ru": "Он любил историю и всегда был заинтересован в истории «Титаника»."
+        },
+        {
+          "en": "Cameron's earlier movies, like The Terminator and Aliens, were full of action.",
+          "ru": "Ранние фильмы Кэмерона, такие как «Терминатор» и «Чужие», были полны действия."
+        },
+        {
+          "en": "Titanic had plenty of action, too, but the heart of the movie was a love story.",
+          "ru": "«Титаник» тоже был полон действия, но сердце фильма было любовной историей."
+        },
+        {
+          "en": "Cameron chose two young actors to play the lovers: Leonardo DiCaprio as Jack Dawson and Kate Winslet as Rose.",
+          "ru": "Кэмерон выбрал двух молодых актеров, чтобы сыграть влюбленных: Леонардо ДиКаприо в роли Джека Доусона и Кейт Уинслет в роли Роуз."
+        },
+        {
+          "en": "DiCaprio was born in 1974 and became famous in the 1990s with movies like What's Eating Gilbert Grape? and This Boy's Life.",
+          "ru": "ДиКаприо родился в 1974 году и стал знаменитым в 1990-х годах с фильмами, такими как «Что съедает Гилберт Грейп?» и «Эта жизнь мальчика»."
+        },
+        {
+          "en": "Winslet was also born in 1974 and wanted to act in the theater.",
+          "ru": "Уинслет также родилась в 1974 году и хотела сниматься в театре."
+        },
+        {
+          "en": "While Cameron was making the movie, not everyone was sure it would be a success.",
+          "ru": "Пока Кэмерон снимал фильм, не все были уверены в его успехе."
+        },
+        {
+          "en": "It took a long time to make, and the cost kept going up.",
+          "ru": "Съемки заняли много времени, и стоимость постоянно увеличивалась."
+        },
+        {
+          "en": "It finally cost between $185,000,000 and $200,000,000.",
+          "ru": "В конечном итоге она составила от 185 до 200 миллионов долларов."
+        },
+        {
+          "en": "The movie's opening was changed from summer of 1997 to December.",
+          "ru": "Премьера фильма была перенесена с лета 1997 года на декабрь."
+        },
+        {
+          "en": "Many newspapers and magazines wrote stories about the movie like \"Titanic Sinks\".",
+          "ru": "Многие газеты и журналы писали о фильме, например, «Титаник тонет»."
+        },
+        {
+          "en": "Titanic was more expensive than any other movie:",
+          "ru": "«Титаник» был дороже любого другого фильма:"
+        },
+        {
+          "en": "For the first part, Cameron filmed the real Titanic at the bottom of the ocean.",
+          "ru": "Для первой части Кэмерон снимал настоящий «Титаник» на дне океана."
+        },
+        {
+          "en": "He had to go down to the ship in a submarine twelve times.",
+          "ru": "Ему пришлось спускаться к кораблю в подводной лодке двенадцать раз."
+        },
+        {
+          "en": "Cameron filmed most of the movie on a model that was almost as big as the Titanic.",
+          "ru": "Кэмерон снял большую часть фильма на макете, который был почти таким же большим, как «Титаник»."
+        },
+        {
+          "en": "He wanted everything on the ship to be like the real Titanic.",
+          "ru": "Он хотел, чтобы все на корабле было похоже на настоящий «Титаник»."
+        },
+        {
+          "en": "Clothes, furniture, machines - everything had to be exactly right.",
+          "ru": "Одежда, мебель, машины - все должно было быть точно так же."
+        },
+        {
+          "en": "Not all newspapers and magazines liked the movie.",
+          "ru": "Не все газеты и журналы понравились фильму."
+        },
+        {
+          "en": "One called it \"dead in the water\".",
+          "ru": "Один назвал его «мертвым в воде»."
+        },
+        {
+          "en": "But people around the world loved it.",
+          "ru": "Но люди по всему миру его любили."
+        },
+        {
+          "en": "The world's most expensive movie became the biggest success.",
+          "ru": "Самый дорогой фильм в мире стал самым большим успехом."
+        },
+        {
+          "en": "It earned over $1,600,000,000!",
+          "ru": "Он заработал более 1 600 000 000 долларов!"
         }
       ]
     },
@@ -21,16 +121,184 @@
       "title": "CHAPTER TWO",
       "sentences": [
         {
-          "en": "In the 1900s, more and more people wanted to travel across the Atlantic Ocean. The ships became bigger and better, as ship companies fought hard for customers. In 1907, the White Star Line decided to build the biggest and the best of all. The company planned to make three ships. Their names said a lot about them - Olympic, Titanic, and Gigantic. Next to the Titanic, most other ships seemed small. It was 269 meters (882 feet) long. At the time, the tallest building in the world was only 229 meters (750 feet). Everyone thought that the ship was also very safe. There were sixteen compartments. In an accident, big metal doors could close and then no water could get from one compartment to another. The ship was even able to float with the first four compartments full of water! The Titanic became the famous \"unsinkable ship\". Nobody seemed to worry about another important fact. The ship could carry more than 3,000 passengers, but it only had lifeboats for 1,178 people.",
-          "ru": "В 1900-х годах все больше людей хотели путешествовать через Атлантический океан. Суда становились все больше и лучше, так как компании, занимающиеся судоходством, боролись за клиентов. В 1907 году компания White Star Line решила построить самый большой и лучший из всех. Компания планировала построить три судна. Их имена говорили многое о них - Олимпийский, Титаник и Гигантский. Рядом с Титаником большинство других судов казались маленькими. Его длина составляла 269 метров (882 фута). В то время самый высокий небоскреб в мире был всего 229 метров (750 футов). Все считали, что корабль также очень безопасен. На нем было шестнадцать отсеков. В случае аварии большие металлические двери могли закрыться, и вода не могла попасть из одного отсека в другой. Корабль даже мог плавать, если первые четыре отсека были заполнены водой! Титаник стал знаменитым «непотопляемым кораблем». Никто не беспокоился о другом важном факте. Корабль мог перевозить более 3000 пассажиров, но у него было только 1178 спасательных шлюпок."
+          "en": "In the 1900s, more and more people wanted to travel across the Atlantic Ocean.",
+          "ru": "В 1900-х годах все больше людей хотели путешествовать через Атлантический океан."
         },
         {
-          "en": "A few strange things happened before the Titanic sailed for the first time in 1912. In 1898, Morgan Robertson wrote a book called Futility or The Wreck on the Titan. The book told the story of a ship crossing the Atlantic. It hit an iceberg and sank. Almost all of the passengers died because there weren't enough lifeboats. Six years earlier, in 1892, William T. Stead wrote From the Old World to the New. In that story, too, a ship hit an iceberg and sank. Another ship picked up the survivors. The captain's name was E. J. Smith - the name of the Titanic's captain. Twenty years later, Stead traveled on the real Titanic. He didn't survive. The Adelmans were planning to return to America on the Titanic. Suddenly, Mrs. Adelman had a terrible feeling of danger. She and her husband didn't travel on the Titanic. Mrs. Blanche Marshall watched the Titanic from an island near Southampton. \"That ship is going to sink before it reaches America,\" she said. \"I can see hundreds of people in the icy water.\" The Titanic left Southampton, on the south coast of England, at noon on April 10, 1912. Even at the start of the trip, the Titanic had bad luck. There was almost an accident in the first minutes of the trip. The danger passed, but for some people this was a bad start to the famous ship's first trip across the Atlantic. Some people said, \"It's bad luck!\"",
-          "ru": "Задолго до первого плавания Титаника в 1912 году произошло несколько странных событий. В 1898 году Морган Робертсон написал книгу под названием «Безнадежность или Катастрофа на Титане». Книга рассказывала историю корабля, пересекающего Атлантику. Он столкнулся с айсбергом и затонул. Почти все пассажиры погибли, потому что не было достаточно спасательных шлюпок. Шесть лет раньше, в 1892 году, Уильям Т. Стилл написал книгу «Из Старого Света в Новый». И в этой истории корабль тоже столкнулся с айсбергом и затонул. Другой корабль подобрал выживших. Капитан звался Э. Дж. Смит - так же, как капитан Титаника. Двадцать лет спустя Стилл путешествовал на настоящем Титанике. Он не выжил. У семейства Адельман были планы вернуться в Америку на Титанике. Вдруг у миссис Адельман возникло ужасное предчувствие опасности. Она и ее муж не отправились на Титаник. Миссис Бланш Маршалл наблюдала за Титаником с острова неподалеку от Саутгемптона. «Этот корабль затонет, прежде чем достигнет Америки», - сказала она. «Я вижу сотни людей в ледяной воде». Титаник отплыл из Саутгемптона, на южном побережье Англии, в полдень 10 апреля 1912 года. Даже в самом начале путешествия Титаник испытывал невезение. В первые минуты плавания чуть не произошло авария. Опасность миновала, но для некоторых людей это был плохой старт для первого путешествия знаменитого корабля через Атлантику. Некоторые говорили: «Это дурная примета!»"
+          "en": "The ships became bigger and better, as ship companies fought hard for customers.",
+          "ru": "Суда становились все больше и лучше, так как компании, занимающиеся судоходством, боролись за клиентов."
         },
         {
-          "en": "A The Titanic sailed past two other ships, the Oceanic and the New York. B Because the Titanic was so big, the New York was pulled closer toward it. The ropes broke on the smaller ship. It began to float toward the Titanic. C Luckily, a small boat was able to tie a rope onto the New York. It pulled the smaller ship out of the way. At this time of year, there was also a danger of icebergs in the North Atlantic. But the Titanic's captain, Edward Smith, wasn't really worried about ice - this was the unsinkable Titanic!",
-          "ru": "Титаник проплыл мимо двух других кораблей, Океанического и Нью-Йорка.  Из-за того, что Титаник был таким большим, Нью-Йорк был притянут к нему.  Канат на меньшем корабле порвался. Он начал двигаться к Титанику. К счастью, небольшой корабль смог привязать канат к Нью-Йорку. Он вытащил меньший корабль из-под пути. В это время года в Северной Атлантике также существовала опасность столкнуться с айсбергами. Но капитан Титаника Эдвард Смит не был особенно обеспокоен льдом - это был непотопляемый Титаник!"
+          "en": "In 1907, the White Star Line decided to build the biggest and the best of all.",
+          "ru": "В 1907 году компания White Star Line решила построить самый большой и лучший из всех."
+        },
+        {
+          "en": "The company planned to make three ships.",
+          "ru": "Компания планировала построить три судна."
+        },
+        {
+          "en": "Their names said a lot about them - Olympic, Titanic, and Gigantic.",
+          "ru": "Их имена говорили многое о них - Олимпийский, Титаник и Гигантский."
+        },
+        {
+          "en": "Next to the Titanic, most other ships seemed small.",
+          "ru": "Рядом с Титаником большинство других судов казались маленькими."
+        },
+        {
+          "en": "It was 269 meters (882 feet) long.",
+          "ru": "Его длина составляла 269 метров (882 фута)."
+        },
+        {
+          "en": "At the time, the tallest building in the world was only 229 meters (750 feet).",
+          "ru": "В то время самый высокий небоскреб в мире был всего 229 метров (750 футов)."
+        },
+        {
+          "en": "Everyone thought that the ship was also very safe.",
+          "ru": "Все считали, что корабль также очень безопасен."
+        },
+        {
+          "en": "There were sixteen compartments.",
+          "ru": "На нем было шестнадцать отсеков."
+        },
+        {
+          "en": "In an accident, big metal doors could close and then no water could get from one compartment to another.",
+          "ru": "В случае аварии большие металлические двери могли закрыться, и вода не могла попасть из одного отсека в другой."
+        },
+        {
+          "en": "The ship was even able to float with the first four compartments full of water!",
+          "ru": "Корабль даже мог плавать, если первые четыре отсека были заполнены водой!"
+        },
+        {
+          "en": "The Titanic became the famous \"unsinkable ship\".",
+          "ru": "Титаник стал знаменитым «непотопляемым кораблем»."
+        },
+        {
+          "en": "Nobody seemed to worry about another important fact.",
+          "ru": "Никто не беспокоился о другом важном факте."
+        },
+        {
+          "en": "The ship could carry more than 3,000 passengers, but it only had lifeboats for 1,178 people.",
+          "ru": "Корабль мог перевозить более 3000 пассажиров, но у него было только 1178 спасательных шлюпок."
+        },
+        {
+          "en": "A few strange things happened before the Titanic sailed for the first time in 1912.",
+          "ru": "Задолго до первого плавания Титаника в 1912 году произошло несколько странных событий."
+        },
+        {
+          "en": "In 1898, Morgan Robertson wrote a book called Futility or The Wreck on the Titan.",
+          "ru": "В 1898 году Морган Робертсон написал книгу под названием «Безнадежность или Катастрофа на Титане»."
+        },
+        {
+          "en": "The book told the story of a ship crossing the Atlantic.",
+          "ru": "Книга рассказывала историю корабля, пересекающего Атлантику."
+        },
+        {
+          "en": "It hit an iceberg and sank.",
+          "ru": "Он столкнулся с айсбергом и затонул."
+        },
+        {
+          "en": "Almost all of the passengers died because there weren't enough lifeboats.",
+          "ru": "Почти все пассажиры погибли, потому что не было достаточно спасательных шлюпок."
+        },
+        {
+          "en": "Six years earlier, in 1892, William T. Stead wrote From the Old World to the New.",
+          "ru": "Шесть лет раньше, в 1892 году, Уильям Т. Стилл написал книгу «Из Старого Света в Новый»."
+        },
+        {
+          "en": "In that story, too, a ship hit an iceberg and sank.",
+          "ru": "И в этой истории корабль тоже столкнулся с айсбергом и затонул."
+        },
+        {
+          "en": "Another ship picked up the survivors.",
+          "ru": "Другой корабль подобрал выживших."
+        },
+        {
+          "en": "The captain's name was E. J. Smith - the name of the Titanic's captain.",
+          "ru": "Капитан звался Э. Дж. Смит - так же, как капитан Титаника."
+        },
+        {
+          "en": "Twenty years later, Stead traveled on the real Titanic.",
+          "ru": "Двадцать лет спустя Стилл путешествовал на настоящем Титанике."
+        },
+        {
+          "en": "He didn't survive.",
+          "ru": "Он не выжил."
+        },
+        {
+          "en": "The Adelmans were planning to return to America on the Titanic.",
+          "ru": "У семейства Адельман были планы вернуться в Америку на Титанике."
+        },
+        {
+          "en": "Suddenly, Mrs. Adelman had a terrible feeling of danger.",
+          "ru": "Вдруг у миссис Адельман возникло ужасное предчувствие опасности."
+        },
+        {
+          "en": "She and her husband didn't travel on the Titanic.",
+          "ru": "Она и ее муж не отправились на Титаник."
+        },
+        {
+          "en": "Mrs. Blanche Marshall watched the Titanic from an island near Southampton.",
+          "ru": "Миссис Бланш Маршалл наблюдала за Титаником с острова неподалеку от Саутгемптона."
+        },
+        {
+          "en": "\"That ship is going to sink before it reaches America,\" she said.",
+          "ru": "\"Этот корабль затонет, прежде чем достигнет Америки\" - сказала она."
+        },
+        {
+          "en": "\"I can see hundreds of people in the icy water.\"",
+          "ru": "«Я вижу сотни людей в ледяной воде»."
+        },
+        {
+          "en": "The Titanic left Southampton, on the south coast of England, at noon on April 10, 1912.",
+          "ru": "Титаник отплыл из Саутгемптона, на южном побережье Англии, в полдень 10 апреля 1912 года."
+        },
+        {
+          "en": "Even at the start of the trip, the Titanic had bad luck.",
+          "ru": "Даже в самом начале путешествия Титаник испытывал невезение."
+        },
+        {
+          "en": "There was almost an accident in the first minutes of the trip.",
+          "ru": "В первые минуты плавания чуть не произошло авария."
+        },
+        {
+          "en": "The danger passed, but for some people this was a bad start to the famous ship's first trip across the Atlantic.",
+          "ru": "Опасность миновала, но для некоторых людей это был плохой старт для первого путешествия знаменитого корабля через Атлантику."
+        },
+        {
+          "en": "Some people said, \"It's bad luck!\"",
+          "ru": "Некоторые говорили: «Это дурная примета!»"
+        },
+        {
+          "en": "A The Titanic sailed past two other ships, the Oceanic and the New York.",
+          "ru": "Титаник проплыл мимо двух других кораблей, Океанического и Нью-Йорка."
+        },
+        {
+          "en": "B Because the Titanic was so big, the New York was pulled closer toward it.",
+          "ru": "Из-за того, что Титаник был таким большим, Нью-Йорк был притянут к нему."
+        },
+        {
+          "en": "The ropes broke on the smaller ship.",
+          "ru": "Канат на меньшем корабле порвался."
+        },
+        {
+          "en": "It began to float toward the Titanic.",
+          "ru": "Он начал двигаться к Титанику."
+        },
+        {
+          "en": "C Luckily, a small boat was able to tie a rope onto the New York.",
+          "ru": "К счастью, небольшой корабль смог привязать канат к Нью-Йорку."
+        },
+        {
+          "en": "It pulled the smaller ship out of the way.",
+          "ru": "Он вытащил меньший корабль из-под пути."
+        },
+        {
+          "en": "At this time of year, there was also a danger of icebergs in the North Atlantic.",
+          "ru": "В это время года в Северной Атлантике также существовала опасность столкнуться с айсбергами."
+        },
+        {
+          "en": "But the Titanic's captain, Edward Smith, wasn't really worried about ice - this was the unsinkable Titanic!",
+          "ru": "Но капитан Титаника Эдвард Смит не был особенно обеспокоен льдом - это был непотопляемый Титаник!"
         }
       ]
     },
@@ -38,12 +306,124 @@
       "title": "CHAPTER THREE",
       "sentences": [
         {
-          "en": "The Titanic was able to carry more than 3,000 people, but there were only 2,207 people on the ship for its first trip. First class: 322 passengers Second class: 275 passengers Third class: 712 passengers Crew: 898 people The different classes didn't mix on the ship. They slept, lived, and ate on different decks. Of course, the first-class passengers were on the higher decks. The second-class passengers were in the middle. Then came the third-class passengers, at the bottom.  The White Star Line called the Titanic \"the Queen of the Ocean. For first-class passengers, life on the Titanic was as comfortable as life in the most expensive hotels in Europe and America. There were hundreds of servants to look after them. Their private rooms were large and comfortable. They could enjoy a swimming pool, a library, Turkish baths, and excellent restaurants and bars. Some of the richest people in the world were on the ship. In fact, American John Jacob Astor IV was possibly the richest of all. In 1912 he had $87 million. (That is more than $1,500,000,000 today.) Bruce Ismay, the president of the White Star Line and Thomas Andrews, the ship's builder, were also on the Titanic. Life for the passengers in second class was comfortable, too. In fact, second class on the Titanic was as nice as first-class travel on many other ships.",
-          "ru": "Титаник мог перевозить более 3000 человек, но в его первом рейсе на борту находилось только 2207 человек. Первый класс: 322 пассажира Второй класс: 275 пассажиров Третий класс: 712 пассажиров Экипаж: 898 человек Разные классы не перемешивались на корабле. Они спали, жили и ели на разных палубах. Конечно, пассажиры первого класса находились на верхних палубах. Пассажиры второго класса были посередине. А затем шли пассажиры третьего класса, на самом низу.  Белая Звезда назвала Титаник «Королевой океана». Для пассажиров первого класса жизнь на Титанике была такой же комфортной, как и в самых дорогих отелях Европы и Америки. Их обслуживали сотни слуг. Их частные номера были просторными и удобными. Они могли пользоваться бассейном, библиотекой, турецкими банями, а также отличными ресторанами и барами. На корабле находились некоторые из богатейших людей в мире. На самом деле, американский Джон Якоб Астор IV был, возможно, самым богатым из всех. В 1912 году у него было 87 миллионов долларов. (Это более 1 500 000 000 долларов сегодня.) Брюс Исмай, президент Белой Звезды, и Томас Эндрюс, строитель корабля, также находились на борту Титаника. Жизнь для пассажиров второго класса тоже была комфортной. Фактически, второй класс на Титанике был таким же хорошим, как и первый класс на многих других кораблях."
+          "en": "The Titanic was able to carry more than 3,000 people, but there were only 2,207 people on the ship for its first trip.",
+          "ru": "Титаник мог перевозить более 3000 человек, но в его первом рейсе на борту находилось только 2207 человек."
         },
         {
-          "en": "These passengers also had a library and a few bars. They, too, could walk around on an open deck and enjoy views of the ocean. Third Class More than half of the passengers were in third class. Of course, life on these decks wasn't as comfortable. But the rooms were clean and bright. More than 100 of the third-class passengers were from Ireland. The others came from many different countries in Europe. Most of them had the same dream. They were leaving their problems in their own countries. For them, the United States of America was the promise of a new life.",
-          "ru": "У этих пассажиров также была библиотека и несколько баров. Они тоже могли гулять по открытой палубе и любоваться видами океана. Третий класс Больше половины пассажиров находились в третьем классе. Конечно, жизнь на этих палубах была не такой комфортной. Но комнаты были чистыми и светлыми. Более 100 пассажиров третьего класса были из Ирландии. Другие приехали из многих разных стран Европы. Большинство из них имели одну и ту же мечту. Они покидали свои проблемы в своих странах. Для них Соединенные Штаты Америки были обещанием новой жизни."
+          "en": "First class: 322 passengers Second class: 275 passengers Third class: 712 passengers Crew: 898 people",
+          "ru": "Первый класс: 322 пассажира Второй класс: 275 пассажиров Третий класс: 712 пассажиров Экипаж: 898 человек"
+        },
+        {
+          "en": "The different classes didn't mix on the ship.",
+          "ru": "Разные классы не перемешивались на корабле."
+        },
+        {
+          "en": "They slept, lived, and ate on different decks.",
+          "ru": "Они спали, жили и ели на разных палубах."
+        },
+        {
+          "en": "Of course, the first-class passengers were on the higher decks.",
+          "ru": "Конечно, пассажиры первого класса находились на верхних палубах."
+        },
+        {
+          "en": "The second-class passengers were in the middle.",
+          "ru": "Пассажиры второго класса были посередине."
+        },
+        {
+          "en": "Then came the third-class passengers, at the bottom.",
+          "ru": "А затем шли пассажиры третьего класса, на самом низу."
+        },
+        {
+          "en": "The White Star Line called the Titanic \"the Queen of the Ocean.",
+          "ru": "Белая Звезда назвала Титаник «Королевой океана»."
+        },
+        {
+          "en": "For first-class passengers, life on the Titanic was as comfortable as life in the most expensive hotels in Europe and America.",
+          "ru": "Для пассажиров первого класса жизнь на Титанике была такой же комфортной, как и в самых дорогих отелях Европы и Америки."
+        },
+        {
+          "en": "There were hundreds of servants to look after them.",
+          "ru": "Их обслуживали сотни слуг."
+        },
+        {
+          "en": "Their private rooms were large and comfortable.",
+          "ru": "Их частные номера были просторными и удобными."
+        },
+        {
+          "en": "They could enjoy a swimming pool, a library, Turkish baths, and excellent restaurants and bars.",
+          "ru": "Они могли пользоваться бассейном, библиотекой, турецкими банями, а также отличными ресторанами и барами."
+        },
+        {
+          "en": "Some of the richest people in the world were on the ship.",
+          "ru": "На корабле находились некоторые из богатейших людей в мире."
+        },
+        {
+          "en": "In fact, American John Jacob Astor IV was possibly the richest of all.",
+          "ru": "На самом деле, американский Джон Якоб Астор IV был, возможно, самым богатым из всех."
+        },
+        {
+          "en": "In 1912 he had $87 million.",
+          "ru": "В 1912 году у него было 87 миллионов долларов."
+        },
+        {
+          "en": "(That is more than $1,500,000,000 today.)",
+          "ru": "(Это более 1 500 000 000 долларов сегодня.)"
+        },
+        {
+          "en": "Bruce Ismay, the president of the White Star Line and Thomas Andrews, the ship's builder, were also on the Titanic.",
+          "ru": "Брюс Исмай, президент Белой Звезды, и Томас Эндрюс, строитель корабля, также находились на борту Титаника."
+        },
+        {
+          "en": "Life for the passengers in second class was comfortable, too.",
+          "ru": "Жизнь для пассажиров второго класса тоже была комфортной."
+        },
+        {
+          "en": "In fact, second class on the Titanic was as nice as first-class travel on many other ships.",
+          "ru": "Фактически, второй класс на Титанике был таким же хорошим, как и первый класс на многих других кораблях."
+        },
+        {
+          "en": "These passengers also had a library and a few bars.",
+          "ru": "У этих пассажиров также была библиотека и несколько баров."
+        },
+        {
+          "en": "They, too, could walk around on an open deck and enjoy views of the ocean.",
+          "ru": "Они тоже могли гулять по открытой палубе и любоваться видами океана."
+        },
+        {
+          "en": "Third Class",
+          "ru": "Третий класс"
+        },
+        {
+          "en": "More than half of the passengers were in third class.",
+          "ru": "Больше половины пассажиров находились в третьем классе."
+        },
+        {
+          "en": "Of course, life on these decks wasn't as comfortable.",
+          "ru": "Конечно, жизнь на этих палубах была не такой комфортной."
+        },
+        {
+          "en": "But the rooms were clean and bright.",
+          "ru": "Но комнаты были чистыми и светлыми."
+        },
+        {
+          "en": "More than 100 of the third-class passengers were from Ireland.",
+          "ru": "Более 100 пассажиров третьего класса были из Ирландии."
+        },
+        {
+          "en": "The others came from many different countries in Europe.",
+          "ru": "Другие приехали из многих разных стран Европы."
+        },
+        {
+          "en": "Most of them had the same dream.",
+          "ru": "Большинство из них имели одну и ту же мечту."
+        },
+        {
+          "en": "They were leaving their problems in their own countries.",
+          "ru": "Они покидали свои проблемы в своих странах."
+        },
+        {
+          "en": "For them, the United States of America was the promise of a new life.",
+          "ru": "Для них Соединенные Штаты Америки были обещанием новой жизни."
         }
       ]
     },
@@ -51,8 +431,84 @@
       "title": "Part one",
       "sentences": [
         {
-          "en": "Seventeen-year-old Jack Thayer was on the Titanic after a vacation in Europe with his parents. 'I don't think I'll be bored on this ship! He used the ships swimming pool every day. 'A ship with a swimming pool! On Sunday evening, while his parents ate dinner with the Captain, Jack ate alone. 'Excuse me. Can I have a light? 'Of course. The two young men talked for a long time. 'This ship's wonderful, isn't it? The Man's name traveling home to America, too. 'I was on a ship that sank once. It was near Alaska. 'I must go to my room. My parents will be worried. Good night, Milton. 'See you tomorrow, Jack. That night... 'That's strange. The ship has stopped. 'What's wrong? 'Something's happened. I'm going out on deck to see the fun! 'I'll join you in a minute, Jack. 'We hit an iceberg. I'm sure of it. 'An iceberg!",
-          "ru": "Семнадцатилетний Джек Тейер находился на Титанике после отдыха в Европе с родителями. 'Я не думаю, что буду скучать на этом корабле! Он каждый день пользовался бассейном корабля. 'Корабль с бассейном! В воскресенье вечером, пока его родители ужинали с капитаном, Джек ел один. 'Извините, можно зажечь сигарету? 'Конечно. Два молодых человека долго разговаривали. 'Этот корабль замечательный, не так ли? Человек ехал домой в Америку. 'Я был на корабле, который когда-то затонул. Это было у берегов Аляски. 'Мне нужно идти в свою комнату. Мои родители беспокоится. Спокойной ночи, Милтон. 'До завтра, Джек. В ту ночь... 'Это странно. Корабль остановился. 'Что случилось? 'Что-то случилось. Я иду на палубу посмотреть на развлечение! 'Я присоединюсь к тебе через минуту, Джек. 'Мы столкнулись с айсбергом. Я уверен в этом. 'Айсберг!"
+          "en": "Seventeen-year-old Jack Thayer was on the Titanic after a vacation in Europe with his parents.",
+          "ru": "Семнадцатилетний Джек Тейер находился на Титанике после отдыха в Европе с родителями."
+        },
+        {
+          "en": "'I don't think I'll be bored on this ship!'",
+          "ru": "'Я не думаю, что буду скучать на этом корабле!'"
+        },
+        {
+          "en": "He used the ships swimming pool every day.",
+          "ru": "Он каждый день пользовался бассейном корабля."
+        },
+        {
+          "en": "'A ship with a swimming pool!'",
+          "ru": "'Корабль с бассейном!'"
+        },
+        {
+          "en": "On Sunday evening, while his parents ate dinner with the Captain, Jack ate alone.",
+          "ru": "В воскресенье вечером, пока его родители ужинали с капитаном, Джек ел один."
+        },
+        {
+          "en": "'Excuse me. Can I have a light?'",
+          "ru": "'Извините, можно зажечь сигарету?'"
+        },
+        {
+          "en": "'Of course.'",
+          "ru": "'Конечно.'"
+        },
+        {
+          "en": "The two young men talked for a long time.",
+          "ru": "Два молодых человека долго разговаривали."
+        },
+        {
+          "en": "'This ship's wonderful, isn't it?'",
+          "ru": "'Этот корабль замечательный, не так ли?'"
+        },
+        {
+          "en": "The Man's name traveling home to America, too.",
+          "ru": "Человек ехал домой в Америку."
+        },
+        {
+          "en": "'I was on a ship that sank once. It was near Alaska.",
+          "ru": "'Я был на корабле, который когда-то затонул. Это было у берегов Аляски."
+        },
+        {
+          "en": "'I must go to my room. My parents will be worried. Good night, Milton.'",
+          "ru": "'Мне нужно идти в свою комнату. Мои родители беспокоится. Спокойной ночи, Милтон.'"
+        },
+        {
+          "en": "'See you tomorrow, Jack.'",
+          "ru": "'До завтра, Джек.'"
+        },
+        {
+          "en": "That night...",
+          "ru": "В ту ночь..."
+        },
+        {
+          "en": "'That's strange. The ship has stopped.'",
+          "ru": "'Это странно. Корабль остановился.'"
+        },
+        {
+          "en": "'What's wrong?'",
+          "ru": "'Что случилось?'"
+        },
+        {
+          "en": "'Something's happened. I'm going out on deck to see the fun!'",
+          "ru": "'Что-то случилось. Я иду на палубу посмотреть на развлечение!'"
+        },
+        {
+          "en": "'I'll join you in a minute, Jack.'",
+          "ru": "'Я присоединюсь к тебе через минуту, Джек.'"
+        },
+        {
+          "en": "'We hit an iceberg. I'm sure of it.'",
+          "ru": "'Мы столкнулись с айсбергом. Я уверен в этом."
+        },
+        {
+          "en": "'An iceberg!'",
+          "ru": "'Айсберг!'"
         }
       ]
     },
@@ -60,20 +516,284 @@
       "title": "CHAPTER FOUR",
       "sentences": [
         {
-          "en": "On Sunday, April 14, while the passengers enjoyed life on the Titanic, radio operators Jack Phillips and Harold Bride were busy. Many passengers wanted to send personal messages to friends and relatives on land. But Phillips and Bride were receiving messages from other ships also. Early in the afternoon, Phillips received an ice warning from a ship called the Baltic. It was the third warning of the day. The message was taken to the bridge, but Captain Smith didn't show it to his officers until 7:15 P.M.  It was a cold, clear evening now. Seeing the message about ice, Second Officer Lightoller told the lookouts to watch carefully for icebergs. In the radio room, Jack Phillips took another message about icebergs ahead. It never reached the bridge. Phillips put it down on his desk and continued with his work. Phillips received another message. This one was from a ship called the Californian. The ship couldn't move through the ice. \"Shut up, shut up,\" Philips said. \"I'm busy. Lookouts Frederick Fleet and Reginald Lee were cold and tired. Suddenly, Fleet saw a large, black shape in the ocean. He rang the warning three times and telephoned the bridge. \"Iceberg right ahead,\" he told Sixth Officer James Moody. On the bridge, First Officer William Murdoch had to act fast.",
-          "ru": "В воскресенье, 14 апреля, пока пассажиры наслаждались жизнью на борту «Титаника», радиооператоры Джек Филлипс и Харрольд Брайд были заняты. Многие пассажиры хотели отправить личные сообщения друзьям и родственникам на суше. Но Филлипс и Брайд также получали сообщения от других кораблей.  В начале послеполуденного времени Филлипс получил предупреждение о льдах от корабля, названного «Балтиком». Это было третье предупреждение за день. Сообщение было передано на мостик, но капитан Смит не показал его своим офицерам до 19:15. К 20:40 наступила холодная ясная вечер. Увидев сообщение о льдах, второй помощник Лайтхоллер велел наблюдателям внимательно следить за айсбергами. В радиоруме Джек Филлипс получил еще одно сообщение о айсбергах впереди. Оно так и не дошло до мостика. Филлипс положил его на свой стол и продолжил свою работу. В 23:00 Филлипс получил еще одно сообщение. Это было от корабля, названного «Калифорниа». Корабль не мог продвигаться сквозь лед. «Заткнитесь, заткнитесь», - сказал Филлипс. «Я занят». В 23:40 Наблюдатели Фредерик Флит и Реджинальд Ли были холодны и уставшими. Вдруг Флит увидел большую черную форму в океане. Он трижды позвонил в тревогу и позвонил на мостик. «Айсберг прямо впереди», - сказал он шестому помощнику Джеймсу Муди. На мостике старший помощник Уильям Мёрдок должен был действовать быстро."
+          "en": "On Sunday, April 14, while the passengers enjoyed life on the Titanic, radio operators Jack Phillips and Harold Bride were busy.",
+          "ru": "В воскресенье, 14 апреля, пока пассажиры наслаждались жизнью на борту «Титаника», радиооператоры Джек Филлипс и Харрольд Брайд были заняты."
         },
         {
-          "en": "He turned the ship left, hoping to miss the iceberg, he also ordered the crew to stop the ship. The iceberg was thirty meters higher than the top decks. Some ice fell onto the deck as the ship passed it. But nothing broke. It was a different story under the water. The iceberg hit the side of the ship, making a few long holes below the water. Many passengers heard the noise, but it wasn't very loud. Nobody knew it yet, but this was the beginning of the end for the Titanic. Captain Smith hurried to the bridge. \"What have we hit?\" he asked Murdoch. \"An iceberg, sir,\" replied the First Officer. Soon Bruce Ismay of the White Star Line was on the bridge, too. Fourth Officer Joseph Boxhall went to check the lower decks. Fifteen minutes later, he reported, \"Water is coming in.\" Captain Smith and the ship's builder, Thomas Andrews, went below to check. Andrews immediately understood the terrible danger. The ship could float with water in the four compartments at the front, but there was water in five of the compartments. There was no hope. The Titanic was sinking. There was only one thing that Captain Smith could do now. Just after midnight, he ordered the crew to prepare the lifeboats. \"Women and children first!\" After Smith gave the order, the crew started to wake the passengers. They told them to put on their lifebelts and warm clothes.",
-          "ru": "Он повернул корабль влево, надеясь увернуться от айсберга, и также приказал экипажу остановить судно. Айсберг был на тридцать метров выше верхних палуб. При прохождении корабля поблизости от айсберга на палубу упал лед. Но ничего не сломалось. Под водой все было иначе. Айсберг ударил по борту корабля, сделав несколько длинных отверстий под водой. Многие пассажиры услышали шум, но он был не очень громким. Никто еще не знал об этом, но это было начало конца для «Титаника». В 11:42 капитан Смит спешно направился на мостик. «Что мы зацепили?» - спросил он Мердока. «Айсберг, сэр», - ответил первый помощник. Вскоре на мостик прибыл Брюс Исмеи из White Star Line. Четвертый помощник Джозеф Бокхолл отправился проверить нижние палубы. Через пятнадцать минут он доложил: «Вода поступает». В 12:00 капитан Смит и строитель корабля, Томас Эндрюс, спустились вниз, чтобы проверить. Эндрюс немедленно понял ужасную опасность. Корабль мог плавать с водой в четырех отсеках в носовой части, но в пяти отсеках была вода. Надежда была потеряна. «Титаник» тонул. В 12:05 у капитана Смита осталась только одна возможность. Чуть после полуночи он приказал экипажу подготовить спасательные шлюпки. «Женщины и дети первыми!» После того, как Смит отдал приказ, экипаж начал будить пассажиров. Они сказали им надеть спасательные жилеты и теплую одежду."
+          "en": "Many passengers wanted to send personal messages to friends and relatives on land.",
+          "ru": "Многие пассажиры хотели отправить личные сообщения друзьям и родственникам на суше."
         },
         {
-          "en": "Passengers should go to the boat deck. At first, many of them didn't believe the danger - of course, the Titanic couldn't sink! Some of the first lifeboats were almost empty. There were twelve people in one boat for seventy people. As the front end of the Titanic sank lower and lower in the water, more passengers began to understand the danger. But they still didn't know the most terrible fact of all. There were more than 2,200 people on the Titanic, but the ship had lifeboats for only 1,178! Parents said goodbye to their children. Husbands kissed their wives for the last time. One woman's husband told her, \"You go. I will stay. The lifeboat left, and she never saw him again. First-class passenger \"Molly Brown was put into the third lifeboat and she helped to get the boat away from the ship. Later, she saved a dying man, keeping him warm with her coat. An old woman, Mrs. Ida Straus, decided not to go into a lifeboat. She couldn't leave her husband. \"We have lived together and we will die together,\" she said. One man put on women's clothes and tried to get into a lifeboat. The officer sent him away angrily. Third-class passenger Minnie Coutts didn't have enough lifebelts for her two sons. One of the crew gave his lifebelt to her. \"There!\" he said. \"If the boat goes down, you'll remember me! By one o'clock, the danger was clear to everybody.",
-          "ru": "Пассажиров просили отправиться на палубу судна. Сначала многие из них не верили в опасность - конечно же, «Титаник» не мог затонуть! Некоторые из первых спасательных шлюпок были почти пустыми. В одной шлюпке было двенадцать человек на семьдесят. По мере того, как носовая часть «Титаника» все глубже погружалась в воду, больше пассажиров начали понимать опасность. Но они все еще не знали самого страшного факта. На «Титанике» было более 2200 человек, но на корабле было спасательных шлюпок только для 1178 человек! Родители прощались с детьми. Мужья целовались со своими женами в последний раз. Муж одной женщины сказал ей: «Иди. Я останусь. Шлюпка отплыла, и она больше его никогда не видела. Пассажирка первого класса «Молли Браун» была посажена в третью шлюпку, и она помогла отдалить шлюпку от корабля. Позже она спасла умирающего мужчину, согревая его своим пальто. Старая женщина, миссис Ида Штраус, решила не садиться в спасательную шлюпку. Она не могла оставить своего мужа. «Мы жили вместе, и мы будем умирать вместе», - сказала она. Один мужчина надел женскую одежду и попытался попасть в спасательную шлюпку. Офицер гневно отправил его прочь. Пассажирка третьего класса Минни Каутс не имела достаточно спасательных жилетов для своих двух сыновей. Один из членов экипажа отдал ей свой спасательный жилет. «Вот!», - сказал он. «Если шлюпка затонет, вы будете помнить меня! К одному часу опасность стала ясна всем."
+          "en": "But Phillips and Bride were receiving messages from other ships also.",
+          "ru": "Но Филлипс и Брайд также получали сообщения от других кораблей."
         },
         {
-          "en": "Now there was no problem filling up the boats and the officers had a different problem. They had to keep people away. Guns were given to the officers on the boat deck.",
-          "ru": "Теперь не было проблем с заполнением судов, и у офицеров возникла другая проблема. Им нужно было держать людей подальше. Офицерам на палубе судна были выданы ружья."
+          "en": "Early in the afternoon, Phillips received an ice warning from a ship called the Baltic.",
+          "ru": "В начале послеполуденного времени Филлипс получил предупреждение о льдах от корабля, названного «Балтиком»."
+        },
+        {
+          "en": "It was the third warning of the day.",
+          "ru": "Это было третье предупреждение за день."
+        },
+        {
+          "en": "The message was taken to the bridge, but Captain Smith didn't show it to his officers until 7:15 P.M.",
+          "ru": "Сообщение было передано на мостик, но капитан Смит не показал его своим офицерам до 19:15."
+        },
+        {
+          "en": "It was a cold, clear evening now.",
+          "ru": "К 20:40 наступила холодная ясная вечер."
+        },
+        {
+          "en": "Seeing the message about ice, Second Officer Lightoller told the lookouts to watch carefully for icebergs.",
+          "ru": "Увидев сообщение о льдах, второй помощник Лайтхоллер велел наблюдателям внимательно следить за айсбергами."
+        },
+        {
+          "en": "In the radio room, Jack Phillips took another message about icebergs ahead.",
+          "ru": "В радиоруме Джек Филлипс получил еще одно сообщение о айсбергах впереди."
+        },
+        {
+          "en": "It never reached the bridge.",
+          "ru": "Оно так и не дошло до мостика."
+        },
+        {
+          "en": "Phillips put it down on his desk and continued with his work.",
+          "ru": "Филлипс положил его на свой стол и продолжил свою работу."
+        },
+        {
+          "en": "Phillips received another message.",
+          "ru": "В 23:00 Филлипс получил еще одно сообщение."
+        },
+        {
+          "en": "This one was from a ship called the Californian.",
+          "ru": "Это было от корабля, названного «Калифорниа»."
+        },
+        {
+          "en": "The ship couldn't move through the ice.",
+          "ru": "Корабль не мог продвигаться сквозь лед."
+        },
+        {
+          "en": "\"Shut up, shut up,\" Philips said.",
+          "ru": "\"Заткнитесь, заткнитесь\", - сказал Филлипс."
+        },
+        {
+          "en": "\"I'm busy.\"",
+          "ru": "Я занят»."
+        },
+        {
+          "en": "Lookouts Frederick Fleet and Reginald Lee were cold and tired.",
+          "ru": "Наблюдатели Фредерик Флит и Реджинальд Ли были холодны и уставшими."
+        },
+        {
+          "en": "Suddenly, Fleet saw a large, black shape in the ocean.",
+          "ru": "Вдруг Флит увидел большую черную форму в океане."
+        },
+        {
+          "en": "He rang the warning three times and telephoned the bridge.",
+          "ru": "Он трижды позвонил в тревогу и позвонил на мостик."
+        },
+        {
+          "en": "\"Iceberg right ahead,\" he told Sixth Officer James Moody.",
+          "ru": "\"Айсберг прямо впереди\", - сказал он шестому помощнику Джеймсу Муди."
+        },
+        {
+          "en": "On the bridge, First Officer William Murdoch had to act fast.",
+          "ru": "На мостике старший помощник Уильям Мёрдок должен был действовать быстро."
+        },
+        {
+          "en": "He turned the ship left, hoping to miss the iceberg, he also ordered the crew to stop the ship.",
+          "ru": "Он повернул корабль влево, надеясь увернуться от айсберга, и также приказал экипажу остановить судно."
+        },
+        {
+          "en": "The iceberg was thirty meters higher than the top decks.",
+          "ru": "Айсберг был на тридцать метров выше верхних палуб."
+        },
+        {
+          "en": "Some ice fell onto the deck as the ship passed it.",
+          "ru": "При прохождении корабля поблизости от айсберга на палубу упал лед."
+        },
+        {
+          "en": "But nothing broke.",
+          "ru": "Но ничего не сломалось."
+        },
+        {
+          "en": "It was a different story under the water.",
+          "ru": "Под водой все было иначе."
+        },
+        {
+          "en": "The iceberg hit the side of the ship, making a few long holes below the water.",
+          "ru": "Айсберг ударил по борту корабля, сделав несколько длинных отверстий под водой."
+        },
+        {
+          "en": "Many passengers heard the noise, but it wasn't very loud.",
+          "ru": "Многие пассажиры услышали шум, но он был не очень громким."
+        },
+        {
+          "en": "Nobody knew it yet, but this was the beginning of the end for the Titanic.",
+          "ru": "Никто еще не знал об этом, но это было начало конца для «Титаника»."
+        },
+        {
+          "en": "Captain Smith hurried to the bridge.",
+          "ru": "В 11:42 капитан Смит спешно направился на мостик."
+        },
+        {
+          "en": "\"What have we hit?\" he asked Murdoch.",
+          "ru": "«Что мы зацепили?» - спросил он Мердока."
+        },
+        {
+          "en": "\"An iceberg, sir,\" replied the First Officer.",
+          "ru": "«Айсберг, сэр», - ответил первый помощник."
+        },
+        {
+          "en": "Soon Bruce Ismay of the White Star Line was on the bridge, too.",
+          "ru": "Вскоре на мостик прибыл Брюс Исмеи из White Star Line."
+        },
+        {
+          "en": "Fourth Officer Joseph Boxhall went to check the lower decks.",
+          "ru": "Четвертый помощник Джозеф Бокхолл отправился проверить нижние палубы."
+        },
+        {
+          "en": "Fifteen minutes later, he reported, \"Water is coming in.\"",
+          "ru": "Через пятнадцать минут он доложил: «Вода поступает»."
+        },
+        {
+          "en": "Captain Smith and the ship's builder, Thomas Andrews, went below to check.",
+          "ru": "В 12:00 капитан Смит и строитель корабля, Томас Эндрюс, спустились вниз, чтобы проверить."
+        },
+        {
+          "en": "Andrews immediately understood the terrible danger.",
+          "ru": "Эндрюс немедленно понял ужасную опасность."
+        },
+        {
+          "en": "The ship could float with water in the four compartments at the front, but there was water in five of the compartments.",
+          "ru": "Корабль мог плавать с водой в четырех отсеках в носовой части, но в пяти отсеках была вода."
+        },
+        {
+          "en": "There was no hope.",
+          "ru": "Надежда была потеряна."
+        },
+        {
+          "en": "The Titanic was sinking.",
+          "ru": "«Титаник» тонул."
+        },
+        {
+          "en": "There was only one thing that Captain Smith could do now.",
+          "ru": "В 12:05 у капитана Смита осталась только одна возможность."
+        },
+        {
+          "en": "Just after midnight, he ordered the crew to prepare the lifeboats.",
+          "ru": "Чуть после полуночи он приказал экипажу подготовить спасательные шлюпки."
+        },
+        {
+          "en": "\"Women and children first!\"",
+          "ru": "«Женщины и дети первыми!»"
+        },
+        {
+          "en": "After Smith gave the order, the crew started to wake the passengers.",
+          "ru": "После того как Смит отдал приказ, экипаж начал будить пассажиров."
+        },
+        {
+          "en": "They told them to put on their lifebelts and warm clothes.",
+          "ru": "Они сказали им надеть спасательные жилеты и теплую одежду."
+        },
+        {
+          "en": "Passengers should go to the boat deck.",
+          "ru": "Пассажиров просили отправиться на палубу судна."
+        },
+        {
+          "en": "At first, many of them didn't believe the danger - of course, the Titanic couldn't sink!",
+          "ru": "Сначала многие из них не верили в опасность - конечно же, «Титаник» не мог затонуть!"
+        },
+        {
+          "en": "Some of the first lifeboats were almost empty.",
+          "ru": "Некоторые из первых спасательных шлюпок были почти пустыми."
+        },
+        {
+          "en": "There were twelve people in one boat for seventy people.",
+          "ru": "В одной шлюпке было двенадцать человек на семьдесят."
+        },
+        {
+          "en": "As the front end of the Titanic sank lower and lower in the water, more passengers began to understand the danger.",
+          "ru": "По мере того, как носовая часть «Титаника» все глубже погружалась в воду, больше пассажиров начали понимать опасность."
+        },
+        {
+          "en": "But they still didn't know the most terrible fact of all.",
+          "ru": "Но они все еще не знали самого страшного факта."
+        },
+        {
+          "en": "There were more than 2,200 people on the Titanic, but the ship had lifeboats for only 1,178!",
+          "ru": "На «Титанике» было более 2200 человек, но на корабле было спасательных шлюпок только для 1178 человек!"
+        },
+        {
+          "en": "Parents said goodbye to their children.",
+          "ru": "Родители прощались с детьми."
+        },
+        {
+          "en": "Husbands kissed their wives for the last time.",
+          "ru": "Мужья целовались со своими женами в последний раз."
+        },
+        {
+          "en": "One woman's husband told her, \"You go. I will stay. The lifeboat left, and she never saw him again.",
+          "ru": "Муж одной женщины сказал ей: «Иди. Я останусь. Шлюпка отплыла, и она больше его никогда не видела."
+        },
+        {
+          "en": "First-class passenger \"Molly Brown was put into the third lifeboat and she helped to get the boat away from the ship.",
+          "ru": "Пассажирка первого класса «Молли Браун» была посажена в третью шлюпку, и она помогла отдалить шлюпку от корабля."
+        },
+        {
+          "en": "Later, she saved a dying man, keeping him warm with her coat.",
+          "ru": "Позже она спасла умирающего мужчину, согревая его своим пальто."
+        },
+        {
+          "en": "An old woman, Mrs. Ida Straus, decided not to go into a lifeboat.",
+          "ru": "Старая женщина, миссис Ида Штраус, решила не садиться в спасательную шлюпку."
+        },
+        {
+          "en": "She couldn't leave her husband.",
+          "ru": "Она не могла оставить своего мужа."
+        },
+        {
+          "en": "\"We have lived together and we will die together,\" she said.",
+          "ru": "«Мы жили вместе, и мы будем умирать вместе», - сказала она."
+        },
+        {
+          "en": "One man put on women's clothes and tried to get into a lifeboat.",
+          "ru": "Один мужчина надел женскую одежду и попытался попасть в спасательную шлюпку."
+        },
+        {
+          "en": "The officer sent him away angrily.",
+          "ru": "Офицер гневно отправил его прочь."
+        },
+        {
+          "en": "Third-class passenger Minnie Coutts didn't have enough lifebelts for her two sons.",
+          "ru": "Пассажирка третьего класса Минни Каутс не имела достаточно спасательных жилетов для своих двух сыновей."
+        },
+        {
+          "en": "One of the crew gave his lifebelt to her.",
+          "ru": "Один из членов экипажа отдал ей свой спасательный жилет."
+        },
+        {
+          "en": "\"There!\" he said. \"If the boat goes down, you'll remember me!\"",
+          "ru": "«Вот!», - сказал он. «Если шлюпка затонет, вы будете помнить меня!\""
+        },
+        {
+          "en": "By one o'clock, the danger was clear to everybody.",
+          "ru": "К одному часу опасность стала ясна всем."
+        },
+        {
+          "en": "Now there was no problem filling up the boats",
+          "ru": "Теперь не было проблем с заполнением судов"
+        },
+        {
+          "en": "and the officers had a different problem.",
+          "ru": "и у офицеров возникла другая проблема."
+        },
+        {
+          "en": "They had to keep people away.",
+          "ru": "Им нужно было держать людей подальше."
+        },
+        {
+          "en": "Guns were given to the officers on the boat deck.",
+          "ru": "Офицерам на палубе судна были выданы ружья."
         }
       ]
     },
@@ -81,20 +801,272 @@
       "title": "CHAPTER FIVE",
       "sentences": [
         {
-          "en": "While the crew began to till the lifeboats, radio operators Jack Phillips and Harold Bride began to send messages for help. Their message was CQD - \"Come quick, danger.\" At first Phillips and Bride weren't worried. They even made jokes as they worked. \"You'll see your first iceberg,\" said Phillips with a laugh. \"The Americans will enjoy it,\" answered Bride. \"They all like to have ice in their drinks.\" The first replies came from ships that were too far away. Then Phillips heard from the Carpathia. The ship was traveling from New York to the Mediterranean. The Carpathian radio operator, Cyril Evans, couldn't hide his surprise. He immediately told Arthur Rostron, the captain of the Carpathia. Then he called the Titanic again. The Carpathia was turning around. It was coming to help. But there was a problem. The Carpathia was about ninety-three kilometers (58 miles) away. It could reach the Titanic in four hours. That was too long - the Titanic had less than two hours. Now Phillips and Bride understood the danger. They continued to send messages, hoping to find a closer ship. The Titanic was becoming noisier and their job became harder and harder. As they worked, Phillips and Bride started sending the new help message, SOS. The Titanic was the first ship that sent an SOS message. It was quicker and easier to send.",
-          "ru": "Пока команда начала готовить шлюпки, радиооператоры Джек Филлипс и Харрольд Брайд начали отправлять сигналы о помощи. Их сообщение было CQD - «Приходите быстро, опасность». Сначала Филлипс и Брайд не беспокоились. Они даже шутили, работая. «Ты увидишь свой первый айсберг», - сказал Филлипс с улыбкой. «Американцы будут рады», - ответил Брайд. «Они все любят добавлять лед в свои напитки». Первые ответы пришли от кораблей, которые были слишком далеко. Затем Филлипс услышал от «Карпатии». Корабль плыл из Нью-Йорка в Средиземное море. Радиооператор «Карпатии» Сирил Эванс не смог скрыть своего удивления. Он немедленно сообщил Артуру Рострону, капитану «Карпатии». Затем он снова позвонил на «Титаник». «Карпатия» меняла курс. Она шла на помощь. Но возникла проблема. «Карпатия» находилась примерно в 93 километрах (58 милях) от «Титаника». Она могла добраться до «Титаника» за четыре часа. Это было слишком долго - у «Титаника» было менее двух часов. Теперь Филлипс и Брайд поняли опасность. Они продолжали отправлять сообщения, надеясь найти более близкий корабль. «Титаник» становился все громче, и их работа становилась все труднее и труднее. Работая, Филлипс и Брайд начали отправлять новое сообщение о помощи - SOS. «Титаник» был первым кораблем, который отправил сообщение SOS. Это было быстрее и проще."
+          "en": "While the crew began to till the lifeboats, radio operators Jack Phillips and Harold Bride began to send messages for help.",
+          "ru": "Пока команда начала готовить шлюпки, радиооператоры Джек Филлипс и Харрольд Брайд начали отправлять сигналы о помощи."
         },
         {
-          "en": "The two men bravely stayed in the room until it was almost the end. Their last message was sent at 2:17 A.M. Outside on the deck, hope was growing. Captain Smith and Fourth Officer Boxhall could see the lights of a ship that was only 9.5 - 16 kilometers (6-10 miles) away. The crew tried to send a message to the ship with a light. Then, at 12:45 A.M., they began to send rockets high into the dark sky. They sent a rocket every five minutes. At first, the ship seemed to be coming closer. But then its lights disappeared. Hopes of help for the Titanic disappeared with them. What was the ship that was so close? Why didn't it help? Some people think that it was the Californian. In fact, the crew of the Californian did see lights in the sky and the lights of a ship. But the ship seemed quite small to them. When they tried to send a message to it, there was no answer. Did the officers on the Titanic see a different ship? More and more people today think that it was a Norwegian fishing boat. Why didn't it help? Maybe it was breaking the law by being in the area.  After one o'clock on the morning of April 15, the Titanic's front end was sinking fast. The band still played and the lights were on. But everyone knew what was happening. And there were few lifeboats left. A fourteen or fifteen-year-old boy tried to hide on a lifeboat.",
-          "ru": "Два человека храбро оставались в комнате до самого конца. Их последнее сообщение было отправлено в 2:17 ночи. На палубе снаружи росла надежда. Капитан Смит и четвёртый помощник Boxhall могли видеть огни корабля, который находился всего в 9,5 - 16 километрах (6-10 милях) от них. Экипаж пытался послать сообщение кораблю с помощью света. Затем, в 12:45 ночи, они начали запускать ракеты высоко в темное небо. Каждую пятую минуту они запускали ракету. Сначала корабль казался приближающимся. Но потом его огни исчезли. Надежды на помощь для «Титаника» исчезли вместе с ними. Что было за корабль, который был так близок? Почему он не помог? Некоторые считают, что это был «Калифорнийский». Фактически, экипаж «Калифорнийского» видел огни в небе и огни корабля. Но корабль казался им довольно маленьким. Когда они пытались послать ему сообщение, ответа не было. Не видели ли офицеры на «Титанике» другой корабль? Все больше людей сегодня считают, что это был норвежский рыболовный траулер. Почему он не помог? Возможно, он нарушал закон, находясь в этом районе. После полуночи 15 апреля «Титаник» быстро погружался с носа. Музыкантская группа все еще играла, а огни горели. Но все знали, что происходит. И осталось немного спасательных шлюпок. Мальчик четырнадцати или пятнадцати лет пытался спрятаться на спасательной шлюпке."
+          "en": "Their message was CQD - \"Come quick, danger.\"",
+          "ru": "Их сообщение было CQD - «Приходите быстро, опасность»."
+        },
+        {
+          "en": "At first Phillips and Bride weren't worried.",
+          "ru": "Сначала Филлипс и Брайд не беспокоились."
+        },
+        {
+          "en": "They even made jokes as they worked.",
+          "ru": "Они даже шутили, работая."
+        },
+        {
+          "en": "\"You'll see your first iceberg,\" said Phillips with a laugh.",
+          "ru": "\"Ты увидишь свой первый айсберг\", - сказал Филлипс с улыбкой."
+        },
+        {
+          "en": "\"The Americans will enjoy it,\" answered Bride.",
+          "ru": "\"Американцы будут рады\", - ответил Брайд."
+        },
+        {
+          "en": "\"They all like to have ice in their drinks.\"",
+          "ru": "Они все любят добавлять лед в свои напитки."
+        },
+        {
+          "en": "The first replies came from ships that were too far away.",
+          "ru": "Первые ответы пришли от кораблей, которые были слишком далеко."
+        },
+        {
+          "en": "Then Phillips heard from the Carpathia.",
+          "ru": "Затем Филлипс услышал от «Карпатии»."
+        },
+        {
+          "en": "The ship was traveling from New York to the Mediterranean.",
+          "ru": "Корабль плыл из Нью-Йорка в Средиземное море."
+        },
+        {
+          "en": "The Carpathian radio operator, Cyril Evans, couldn't hide his surprise.",
+          "ru": "Радиооператор «Карпатии» Сирил Эванс не смог скрыть своего удивления."
+        },
+        {
+          "en": "He immediately told Arthur Rostron, the captain of the Carpathia.",
+          "ru": "Он немедленно сообщил Артуру Рострону, капитану «Карпатии»."
+        },
+        {
+          "en": "Then he called the Titanic again.",
+          "ru": "Затем он снова позвонил на «Титаник»."
+        },
+        {
+          "en": "The Carpathia was turning around.",
+          "ru": "«Карпатия» меняла курс."
+        },
+        {
+          "en": "It was coming to help.",
+          "ru": "Она шла на помощь."
+        },
+        {
+          "en": "But there was a problem.",
+          "ru": "Но возникла проблема."
+        },
+        {
+          "en": "The Carpathia was about ninety-three kilometers (58 miles) away.",
+          "ru": "«Карпатия» находилась примерно в 93 километрах (58 милях) от «Титаника»."
+        },
+        {
+          "en": "It could reach the Titanic in four hours.",
+          "ru": "Она могла добраться до «Титаника» за четыре часа."
+        },
+        {
+          "en": "That was too long - the Titanic had less than two hours.",
+          "ru": "Это было слишком долго - у «Титаника» было менее двух часов."
+        },
+        {
+          "en": "Now Phillips and Bride understood the danger.",
+          "ru": "Теперь Филлипс и Брайд поняли опасность."
+        },
+        {
+          "en": "They continued to send messages, hoping to find a closer ship.",
+          "ru": "Они продолжали отправлять сообщения, надеясь найти более близкий корабль."
+        },
+        {
+          "en": "The Titanic was becoming noisier and their job became harder and harder.",
+          "ru": "«Титаник» становился все громче, и их работа становилась все труднее и труднее."
+        },
+        {
+          "en": "As they worked, Phillips and Bride started sending the new help message, SOS.",
+          "ru": "Работая, Филлипс и Брайд начали отправлять новое сообщение о помощи - SOS."
+        },
+        {
+          "en": "The Titanic was the first ship that sent an SOS message.",
+          "ru": "«Титаник» был первым кораблем, который отправил сообщение SOS."
+        },
+        {
+          "en": "It was quicker and easier to send.",
+          "ru": "Это было быстрее и проще."
+        },
+        {
+          "en": "The two men bravely stayed in the room until it was almost the end.",
+          "ru": "Два человека храбро оставались в комнате до самого конца."
+        },
+        {
+          "en": "Their last message was sent at 2:17 A.M.",
+          "ru": "Их последнее сообщение было отправлено в 2:17 ночи."
+        },
+        {
+          "en": "Outside on the deck, hope was growing.",
+          "ru": "На палубе снаружи росла надежда."
+        },
+        {
+          "en": "Captain Smith and Fourth Officer Boxhall could see the lights of a ship that was only 9.5 - 16 kilometers (6-10 miles) away.",
+          "ru": "Капитан Смит и четвёртый помощник Boxhall могли видеть огни корабля, который находился всего в 9,5 - 16 километрах (6-10 милях) от них."
+        },
+        {
+          "en": "The crew tried to send a message to the ship with a light.",
+          "ru": "Экипаж пытался послать сообщение кораблю с помощью света."
+        },
+        {
+          "en": "Then, at 12:45 A.M., they began to send rockets high into the dark sky.",
+          "ru": "Затем, в 12:45 ночи, они начали запускать ракеты высоко в темное небо."
+        },
+        {
+          "en": "They sent a rocket every five minutes.",
+          "ru": "Каждую пятую минуту они запускали ракету."
+        },
+        {
+          "en": "At first, the ship seemed to be coming closer.",
+          "ru": "Сначала корабль казался приближающимся."
+        },
+        {
+          "en": "But then its lights disappeared.",
+          "ru": "Но потом его огни исчезли."
+        },
+        {
+          "en": "Hopes of help for the Titanic disappeared with them.",
+          "ru": "Надежды на помощь для «Титаника» исчезли вместе с ними."
+        },
+        {
+          "en": "What was the ship that was so close?",
+          "ru": "Что было за корабль, который был так близок?"
+        },
+        {
+          "en": "Why didn't it help?",
+          "ru": "Почему он не помог?"
+        },
+        {
+          "en": "Some people think that it was the Californian.",
+          "ru": "Некоторые считают, что это был «Калифорнийский»."
+        },
+        {
+          "en": "In fact, the crew of the Californian did see lights in the sky and the lights of a ship.",
+          "ru": "Фактически, экипаж «Калифорнийского» видел огни в небе и огни корабля."
+        },
+        {
+          "en": "But the ship seemed quite small to them.",
+          "ru": "Но корабль казался им довольно маленьким."
+        },
+        {
+          "en": "When they tried to send a message to it, there was no answer.",
+          "ru": "Когда они пытались послать ему сообщение, ответа не было."
+        },
+        {
+          "en": "Did the officers on the Titanic see a different ship?",
+          "ru": "Не видели ли офицеры на «Титанике» другой корабль?"
+        },
+        {
+          "en": "More and more people today think that it was a Norwegian fishing boat.",
+          "ru": "Все больше людей сегодня считают, что это был норвежский рыболовный траулер."
+        },
+        {
+          "en": "Why didn't it help?",
+          "ru": "Почему он не помог?"
+        },
+        {
+          "en": "Maybe it was breaking the law by being in the area.",
+          "ru": "Возможно, он нарушал закон, находясь в этом районе."
+        },
+        {
+          "en": "After one o'clock on the morning of April 15, the Titanic's front end was sinking fast.",
+          "ru": "После полуночи 15 апреля «Титаник» быстро погружался с носа."
+        },
+        {
+          "en": "The band still played and the lights were on.",
+          "ru": "Музыкантская группа все еще играла, а огни горели."
+        },
+        {
+          "en": "But everyone knew what was happening.",
+          "ru": "Но все знали, что происходит."
+        },
+        {
+          "en": "And there were few lifeboats left.",
+          "ru": "И осталось немного спасательных шлюпок."
+        },
+        {
+          "en": "A fourteen or fifteen-year-old boy tried to hide on a lifeboat.",
+          "ru": "Мальчик четырнадцати или пятнадцати лет пытался спрятаться на спасательной шлюпке."
         },
         {
           "en": "The ship's officer pointed a gun at him. \"Be a man,\" he said. The boy left the lifeboat. When one lifeboat hit the water, its ropes were still joined to the ship. Before it could get away, another lifeboat began to come down on top of it. Luckily, a crewman cut the ropes with a knife in time. Was it true? Many people believe that the third-class passengers were kept away from the boat decks. It is true that many of these passengers lost their lives. Some of the crew did try to help the third-class passengers to the boats. The job wasn't easy. Passengers had to go up the ship's many decks. Many of them didn't speak English. They didn't understand the danger. Some refused to follow the crew and stayed on their deck. Some doors were locked by the crew. Nobody really knows why. Were they following orders? Were they just afraid? But women and children from third class were sent to the boat deck. The most crowded lifeboat left at 1:25 A.M. with seventy people in it. Most of them were women and children from third class. But the men were still kept away from the boat deck. When they reached it at last, it was too late. Almost all the lifeboats were gone. By two o'clock, the water was just below the boat deck. When the crew were preparing the next lifeboat, a crowd tried to climb into it. Second Officer Lightoller stopped them by waving his gun.",
           "ru": "Офицер корабля направил на него пистолет. \"Будь мужчиной,\" - сказал он. Мальчик покинул спасательную шлюпку. Когда одна шлюпка упала в воду, ее канаты все еще были прикреплены к кораблю. Прежде чем она могла уплыть, другая шлюпка начала спускаться сверху. К счастью, матрос вовремя отрезал канаты ножом. Было ли это правдой? Многие люди верят, что пассажиров третьего класса держали подальше от палуб с шлюпками. Это правда, что многие из этих пассажиров погибли. Некоторые члены экипажа пытались помочь пассажирам третьего класса попасть в шлюпки. Работа была нелегкой. Пассажирам приходилось подниматься по многим палубам корабля. Многие из них не говорили по-английски. Они не понимали опасности. Некоторые отказались следовать за экипажем и остались на своей палубе. Некоторые двери были заперты экипажем. Никто не знает наверняка почему. Следовали ли они приказам? Или они просто боялись? Но женщин и детей из третьего класса отправили на палубу с шлюпками. Самая переполненная шлюпка отплыла в 1:25 ночи с 70 людьми на борту. Большинство из них были женщины и дети из третьего класса. Но мужчин все еще держали подальше от палубы с шлюпками. Когда они наконец добрались до нее, было уже слишком поздно. Почти все шлюпки ушли. К двум часам вода была чуть ниже палубы с шлюпками. Когда экипаж готовил следующую шлюпку, толпа попыталась забраться в нее. Второй офицер Лайтоллер остановил их, махая пистолетом."
         },
         {
-          "en": "The crew made a wall with their bodies while women and children got into the boat. Now only two small lifeboats were left. Each boat could hold forty-seven people. They were still tied to a roof on the deck. While the crew tried to free these last boats, Captain Smith shouted to them, \"Well, boys, do your best for the women and children!\" Then he told them to save themselves. There were still more than 1,500 people on the ship. Many of them looked for ways to survive. Others prepared to die. First-class passenger Benjamin Guggenheim came on deck in his dinner suit. \"We've dressed up in our best and are prepared to go down like gentlemen,\" he said. At around 2:10 A.M., Wallace Hartley told the musicians in his band to save themselves. All eight musicians chose to stay with Hartley, and they played a final song together. Suddenly, the front of the ship moved more quickly down into the water. A big wave began to move up the boat deck. The end was here.",
-          "ru": "Экипаж образовал стену из своих тел, пока женщины и дети садились в лодку. Остались только две маленькие спасательные шлюпки. Каждая могла вместить сорок семь человек. Они все еще были привязаны к крыше на палубе. Пока экипаж пытался освободить эти последние лодки, капитан Смит крикнул им: «Ну, парни, сделайте все возможное для женщин и детей!» Затем он велел им спасти себя. На корабле все еще было более 1500 человек. Многие из них искали способы выжить. Другие готовились умереть. Пассажир первого класса Бенджамин Гуgenheim вышел на палубу в своем вечернем костюме. «Мы нарядились в лучшее и готовы уйти как джентльмены», — сказал он. Около 2:10 утра Уоллес Хартли велел музыкантам в своей группе спастись. Все восемь музыкантов решили остаться с Хартли, и они сыграли последнюю песню вместе. Внезапно нос корабля быстрее погрузился в воду. Большая волна начала подниматься на палубу. Конец был близок."
+          "en": "The crew made a wall with their bodies while women and children got into the boat.",
+          "ru": "Экипаж образовал стену из своих тел, пока женщины и дети садились в лодку."
+        },
+        {
+          "en": "Now only two small lifeboats were left.",
+          "ru": "Остались только две маленькие спасательные шлюпки."
+        },
+        {
+          "en": "Each boat could hold forty-seven people.",
+          "ru": "Каждая могла вместить сорок семь человек."
+        },
+        {
+          "en": "They were still tied to a roof on the deck.",
+          "ru": "Они все еще были привязаны к крыше на палубе."
+        },
+        {
+          "en": "While the crew tried to free these last boats, Captain Smith shouted to them, \"Well, boys, do your best for the women and children!\"",
+          "ru": "Пока экипаж пытался освободить эти последние лодки, капитан Смит крикнул им: «Ну, парни, сделайте все возможное для женщин и детей!»"
+        },
+        {
+          "en": "Then he told them to save themselves.",
+          "ru": "Затем он велел им спасти себя."
+        },
+        {
+          "en": "There were still more than 1,500 people on the ship.",
+          "ru": "На корабле все еще было более 1500 человек."
+        },
+        {
+          "en": "Many of them looked for ways to survive.",
+          "ru": "Многие из них искали способы выжить."
+        },
+        {
+          "en": "Others prepared to die.",
+          "ru": "Другие готовились умереть."
+        },
+        {
+          "en": "First-class passenger Benjamin Guggenheim came on deck in his dinner suit.",
+          "ru": "Пассажир первого класса Бенджамин Гуgenheim вышел на палубу в своем вечернем костюме."
+        },
+        {
+          "en": "\"We've dressed up in our best and are prepared to go down like gentlemen,\" he said.",
+          "ru": "«Мы нарядились в лучшее и готовы уйти как джентльмены», — сказал он."
+        },
+        {
+          "en": "At around 2:10 A.M., Wallace Hartley told the musicians in his band to save themselves.",
+          "ru": "Около 2:10 утра Уоллес Хартли велел музыкантам в своей группе спастись."
+        },
+        {
+          "en": "All eight musicians chose to stay with Hartley, and they played a final song together.",
+          "ru": "Все восемь музыкантов решили остаться с Хартли, и они сыграли последнюю песню вместе."
+        },
+        {
+          "en": "Suddenly, the front of the ship moved more quickly down into the water.",
+          "ru": "Внезапно нос корабля быстрее погрузился в воду."
+        },
+        {
+          "en": "A big wave began to move up the boat deck.",
+          "ru": "Большая волна начала подниматься на палубу."
+        },
+        {
+          "en": "The end was here.",
+          "ru": "Конец был близок."
         }
       ]
     },
@@ -102,8 +1074,72 @@
       "title": "Part two",
       "sentences": [
         {
-          "en": "'A can't believe that the band is still playing! 'Jack! 'Milton. What have you done to this ship? 'This is serious, Jack. They're putting women and children into the lifeboats. Come this way. Then... 'There are too many people. 'Where are you parents? I can't see them! The friends watched as lifeboat after lifeboat left. Soon the end was near. 'Look! 'He's tying chairs together. 'Climb up here! 'This is it, Jack. 'Good Luck.",
-          "ru": "'Не могу поверить, что группа все еще играет! 'Джек! 'М ilтон. Что ты сделал с этим кораблем? 'Это серьезно, Джек. Они помещают женщин и детей в спасательные шлюпки. Иди сюда. Потом... 'Здесь слишком много людей. 'Где твои родители? Я их не вижу! Друзья наблюдали, как одна за другой уходили спасательные шлюпки. Вскоре конец был близок. 'Смотри! 'Он связывает стулья вместе. 'Влезай сюда! 'Вот и все, Джек. 'Удачи."
+          "en": "A can't believe that the band is still playing!",
+          "ru": "Не могу поверить, что группа все еще играет!"
+        },
+        {
+          "en": "'Jack!'",
+          "ru": "'Джек!'"
+        },
+        {
+          "en": "'Milton.'",
+          "ru": "'М ilтон.'"
+        },
+        {
+          "en": "What have you done to this ship?",
+          "ru": "Что ты сделал с этим кораблем?"
+        },
+        {
+          "en": "'This is serious, Jack.'",
+          "ru": "'Это серьезно, Джек.'"
+        },
+        {
+          "en": "They're putting women and children into the lifeboats.",
+          "ru": "Они помещают женщин и детей в спасательные шлюпки."
+        },
+        {
+          "en": "Come this way.",
+          "ru": "Иди сюда."
+        },
+        {
+          "en": "Then...",
+          "ru": "Потом..."
+        },
+        {
+          "en": "'There are too many people.'",
+          "ru": "'Здесь слишком много людей.'"
+        },
+        {
+          "en": "'Where are you parents? I can't see them!'",
+          "ru": "'Где твои родители? Я их не вижу!'"
+        },
+        {
+          "en": "The friends watched as lifeboat after lifeboat left.",
+          "ru": "Друзья наблюдали, как одна за другой уходили спасательные шлюпки."
+        },
+        {
+          "en": "Soon the end was near.",
+          "ru": "Вскоре конец был близок."
+        },
+        {
+          "en": "'Look!'",
+          "ru": "'Смотри!'"
+        },
+        {
+          "en": "'He's tying chairs together.'",
+          "ru": "'Он связывает стулья вместе.'"
+        },
+        {
+          "en": "'Climb up here!'",
+          "ru": "'Влезай сюда!'"
+        },
+        {
+          "en": "'This is it, Jack.'",
+          "ru": "'Вот и все, Джек.'"
+        },
+        {
+          "en": "'Good Luck.'",
+          "ru": "'Удачи.'"
         }
       ]
     },
@@ -111,12 +1147,148 @@
       "title": "CHAPTER SIX",
       "sentences": [
         {
-          "en": "It seemed a dream. The deck was getting steeper and steeper. It was impossible to stand. There was a terrible crashing noise as furniture and plates fell. Many people were thrown into the water. Others jumped, hoping to swim to a lifeboat. Radio operator Harold Bride was one of the men who were trying to free the last lifeboats. As the great wave came up the deck, one boat floated away on the water upside-down. More than twenty men climbed on top of it, but Bride was under the boat and he couldn't escape. For forty-five minutes, he held onto the boat in the freezing water. In the great ship's final minutes, the lights went out. There was no moon that night, but some light came from the stars in the clear, dark sky. Suddenly, there was a new noise. This was the loudest of all and it could only mean one thing. The ship was breaking in two. People were still falling. Others chose to jump now. One passenger spoke of the last seconds as the ship sank: \"Slowly... the water seemed to come up toward us... It seemed a dream. At 2:20 on the morning of April 15, the \"Queen of the Ocean\" was gone. At first, the people in the lifeboats were most afraid for their own lives. One crewman shouted, \"Pull for your lives.\"",
-          "ru": "Казалось, это был сон. палуба становилась все круче и круче. стоять было невозможно. раздался страшный грохот, когда мебель и тарелки упали. Многие люди были брошены в воду. Другие прыгнули, надеясь добраться до спасательной шлюпки. Радиооператор Харрольд Брайд был одним из мужчин, пытавшихся освободить последние спасательные шлюпки. Когда огромная волна поднялась на палубу, одна шлюпка всплыла на воде вверх дном. Более двадцати мужчин забрались на нее, но Брайд оказался под шлюпкой и не мог спастись. Четыредцать пять минут он держался за шлюпку в ледяной воде. В последние минуты великого корабля погас свет. В ту ночь не было луны, но некоторое освещение давали звезды на ясном, темном небе. Внезапно раздался новый шум. Это был самый громкий из всех, и он мог означать только одно. Корабль разламывался пополам. Люди все еще падали. Другие решили прыгнуть сейчас. Один пассажир рассказал о последних секундах, когда корабль тонул: «Постепенно... вода казалась, будто поднимается к нам... Казалось, это был сон. В 2:20 утра 15 апреля «Королева океана» исчезла. Сначала люди в спасательных шлюпках больше всего боялись за свою жизнь. Один матрос крикнул: «Плывите за свою жизнь!»"
+          "en": "It seemed a dream.",
+          "ru": "Казалось, это был сон."
         },
         {
-          "en": "Others were trying to swim. Many were screaming for help. To the people in the lifeboats, the noise seemed to fill the night. As the front part of the ship sank, the back came up out of the water. It climbed higher and higher. The hip broke in two. The front part sank. The back part of the Titanic fell back. It sat flat on the water for a short time. Hope grew in some passengers. They probably thought, \"It's going to float!\" Then this part of the ship began to sink, too. Soon the air was filled with the sound of water. It didn't move for a few minutes. Then it began to sink, moving faster and faster into the dark water.",
-          "ru": "Другие пытались плавать. Многие кричали о помощи. Для людей в спасательных шлюпках шум казался заполняющим всю ночь. Когда носовая часть корабля погрузилась, корма всплыла из воды. Она поднималась все выше и выше.  Пояс корабля сломался надвое. Носовая часть затонула. Корма Титаника упала обратно. Она лежала на воде ровно в течение короткого времени. У некоторых пассажиров появилась надежда. Они, вероятно, думали: «Он всплывет!» Затем эта часть корабля тоже начала тонуть. Вскоре воздух наполнился звуком воды. Она не двигалась в течение нескольких минут. Затем она начала тонуть, все быстрее и быстрее погружаясь в темную воду."
+          "en": "The deck was getting steeper and steeper.",
+          "ru": "Палуба становилась все круче и круче."
+        },
+        {
+          "en": "It was impossible to stand.",
+          "ru": "Стоять было невозможно."
+        },
+        {
+          "en": "There was a terrible crashing noise as furniture and plates fell.",
+          "ru": "Раздался страшный грохот, когда мебель и тарелки упали."
+        },
+        {
+          "en": "Many people were thrown into the water.",
+          "ru": "Многие люди были брошены в воду."
+        },
+        {
+          "en": "Others jumped, hoping to swim to a lifeboat.",
+          "ru": "Другие прыгнули, надеясь добраться до спасательной шлюпки."
+        },
+        {
+          "en": "Radio operator Harold Bride was one of the men who were trying to free the last lifeboats.",
+          "ru": "Радиооператор Харрольд Брайд был одним из мужчин, пытавшихся освободить последние спасательные шлюпки."
+        },
+        {
+          "en": "As the great wave came up the deck, one boat floated away on the water upside-down.",
+          "ru": "Когда огромная волна поднялась на палубу, одна шлюпка всплыла на воде вверх дном."
+        },
+        {
+          "en": "More than twenty men climbed on top of it, but Bride was under the boat and he couldn't escape.",
+          "ru": "Более двадцати мужчин забрались на нее, но Брайд оказался под шлюпкой и не мог спастись."
+        },
+        {
+          "en": "For forty-five minutes, he held onto the boat in the freezing water.",
+          "ru": "Четыредцать пять минут он держался за шлюпку в ледяной воде."
+        },
+        {
+          "en": "In the great ship's final minutes, the lights went out.",
+          "ru": "В последние минуты великого корабля погас свет."
+        },
+        {
+          "en": "There was no moon that night, but some light came from the stars in the clear, dark sky.",
+          "ru": "В ту ночь не было луны, но некоторое освещение давали звезды на ясном, темном небе."
+        },
+        {
+          "en": "Suddenly, there was a new noise.",
+          "ru": "Внезапно раздался новый шум."
+        },
+        {
+          "en": "This was the loudest of all and it could only mean one thing.",
+          "ru": "Это был самый громкий из всех, и он мог означать только одно."
+        },
+        {
+          "en": "The ship was breaking in two.",
+          "ru": "Корабль разламывался пополам."
+        },
+        {
+          "en": "People were still falling.",
+          "ru": "Люди все еще падали."
+        },
+        {
+          "en": "Others chose to jump now.",
+          "ru": "Другие решили прыгнуть сейчас."
+        },
+        {
+          "en": "One passenger spoke of the last seconds as the ship sank: \"Slowly... the water seemed to come up toward us... It seemed a dream.",
+          "ru": "Один пассажир рассказал о последних секундах, когда корабль тонул: «Постепенно... вода казалась, будто поднимается к нам... Казалось, это был сон."
+        },
+        {
+          "en": "At 2:20 on the morning of April 15, the \"Queen of the Ocean\" was gone.",
+          "ru": "В 2:20 утра 15 апреля «Королева океана» исчезла."
+        },
+        {
+          "en": "At first, the people in the lifeboats were most afraid for their own lives.",
+          "ru": "Сначала люди в спасательных шлюпках больше всего боялись за свою жизнь."
+        },
+        {
+          "en": "One crewman shouted, \"Pull for your lives.\"",
+          "ru": "Один матрос крикнул: «Плывите за свою жизнь!»"
+        },
+        {
+          "en": "Others were trying to swim.",
+          "ru": "Другие пытались плавать."
+        },
+        {
+          "en": "Many were screaming for help.",
+          "ru": "Многие кричали о помощи."
+        },
+        {
+          "en": "To the people in the lifeboats, the noise seemed to fill the night.",
+          "ru": "Для людей в спасательных шлюпках шум казался заполняющим всю ночь."
+        },
+        {
+          "en": "As the front part of the ship sank, the back came up out of the water.",
+          "ru": "Когда носовая часть корабля погрузилась, корма всплыла из воды."
+        },
+        {
+          "en": "It climbed higher and higher.",
+          "ru": "Она поднималась все выше и выше."
+        },
+        {
+          "en": "The hip broke in two.",
+          "ru": "Пояс корабля сломался надвое."
+        },
+        {
+          "en": "The front part sank.",
+          "ru": "Носовая часть затонула."
+        },
+        {
+          "en": "The back part of the Titanic fell back.",
+          "ru": "Корма Титаника упала обратно."
+        },
+        {
+          "en": "It sat flat on the water for a short time.",
+          "ru": "Она лежала на воде ровно в течение короткого времени."
+        },
+        {
+          "en": "Hope grew in some passengers.",
+          "ru": "У некоторых пассажиров появилась надежда."
+        },
+        {
+          "en": "They probably thought, \"It's going to float!\"",
+          "ru": "Они, вероятно, думали: «Он всплывет!»"
+        },
+        {
+          "en": "Then this part of the ship began to sink, too.",
+          "ru": "Затем эта часть корабля тоже начала тонуть."
+        },
+        {
+          "en": "Soon the air was filled with the sound of water.",
+          "ru": "Вскоре воздух наполнился звуком воды."
+        },
+        {
+          "en": "It didn't move for a few minutes.",
+          "ru": "Она не двигалась в течение нескольких минут."
+        },
+        {
+          "en": "Then it began to sink, moving faster and faster into the dark water.",
+          "ru": "Затем она начала тонуть, все быстрее и быстрее погружаясь в темную воду."
         }
       ]
     },
@@ -133,8 +1305,64 @@
       "title": "Part three",
       "sentences": [
         {
-          "en": "Jack was a strong swimmer, but the water was icy. 'I can't believe it. The ship is breaking in two! 'Milton! Where are you? But Jack never saw Milton Long again. Most of the men on the boat were from the ship's crew. 'Here, boy. 'Help me! 'Where were you? 'I was under the boat. Others were not as lucky. 'You can't come on. One more will sink us. That's all right, boys. Good luck to you. Soon the ocean was silent and empty. 'Dead. They're all dead. 'My name's Harold Bride. I'm a radio operator. The Carpathia is coming to help. 'I hope she arrives soon. As morning arrived, the ocean became rougher and rougher. Then... 'What's that? Over there! 'It's a star. 'No, it's a light! 'It's the Carpathia, Jack. She's here!'",
-          "ru": "Джек был сильным пловцом, но вода была ледяной. 'Я не могу поверить. Корабль разламывается пополам! 'М ilтон! Где ты? ' Но Джек больше никогда не видел Милтона Лонга. Большинство мужчин на лодке были из команды корабля. 'Эй, мальчик. 'Помоги мне! 'Где ты был? 'Я был под лодкой. Другие не повезло. 'Ты не можешь зайти. Еще один потопит нас. Все в порядке, парни. Удачи вам. Вскоре океан стал тихим и пустым. 'Мертвые. Все мертвы. 'Меня зовут Харрольд Брайд. Я радиооператор. 'Карпатия' идет на помощь. 'Надеюсь, она скоро прибудет. Когда наступило утро, океан становился все более и более бурным. Потом... 'Что это? Там! 'Это звезда. 'Нет, это свет! 'Это 'Карпатия', Джек. Она здесь!'"
+          "en": "Jack was a strong swimmer, but the water was icy.",
+          "ru": "Джек был сильным пловцом, но вода была ледяной."
+        },
+        {
+          "en": "'I can't believe it. The ship is breaking in two! 'Milton! Where are you?",
+          "ru": "'Я не могу поверить. Корабль разламывается пополам! 'М ilтон! Где ты?"
+        },
+        {
+          "en": "But Jack never saw Milton Long again.",
+          "ru": "Но Джек больше никогда не видел Милтона Лонга."
+        },
+        {
+          "en": "Most of the men on the boat were from the ship's crew.",
+          "ru": "Большинство мужчин на лодке были из команды корабля."
+        },
+        {
+          "en": "'Here, boy. 'Help me! 'Where were you?",
+          "ru": "'Эй, мальчик. 'Помоги мне! 'Где ты был?"
+        },
+        {
+          "en": "'I was under the boat.",
+          "ru": "'Я был под лодкой."
+        },
+        {
+          "en": "Others were not as lucky.",
+          "ru": "Другие не повезло."
+        },
+        {
+          "en": "'You can't come on. One more will sink us.",
+          "ru": "'Ты не можешь зайти. Еще один потопит нас."
+        },
+        {
+          "en": "That's all right, boys. Good luck to you.",
+          "ru": "Все в порядке, парни. Удачи вам."
+        },
+        {
+          "en": "Soon the ocean was silent and empty.",
+          "ru": "Вскоре океан стал тихим и пустым."
+        },
+        {
+          "en": "'Dead. They're all dead.",
+          "ru": "'Мертвые. Все мертвы."
+        },
+        {
+          "en": "'My name's Harold Bride. I'm a radio operator.",
+          "ru": "'Меня зовут Харрольд Брайд. Я радиооператор."
+        },
+        {
+          "en": "'The Carpathia is coming to help. 'I hope she arrives soon.",
+          "ru": "'Карпатия' идет на помощь. 'Надеюсь, она скоро прибудет."
+        },
+        {
+          "en": "As morning arrived, the ocean became rougher and rougher.",
+          "ru": "Когда наступило утро, океан становился все более и более бурным."
+        },
+        {
+          "en": "Then... 'What's that? Over there! 'It's a star. 'No, it's a light! 'It's the Carpathia, Jack. She's here!'",
+          "ru": "Потом... 'Что это? Там! 'Это звезда. 'Нет, это свет! 'Это 'Карпатия', Джек. Она здесь!"
         }
       ]
     },
@@ -142,12 +1370,132 @@
       "title": "CHAPTER EIGHT",
       "sentences": [
         {
-          "en": "When he received the Titanic's SOS message in the night, Captain Rostron of the Carpathia ordered his ship to go as fast as possible. There was a lot of ice in the area. But Rostron was a good captain. The Carpathia saw a rocket from one of the lifeboats at 4 A.M. - less than two hours after the Titanic sank. It wasn't easy to find all of the survivors. The lifeboats covered a 6.5- kilometer (4-mile) area. It took Rostron and his crew four hours to pick up everybody. People in the boats waved and shouted. Some burned letters and papers so the Carpathia could see them. Captain Rostron ordered his crew to count the survivors. They counted 705. Later, people guessed 711 or even 757 survivors. That meant that more than 1,500 of the Titanic's passengers and crew died. Who lived and who died? Bruce Ismay, the president of the White Star Line, escaped in one of the last lifeboats. Thomas Andrews, the ship's builder, died with the ship. He never even put his lifebelt on. Captain Smith didn't survive. There was a newspaper story about him saving a baby in the water. It probably wasn't true. Harold Bride lived. He even worked in the radio room as the Carpathia sailed to New York. Jack Phillips wasn't as lucky as Bride. He swam to a lifeboat but died of cold in the night. Second Officer Charles Lightoller survived.",
-          "ru": "Когда в ночь получил сообщение SOS от «Титаника», капитан Рострон с «Карпатии» приказал своему судну двигаться как можно быстрее. В этом районе было много льда. Но Рострон был хорошим капитаном. «Карпатия» увидела ракету из одного из спасательных шлюпок в 4 часа утра - менее чем через два часа после того, как затонул «Титаник». Не было легко найти всех выживших. Спасательные шлюпки занимали площадь 6,5 километра (4 мили). У Рострону и его команде потребовалось четыре часа, чтобы подобрать всех. Люди в лодках махали руками и кричали. Некоторые сжигали письма и бумаги, чтобы «Карпатия» могла их видеть. Капитан Рострон приказал своей команде подсчитать выживших. Они насчитали 705 человек. Позже люди предположили, что выжило 711 или даже 757 человек. Это означало, что более 1500 пассажиров и членов экипажа «Титаника» погибли. Кто выжил, а кто погиб? Брюс Исмай, президент White Star Line, сбежал на одной из последних спасательных шлюпок. Томас Эндрюс, строитель корабля, погиб вместе с кораблем. Он даже не надел спасательный жилет. Капитан Смит не выжил. В газете была статья о том, как он спас ребенка в воде. Вероятно, это неправда. Харрольд Брайд выжил. Он даже работал в радиоруме, когда «Карпатия» плыла в Нью-Йорк. Джек Филипс не повезло так же, как Брайд. Он проплыл до спасательной шлюпки, но умер от холода ночью. Второй помощник Чарльз Лайтоллер выжил."
+          "en": "When he received the Titanic's SOS message in the night, Captain Rostron of the Carpathia ordered his ship to go as fast as possible.",
+          "ru": "Когда в ночь получил сообщение SOS от «Титаника», капитан Рострон с «Карпатии» приказал своему судну двигаться как можно быстрее."
         },
         {
-          "en": "He was the last survivor who climbed onto the Carpathia. Wallace Hartley and the musicians in his band went down with the ship. Molly Brown lived and became famous for her bravery on the night of the disaster. In 1960, there was even a musical play about her, The Unsinkable Molly Brown. Jack Thayer found his mother on the Carpathia. His father died on the Titanic. He later wrote a letter to Milton Long's parents, describing their son's last hours alive.",
-          "ru": "Он был последним выжившим, кто добрался до «Карпатии». Уоллес Хартли и музыканты его группы погибли вместе с кораблем. Молли Браун выжила и прославилась своей храбростью в ночь катастрофы. В 1960 году даже был поставлен мюзикл о ней, «Непотопляемая Молли Браун». Джек Тейер нашел свою мать на «Карпатии». Его отец погиб на «Титанике». Позже он написал письмо родителям Милтона Лонга, описывая последние часы жизни их сына."
+          "en": "There was a lot of ice in the area.",
+          "ru": "В этом районе было много льда."
+        },
+        {
+          "en": "But Rostron was a good captain.",
+          "ru": "Но Рострон был хорошим капитаном."
+        },
+        {
+          "en": "The Carpathia saw a rocket from one of the lifeboats at 4 A.M. - less than two hours after the Titanic sank.",
+          "ru": "«Карпатия» увидела ракету из одного из спасательных шлюпок в 4 часа утра - менее чем через два часа после того, как затонул «Титаник»."
+        },
+        {
+          "en": "It wasn't easy to find all of the survivors.",
+          "ru": "Не было легко найти всех выживших."
+        },
+        {
+          "en": "The lifeboats covered a 6.5- kilometer (4-mile) area.",
+          "ru": "Спасательные шлюпки занимали площадь 6,5 километра (4 мили)."
+        },
+        {
+          "en": "It took Rostron and his crew four hours to pick up everybody.",
+          "ru": "У Рострону и его команде потребовалось четыре часа, чтобы подобрать всех."
+        },
+        {
+          "en": "People in the boats waved and shouted.",
+          "ru": "Люди в лодках махали руками и кричали."
+        },
+        {
+          "en": "Some burned letters and papers so the Carpathia could see them.",
+          "ru": "Некоторые сжигали письма и бумаги, чтобы «Карпатия» могла их видеть."
+        },
+        {
+          "en": "Captain Rostron ordered his crew to count the survivors.",
+          "ru": "Капитан Рострон приказал своей команде подсчитать выживших."
+        },
+        {
+          "en": "They counted 705.",
+          "ru": "Они насчитали 705 человек."
+        },
+        {
+          "en": "Later, people guessed 711 or even 757 survivors.",
+          "ru": "Позже люди предположили, что выжило 711 или даже 757 человек."
+        },
+        {
+          "en": "That meant that more than 1,500 of the Titanic's passengers and crew died.",
+          "ru": "Это означало, что более 1500 пассажиров и членов экипажа «Титаника» погибли."
+        },
+        {
+          "en": "Who lived and who died?",
+          "ru": "Кто выжил, а кто погиб?"
+        },
+        {
+          "en": "Bruce Ismay, the president of the White Star Line, escaped in one of the last lifeboats.",
+          "ru": "Брюс Исмай, президент White Star Line, сбежал на одной из последних спасательных шлюпок."
+        },
+        {
+          "en": "Thomas Andrews, the ship's builder, died with the ship.",
+          "ru": "Томас Эндрюс, строитель корабля, погиб вместе с кораблем."
+        },
+        {
+          "en": "He never even put his lifebelt on.",
+          "ru": "Он даже не надел спасательный жилет."
+        },
+        {
+          "en": "Captain Smith didn't survive.",
+          "ru": "Капитан Смит не выжил."
+        },
+        {
+          "en": "There was a newspaper story about him saving a baby in the water.",
+          "ru": "В газете была статья о том, как он спас ребенка в воде."
+        },
+        {
+          "en": "It probably wasn't true.",
+          "ru": "Вероятно, это неправда."
+        },
+        {
+          "en": "Harold Bride lived.",
+          "ru": "Харрольд Брайд выжил."
+        },
+        {
+          "en": "He even worked in the radio room as the Carpathia sailed to New York.",
+          "ru": "Он даже работал в радиоруме, когда «Карпатия» плыла в Нью-Йорк."
+        },
+        {
+          "en": "Jack Phillips wasn't as lucky as Bride.",
+          "ru": "Джек Филипс не повезло так же, как Брайд."
+        },
+        {
+          "en": "He swam to a lifeboat but died of cold in the night.",
+          "ru": "Он проплыл до спасательной шлюпки, но умер от холода ночью."
+        },
+        {
+          "en": "Second Officer Charles Lightoller survived.",
+          "ru": "Второй помощник Чарльз Лайтоллер выжил."
+        },
+        {
+          "en": "He was the last survivor who climbed onto the Carpathia.",
+          "ru": "Он был последним выжившим, кто добрался до «Карпатии»."
+        },
+        {
+          "en": "Wallace Hartley and the musicians in his band went down with the ship.",
+          "ru": "Уоллес Хартли и музыканты его группы погибли вместе с кораблем."
+        },
+        {
+          "en": "Molly Brown lived and became famous for her bravery on the night of the disaster.",
+          "ru": "Молли Браун выжила и прославилась своей храбростью в ночь катастрофы."
+        },
+        {
+          "en": "In 1960, there was even a musical play about her, The Unsinkable Molly Brown.",
+          "ru": "В 1960 году даже был поставлен мюзикл о ней, «Непотопляемая Молли Браун»."
+        },
+        {
+          "en": "Jack Thayer found his mother on the Carpathia.",
+          "ru": "Джек Тейер нашел свою мать на «Карпатии»."
+        },
+        {
+          "en": "His father died on the Titanic.",
+          "ru": "Его отец погиб на «Титанике»."
+        },
+        {
+          "en": "He later wrote a letter to Milton Long's parents, describing their son's last hours alive.",
+          "ru": "Позже он написал письмо родителям Милтона Лонга, описывая последние часы жизни их сына."
         }
       ]
     },
@@ -155,12 +1503,92 @@
       "title": "CHAPTER NINE",
       "sentences": [
         {
-          "en": "At first, as the Carpothia traveled back to New York, no messages were sent to the waiting world. Some newspapers, still believing in the \"unsinkable\" ship, got the story completely wrong. In their news stories, the Titanic was safe and all the passengers were alive. When the news was finally known, sadness and surprise were felt around the world. Ten thousand people were waiting when the Carpothia arrived in New York on the evening of Thursday, April 18. Through newspapers and radio, the eyes of the world were on the ship and its survivors. Even after the terrible accident, things were very different for first-class and third-class passengers. The survivors from first-class were taken to the best hotels in New York. But the passengers from third class were in a new country without any money or clothes, or any of their things. Back in the North Atlantic, a ship was picking up dead bodies from the ocean. In the next six weeks, 328 bodies were found. The crew of the Mackay- Bennet didn't know who most of them were. But they did know John Jacob Astor IV, possibly the richest man in the world. He was carrying a big gold ring, a gold watch, and a lot of money when he died. None of it helped him. In Britain and the US, people were angry about the disaster. Many questions were asked. Why didn't Captain Smith act on warnings about ice?",
-          "ru": "Сначала, когда Карпотия возвращалась в Нью-Йорк, в мир не поступало никаких сообщений. Некоторые газеты, все еще верящие в \"непотопляемый\" корабль, полностью исказили историю. В своих новостных статьях Титаник был в безопасности, и все пассажиры были живы. Когда новость наконец стала известна, мир испытал грусть и удивление. Десять тысяч человек ждали, когда Карпотия прибыла в Нью-Йорк вечером в четверг, 18 апреля. Благодаря газетам и радио, весь мир следил за кораблем и его выжившими. Даже после ужасной аварии жизнь для пассажиров первого и третьего класса была очень разной. Выжившие из первого класса были доставлены в лучшие отели Нью-Йорка. Но пассажиры из третьего класса оказались в новой стране без денег, одежды или своих вещей. На севере Атлантики другой корабль собирал тела из океана. В течение следующих шести недель было найдено 328 тел. Экипаж «Маккей-Беннетт» не знал, кто большинство из них. Но они знали Джона Якоба Астора IV, возможно, самого богатого человека в мире. Он умер, неся с собой большое золотое кольцо, золотые часы и много денег. Ничто из этого ему не помогло. В Британии и США люди были в ярости из-за катастрофы. Возникло множество вопросов. Почему капитан Смит не принял меры предосторожности по предупреждениям о льдах?"
+          "en": "At first, as the Carpothia traveled back to New York, no messages were sent to the waiting world.",
+          "ru": "Сначала, когда Карпотия возвращалась в Нью-Йорк, в мир не поступало никаких сообщений."
         },
         {
-          "en": "Why did Bruce Ismay survive when his passengers died? Why didn't the Californian help when they saw rockets? Did a Norwegian fishing ship turn away from the Titanic? Why weren't there lifeboats for all the passengers?",
-          "ru": "Почему Брюс Исмай выжил, когда его пассажиры погибли? Почему «Калифорния» не помогла, когда увидела ракеты? Уклонился ли норвежский рыболовецкий корабль от «Титаника»? Почему не было спасательных шлюпок для всех пассажиров?"
+          "en": "Some newspapers, still believing in the \"unsinkable\" ship, got the story completely wrong.",
+          "ru": "Некоторые газеты, все еще верящие в \"непотопляемый\" корабль, полностью исказили историю."
+        },
+        {
+          "en": "In their news stories, the Titanic was safe and all the passengers were alive.",
+          "ru": "В своих новостных статьях Титаник был в безопасности, и все пассажиры были живы."
+        },
+        {
+          "en": "When the news was finally known, sadness and surprise were felt around the world.",
+          "ru": "Когда новость наконец стала известна, мир испытал грусть и удивление."
+        },
+        {
+          "en": "Ten thousand people were waiting when the Carpothia arrived in New York on the evening of Thursday, April 18.",
+          "ru": "Десять тысяч человек ждали, когда Карпотия прибыла в Нью-Йорк вечером в четверг, 18 апреля."
+        },
+        {
+          "en": "Through newspapers and radio, the eyes of the world were on the ship and its survivors.",
+          "ru": "Благодаря газетам и радио, весь мир следил за кораблем и его выжившими."
+        },
+        {
+          "en": "Even after the terrible accident, things were very different for first-class and third-class passengers.",
+          "ru": "Даже после ужасной аварии жизнь для пассажиров первого и третьего класса была очень разной."
+        },
+        {
+          "en": "The survivors from first-class were taken to the best hotels in New York.",
+          "ru": "Выжившие из первого класса были доставлены в лучшие отели Нью-Йорка."
+        },
+        {
+          "en": "But the passengers from third class were in a new country without any money or clothes, or any of their things.",
+          "ru": "Но пассажиры из третьего класса оказались в новой стране без денег, одежды или своих вещей."
+        },
+        {
+          "en": "Back in the North Atlantic, a ship was picking up dead bodies from the ocean.",
+          "ru": "На севере Атлантики другой корабль собирал тела из океана."
+        },
+        {
+          "en": "In the next six weeks, 328 bodies were found.",
+          "ru": "В течение следующих шести недель было найдено 328 тел."
+        },
+        {
+          "en": "The crew of the Mackay- Bennet didn't know who most of them were.",
+          "ru": "Экипаж «Маккей-Беннетт» не знал, кто большинство из них."
+        },
+        {
+          "en": "But they did know John Jacob Astor IV, possibly the richest man in the world.",
+          "ru": "Но они знали Джона Якоба Астора IV, возможно, самого богатого человека в мире."
+        },
+        {
+          "en": "He was carrying a big gold ring, a gold watch, and a lot of money when he died.",
+          "ru": "Он умер, неся с собой большое золотое кольцо, золотые часы и много денег."
+        },
+        {
+          "en": "None of it helped him.",
+          "ru": "Ничто из этого ему не помогло."
+        },
+        {
+          "en": "In Britain and the US, people were angry about the disaster.",
+          "ru": "В Британии и США люди были в ярости из-за катастрофы."
+        },
+        {
+          "en": "Many questions were asked.",
+          "ru": "Возникло множество вопросов."
+        },
+        {
+          "en": "Why didn't Captain Smith act on warnings about ice?",
+          "ru": "Почему капитан Смит не принял меры предосторожности по предупреждениям о льдах?"
+        },
+        {
+          "en": "Why did Bruce Ismay survive when his passengers died?",
+          "ru": "Почему Брюс Исмай выжил, когда его пассажиры погибли?"
+        },
+        {
+          "en": "Why didn't the Californian help when they saw rockets?",
+          "ru": "Почему «Калифорния» не помогла, когда увидела ракеты?"
+        },
+        {
+          "en": "Did a Norwegian fishing ship turn away from the Titanic?",
+          "ru": "Уклонился ли норвежский рыболовецкий корабль от «Титаника»?"
+        },
+        {
+          "en": "Why weren't there lifeboats for all the passengers?",
+          "ru": "Почему не было спасательных шлюпок для всех пассажиров?"
         }
       ]
     },
@@ -168,16 +1596,180 @@
       "title": "CHAPTER TEN",
       "sentences": [
         {
-          "en": "One of the strangest stories was the Titanic's mystery children. When the ship was going down, a man passed his two young sons into the last lifeboat. The father, \"Louis Hoffman,\" didn't survive. The boys arrived in New York on the Carpathia. But nobody knew who they were. No family was found. In fact, \"Louis Hoffman\" wasn't the father's real name. It was Michel Navratil. Navratil took the boys from their mother in France and decided to start a new life with them in America. He didn't want their mother to know. Finally, the mother saw her sons in a newspaper, and the boys were sent back to France. There they told her their father's last words: \"Tell her that I loved her and still do.\"",
-          "ru": "Одна из самых странных историй - это тайна детей, которые были на Титанике. Когда корабль тонул, мужчина передал своих двух сыновей в последний спасательный плот. Отец, «Луи Гофман», не выжил. Мальчики прибыли в Нью-Йорк на «Карпатии». Но никто не знал, кто они были. Семья не была найдена. Фактически, «Луи Гофман» не был настоящим именем отца. Это был Мишель Навратил. Навратил забрал мальчиков у их матери во Франции и решил начать с ними новую жизнь в Америке. Он не хотел, чтобы их мать знала. Наконец, мать увидела своих сыновей в газете, и мальчиков отправили обратно во Францию. Там они рассказали ей последние слова своего отца: «Скажи ей, что я ее любил и люблю ее до сих пор.»"
+          "en": "One of the strangest stories was the Titanic's mystery children.",
+          "ru": "Одна из самых странных историй - это тайна детей, которые были на Титанике."
         },
         {
-          "en": "Some people tried to find the ship, but without success. In 1985, Robert Ballard and Jean Jarry were looking for the ship. There were twenty-three crew and twenty-three scientists on their ship, the Knorr. The team was using a submarine without a crew to search the bottom of the ocean. They worked for weeks and found nothing. Then, on September 1, they saw pieces of metal on the ocean floor. Soon they couldn't believe what the camera was showing them. There was a big, dark shape in the water. It was the front part of the Titanic! The crew and scientists of the Knorr were silent for a minute, as they remembered the dead of the Titanic. When the ship was discovered, some of the mysteries of the Titanic were solved: The front part of the ship lay 600 meters (1,970 feet) from the back. So the Titanic did break in two as it sank. Before the ship was discovered, people weren't sure about this. The ship sank 21 kilometers (13 miles) from the position that Jack Phillips and Harold Bride gave on the radio. Ballard and his team returned the next year to look at more of the ship. All of the wood was gone, but some things on the ship looked almost new. Ballard's pictures of the Titanic became very famous. But Ballard didn't bring anything up from the Titanic. He wanted to leave it all at the bottom of the ocean. In 1987, the ship was visited by a team with a different idea.",
-          "ru": "Некоторые люди пытались найти корабль, но без успеха. В 1985 году Роберт Баллард и Жан Жарри искали корабль. На их корабле «Кнорр» было двадцать три члена экипажа и двадцать три ученого. Команда использовала подводную лодку без экипажа для поиска дна океана. Они работали неделями и ничего не нашли. Затем 1 сентября они увидели на дне океана куски металла. Вскоре они не могли поверить в то, что показывал им камера. В воде была большая темная форма. Это была носовая часть «Титаника»! Экипаж и ученые «Кнорра» промолчали на минуту, вспоминая погибших на «Титанике». Когда корабль был обнаружен, некоторые тайны «Титаника» были разгаданы: носовая часть корабля лежала в 600 метрах (1970 футов) от кормы. Так что «Титаник» действительно разломился пополам, тонущий. До того, как корабль был обнаружен, люди не были уверены в этом. Корабль затонул в 21 километре (13 милях) от того места, которое Джек Филлипс и Харрольд Брайд сообщили по радио. Баллард и его команда вернулись на следующий год, чтобы посмотреть на большее количество корабля. Все дерево исчезло, но некоторые вещи на корабле выглядели почти новыми. Фотографии Балларда «Титаника» стали очень известными. Но Баллард ничего не поднял с «Титаника». Он хотел оставить все на дне океана. В 1987 году корабль посетила команда с другой идеей."
+          "en": "When the ship was going down, a man passed his two young sons into the last lifeboat.",
+          "ru": "Когда корабль тонул, мужчина передал своих двух сыновей в последний спасательный плот."
         },
         {
-          "en": "This time the scientists went down in the submarine. They brought 1,800 things up from the Titanic. A box from the ship was even opened on a French TV show. It was empty. Many of the survivors were angry about all of this. When Ballard was asked for his opinion, he said, \"In a word, sad. This didn't stop the French team returning a few years later. They brought 3,600 things up from the Titanic. What will the future of the Titanic be? One businessman wants to sell trips to the ship. Will anyone ever bring the ship back up from the bottom of the ocean? Survivor Eva Hart hoped not. Before her death in 1996, she said, \"Leave it there.\"",
-          "ru": "На этот раз ученые спустились на подводной лодке. Они подняли из «Титаника» 1800 предметов. Даже на французском телешоу открыли ящик с корабля. Он был пустым. Многие выжившие были недовольны всем этим. Когда спросили у Балларда его мнение, он сказал: «Одно слово: грустно. Это не остановило французскую команду, которая вернулась через несколько лет. Они подняли из «Титаника» 3600 предметов. Что будет с «Титаником» в будущем? Один бизнесмен хочет продавать поездки к кораблю. Кто-нибудь когда-нибудь поднимет корабль с дна океана? Выжившая Эва Харт надеялась, что нет. Перед своей смертью в 1996 году она сказала: «Оставьте его там.»"
+          "en": "The father, \"Louis Hoffman,\" didn't survive.",
+          "ru": "Отец, «Луи Гофман», не выжил."
+        },
+        {
+          "en": "The boys arrived in New York on the Carpathia.",
+          "ru": "Мальчики прибыли в Нью-Йорк на «Карпатии»."
+        },
+        {
+          "en": "But nobody knew who they were.",
+          "ru": "Но никто не знал, кто они были."
+        },
+        {
+          "en": "No family was found.",
+          "ru": "Семья не была найдена."
+        },
+        {
+          "en": "In fact, \"Louis Hoffman\" wasn't the father's real name.",
+          "ru": "Фактически, «Луи Гофман» не был настоящим именем отца."
+        },
+        {
+          "en": "It was Michel Navratil.",
+          "ru": "Это был Мишель Навратил."
+        },
+        {
+          "en": "Navratil took the boys from their mother in France and decided to start a new life with them in America.",
+          "ru": "Навратил забрал мальчиков у их матери во Франции и решил начать с ними новую жизнь в Америке."
+        },
+        {
+          "en": "He didn't want their mother to know.",
+          "ru": "Он не хотел, чтобы их мать знала."
+        },
+        {
+          "en": "Finally, the mother saw her sons in a newspaper, and the boys were sent back to France.",
+          "ru": "Наконец, мать увидела своих сыновей в газете, и мальчиков отправили обратно во Францию."
+        },
+        {
+          "en": "There they told her their father's last words: \"Tell her that I loved her and still do.\"",
+          "ru": "Там они рассказали ей последние слова своего отца: «Скажи ей, что я ее любил и люблю ее до сих пор.»"
+        },
+        {
+          "en": "Some people tried to find the ship, but without success.",
+          "ru": "Некоторые люди пытались найти корабль, но без успеха."
+        },
+        {
+          "en": "In 1985, Robert Ballard and Jean Jarry were looking for the ship.",
+          "ru": "В 1985 году Роберт Баллард и Жан Жарри искали корабль."
+        },
+        {
+          "en": "There were twenty-three crew and twenty-three scientists on their ship, the Knorr.",
+          "ru": "На их корабле «Кнорр» было двадцать три члена экипажа и двадцать три ученого."
+        },
+        {
+          "en": "The team was using a submarine without a crew to search the bottom of the ocean.",
+          "ru": "Команда использовала подводную лодку без экипажа для поиска дна океана."
+        },
+        {
+          "en": "They worked for weeks and found nothing.",
+          "ru": "Они работали неделями и ничего не нашли."
+        },
+        {
+          "en": "Then, on September 1, they saw pieces of metal on the ocean floor.",
+          "ru": "Затем 1 сентября они увидели на дне океана куски металла."
+        },
+        {
+          "en": "Soon they couldn't believe what the camera was showing them.",
+          "ru": "Вскоре они не могли поверить в то, что показывал им камера."
+        },
+        {
+          "en": "There was a big, dark shape in the water.",
+          "ru": "В воде была большая темная форма."
+        },
+        {
+          "en": "It was the front part of the Titanic!",
+          "ru": "Это была носовая часть «Титаника»!"
+        },
+        {
+          "en": "The crew and scientists of the Knorr were silent for a minute, as they remembered the dead of the Titanic.",
+          "ru": "Экипаж и ученые «Кнорра» промолчали на минуту, вспоминая погибших на «Титанике»."
+        },
+        {
+          "en": "When the ship was discovered, some of the mysteries of the Titanic were solved: The front part of the ship lay 600 meters (1,970 feet) from the back.",
+          "ru": "Когда корабль был обнаружен, некоторые тайны «Титаника» были разгаданы: носовая часть корабля лежала в 600 метрах (1970 футов) от кормы."
+        },
+        {
+          "en": "So the Titanic did break in two as it sank.",
+          "ru": "Так что «Титаник» действительно разломился пополам, тонущий."
+        },
+        {
+          "en": "Before the ship was discovered, people weren't sure about this.",
+          "ru": "До того, как корабль был обнаружен, люди не были уверены в этом."
+        },
+        {
+          "en": "The ship sank 21 kilometers (13 miles) from the position that Jack Phillips and Harold Bride gave on the radio.",
+          "ru": "Корабль затонул в 21 километре (13 милях) от того места, которое Джек Филлипс и Харрольд Брайд сообщили по радио."
+        },
+        {
+          "en": "Ballard and his team returned the next year to look at more of the ship.",
+          "ru": "Баллард и его команда вернулись на следующий год, чтобы посмотреть на большее количество корабля."
+        },
+        {
+          "en": "All of the wood was gone, but some things on the ship looked almost new.",
+          "ru": "Все дерево исчезло, но некоторые вещи на корабле выглядели почти новыми."
+        },
+        {
+          "en": "Ballard's pictures of the Titanic became very famous.",
+          "ru": "Фотографии Балларда «Титаника» стали очень известными."
+        },
+        {
+          "en": "But Ballard didn't bring anything up from the Titanic.",
+          "ru": "Но Баллард ничего не поднял с «Титаника»."
+        },
+        {
+          "en": "He wanted to leave it all at the bottom of the ocean.",
+          "ru": "Он хотел оставить все на дне океана."
+        },
+        {
+          "en": "In 1987, the ship was visited by a team with a different idea.",
+          "ru": "В 1987 году корабль посетила команда с другой идеей."
+        },
+        {
+          "en": "This time the scientists went down in the submarine.",
+          "ru": "На этот раз ученые спустились на подводной лодке."
+        },
+        {
+          "en": "They brought 1,800 things up from the Titanic.",
+          "ru": "Они подняли из «Титаника» 1800 предметов."
+        },
+        {
+          "en": "A box from the ship was even opened on a French TV show.",
+          "ru": "Даже на французском телешоу открыли ящик с корабля."
+        },
+        {
+          "en": "It was empty.",
+          "ru": "Он был пустым."
+        },
+        {
+          "en": "Many of the survivors were angry about all of this.",
+          "ru": "Многие выжившие были недовольны всем этим."
+        },
+        {
+          "en": "When Ballard was asked for his opinion, he said, \"In a word, sad. This didn't stop the French team returning a few years later.",
+          "ru": "Когда спросили у Балларда его мнение, он сказал: «Одно слово: грустно. Это не остановило французскую команду, которая вернулась через несколько лет."
+        },
+        {
+          "en": "They brought 3,600 things up from the Titanic.",
+          "ru": "Они подняли из «Титаника» 3600 предметов."
+        },
+        {
+          "en": "What will the future of the Titanic be?",
+          "ru": "Что будет с «Титаником» в будущем?"
+        },
+        {
+          "en": "One businessman wants to sell trips to the ship.",
+          "ru": "Один бизнесмен хочет продавать поездки к кораблю."
+        },
+        {
+          "en": "Will anyone ever bring the ship back up from the bottom of the ocean?",
+          "ru": "Кто-нибудь когда-нибудь поднимет корабль с дна океана?"
+        },
+        {
+          "en": "Survivor Eva Hart hoped not.",
+          "ru": "Выжившая Эва Харт надеялась, что нет."
+        },
+        {
+          "en": "Before her death in 1996, she said, \"Leave it there.\"",
+          "ru": "Перед своей смертью в 1996 году она сказала: «Оставьте его там.»"
         }
       ]
     },
@@ -185,20 +1777,296 @@
       "title": "CHAPTER ELEVEN",
       "sentences": [
         {
-          "en": "When James Cameron was writing the movie Titanic, he wanted to show the rich history of the ship and its many true stories. He soon became sure of one thing. The love story between Rose and Jack was the most important part of the movie. If people worry about the two young lovers, they will understand the disaster more. The movie's story doesn't begin in 1912. It starts in the present day, when Rose DeWitt Bukater is old. She thinks back to the past. The camera shows us the young Rose, when she sees the Titanic for the first time. Rose DeWitt Bukater is getting on the Titanic in Southampton. \"It doesn't look any bigger than the Mauritania\" she says, speaking about another famous ship. British actress Kate Winslet played the young Rose, unhappy at the thought of her future with rich Cal Hockley (Billy Zane). All of the clothes here are exactly like the clothes of 1912. Jack Dawson is a poor, young artist, traveling third class back to America from Europe. First-class passengers listen while Jack Dawson explains his ideas about life. \"Life's a gift,\" he says. James Cameron later said about Leonardo DiCaprio, \"I didn't want Leo at first. But after Leonardo read some lines, Cameron changed his mind. \"I knew he was the guy. Soon Rose and Jack fall in love.",
-          "ru": "Когда Джеймс Кэмерон писал фильм \"Титаник\", он хотел показать богатую историю корабля и его многочисленные правдивые истории. Вскоре он понял одно. История любви Роуз и Джека была самой важной частью фильма. Если люди будут переживать за этих двух молодых влюбленных, они лучше поймут катастрофу. История фильма не начинается в 1912 году. Она начинается в наше время, когда Роуз ДеВитт Букатер уже старая. Она вспоминает о прошлом. Камера показывает нам молодую Роуз, когда она впервые видит \"Титаник\". Роуз ДеВитт Букатер садится на \"Титаник\" в Саутгемптоне. \"Он не выглядит больше, чем Мавритания\", - говорит она, говоря о другом знаменитом корабле. Британская актриса Кейт Уинслет сыграла молодую Роуз, несчастную от мысли о своем будущем с богатым Калом Хокли (Билли Зейн). Все одежды здесь точно такие же, как в 1912 году. Джек Доусон - бедный молодой художник, путешествующий третьим классом из Европы в Америку. Пассажиры первого класса слушают, когда Джек Доусон рассказывает о своих идеях о жизни. \"Жизнь - дар\", - говорит он. Джеймс Кэмерон позже сказал о Леонардо ДиКаприо: \"Я сначала не хотел брать Леонардо. Но после того, как Леонардо прочитал несколько реплик, Кэмерон передумал. \"Я знал, что это он. Вскоре Роуз и Джек влюбляются."
+          "en": "When James Cameron was writing the movie Titanic, he wanted to show the rich history of the ship and its many true stories.",
+          "ru": "Когда Джеймс Кэмерон писал фильм \"Титаник\", он хотел показать богатую историю корабля и его многочисленные правдивые истории."
         },
         {
-          "en": "When Rose asks Jack to draw a picture of her, she is wearing nothing except \"the Heart of the Ocean\" around her neck. This part of the movie was made on Leonardo DiCaprio's first day of filming. Important parts of a movie are often filmed at the beginning. The two actors later became good friends. The lookouts watch as Rose and Jack are together on the deck. When they look up, they will see the terrible shape of the iceberg in front of the ship. Of course, this love story is a real difference between the movie and the real history of the Titanic. But, James Cameron explains, Rose's love for Jack plays a part in the terrible accident that follows. The actors in Titanic were often tired, wet, and cold. Later, DiCaprio described it as his hardest job. The crew send rockets high into the dark sky - but the Titanic is sinking. In the 1958 movie A Night to Remember, the ship didn't break in two. Because of Ballard's work in 1985, Cameron and his team knew more about the ship's last seconds. Jack Dawson, Rose DeWitt Bukater, and Cal Hockley weren't real people, but many of the people in the movie did exist.",
-          "ru": "Когда Роуз просит Джека нарисовать её портрет, она одета только в «Сердце океана» на шее. Эта часть фильма была снята в первый день съемок Леонардо ДиКаприо. Важные части фильма часто снимают в начале. Два актера позже стали хорошими друзьями. Наблюдатели следят, как Роуз и Джек вместе на палубе. Когда они смотрят вверх, они увидят ужасную форму айсберга впереди корабля. Конечно, эта история любви — это реальная разница между фильмом и реальной историей «Титаника». Но, как объясняет Джеймс Кэмерон, любовь Роуз к Джеку играет роль в страшной аварии, которая следует за этим. Актеры в «Титанике» часто были уставшими, мокрыми и холодными. Позже ДиКаприо назвал это своей самой трудной работой. Экипаж запускает ракеты высоко в темное небо — но «Титаник» тонет. В фильме 1958 года «Ночь, которую мы помним», корабль не разломился пополам. Благодаря работе Балларда в 1985 году Кэмерон и его команда узнали больше о последних секундах корабля. Джек Доусон, Роуз ДеВитт Букатер и Кэл Хокли не были реальными людьми, но многие люди в фильме действительно существовали."
+          "en": "He soon became sure of one thing.",
+          "ru": "Вскоре он понял одно."
         },
         {
-          "en": "The movie shows Captain Smith and most of the ship's officers. First-class passengers Molly Brown and Benjamin Guggenheim. Bruce Ismay, the president of the White Star Line, and Thomas Andrews, the builder of the ship. Jack Phillips and Harold Bride in the radio room. In the movie, Jack Dawson says that the cold water feels like \"knives.\". These words come from one of the real survivors. Cameron read what many of the survivors wrote about Titanic. He used some of their words when he wrote the movie. It was important to James Cameron to show these real people. He carefully planned the story so everything happened in the movie at exactly the right time. Try watching Cameron's movie again after reading this book. Can you see all of the things that are true? But there are some mistakes in every movie. While Jack and Rose are walking on the deck, you can see a small hill with a building on it behind Jack. But they are in the middle of the Atlantic Ocean! As Rose finishes her story to Brock Lovett and his crew, the last line of her story is, \"He exists now only in my memory.\". Later, she throws the Heart of the Ocean into the Atlantic. At the very end of the movie, we see Rose back on the Titanic. She is young again, and Jack Dawson is waiting for her. The two are together again. James Cameron says that people always ask him about this. Is Rose dreaming or is she dead? Cameron's answer?",
-          "ru": "Фильм показывает капитана Смита и большинство офицеров корабля. Пассажиры первого класса Молли Браун и Бенджамин Гуггенхайм. Брюс Исмай, президент White Star Line, и Томас Эндрюс, строитель корабля. Джек Филлипс и Харрольд Брайд в радиоруме. В фильме Джек Доусон говорит, что холодная вода ощущается как \"ножи\". Эти слова принадлежат одному из реальных выживших. Кэмерон прочитал, что многие выжившие написали о «Титанике». Он использовал некоторые из их слов при написании фильма. Для Джеймса Кэмерона было важно показать этих реальных людей. Он тщательно спланировал историю, чтобы все происходило в фильме в точное время. Посмотрите снова фильм Кэмерона после прочтения этой книги. Можете ли вы увидеть все правдивые моменты? Но в каждом фильме есть некоторые ошибки. Пока Джек и Роуз гуляют по палубе, можно увидеть небольшой холм с зданием позади Джека. Но они находятся посреди Атлантического океана! Когда Роуз заканчивает свою историю Броку Ловетту и его команде, последняя строка ее истории звучит так: «Он теперь существует только в моей памяти». Позже она бросает «Сердце океана» в Атлантический океан. В самом конце фильма мы видим Роуз снова на «Титанике». Она снова молода, и Джек Доусон ждет ее. Вместе они снова. Джеймс Кэмерон говорит, что люди всегда спрашивают его об этом. Мечтает ли Роуз или она мертва? Ответ Кэмерона?"
+          "en": "The love story between Rose and Jack was the most important part of the movie.",
+          "ru": "История любви Роуз и Джека была самой важной частью фильма."
         },
         {
-          "en": "You decide. After Cameron's movie, more and more people became interested in the story of the Titanic. Every year there are more and more books and videos on the subject. But why? After so many years, why are people still interested in the Titanic? There have been worse accidents on the ocean in the years since then. What is so special about the Titanic? Some people think that the sinking of the Titanic showed the end of one part of history and the start of another. Before the Titanic sank, it was a time of great hope. People felt good about the world's future. Buildings were becoming taller, machines were becoming faster, and, of course, ships were becoming bigger and bigger. Anything seemed possible. For many people, that dream of a wonderful future sank with the Titanic. After April 15, 1912, the world seemed a different place. Just two years later, the First World War began. Millions of people died. New machines were used to kill more and more people. Maybe Titanic survivor Jack Thayer was right when he wrote, \"The world woke up on April 15, 1912.\"",
-          "ru": "Ты решаешь. После фильма Кэмерона все больше людей стали интересоваться историей «Титаника». Каждый год появляется все больше книг и видео на эту тему. Но почему? Почему спустя столько лет люди все еще интересуются «Титаником»? С тех пор произошли и более ужасные катастрофы на море. Что такого особенного в «Титанике»? Некоторые считают, что гибель «Титаника» показала конец одной эпохи и начало другой. До того, как затонул «Титаник», это был период больших надежд. Люди были оптимистичны насчет будущего мира. Здания становились все выше, машины — все быстрее, а корабли — все больше и больше. Казалось, что все возможно. Для многих людей эта мечта о прекрасном будущем утонула вместе с «Титаником». После 15 апреля 1912 года мир показался другим. Всего через два года началась Первая мировая война. Миллионы людей погибли. Новые машины использовались для убийства все большего числа людей. Возможно, пассажир «Титаника», выживший в катастрофе, Джек Тейер был прав, когда написал: «Мир проснулся 15 апреля 1912 года»."
+          "en": "If people worry about the two young lovers, they will understand the disaster more.",
+          "ru": "Если люди будут переживать за этих двух молодых влюбленных, они лучше поймут катастрофу."
+        },
+        {
+          "en": "The movie's story doesn't begin in 1912.",
+          "ru": "История фильма не начинается в 1912 году."
+        },
+        {
+          "en": "It starts in the present day, when Rose DeWitt Bukater is old.",
+          "ru": "Она начинается в наше время, когда Роуз ДеВитт Букатер уже старая."
+        },
+        {
+          "en": "She thinks back to the past.",
+          "ru": "Она вспоминает о прошлом."
+        },
+        {
+          "en": "The camera shows us the young Rose, when she sees the Titanic for the first time.",
+          "ru": "Камера показывает нам молодую Роуз, когда она впервые видит \"Титаник\"."
+        },
+        {
+          "en": "Rose DeWitt Bukater is getting on the Titanic in Southampton.",
+          "ru": "Роуз ДеВитт Букатер садится на \"Титаник\" в Саутгемптоне."
+        },
+        {
+          "en": "\"It doesn't look any bigger than the Mauritania\" she says, speaking about another famous ship.",
+          "ru": "\"Он не выглядит больше, чем Мавритания\" - говорит она, говоря о другом знаменитом корабле."
+        },
+        {
+          "en": "British actress Kate Winslet played the young Rose, unhappy at the thought of her future with rich Cal Hockley (Billy Zane).",
+          "ru": "Британская актриса Кейт Уинслет сыграла молодую Роуз, несчастную от мысли о своем будущем с богатым Калом Хокли (Билли Зейн)."
+        },
+        {
+          "en": "All of the clothes here are exactly like the clothes of 1912.",
+          "ru": "Все одежды здесь точно такие же, как в 1912 году."
+        },
+        {
+          "en": "Jack Dawson is a poor, young artist, traveling third class back to America from Europe.",
+          "ru": "Джек Доусон - бедный молодой художник, путешествующий третьим классом из Европы в Америку."
+        },
+        {
+          "en": "First-class passengers listen while Jack Dawson explains his ideas about life.",
+          "ru": "Пассажиры первого класса слушают, когда Джек Доусон рассказывает о своих идеях о жизни."
+        },
+        {
+          "en": "\"Life's a gift,\" he says.",
+          "ru": "\"Жизнь - дар\" - говорит он."
+        },
+        {
+          "en": "James Cameron later said about Leonardo DiCaprio, \"I didn't want Leo at first. But after Leonardo read some lines, Cameron changed his mind.",
+          "ru": "Джеймс Кэмерон позже сказал о Леонардо ДиКаприо: \"Я сначала не хотел брать Леонардо. Но после того, как Леонардо прочитал несколько реплик, Кэмерон передумал,"
+        },
+        {
+          "en": "\"I knew he was the guy.\"",
+          "ru": "\"Я знал, что это он."
+        },
+        {
+          "en": "Soon Rose and Jack fall in love.",
+          "ru": "Вскоре Роуз и Джек влюбляются."
+        },
+        {
+          "en": "When Rose asks Jack to draw a picture of her, she is wearing nothing except \"the Heart of the Ocean\" around her neck.",
+          "ru": "Когда Роуз просит Джека нарисовать её портрет, она одета только в «Сердце океана» на шее."
+        },
+        {
+          "en": "This part of the movie was made on Leonardo DiCaprio's first day of filming.",
+          "ru": "Эта часть фильма была снята в первый день съемок Леонардо ДиКаприо."
+        },
+        {
+          "en": "Important parts of a movie are often filmed at the beginning.",
+          "ru": "Важные части фильма часто снимают в начале."
+        },
+        {
+          "en": "The two actors later became good friends.",
+          "ru": "Два актера позже стали хорошими друзьями."
+        },
+        {
+          "en": "The lookouts watch as Rose and Jack are together on the deck.",
+          "ru": "Наблюдатели следят, как Роуз и Джек вместе на палубе."
+        },
+        {
+          "en": "When they look up, they will see the terrible shape of the iceberg in front of the ship.",
+          "ru": "Когда они смотрят вверх, они увидят ужасную форму айсберга впереди корабля."
+        },
+        {
+          "en": "Of course, this love story is a real difference between the movie and the real history of the Titanic.",
+          "ru": "Конечно, эта история любви — это реальная разница между фильмом и реальной историей «Титаника»."
+        },
+        {
+          "en": "But, James Cameron explains, Rose's love for Jack plays a part in the terrible accident that follows.",
+          "ru": "Но, как объясняет Джеймс Кэмерон, любовь Роуз к Джеку играет роль в страшной аварии, которая следует за этим."
+        },
+        {
+          "en": "The actors in Titanic were often tired, wet, and cold.",
+          "ru": "Актеры в «Титанике» часто были уставшими, мокрыми и холодными."
+        },
+        {
+          "en": "Later, DiCaprio described it as his hardest job.",
+          "ru": "Позже ДиКаприо назвал это своей самой трудной работой."
+        },
+        {
+          "en": "The crew send rockets high into the dark sky - but the Titanic is sinking.",
+          "ru": "Экипаж запускает ракеты высоко в темное небо — но «Титаник» тонет."
+        },
+        {
+          "en": "In the 1958 movie A Night to Remember, the ship didn't break in two.",
+          "ru": "В фильме 1958 года «Ночь, которую мы помним», корабль не разломился пополам."
+        },
+        {
+          "en": "Because of Ballard's work in 1985, Cameron and his team knew more about the ship's last seconds.",
+          "ru": "Благодаря работе Балларда в 1985 году Кэмерон и его команда узнали больше о последних секундах корабля."
+        },
+        {
+          "en": "Jack Dawson, Rose DeWitt Bukater, and Cal Hockley weren't real people, but many of the people in the movie did exist.",
+          "ru": "Джек Доусон, Роуз ДеВитт Букатер и Кэл Хокли не были реальными людьми, но многие люди в фильме действительно существовали."
+        },
+        {
+          "en": "The movie shows Captain Smith and most of the ship's officers.",
+          "ru": "Фильм показывает капитана Смита и большинство офицеров корабля."
+        },
+        {
+          "en": "First-class passengers Molly Brown and Benjamin Guggenheim.",
+          "ru": "Пассажиры первого класса Молли Браун и Бенджамин Гуггенхайм."
+        },
+        {
+          "en": "Bruce Ismay, the president of the White Star Line, and Thomas Andrews, the builder of the ship.",
+          "ru": "Брюс Исмай, президент White Star Line, и Томас Эндрюс, строитель корабля."
+        },
+        {
+          "en": "Jack Phillips and Harold Bride in the radio room.",
+          "ru": "Джек Филлипс и Харрольд Брайд в радиоруме."
+        },
+        {
+          "en": "In the movie, Jack Dawson says that the cold water feels like \"knives\".",
+          "ru": "В фильме Джек Доусон говорит, что холодная вода ощущается как \"ножи\"."
+        },
+        {
+          "en": "These words come from one of the real survivors.",
+          "ru": "Эти слова принадлежат одному из реальных выживших."
+        },
+        {
+          "en": "Cameron read what many of the survivors wrote about Titanic.",
+          "ru": "Кэмерон прочитал, что многие выжившие написали о «Титанике»."
+        },
+        {
+          "en": "He used some of their words when he wrote the movie.",
+          "ru": "Он использовал некоторые из их слов при написании фильма."
+        },
+        {
+          "en": "It was important to James Cameron to show these real people.",
+          "ru": "Для Джеймса Кэмерона было важно показать этих реальных людей."
+        },
+        {
+          "en": "He carefully planned the story so everything happened in the movie at exactly the right time.",
+          "ru": "Он тщательно спланировал историю, чтобы все происходило в фильме в точное время."
+        },
+        {
+          "en": "Try watching Cameron's movie again after reading this book.",
+          "ru": "Посмотрите снова фильм Кэмерона после прочтения этой книги."
+        },
+        {
+          "en": "Can you see all of the things that are true?",
+          "ru": "Можете ли вы увидеть все правдивые моменты?"
+        },
+        {
+          "en": "But there are some mistakes in every movie.",
+          "ru": "Но в каждом фильме есть некоторые ошибки."
+        },
+        {
+          "en": "While Jack and Rose are walking on the deck, you can see a small hill with a building on it behind Jack.",
+          "ru": "Пока Джек и Роуз гуляют по палубе, можно увидеть небольшой холм с зданием позади Джека."
+        },
+        {
+          "en": "But they are in the middle of the Atlantic Ocean!",
+          "ru": "Но они находятся посреди Атлантического океана!"
+        },
+        {
+          "en": "As Rose finishes her story to Brock Lovett and his crew, the last line of her story is, \"He exists now only in my memory.\"",
+          "ru": "Когда Роуз заканчивает свою историю Броку Ловетту и его команде, последняя строка ее истории звучит так: «Он теперь существует только в моей памяти»."
+        },
+        {
+          "en": "Later, she throws the Heart of the Ocean into the Atlantic.",
+          "ru": "Позже она бросает «Сердце океана» в Атлантический океан."
+        },
+        {
+          "en": "At the very end of the movie, we see Rose back on the Titanic.",
+          "ru": "В самом конце фильма мы видим Роуз снова на «Титанике»."
+        },
+        {
+          "en": "She is young again, and Jack Dawson is waiting for her.",
+          "ru": "Она снова молода, и Джек Доусон ждет ее."
+        },
+        {
+          "en": "The two are together again.",
+          "ru": "Вместе они снова."
+        },
+        {
+          "en": "James Cameron says that people always ask him about this.",
+          "ru": "Джеймс Кэмерон говорит, что люди всегда спрашивают его об этом."
+        },
+        {
+          "en": "Is Rose dreaming or is she dead?",
+          "ru": "Мечтает ли Роуз или она мертва?"
+        },
+        {
+          "en": "Cameron's answer?",
+          "ru": "Ответ Кэмерона?"
+        },
+        {
+          "en": "You decide.",
+          "ru": "Ты решаешь."
+        },
+        {
+          "en": "After Cameron's movie, more and more people became interested in the story of the Titanic.",
+          "ru": "После фильма Кэмерона все больше людей стали интересоваться историей «Титаника»."
+        },
+        {
+          "en": "Every year there are more and more books and videos on the subject.",
+          "ru": "Каждый год появляется все больше книг и видео на эту тему."
+        },
+        {
+          "en": "But why?",
+          "ru": "Но почему?"
+        },
+        {
+          "en": "After so many years, why are people still interested in the Titanic?",
+          "ru": "Почему спустя столько лет люди все еще интересуются «Титаником»?"
+        },
+        {
+          "en": "There have been worse accidents on the ocean in the years since then.",
+          "ru": "С тех пор произошли и более ужасные катастрофы на море."
+        },
+        {
+          "en": "What is so special about the Titanic?",
+          "ru": "Что такого особенного в «Титанике»?"
+        },
+        {
+          "en": "Some people think that the sinking of the Titanic showed the end of one part of history and the start of another.",
+          "ru": "Некоторые считают, что гибель «Титаника» показала конец одной эпохи и начало другой."
+        },
+        {
+          "en": "Before the Titanic sank, it was a time of great hope.",
+          "ru": "До того, как затонул «Титаник», это был период больших надежд."
+        },
+        {
+          "en": "People felt good about the world's future.",
+          "ru": "Люди были оптимистичны насчет будущего мира."
+        },
+        {
+          "en": "Buildings were becoming taller, machines were becoming faster, and, of course, ships were becoming bigger and bigger.",
+          "ru": "Здания становились все выше, машины — все быстрее, а корабли — все больше и больше."
+        },
+        {
+          "en": "Anything seemed possible.",
+          "ru": "Казалось, что все возможно."
+        },
+        {
+          "en": "For many people, that dream of a wonderful future sank with the Titanic.",
+          "ru": "Для многих людей эта мечта о прекрасном будущем утонула вместе с «Титаником»."
+        },
+        {
+          "en": "After April 15, 1912, the world seemed a different place.",
+          "ru": "После 15 апреля 1912 года мир показался другим."
+        },
+        {
+          "en": "Just two years later, the First World War began.",
+          "ru": "Всего через два года началась Первая мировая война."
+        },
+        {
+          "en": "Millions of people died.",
+          "ru": "Миллионы людей погибли."
+        },
+        {
+          "en": "New machines were used to kill more and more people.",
+          "ru": "Новые машины использовались для убийства все большего числа людей."
+        },
+        {
+          "en": "Maybe Titanic survivor Jack Thayer was right when he wrote, \"The world woke up on April 15, 1912.\"",
+          "ru": "Возможно, пассажир «Титаника», выживший в катастрофе, Джек Тейер был прав, когда написал: «Мир проснулся 15 апреля 1912 года»."
         }
       ]
     }
