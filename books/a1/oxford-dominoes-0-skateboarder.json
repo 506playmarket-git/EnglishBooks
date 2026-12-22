@@ -8,8 +8,88 @@
       "title": "Chapter 1 - No shateboard",
       "sentences": [
         {
-          "en": "Near Hannah's house there's a new skatepark. A skatepark is a place where a lot of young people in the town go there after school. People can skateboard with their skateboards. These days Hannah often goes there with her cousin Justin. Justin goes to school with her. Hannah doesn’t like school very much, or getting up early. She’s always wanted to go on things that can move fast. And she doesn’t have many friends. But with her cousin and the new skatepark, she’s suddenly very interested in skateboarding. Sometimes Justin asks Hannah, ‘Hey, do you want to get on my skateboard?’ So she does — but not for long. She doesn’t want to fall off in front of everybody. So usually she watches the skateboarders. Owen is fifteen. He's a good skateboarder. He can do a lot of tricks. ‘I love Owen’s skateboarding,” Hannah thinks. ‘I want to jump and do tricks, too.’ ‘Why don’t you have a skateboard, Hannah?’ Justin asks her. ‘It's a new thing for me — skateboarding,” Hannah answers. Then she thinks, ‘My birthday's coming.’",
-          "ru": "Рядом с домом Хенны есть новый скейт-парк. Скейт-парк — это место, куда после школы ходят много молодых людей из города. Там люди катаются на скейтбордах. В последнее время Хенна часто ходит туда с кузеном Джастином. Джастин ходит в школу с ней. Хенне не очень нравится школа, или вставать рано. Она всегда хотела кататься на чем-то быстром. И у нее не так много друзей. Но с кузеном и новым скейт-парком она вдруг очень заинтересовалась скейтбордингом. Иногда Джастин спрашивает Хенну: «Эй, хочешь покататься на моем скейтборде?» Она садится — но ненадолго. Она не хочет упасть перед всеми. Поэтому обычно она просто наблюдает за скейтбордистами. Оуен пятнадцати лет. Он хороший скейтбордист. Он может делать много трюков. «Я люблю кататься на скейтборде Оуэна», — думает Хенна. «Я тоже хочу прыгать и делать трюки». «Почему у тебя нет скейтборда, Хенна?», — спрашивает ее Джастин. «Это новое для меня — скейтбординг», — отвечает Хенна. Потом она думает: «Мой день рождения скоро»."
+          "en": "Near Hannah's house there's a new skatepark.",
+          "ru": "Рядом с домом Хенны есть новый скейт-парк."
+        },
+        {
+          "en": "A skatepark is a place where a lot of young people in the town go there after school.",
+          "ru": "Скейт-парк — это место, куда после школы ходят много молодых людей из города."
+        },
+        {
+          "en": "People can skateboard with their skateboards.",
+          "ru": "Там люди катаются на скейтбордах."
+        },
+        {
+          "en": "These days Hannah often goes there with her cousin Justin.",
+          "ru": "В последнее время Хенна часто ходит туда с кузеном Джастином."
+        },
+        {
+          "en": "Justin goes to school with her.",
+          "ru": "Джастин ходит в школу с ней."
+        },
+        {
+          "en": "Hannah doesn’t like school very much, or getting up early.",
+          "ru": "Хенне не очень нравится школа, или вставать рано."
+        },
+        {
+          "en": "She’s always wanted to go on things that can move fast.",
+          "ru": "Она всегда хотела кататься на чем-то быстром."
+        },
+        {
+          "en": "And she doesn’t have many friends.",
+          "ru": "И у нее не так много друзей."
+        },
+        {
+          "en": "But with her cousin and the new skatepark, she’s suddenly very interested in skateboarding.",
+          "ru": "Но с кузеном и новым скейт-парком она вдруг очень заинтересовалась скейтбордингом."
+        },
+        {
+          "en": "Sometimes Justin asks Hannah, ‘Hey, do you want to get on my skateboard?’",
+          "ru": "Иногда Джастин спрашивает Хенну: «Эй, хочешь покататься на моем скейтборде?»"
+        },
+        {
+          "en": "So she does — but not for long.",
+          "ru": "Она садится — но ненадолго."
+        },
+        {
+          "en": "She doesn’t want to fall off in front of everybody.",
+          "ru": "Она не хочет упасть перед всеми."
+        },
+        {
+          "en": "So usually she watches the skateboarders.",
+          "ru": "Поэтому обычно она просто наблюдает за скейтбордистами."
+        },
+        {
+          "en": "Owen is fifteen.",
+          "ru": "Оуен пятнадцати лет."
+        },
+        {
+          "en": "He's a good skateboarder.",
+          "ru": "Он хороший скейтбордист."
+        },
+        {
+          "en": "He can do a lot of tricks.",
+          "ru": "Он может делать много трюков."
+        },
+        {
+          "en": "'I love Owen’s skateboarding,” Hannah thinks.",
+          "ru": "«Я люблю кататься на скейтборде Оуэна», — думает Хенна."
+        },
+        {
+          "en": "'I want to jump and do tricks, too.'",
+          "ru": "«Я тоже хочу прыгать и делать трюки»."
+        },
+        {
+          "en": "'Why don’t you have a skateboard, Hannah?’ Justin asks her.",
+          "ru": "«Почему у тебя нет скейтборда, Хенна?», — спрашивает ее Джастин."
+        },
+        {
+          "en": "'It's a new thing for me — skateboarding,” Hannah answers.",
+          "ru": "«Это новое для меня — скейтбординг», — отвечает Хенна."
+        },
+        {
+          "en": "Then she thinks, ‘My birthday's coming.’",
+          "ru": "Потом она думает: «Мой день рождения скоро»."
         },
         {
           "en": "Maybe I can talk to Mom and Dad.",
@@ -25,16 +105,176 @@
           "ru": "В день рождения Хенны она открывает свой подарок. У неё большой подарок от мамы и папы. Хенна открывает его первым, с волнением. «Вау!» - кричит она. «Скейтборд! Спасибо!» «Ну, твои оценки в школе хорошие, Хенна», - говорит её мама. «И сегодня твой день рождения... С днем рождения, солнышко!» «Теперь открывай этот подарок», - говорит её отец. «Это от кого-то, кого ты любишь, Эвана». Хенна открывает его. Это шлем. «Круто!» - кричит Хенна. Но её старший брат, Эван, говорит: «Но ты... э... катаешься на скейтборде?». «Да, я катаюсь», - отвечает Хенна с раздражением, «иногда - на скейтборде Джастина! И теперь у меня есть свой скейтборд. Так что я могу кататься больше». «Ты можешь прыгать или делать трюки?» - спрашивает Эван. «Ты можешь ехать быстро и оставаться на нём?» «Конечно!», - отвечает Хенна брату с раздражением. «Какие глупые вопросы!» «Эван, солнышко, пожалуйста», - говорит их мама. «Сегодня день рождения Хенны». «Хорошо», - говорит Эван. В тот выходной Хенна идёт на скейт-парк с Джастином. Там не так много народу. Хенна взволнована. «Хорошо! Давай», - говорит Джастин. Двое двоюродных братьев начинают кататься на скейтбордах. Джастин делает трюк. Хенна катается туда-сюда. «Может быть, я сейчас смогу прыгнуть», - думает она. Она едет быстрее."
         },
         {
-          "en": "Then she jumps — but she falls off her skateboard. When Hannah is on the ground, somebody laughs. ‘Oh, no! They're laughing at me! This is awful!’ she thinks. She gets up quickly. ‘I'm going,” she tells Justin, and she leaves. Just then, Owen arrives with his friends. They're laughing at a picture of Owen on his phone. But Hannah's far away now. ‘No more skateboarding on this for me!” she thinks. Hannah has her birthday presents in the evening. Her school grades are bad now. The helmet is from her mother. Hannah goes to the skatepark with Justin. When Hannah jumps at the skatepark, she falls. “Oh, I'm crying!” Hannah says. Owen’s friends are laughing at a picture of Owen. Hannah never wants to skateboard again.",
-          "ru": "Тогда она прыгает — но падает со своего скейтборда. Когда Ханна на земле, кто-то смеётся. ‘Ой, нет! Они смеются надо мной! Это ужасно!’ — думает она. Она быстро поднимается. ‘Я ухожу,’ — говорит она Джастину, и уходит. В это время Оуэн прибывает со своими друзьями. Они смеются над фотографией Оуэна на его телефоне. Но Ханна уже далеко. ‘Больше я не катаюсь на скейтборде!’ — думает она. У Хэнны подарки на день рождения вечером. Её оценки в школе плохие. Шлем от её матери. Ханна идёт в скейт-парк с Джастином. Когда Ханна прыгает в скейт-парке, она падает. “О, я плачу!” — говорит Ханна. Друзья Оуэна смеются над фотографией Оуэна. Ханна больше никогда не хочет кататься на скейтборде."
+          "en": "Then she jumps — but she falls off her skateboard.",
+          "ru": "Тогда она прыгает — но падает со своего скейтборда."
         },
         {
-          "en": "The little boy is trying to stand.  ‘Good boy, Michael,” his mother says. ‘Stand up now.  Yes, that’s right!’ Michael stands up slowly. He takes one little step and falls down. ‘Come on, now, Michael!” his mother says. ‘Don’t cry when you fall. Try again.’ Michael stops crying and laughs. He takes his mother’s hand, and stands up again. ‘Good boy, Michael,” his mother says. Michael sits down suddenly. He laughs, and claps his hands happily. Hannah watches them for five minutes. Michael stands up and falls down, again and again. ‘Try again, Michael,” his mother says.  Hannah leaves the park and walks home. She thinks about baby Michael. ‘OK,’ she says, ‘I need some more skateboard practice. But where can I go for that?",
-          "ru": "Маленький мальчик пытается встать. — Хороший мальчик, Майкл, — говорит его мать. — Встань сейчас. — Да, так и есть! — Майкл медленно встает. Он делает маленький шаг и падает. — Ну же, Майкл! — говорит его мать. — Не плачь, когда падаешь. Попробуй еще раз. Майкл перестает плакать и смеется. Он берет мамину руку и снова встает. — Хороший мальчик, Майкл, — говорит его мать. Майкл внезапно садится. Он смеется и хлопает в ладоши счастливо. Ханна смотрит на них пять минут. Майкл встает и падает снова и снова. — Попробуй еще раз, Майкл, — говорит его мать. Ханна уходит из парка и идет домой. Она думает о маленьком Майкле. — Ладно, — говорит она, — мне нужно больше тренироваться на скейтборде. Но где я могу это сделать?"
+          "en": "When Hannah is on the ground, somebody laughs.",
+          "ru": "Когда Ханна на земле, кто-то смеётся."
         },
         {
-          "en": "Hannah needs some more skateboard practice.  She thinks about baby Michael when she walks home.  Some days later, Hannah jumps and doesn't fall off. That evening, Hannah tells her mother about her practice. Hannah is very happy when Evan comes in.",
-          "ru": "Ханна нуждается в еще одной тренировке на скейтборде.  Она думает о малыше Майкле, когда идет домой.  Через несколько дней Ханна прыгает и не падает.  Вечером Ханна рассказывает матери о своей тренировке. Ханна очень счастлива, когда входит Эван."
+          "en": "‘Oh, no! They're laughing at me! This is awful!’ she thinks.",
+          "ru": "‘Ой, нет! Они смеются надо мной! Это ужасно!’ — думает она."
+        },
+        {
+          "en": "She gets up quickly.",
+          "ru": "Она быстро поднимается."
+        },
+        {
+          "en": "‘I'm going,” she tells Justin, and she leaves.",
+          "ru": "‘Я ухожу,’ — говорит она Джастину, и уходит."
+        },
+        {
+          "en": "Just then, Owen arrives with his friends.",
+          "ru": "В это время Оуэн прибывает со своими друзьями."
+        },
+        {
+          "en": "They're laughing at a picture of Owen on his phone.",
+          "ru": "Они смеются над фотографией Оуэна на его телефоне."
+        },
+        {
+          "en": "But Hannah's far away now.",
+          "ru": "Но Ханна уже далеко."
+        },
+        {
+          "en": "‘No more skateboarding on this for me!” she thinks.",
+          "ru": "‘Больше я не катаюсь на скейтборде!’ — думает она."
+        },
+        {
+          "en": "Hannah has her birthday presents in the evening.",
+          "ru": "У Хэнны подарки на день рождения вечером."
+        },
+        {
+          "en": "Her school grades are bad now.",
+          "ru": "Её оценки в школе плохие."
+        },
+        {
+          "en": "The helmet is from her mother.",
+          "ru": "Шлем от её матери."
+        },
+        {
+          "en": "Hannah goes to the skatepark with Justin.",
+          "ru": "Ханна идёт в скейт-парк с Джастином."
+        },
+        {
+          "en": "When Hannah jumps at the skatepark, she falls.",
+          "ru": "Когда Ханна прыгает в скейт-парке, она падает."
+        },
+        {
+          "en": "“Oh, I'm crying!” Hannah says.",
+          "ru": "“О, я плачу!” — говорит Ханна."
+        },
+        {
+          "en": "Owen’s friends are laughing at a picture of Owen.",
+          "ru": "Друзья Оуэна смеются над фотографией Оуэна."
+        },
+        {
+          "en": "Hannah never wants to skateboard again.",
+          "ru": "Ханна больше никогда не хочет кататься на скейтборде."
+        },
+        {
+          "en": "The little boy is trying to stand.",
+          "ru": "Маленький мальчик пытается встать."
+        },
+        {
+          "en": "‘Good boy, Michael,” his mother says.",
+          "ru": "— Хороший мальчик, Майкл, — говорит его мать."
+        },
+        {
+          "en": "‘Stand up now.",
+          "ru": "— Встань сейчас."
+        },
+        {
+          "en": "Yes, that’s right!’",
+          "ru": "— Да, так и есть!"
+        },
+        {
+          "en": "Michael stands up slowly.",
+          "ru": "Майкл медленно встает."
+        },
+        {
+          "en": "He takes one little step and falls down.",
+          "ru": "Он делает маленький шаг и падает."
+        },
+        {
+          "en": "‘Come on, now, Michael!” his mother says.",
+          "ru": "— Ну же, Майкл! — говорит его мать."
+        },
+        {
+          "en": "‘Don’t cry when you fall.",
+          "ru": "— Не плачь, когда падаешь."
+        },
+        {
+          "en": "Try again.’",
+          "ru": "Попробуй еще раз."
+        },
+        {
+          "en": "Michael stops crying and laughs.",
+          "ru": "Майкл перестает плакать и смеется."
+        },
+        {
+          "en": "He takes his mother’s hand, and stands up again.",
+          "ru": "Он берет мамину руку и снова встает."
+        },
+        {
+          "en": "‘Good boy, Michael,” his mother says.",
+          "ru": "— Хороший мальчик, Майкл, — говорит его мать."
+        },
+        {
+          "en": "Michael sits down suddenly.",
+          "ru": "Майкл внезапно садится."
+        },
+        {
+          "en": "He laughs, and claps his hands happily.",
+          "ru": "Он смеется и хлопает в ладоши счастливо."
+        },
+        {
+          "en": "Hannah watches them for five minutes.",
+          "ru": "Ханна смотрит на них пять минут."
+        },
+        {
+          "en": "Michael stands up and falls down, again and again.",
+          "ru": "Майкл встает и падает снова и снова."
+        },
+        {
+          "en": "‘Try again, Michael,” his mother says.",
+          "ru": "— Попробуй еще раз, Майкл, — говорит его мать."
+        },
+        {
+          "en": "Hannah leaves the park and walks home.",
+          "ru": "Ханна уходит из парка и идет домой."
+        },
+        {
+          "en": "She thinks about baby Michael.",
+          "ru": "Она думает о маленьком Майкле."
+        },
+        {
+          "en": "‘OK,’ she says, ‘I need some more skateboard practice.",
+          "ru": "— Ладно, — говорит она, — мне нужно больше тренироваться на скейтборде."
+        },
+        {
+          "en": "But where can I go for that?”",
+          "ru": "Но где я могу это сделать?"
+        },
+        {
+          "en": "Hannah needs some more skateboard practice.",
+          "ru": "Ханна нуждается в еще одной тренировке на скейтборде."
+        },
+        {
+          "en": "She thinks about baby Michael when she walks home.",
+          "ru": "Она думает о малыше Майкле, когда идет домой."
+        },
+        {
+          "en": "Some days later, Hannah jumps and doesn't fall off.",
+          "ru": "Через несколько дней Ханна прыгает и не падает."
+        },
+        {
+          "en": "That evening, Hannah tells her mother about her practice.",
+          "ru": "Вечером Ханна рассказывает матери о своей тренировке."
+        },
+        {
+          "en": "Hannah is very happy when Evan comes in.",
+          "ru": "Ханна очень счастлива, когда входит Эван."
         }
       ]
     },
@@ -42,8 +282,28 @@
       "title": "Chapter 5 - Up early",
       "sentences": [
         {
-          "en": "I'm going to the skatepark with all my friends. Come with us.’  ‘OK!’ Hannah says. ‘See you there.’  ‘Don’t forget your skateboard,’ Justin says.  ‘Justin, don’t be dumb,” Hannah answers.",
-          "ru": "Я иду в скейт-парк со всеми своими друзьями. Приди с нами.’ — ‘Хорошо!’ — говорит Ханна. — ‘Увидимся там.’ — ‘Не забудь свой скейтборд,’ — говорит Джастин. — ‘Джастин, не будь глупым,’ — отвечает Ханна."
+          "en": "I'm going to the skatepark with all my friends.",
+          "ru": "Я иду в скейт-парк со всеми своими друзьями."
+        },
+        {
+          "en": "Come with us.’",
+          "ru": "Приди с нами.’"
+        },
+        {
+          "en": "‘OK!’ Hannah says.",
+          "ru": "— ‘Хорошо!’ — говорит Ханна."
+        },
+        {
+          "en": "‘See you there.’",
+          "ru": "— ‘Увидимся там.’"
+        },
+        {
+          "en": "‘Don’t forget your skateboard,’ Justin says.",
+          "ru": "— ‘Не забудь свой скейтборд,’ — говорит Джастин."
+        },
+        {
+          "en": "‘Justin, don’t be dumb,” Hannah answers.",
+          "ru": "— ‘Джастин, не будь глупым,’ — отвечает Ханна."
         }
       ]
     },
@@ -51,32 +311,288 @@
       "title": "Chapter 6 - A real shateboarder",
       "sentences": [
         {
-          "en": "It's June 21st. Hannah finds her skateboard and helmet. Then she goes to the skatepark. She’s excited. ‘Can I do this?” she thinks. ‘Hmmm. I don’t know. But I can try!’ At the skatepark, Hannah sees Justin with some friends. She goes over to them. ‘Hey, Hannah,” Justin says. ‘Watch this. Owen's doing a very tough trick.’ Owen does a different trick now. It's an easy trick, but this time he falls off his skateboard. He walks past Hannah and smiles at her. ‘Everybody falls off sometimes,” Owen says. ‘Sure,” Hannah answers. ‘How do you do that trick? I want to learn it.’ ‘Put your right foot here,” Owen tells her. ‘Then push with your left foot. Owen helps Hannah with the trick. ‘OK,” Hannah says. ‘I need some more practice with that, but thanks.’ Later, Hannah and Justin walk home through the park. Hannah sees baby Michael again. He is walking across the grass to his mother. This time he doesn’t take her hand, and he doesn’t fall down. ‘Hello,” says Hannah. She smiles at him.",
-          "ru": "21 июня. Ханна находит свой скейтборд и шлем. Затем она идет в скейт-парк. Она взволнована. «Смогу ли я это сделать?» — думает она. «Hmmm. Не знаю. Но я могу попробовать!» В скейт-парке Ханна видит Джастина с друзьями. Она подходит к ним. «Привет, Ханна», — говорит Джастин. «Посмотрите, что делает Оуэн». Оуэн выполняет другой трюк. Это простой трюк, но на этот раз он падает со своего скейтборда. Он проходит мимо Ханна и улыбается ей. «Все время падают», — говорит Оуэн. «Конечно», — отвечает Ханна. «Как ты делаешь этот трюк? Я хочу его выучить». «Положи правую ногу сюда», — говорит ей Оуэн. «Затем толкни левой ногой. Оуэн помогает Ханна с трюком. «Хорошо», — говорит Ханна. «Мне нужно еще попрактиковаться, но спасибо». Позже Ханна и Джастин идут домой через парк. Ханна снова видит маленького Майкла. Он идет по траве к своей матери. На этот раз он не берет ее за руку, и он не падает. «Привет», — говорит Ханна. Она улыбается ему."
+          "en": "It's June 21st.",
+          "ru": "21 июня."
         },
         {
-          "en": "Hannah is interested in skateboarding, but she is always late for school. After she works harder at school, her grades are better. On her birthday, she has a skateboard and a helmet from her mother, father, and brother. One day at the skatepark she falls off her skateboard. 'No more skateboarding for me!' she says.  But then she sees a baby, Michael, in a parking lot. When he falls down, he gets up and tries again. Hannah sees this and tries again. Soon she can jump and turn. Hannah skateboards at the skatepark with all the skateboarders. Owen is there too. She is a real skateboarder now!",
-          "ru": "Ханна увлекается скейтбордингом, но она всегда опаздывает в школу. После того, как она усерднее учится, ее оценки улучшаются. В день рождения она получает скейтборд и шлем от матери, отца и брата. Однажды в скейт-парке она падает со своего скейтборда. 'Больше не буду кататься на скейтборде!' - говорит она. Но потом она видит малыша, Майкла, на парковке. Когда он падает, он поднимается и снова пытается. Ханна видит это и тоже пытается. Вскоре она может прыгать и поворачивать. Ханна катается на скейтборде в скейт-парке со всеми скейтбордистами. Оуэн тоже там. Она настоящая скейтбордистка!"
+          "en": "Hannah finds her skateboard and helmet.",
+          "ru": "Ханна находит свой скейтборд и шлем."
         },
         {
-          "en": "Soon Evan will be looking at bruises and talking about skateboard practice. In the end, Evan has a good idea. He tells his sister to practice in the skatepark before school.",
-          "ru": "Скоро Эван будет смотреть на синяки и говорить о тренировках на скейтборде. В конце концов, у Эвана появилась хорошая идея. Он говорит сестре, чтобы она тренировалась в скейт-парке перед школой."
+          "en": "Then she goes to the skatepark.",
+          "ru": "Затем она идет в скейт-парк."
         },
         {
-          "en": "World Run Day is celebrated every year. The home of ‘World Run Day’ is in Long Beach, New York, the United States. Now you can find it in Afghanistan, Australia, India, the UK, and many more countries. On this day, runners meet on streets and parks. Why do they come? Because they want to run together. Often people watch the runners and give money for sick people, people without homes. Some runners wear ‘World Run Day’ T-shirts. When people are running, they can meet friends and make new ones.",
-          "ru": "День Мирового бега отмечается ежегодно. Родиной «Дня Мирового бега» является Лонг-Бич, Нью-Йорк, США. Теперь его можно найти в Афганистане, Австралии, Индии, Великобритании и многих других странах. В этот день бегуны встречаются на улицах и в парках. Почему они приходят? Потому что хотят бегать вместе. Часто люди наблюдают за бегунами и дают деньги для больных людей, бездомных. Некоторые бегуны носят футболки «День Мирового бега». Когда люди бегают, они могут встретить друзей и познакомиться с новыми."
+          "en": "She’s excited.",
+          "ru": "Она взволнована."
         },
         {
-          "en": "Owen can do interesting things on his skateboard.  Justin is Hannah's mother's brother's son. Hannah waits for her day when she is a year older. Hannah works well at school and gets good grades from her teachers. When Hannah falls off her skateboard, she thinks, ‘This is very bad’. The skateboard and helmet are very good presents. Evan's questions are not very good, Hannah thinks.",
-          "ru": "Оуэн умеет делать интересные вещи на своем скейтборде. Джастин — сын брата матери Хенны. Ханна ждет своего дня, когда ей исполнится год. Ханна хорошо учится в школе и получает хорошие оценки от учителей. Когда Ханна падает со своего скейтборда, она думает: «Это очень плохо». Скейтборд и шлем — очень хорошие подарки. Ханна думает, что вопросы Эвана не очень хорошие."
+          "en": "‘Can I do this?” she thinks.",
+          "ru": "«Смогу ли я это сделать?» — думает она."
         },
         {
-          "en": "Go Skateboarding Day happens on June 21st all around the world. Very good skateboarders can do difficult tricks. Hannah can do tricks! She’s a real skateboarder now.  Owen can jump in the air on his skateboard.",
-          "ru": "День скейтбординга отмечается 21 июня во всем мире. Очень хорошие скейтбордисты могут делать сложные трюки. Ханна умеет делать трюки! Она настоящая скейтбордистка. Оуэн может прыгать в воздухе на своем скейтборде."
+          "en": "‘Hmmm. I don’t know. But I can try!’",
+          "ru": "«Hmmm. Не знаю. Но я могу попробовать!»"
         },
         {
-          "en": "Hannah thinks, ‘My birthday's coming soon.  Evan says, ‘Your idea is awesome!  Hannah thinks, ‘My mom really listens to me.  Hannah says, ‘Look at Owen! I love his skateboarding.  Hannah says, ‘I'm sorry, Owen. Your bruises are terrible.  Hannah says, ‘Watch Owen and his friends. Their tricks are really very good!  Hannah's mom says, ‘Hannah's daughter has very good grades.  Hannah's mom says, ‘Evan and Hannah are with their cousin Justin.’",
-          "ru": "Ханна думает: «Мой день рождения скоро.  Эван говорит: «Твоя идея потрясающая!  Ханна думает: «Моя мама меня действительно слушает.  Ханна говорит: «Посмотри на Оуэна! Мне нравится его скейтбординг.  Ханна говорит: «Извини, Оуэн. Твои синяки ужасны.  Ханна говорит: «Посмотри на Оуэна и его друзей. Их трюки очень хорошие!  Мама Ханны говорит: «Дочь Ханны очень хорошо учится.  Мама Ханны говорит: «Эван и Ханна с их кузеном Джастином.»"
+          "en": "At the skatepark, Hannah sees Justin with some friends.",
+          "ru": "В скейт-парке Ханна видит Джастина с друзьями."
+        },
+        {
+          "en": "She goes over to them.",
+          "ru": "Она подходит к ним."
+        },
+        {
+          "en": "‘Hey, Hannah,” Justin says.",
+          "ru": "«Привет, Ханна», — говорит Джастин."
+        },
+        {
+          "en": "‘Watch this. Owen's doing a very tough trick.’",
+          "ru": "«Посмотрите, что делает Оуэн»"
+        },
+        {
+          "en": "Owen does a different trick now.",
+          "ru": "Оуэн выполняет другой трюк."
+        },
+        {
+          "en": "It's an easy trick, but this time he falls off his skateboard.",
+          "ru": "Это простой трюк, но на этот раз он падает со своего скейтборда."
+        },
+        {
+          "en": "He walks past Hannah and smiles at her.",
+          "ru": "Он проходит мимо Ханна и улыбается ей."
+        },
+        {
+          "en": "‘Everybody falls off sometimes,” Owen says.",
+          "ru": "«Все время падают», — говорит Оуэн."
+        },
+        {
+          "en": "‘Sure,” Hannah answers.",
+          "ru": "«Конечно», — отвечает Ханна."
+        },
+        {
+          "en": "‘How do you do that trick? I want to learn it.’",
+          "ru": "«Как ты делаешь этот трюк? Я хочу его выучить»"
+        },
+        {
+          "en": "‘Put your right foot here,” Owen tells her.",
+          "ru": "«Положи правую ногу сюда», — говорит ей Оуэн."
+        },
+        {
+          "en": "‘Then push with your left foot.",
+          "ru": "«Затем толкни левой ногой."
+        },
+        {
+          "en": "Owen helps Hannah with the trick.",
+          "ru": "Оуэн помогает Ханна с трюком."
+        },
+        {
+          "en": "‘OK,” Hannah says.",
+          "ru": "«Хорошо», — говорит Ханна."
+        },
+        {
+          "en": "‘I need some more practice with that, but thanks.’",
+          "ru": "«Мне нужно еще попрактиковаться, но спасибо»"
+        },
+        {
+          "en": "Later, Hannah and Justin walk home through the park.",
+          "ru": "Позже Ханна и Джастин идут домой через парк."
+        },
+        {
+          "en": "Hannah sees baby Michael again.",
+          "ru": "Ханна снова видит маленького Майкла."
+        },
+        {
+          "en": "He is walking across the grass to his mother.",
+          "ru": "Он идет по траве к своей матери."
+        },
+        {
+          "en": "This time he doesn’t take her hand, and he doesn’t fall down.",
+          "ru": "На этот раз он не берет ее за руку, и он не падает."
+        },
+        {
+          "en": "‘Hello,” says Hannah.",
+          "ru": "«Привет», — говорит Ханна."
+        },
+        {
+          "en": "She smiles at him.",
+          "ru": "Она улыбается ему."
+        },
+        {
+          "en": "Hannah is interested in skateboarding, but she is always late for school.",
+          "ru": "Ханна увлекается скейтбордингом, но она всегда опаздывает в школу."
+        },
+        {
+          "en": "After she works harder at school, her grades are better.",
+          "ru": "После того, как она усерднее учится, ее оценки улучшаются."
+        },
+        {
+          "en": "On her birthday, she has a skateboard and a helmet from her mother, father, and brother.",
+          "ru": "В день рождения она получает скейтборд и шлем от матери, отца и брата."
+        },
+        {
+          "en": "One day at the skatepark she falls off her skateboard.",
+          "ru": "Однажды в скейт-парке она падает со своего скейтборда."
+        },
+        {
+          "en": "'No more skateboarding for me!' she says.",
+          "ru": "'Больше не буду кататься на скейтборде!' - говорит она."
+        },
+        {
+          "en": "But then she sees a baby, Michael, in a parking lot.",
+          "ru": "Но потом она видит малыша, Майкла, на парковке."
+        },
+        {
+          "en": "When he falls down, he gets up and tries again.",
+          "ru": "Когда он падает, он поднимается и снова пытается."
+        },
+        {
+          "en": "Hannah sees this and tries again.",
+          "ru": "Ханна видит это и тоже пытается."
+        },
+        {
+          "en": "Soon she can jump and turn.",
+          "ru": "Вскоре она может прыгать и поворачивать."
+        },
+        {
+          "en": "Hannah skateboards at the skatepark with all the skateboarders.",
+          "ru": "Ханна катается на скейтборде в скейт-парке со всеми скейтбордистами."
+        },
+        {
+          "en": "Owen is there too.",
+          "ru": "Оуэн тоже там."
+        },
+        {
+          "en": "She is a real skateboarder now!",
+          "ru": "Она настоящая скейтбордистка!"
+        },
+        {
+          "en": "Soon Evan will be looking at bruises and talking about skateboard practice.",
+          "ru": "Скоро Эван будет смотреть на синяки и говорить о тренировках на скейтборде."
+        },
+        {
+          "en": "In the end, Evan has a good idea.",
+          "ru": "В конце концов, у Эвана появилась хорошая идея."
+        },
+        {
+          "en": "He tells his sister to practice in the skatepark before school.",
+          "ru": "Он говорит сестре, чтобы она тренировалась в скейт-парке перед школой."
+        },
+        {
+          "en": "World Run Day is celebrated every year.",
+          "ru": "День Мирового бега отмечается ежегодно."
+        },
+        {
+          "en": "The home of ‘World Run Day’ is in Long Beach, New York, the United States.",
+          "ru": "Родиной «Дня Мирового бега» является Лонг-Бич, Нью-Йорк, США."
+        },
+        {
+          "en": "Now you can find it in Afghanistan, Australia, India, the UK, and many more countries.",
+          "ru": "Теперь его можно найти в Афганистане, Австралии, Индии, Великобритании и многих других странах."
+        },
+        {
+          "en": "On this day, runners meet on streets and parks.",
+          "ru": "В этот день бегуны встречаются на улицах и в парках."
+        },
+        {
+          "en": "Why do they come?",
+          "ru": "Почему они приходят?"
+        },
+        {
+          "en": "Because they want to run together.",
+          "ru": "Потому что хотят бегать вместе."
+        },
+        {
+          "en": "Often people watch the runners and give money for sick people, people without homes.",
+          "ru": "Часто люди наблюдают за бегунами и дают деньги для больных людей, бездомных."
+        },
+        {
+          "en": "Some runners wear ‘World Run Day’ T-shirts.",
+          "ru": "Некоторые бегуны носят футболки «День Мирового бега»."
+        },
+        {
+          "en": "When people are running, they can meet friends and make new ones.",
+          "ru": "Когда люди бегают, они могут встретить друзей и познакомиться с новыми."
+        },
+        {
+          "en": "Owen can do interesting things on his skateboard.",
+          "ru": "Оуэн умеет делать интересные вещи на своем скейтборде."
+        },
+        {
+          "en": "Justin is Hannah's mother's brother's son.",
+          "ru": "Джастин — сын брата матери Хенны."
+        },
+        {
+          "en": "Hannah waits for her day when she is a year older.",
+          "ru": "Ханна ждет своего дня, когда ей исполнится год."
+        },
+        {
+          "en": "Hannah works well at school and gets good grades from her teachers.",
+          "ru": "Ханна хорошо учится в школе и получает хорошие оценки от учителей."
+        },
+        {
+          "en": "When Hannah falls off her skateboard, she thinks, ‘This is very bad’.",
+          "ru": "Когда Ханна падает со своего скейтборда, она думает: «Это очень плохо»."
+        },
+        {
+          "en": "The skateboard and helmet are very good presents.",
+          "ru": "Скейтборд и шлем — очень хорошие подарки."
+        },
+        {
+          "en": "Evan's questions are not very good, Hannah thinks.",
+          "ru": "Ханна думает, что вопросы Эвана не очень хорошие."
+        },
+        {
+          "en": "Go Skateboarding Day happens on June 21st all around the world.",
+          "ru": "День скейтбординга отмечается 21 июня во всем мире."
+        },
+        {
+          "en": "Very good skateboarders can do difficult tricks.",
+          "ru": "Очень хорошие скейтбордисты могут делать сложные трюки."
+        },
+        {
+          "en": "Hannah can do tricks!",
+          "ru": "Ханна умеет делать трюки!"
+        },
+        {
+          "en": "She’s a real skateboarder now.",
+          "ru": "Она настоящая скейтбордистка."
+        },
+        {
+          "en": "Owen can jump in the air on his skateboard.",
+          "ru": "Оуэн может прыгать в воздухе на своем скейтборде."
+        },
+        {
+          "en": "Hannah thinks, ‘My birthday's coming soon.",
+          "ru": "Ханна думает: «Мой день рождения скоро."
+        },
+        {
+          "en": "Evan says, ‘Your idea is awesome!",
+          "ru": "Эван говорит: «Твоя идея потрясающая!"
+        },
+        {
+          "en": "Hannah thinks, ‘My mom really listens to me.",
+          "ru": "Ханна думает: «Моя мама меня действительно слушает."
+        },
+        {
+          "en": "Hannah says, ‘Look at Owen! I love his skateboarding.",
+          "ru": "Ханна говорит: «Посмотри на Оуэна! Мне нравится его скейтбординг."
+        },
+        {
+          "en": "Hannah says, ‘I'm sorry, Owen. Your bruises are terrible.",
+          "ru": "Ханна говорит: «Извини, Оуэн. Твои синяки ужасны."
+        },
+        {
+          "en": "Hannah says, ‘Watch Owen and his friends. Their tricks are really very good!",
+          "ru": "Ханна говорит: «Посмотри на Оуэна и его друзей. Их трюки очень хорошие!"
+        },
+        {
+          "en": "Hannah's mom says, ‘Hannah's daughter has very good grades.",
+          "ru": "Мама Ханны говорит: «Дочь Ханны очень хорошо учится."
+        },
+        {
+          "en": "Hannah's mom says, ‘Evan and Hannah are with their cousin Justin.’",
+          "ru": "Мама Ханны говорит: «Эван и Ханна с их кузеном Джастином.»"
         },
         {
           "en": "Al Brown plays the guitar in a band with friends. He writes songs, too. \"Our boy can't live without his music,\" his parents say. But when Al's baby sister, Lisa, arrives from hospital, his life is suddenly different. Now his mother and father have no time for him, and he has no time for school work — or the band. Then Al's sister is ill. And Grandad tells him, ‘Write a song for Lisa!' But why, and how can this help?",
