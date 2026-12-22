@@ -8,92 +8,852 @@
       "title": "Chapter 1",
       "sentences": [
         {
-          "en": "Wallace, Gromit and the Penguin sat at the table in the kitchen of the little house at 62 West Wallaby Street and made breakfast. Suddenly Wallace remembered something. He got up from the table and went to look at the calendar near the door. Wednesday 12th was his birthday. 'It's my birthday today and my friend Wallace is sleeping,' he thought, and he felt sad. Wallace wasn't a dog. He was a man, and Gromit lived with him at 62 West Wallaby Street. Gromit looked at his watch. It was nine o'clock. Just then he heard a noise at the front door. 'There!'",
-          "ru": "Уоллес, Громит и Пингвин сидели за столом на кухне маленького домика по адресу 62 Вест Валлаби-стрит и завтракали. Вдруг Уоллес вспомнил что-то. Он встал от стола и пошёл посмотреть на календарь у двери. 12-е число, среда - его день рождения. 'Сегодня мой день рождения, а мой друг Уоллес спит,' - подумал он, и ему стало грустно. Уоллес не был собакой. Он был человеком, а Громит жил с ним по адресу 62 Вест Валлаби-стрит. Громит посмотрел на часы. Было девять часов. Вдруг он услышал шум у входной двери. 'Вот!'"
+          "en": "Wallace, Gromit and the Penguin sat at the table in the kitchen of the little house at 62 West Wallaby Street and made breakfast.",
+          "ru": "Уоллес, Громит и Пингвин сидели за столом на кухне маленького домика по адресу 62 Вест Валлаби-стрит и завтракали."
         },
         {
-          "en": "Wallace puts on different trousers one day, and he loses all his money. He thought, ‘Perhaps I'm going to get some birthday cards this morning. Let's go and see!’ There were six letters in the kitchen by the front door. Gromit moved a lever when Gromit arrived behind his chair. At once, there, at all of them head of the bed moved up. Carefully. Most of them were letters for Wallace. Letters in brown envelopes asking for money. But there was one envelope — a green one — for Gromit. Wallace shot out of bed, crying ‘Gromit! He shot down through the door in the floor, and was soon downstairs, sitting in his chair at the kitchen table. With all six letters in his mouth, Gromit ran back to the kitchen. Suddenly a toy train shot out in front of him. He stopped for a minute. The train went past and then he ran on, back to the breakfast table.",
-          "ru": "Однажды Уоллес надел разные брюки, и он потерял все деньги. Он подумал: «Возможно, сегодня утром я получу несколько открыток с днем рождения. Давай посмотрим!» В кухне у входной двери было шесть писем. Громит подвинул рычаг, когда появился за стулом Уоллеса. Вдруг, все головы кровати поднялись вверх. Осторожно. Большинство из них были письма для Уоллеса. Письма в коричневых конвертах, просящие денег. Но был один конверт — зеленый — для Громита. Уоллес выскочил из постели, крича: «Громит! Он выстрелил вниз, через дверь в полу, и вскоре оказался внизу, сидя в своем кресле за кухонным столом. С шестью письмами во рту, Громит побежал обратно в кухню. Вдруг, перед ним выскочил игрушечный поезд. Он остановился на минуту. Поезд проехал мимо, и он побежал дальше, обратно к завтрашнему столу."
+          "en": "Suddenly Wallace remembered something.",
+          "ru": "Вдруг Уоллес вспомнил что-то."
         },
         {
-          "en": "There were lots of different machines in Wallace and Gromit’s house in West Wallaby Street. Gromit read his newspaper and said nothing. Back in the kitchen, Gromit sat down at the table and ‘Any letters today?’ asked Wallace. Gromit gave him his letters. Wallace opened the first brown envelope and took out a very long letter asking him for lots of money. Gromit put the card on the table and looked at it sadly. ‘Oh dear!” said Wallace, looking at the long letter carefully. He looked at all the brown envelopes in his hand. Just then a red light over his head began to go on and off. Gromit put his birthday card on the table. It played Happy Birthday slowly and sadly, but Wallace wasn't listening. Upstairs Wallace was in bed. There was a red button next to his bed. It said Breakfast on it.",
-          "ru": "В доме Уоллеса и Громита на улице Уэст-Уоллаби стояло множество разных машин. Громит читал газету и молчал. Вернувшись на кухню, Громит сел за стол и спросил: «Есть письма сегодня?» Громит протянул ему письма. Уоллес открыл первый коричневый конверт и достал очень длинное письмо, в котором просили его о много денег. Громит положил открытку на стол и печально посмотрел на нее. «Ох, как жаль!» — сказал Уоллес, внимательно рассматривая длинное письмо. Он посмотрел на все коричневые конверты в руке. Вдруг красный свет над его головой начал мигать. Громит положил свою открытку на стол. Она медленно и грустно сыграла «С днем рождения», но Уоллес не слушал. В upstairs Уоллес спал в кровати. Рядом с кроватью была красная кнопка. На ней было написано «Завтрак»."
+          "en": "He got up from the table and went to look at the calendar near the door.",
+          "ru": "Он встал от стола и пошёл посмотреть на календарь у двери."
+        },
+        {
+          "en": "Wednesday 12th was his birthday.",
+          "ru": "12-е число, среда - его день рождения."
+        },
+        {
+          "en": "'It's my birthday today and my friend Wallace is sleeping,' he thought, and he felt sad.",
+          "ru": "'Сегодня мой день рождения, а мой друг Уоллес спит,' - подумал он, и ему стало грустно."
+        },
+        {
+          "en": "Wallace wasn't a dog.",
+          "ru": "Уоллес не был собакой."
+        },
+        {
+          "en": "He was a man, and Gromit lived with him at 62 West Wallaby Street.",
+          "ru": "Он был человеком, а Громит жил с ним по адресу 62 Вест Валлаби-стрит."
+        },
+        {
+          "en": "Gromit looked at his watch.",
+          "ru": "Громит посмотрел на часы."
+        },
+        {
+          "en": "It was nine o'clock.",
+          "ru": "Было девять часов."
+        },
+        {
+          "en": "Just then he heard a noise at the front door.",
+          "ru": "Вдруг он услышал шум у входной двери."
+        },
+        {
+          "en": "'There!'",
+          "ru": "'Вот!'"
+        },
+        {
+          "en": "Wallace puts on different trousers one day, and he loses all his money.",
+          "ru": "Однажды Уоллес надел разные брюки, и он потерял все деньги."
+        },
+        {
+          "en": "He thought, ‘Perhaps I'm going to get some birthday cards this morning. Let's go and see!’",
+          "ru": "Он подумал: «Возможно, сегодня утром я получу несколько открыток с днем рождения. Давай посмотрим!»"
+        },
+        {
+          "en": "There were six letters in the kitchen by the front door.",
+          "ru": "В кухне у входной двери было шесть писем."
+        },
+        {
+          "en": "Gromit moved a lever when Gromit arrived behind his chair.",
+          "ru": "Громит подвинул рычаг, когда появился за стулом Уоллеса."
+        },
+        {
+          "en": "At once, there, at all of them head of the bed moved up.",
+          "ru": "Вдруг, все головы кровати поднялись вверх."
+        },
+        {
+          "en": "Carefully.",
+          "ru": "Осторожно."
+        },
+        {
+          "en": "Most of them were letters for Wallace.",
+          "ru": "Большинство из них были письма для Уоллеса."
+        },
+        {
+          "en": "Letters in brown envelopes asking for money.",
+          "ru": "Письма в коричневых конвертах, просящие денег."
+        },
+        {
+          "en": "But there was one envelope — a green one — for Gromit.",
+          "ru": "Но был один конверт — зеленый — для Громита."
+        },
+        {
+          "en": "Wallace shot out of bed, crying ‘Gromit!’",
+          "ru": "Уоллес выскочил из постели, крича: «Громит!"
+        },
+        {
+          "en": "He shot down through the door in the floor, and was soon downstairs, sitting in his chair at the kitchen table.",
+          "ru": "Он выстрелил вниз, через дверь в полу, и вскоре оказался внизу, сидя в своем кресле за кухонным столом."
+        },
+        {
+          "en": "With all six letters in his mouth, Gromit ran back to the kitchen.",
+          "ru": "С шестью письмами во рту, Громит побежал обратно в кухню."
+        },
+        {
+          "en": "Suddenly a toy train shot out in front of him.",
+          "ru": "Вдруг, перед ним выскочил игрушечный поезд."
+        },
+        {
+          "en": "He stopped for a minute.",
+          "ru": "Он остановился на минуту."
+        },
+        {
+          "en": "The train went past and then he ran on, back to the breakfast table.",
+          "ru": "Поезд проехал мимо, и он побежал дальше, обратно к завтрашнему столу."
+        },
+        {
+          "en": "There were lots of different machines in Wallace and Gromit’s house in West Wallaby Street.",
+          "ru": "В доме Уоллеса и Громита на улице Уэст-Уоллаби стояло множество разных машин."
+        },
+        {
+          "en": "Gromit read his newspaper and said nothing.",
+          "ru": "Громит читал газету и молчал."
+        },
+        {
+          "en": "Back in the kitchen, Gromit sat down at the table and ‘Any letters today?’ asked Wallace.",
+          "ru": "Вернувшись на кухню, Громит сел за стол и спросил: «Есть письма сегодня?»"
+        },
+        {
+          "en": "Gromit gave him his letters.",
+          "ru": "Громит протянул ему письма."
+        },
+        {
+          "en": "Wallace opened the first brown envelope and took out a very long letter asking him for lots of money.",
+          "ru": "Уоллес открыл первый коричневый конверт и достал очень длинное письмо, в котором просили его о много денег."
+        },
+        {
+          "en": "Gromit put the card on the table and looked at it sadly.",
+          "ru": "Громит положил открытку на стол и печально посмотрел на нее."
+        },
+        {
+          "en": "‘Oh dear!” said Wallace, looking at the long letter carefully.",
+          "ru": "«Ох, как жаль!» — сказал Уоллес, внимательно рассматривая длинное письмо."
+        },
+        {
+          "en": "He looked at all the brown envelopes in his hand.",
+          "ru": "Он посмотрел на все коричневые конверты в руке."
+        },
+        {
+          "en": "Just then a red light over his head began to go on and off.",
+          "ru": "Вдруг красный свет над его головой начал мигать."
+        },
+        {
+          "en": "Gromit put his birthday card on the table.",
+          "ru": "Громит положил свою открытку на стол."
+        },
+        {
+          "en": "It played Happy Birthday slowly and sadly, but Wallace wasn't listening.",
+          "ru": "Она медленно и грустно сыграла «С днем рождения», но Уоллес не слушал."
+        },
+        {
+          "en": "Upstairs Wallace was in bed.",
+          "ru": "В upstairs Уоллес спал в кровати."
+        },
+        {
+          "en": "There was a red button next to his bed.",
+          "ru": "Рядом с кроватью была красная кнопка."
+        },
+        {
+          "en": "It said Breakfast on it.",
+          "ru": "На ней было написано «Завтрак»."
         },
         {
           "en": "Wallace hit it again interested in birthday cards just then. Breakfast said the red light in the kitchen over Wallace went to look in his money box. There was only thirty pence in it. ‘Look at that!’ he said. And those presents weren't cheap. He put his hand over his mouth and looked at Gromit. Oh no! He didn’t want Gromit to know about his presents just then. Gromit went into the front room. Something stood there in the dark. A new machine perhaps? It began to make a noise and it came out from behind the door. It was a big, round present! It walked nearer and nearer to Gromit. Gromit felt very afraid. ‘Well, Gromit. What’s on the 9.05 train?’ said Wallace.",
           "ru": "Уоллес снова задумался о подарках на день рождения. Кнопка, маленькая круглая вещь, снова и снова. Завтрак. Красный свет в кухне заставил Уоллеса взглянуть в свою копилку. Там было всего тридцать пенсов. «Посмотри!» — сказал он. И эти подарки не были дешевыми. Он прикрыл рот рукой и посмотрел на Громита. О нет! Он не хотел, чтобы Громит знал о его подарках. Громит вошел в переднюю комнату. В темноте стояла какая-то вещь. Может быть, новая машина? Она издала шум и вышла из-за двери. Это был большой, круглый подарок! Он приближался к Громиту. Громит очень испугался. «Ну, Громит, что на 9.05 поезде?» — спросил Уоллес."
         },
         {
-          "en": "Suddenly the thing stopped and Gromit saw a small card on a dog's collar. Wallace’s little toy train came through the kitchen door on the front of it: To Gromit, love Wallace said the card. and shot past the table. Quickly Wallace took a little present off it. ‘What’s this?’ he said and he put the present on the table in front of Gromit. ‘Happy birthday, chuck!’ Gromit quickly opened his birthday present. It was a red dog collar and lead. Because Gromit was afraid, in the end Wallace opened this second present. But what was it? Green and black trousers!? Yes. But they were trousers with blue buttons and red levers.",
-          "ru": "Внезапно вещь остановилась, и Громмит увидел маленькую карточку на ошейнике собаки. Маленький игрушечный поезд Уоллеса проехал через кухонную дверь с карточкой на передней части: «Громмиту, с любовью, Уоллес», - говорила карточка. И промчался мимо стола. Быстро Уоллес снял с него маленькую посылку. «Что это?» - сказал он, и положил посылку на стол перед Громмитом. «С днём рождения, дружок!» Громмит быстро открыл свой подарок. Это был красный ошейник и поводок для собаки. Поскольку Громмит был напуган, в конце концов Уоллес открыл этот второй подарок. Но что это было? Зелёные и чёрные брюки!? Да. Но это были брюки с синими пуговицами и красными рычагами."
+          "en": "Suddenly the thing stopped and Gromit saw a small card on a dog's collar.",
+          "ru": "Внезапно вещь остановилась, и Громмит увидел маленькую карточку на ошейнике собаки."
         },
         {
-          "en": "At home in 62 West Wallaby Street, Wallace sat in the kitchen. He had all the letters asking for money on the other table in front of him. 'It's no good. We need some more money!' he said. He wrote out a sign and put it in the front window of the house. SPARE ROOM FOR RENT, it said. 'Time for a walk. Ten ... no ... twenty minutes,' he said.",
-          "ru": "В доме по адресу 62 Вест-Уоллаби-стрит Уоллес сидел на кухне. На другом столе перед ним лежали все письма с просьбами о деньгах.  'Ничего не поделаешь, нам нужны деньги!' - сказал он. Он написал объявление и повесил его в переднем окне дома.  «Сдам комнату», - было написано на нем. «Время для прогулки. Десять... нет... двадцать минут», - сказал он."
+          "en": "Wallace’s little toy train came through the kitchen door on the front of it: To Gromit, love Wallace said the card.",
+          "ru": "Маленький игрушечный поезд Уоллеса проехал через кухонную дверь с карточкой на передней части: «Громмиту, с любовью, Уоллес», - говорила карточка."
         },
         {
-          "en": "Gromit saw the sign when he came back from the park. Later that day Wallace and Gromit sat in the front room. Suddenly the Techno-trousers began walking out of the door and Gromit, in his collar and lead, went sadly with them. ‘Did you have a nice walk, chuck?’ asked Wallace. ‘How were the Techno-trousers?’ Gromit looked at him sadly and said nothing. Suddenly they heard a ring at the front door. ‘There’s someone at the door, Gromit!’ Wallace quickly got up and went to open the door. Gromit stayed in his chair, but his ears went up, and he listened carefully to everything through the open door. The next minute a penguin walked quietly into 62 West Wallaby Street with a little black bag.",
-          "ru": "Громит увидел знак, когда вернулся из парка. Позже того дня Уоллес и Громит сидели в гостиной. Внезапно Техноштаны начали выходить из двери, и Громит, в ошейнике и поводке, грустно пошел за ними. «Как прошел твой прогулка, дружок?» - спросил Уоллес. «Как прошли Техноштаны?» Громит посмотрел на него грустно и ничего не сказал. Внезапно они услышали звонок в дверь. «Кто-то у двери, Громит!» Уоллес быстро встал и пошел открывать дверь. Громит остался на своем месте, но уши его поднялись, и он внимательно слушал все сквозь открытую дверь. В следующую минуту пингвин тихо вошел по адресу 62 Вест Уоллаби-стрит с маленьким черным чемоданчиком."
+          "en": "and shot past the table.",
+          "ru": "И промчался мимо стола."
         },
         {
-          "en": "He went upstairs in Gromit's room, Gromit with Wallace. moved into the spare room. 'I'm asking twenty pounds a week. That's with room and breakfast,' said Wallace to the penguin. They walked past Gromit's room. 'It's OK, Gromit. We can soon make it nice,' said Wallace. 'It's cheap because it's a dark room,' said Wallace, opening the door to the spare room. 'But we can soon make it nice.' Of course they had the Techno-trousers to help them. The penguin was very, very interested in those when he saw them. But the penguin got up on Gromit's bed, opened his bag, sat back happily and began listening to the radio. Gromit couldn’t sleep in his bed in the spare room that night because he could hear the penguin's radio. He went downstairs, but he could hear the radio there too. Angrily he went upstairs again to speak to the penguin, but he couldn’t open the door to his room, and there was no answer when he knocked on it. In the end Gromit went out sadly into the garden, but he could hear the radio out there too. Very late that night, the penguin arrived home.",
-          "ru": "Он поднялся наверх в комнату Громита, Громит с Уоллесом. переехал в свободную комнату. 'Я беру двадцать фунтов в неделю. Это с комнатой и завтраком,' сказал Уоллес пингвину. Они прошли мимо комнаты Громита. 'Это нормально, Громит. Мы скоро сделаем его уютным,' сказал Уоллес. 'Это дешево, потому что комната темная,' сказал Уоллес, открывая дверь в свободную комнату. 'Но мы скоро сделаем ее уютной.' Конечно, у них были Техно-брюки, чтобы помочь им. Пингвин был очень, очень заинтересован в них, когда увидел их. Но пингвин забрался на кровать Громита, открыл свой чемодан, сел обратно и начал слушать радио. Громит не мог спать в своей кровати в свободной комнате той ночью, потому что слышал радио пингвина. Он спустился вниз, но слышал радио и там. Злится, он снова поднялся наверх, чтобы поговорить с пингвином, но не смог открыть дверь в свою комнату, и не было ответа, когда он постучал в нее. В конце концов Громит грустно вышел в сад, но слышал радио и там. Очень поздно ночью пингвин вернулся домой."
+          "en": "Quickly Wallace took a little present off it.",
+          "ru": "Быстро Уоллес снял с него маленькую посылку."
         },
         {
-          "en": "He went into the house, up to his room and to bed. Then the radio stopped and everything went quiet. In the garden Gromit put his head in his hands and cried quietly. The next day, when Gromit went to the bathroom, there was someone in there. Gromit waited. ‘More cheese, penguin?’ asked Wallace.",
-          "ru": "Он вошел в дом, поднялся в свою комнату и лег в постель. Затем радио замолкло, и все затихло. В саду Громмит положил голову в руки и тихо всхлипывал. На следующий день, когда Громмит пошел в ванную, там кто-то был. Громмит ждал. — Еще сыра, пингвин? — спросил Уоллес."
+          "en": "'What’s this?' he said and he put the present on the table in front of Gromit.",
+          "ru": "«Что это?» - сказал он, и положил посылку на стол перед Громмитом."
         },
         {
-          "en": "Gromit usually took Wallace his newspaper when it came in the morning; but now the penguin got to the front door and back with the newspaper before Gromit. 'What do you think of that, Gromit?’ asked Wallace. ‘Our whereyouwash — new friend's a great help!’ he laughed. Gromit looked at Wallace and the penguin and he felt in the house angrier and angrier. The next morning Gromit got up early after a night sleeping in a bin in the street. At home, in West Wallaby Street, Wallace was happy in his bed. He opened his eyes slowly. Just then the head of his bed moved up and the door opened in the floor at the foot of the bed. Wallace shot out of bed, through the door in the floor and down into the kitchen. But this time he didn’t land in his usual brown trousers, he landed in the Techno-trousers. Gromit looked at a sign in a shop window. It said 'SPARE ROOM TO RENT. CHEAP. NO DOGS!'",
-          "ru": "Громит обычно приносил Уоллесу газету, когда она приходила утром, но теперь пингвин добрался до входной двери и вернулся с газетой раньше Громита. — Что ты думаешь об этом, Громит? — спросил Уоллес. — Наш новый друг — большая помощь! — рассмеялся он. Громит посмотрел на Уоллеса и пингвина, и он чувствовал себя в доме все более и более злым. На следующее утро Громит проснулся рано после ночи, проведенной в мусорном баке на улице. Дома, на улице Уэст Уоллаби, Уоллес был счастлив в своей постели. Он медленно открыл глаза. Вдруг голова его кровати поднялась вверх, и дверь открылась в полу у изголовья кровати. Уоллес выскочил из кровати, через дверь в полу и вниз в кухню. Но на этот раз он не приземлился в своих обычных коричневых брюках, он приземлился в Техно-брюках. Громит посмотрел на вывеску в витрине магазина. На ней было написано: «Сдается комната. Дешево. Без собак!»"
+          "en": "'Happy birthday, chuck!'",
+          "ru": "«С днём рождения, дружок!»"
         },
         {
-          "en": "Gromit was in a coffee shop. He looked over his newspaper at the street, and saw the penguin walking past. He quickly put his newspaper down, left some money for his coffee on the table, and went out into the street, after the penguin. Soon the penguin stopped in front of a big, old, building. ‘What’s he doing here?’ thought Gromit. Suddenly the penguin looked behind him.",
-          "ru": "Громми был в кофейне. Он оглянулся с газеты на улицу и увидел, как по улице идет пингвин. Он быстро положил газету, оставил немного денег за кофе на столе и вышел на улицу, вслед за пингвином. Вскоре пингвин остановился перед большим старым зданием. «Что он здесь делает?» — подумал Громми. Вдруг пингвин оглянулся."
+          "en": "Gromit quickly opened his birthday present.",
+          "ru": "Громмит быстро открыл свой подарок."
         },
         {
-          "en": "Gromit And then, when the other quickly hid behind some bins. end of the tape measure Then the penguin looked back at the big, old, building went up, the penguin shot and began writing lots of things down in a little book. up with it and landed on Gromit got under an old box and moved slowly nearer to the high window ledge. Up there on the ledge the penguin looked at the big window in front of him carefully. He measured it from left to right and up and down and he wrote lots more things down in his little book. When he finished writing, he put his book under his arm, and he put one end of the tape measure on the window ledge again. And then, when the other end of the tape measure went down, the penguin came down with it and landed in the street. He began walking past Gromit’’s box. ledge a long flat ‘Oh, no! He knows I'm in here,” thought Gromit, and he stone under a window watched and waited. But in the end the penguin only looked at the box for a measure to see how long minute and then walked on. Soon after that, Gromit came out from under the box and Then the penguin put the box down, ran back to 62 West Wallaby Street. He got there before the and Gromit saw the red glove on his penguin and at once went upstairs into his old room, now head.",
-          "ru": "Громит И тогда, когда другой быстро спрятался за некоторыми контейнерами. конец ленты меры Затем пингвин посмотрел на большое, старое здание, которое поднялось, пингвин выстрелил и начал записывать много вещей в маленькой книжке. вверх с ним и приземлился на Громит спрятался под старой коробкой и медленно приблизился к высокой подоконнику. Вверх на подоконнике пингвин внимательно посмотрел на большое окно перед собой. Он измерил его с лева направо и вверх и вниз, и записал еще больше вещей в свою маленькую книжку. Когда он закончил писать, он положил свою книгу под руку, и положил один конец ленты меры на подоконник снова. И тогда, когда другой конец ленты меры опустился вниз, пингвин спустился с ним и приземлился на улице. Он начал идти мимо коробки Громита. высоко высоко от пола Внезапно он остановился и посмотрел прямо на коробку. подоконник длинная плоская 'Ах, нет! Он знает, что я здесь,' подумал Громит, и он смотрел и ждал. Но в конце концов пингвин смотрел на коробку всего лишь минуту и затем пошел дальше. Вскоре после этого Громит вышел из-под коробки и Затем пингвин положил коробку, побежал обратно на 62 Уэст Валаби Стрит. Он добрался туда раньше пингвина и сразу же поднялся наверх в свою старую комнату."
+          "en": "It was a red dog collar and lead.",
+          "ru": "Это был красный ошейник и поводок для собаки."
+        },
+        {
+          "en": "Because Gromit was afraid, in the end Wallace opened this second present.",
+          "ru": "Поскольку Громмит был напуган, в конце концов Уоллес открыл этот второй подарок."
+        },
+        {
+          "en": "But what was it?",
+          "ru": "Но что это было?"
+        },
+        {
+          "en": "Green and black trousers!?",
+          "ru": "Зелёные и чёрные брюки!?"
+        },
+        {
+          "en": "Yes.",
+          "ru": "Да."
+        },
+        {
+          "en": "But they were trousers with blue buttons and red levers.",
+          "ru": "Но это были брюки с синими пуговицами и красными рычагами."
+        },
+        {
+          "en": "At home in 62 West Wallaby Street, Wallace sat in the kitchen.",
+          "ru": "В доме по адресу 62 Вест-Уоллаби-стрит Уоллес сидел на кухне."
+        },
+        {
+          "en": "He had all the letters asking for money on the other table in front of him.",
+          "ru": "На другом столе перед ним лежали все письма с просьбами о деньгах."
+        },
+        {
+          "en": "'It's no good. We need some more money!' he said.",
+          "ru": "'Ничего не поделаешь, нам нужны деньги!' - сказал он."
+        },
+        {
+          "en": "He wrote out a sign and put it in the front window of the house.",
+          "ru": "Он написал объявление и повесил его в переднем окне дома."
+        },
+        {
+          "en": "SPARE ROOM FOR RENT, it said.",
+          "ru": "«Сдам комнату», - было написано на нем."
+        },
+        {
+          "en": "'Time for a walk. Ten ... no ... twenty minutes,' he said.",
+          "ru": "«Время для прогулки. Десять... нет... двадцать минут», - сказал он."
+        },
+        {
+          "en": "Gromit saw the sign when he came back from the park.",
+          "ru": "Громит увидел знак, когда вернулся из парка."
+        },
+        {
+          "en": "Later that day Wallace and Gromit sat in the front room.",
+          "ru": "Позже того дня Уоллес и Громит сидели в гостиной."
+        },
+        {
+          "en": "Suddenly the Techno-trousers began walking out of the door and Gromit, in his collar and lead, went sadly with them.",
+          "ru": "Внезапно Техноштаны начали выходить из двери, и Громит, в ошейнике и поводке, грустно пошел за ними."
+        },
+        {
+          "en": "‘Did you have a nice walk, chuck?’ asked Wallace.",
+          "ru": "«Как прошел твой прогулка, дружок?» - спросил Уоллес."
+        },
+        {
+          "en": "‘How were the Techno-trousers?’",
+          "ru": "«Как прошли Техноштаны?»"
+        },
+        {
+          "en": "Gromit looked at him sadly and said nothing.",
+          "ru": "Громит посмотрел на него грустно и ничего не сказал."
+        },
+        {
+          "en": "Suddenly they heard a ring at the front door.",
+          "ru": "Внезапно они услышали звонок в дверь."
+        },
+        {
+          "en": "‘There’s someone at the door, Gromit!’",
+          "ru": "«Кто-то у двери, Громит!»"
+        },
+        {
+          "en": "Wallace quickly got up and went to open the door.",
+          "ru": "Уоллес быстро встал и пошел открывать дверь."
+        },
+        {
+          "en": "Gromit stayed in his chair, but his ears went up, and he listened carefully to everything through the open door.",
+          "ru": "Громит остался на своем месте, но уши его поднялись, и он внимательно слушал все сквозь открытую дверь."
+        },
+        {
+          "en": "The next minute a penguin walked quietly into 62 West Wallaby Street with a little black bag.",
+          "ru": "В следующую минуту пингвин тихо вошел по адресу 62 Вест Уоллаби-стрит с маленьким черным чемоданчиком."
+        },
+        {
+          "en": "He went upstairs in Gromit's room, Gromit with Wallace.",
+          "ru": "Он поднялся наверх в комнату Громита, Громит с Уоллесом."
+        },
+        {
+          "en": "moved into the spare room.",
+          "ru": "переехал в свободную комнату."
+        },
+        {
+          "en": "'I'm asking twenty pounds a week. That's with room and breakfast,' said Wallace to the penguin.",
+          "ru": "'Я беру двадцать фунтов в неделю. Это с комнатой и завтраком,' сказал Уоллес пингвину."
+        },
+        {
+          "en": "They walked past Gromit's room.",
+          "ru": "Они прошли мимо комнаты Громита."
+        },
+        {
+          "en": "'It's OK, Gromit. We can soon make it nice,' said Wallace.",
+          "ru": "'Это нормально, Громит. Мы скоро сделаем его уютным,' сказал Уоллес."
+        },
+        {
+          "en": "'It's cheap because it's a dark room,' said Wallace, opening the door to the spare room.",
+          "ru": "'Это дешево, потому что комната темная,' сказал Уоллес, открывая дверь в свободную комнату."
+        },
+        {
+          "en": "'But we can soon make it nice.'",
+          "ru": "'Но мы скоро сделаем ее уютной.'"
+        },
+        {
+          "en": "Of course they had the Techno-trousers to help them.",
+          "ru": "Конечно, у них были Техно-брюки, чтобы помочь им."
+        },
+        {
+          "en": "The penguin was very, very interested in those when he saw them.",
+          "ru": "Пингвин был очень, очень заинтересован в них, когда увидел их."
+        },
+        {
+          "en": "But the penguin got up on Gromit's bed, opened his bag, sat back happily and began listening to the radio.",
+          "ru": "Но пингвин забрался на кровать Громита, открыл свой чемодан, сел обратно и начал слушать радио."
+        },
+        {
+          "en": "Gromit couldn’t sleep in his bed in the spare room that night because he could hear the penguin's radio.",
+          "ru": "Громит не мог спать в своей кровати в свободной комнате той ночью, потому что слышал радио пингвина."
+        },
+        {
+          "en": "He went downstairs, but he could hear the radio there too.",
+          "ru": "Он спустился вниз, но слышал радио и там."
+        },
+        {
+          "en": "Angrily he went upstairs again to speak to the penguin, but he couldn’t open the door to his room, and there was no answer when he knocked on it.",
+          "ru": "Злится, он снова поднялся наверх, чтобы поговорить с пингвином, но не смог открыть дверь в свою комнату, и не было ответа, когда он постучал в нее."
+        },
+        {
+          "en": "In the end Gromit went out sadly into the garden, but he could hear the radio out there too.",
+          "ru": "В конце концов Громит грустно вышел в сад, но слышал радио и там."
+        },
+        {
+          "en": "Very late that night, the penguin arrived home.",
+          "ru": "Очень поздно ночью пингвин вернулся домой."
+        },
+        {
+          "en": "He went into the house, up to his room and to bed.",
+          "ru": "Он вошел в дом, поднялся в свою комнату и лег в постель."
+        },
+        {
+          "en": "Then the radio stopped and everything went quiet.",
+          "ru": "Затем радио замолкло, и все затихло."
+        },
+        {
+          "en": "In the garden Gromit put his head in his hands and cried quietly.",
+          "ru": "В саду Громмит положил голову в руки и тихо всхлипывал."
+        },
+        {
+          "en": "The next day, when Gromit went to the bathroom, there was someone in there.",
+          "ru": "На следующий день, когда Громмит пошел в ванную, там кто-то был."
+        },
+        {
+          "en": "Gromit waited.",
+          "ru": "Громмит ждал."
+        },
+        {
+          "en": "‘More cheese, penguin?’ asked Wallace.",
+          "ru": "— Еще сыра, пингвин? — спросил Уоллес."
+        },
+        {
+          "en": "Gromit usually took Wallace his newspaper when it came in the morning; but now the penguin got to the front door and back with the newspaper before Gromit.",
+          "ru": "Громит обычно приносил Уоллесу газету, когда она приходила утром, но теперь пингвин добрался до входной двери и вернулся с газетой раньше Громита."
+        },
+        {
+          "en": "'What do you think of that, Gromit?’ asked Wallace.",
+          "ru": "— Что ты думаешь об этом, Громит? — спросил Уоллес."
+        },
+        {
+          "en": "‘Our whereyouwash — new friend's a great help!’ he laughed.",
+          "ru": "— Наш новый друг — большая помощь! — рассмеялся он."
+        },
+        {
+          "en": "Gromit looked at Wallace and the penguin and he felt in the house angrier and angrier.",
+          "ru": "Громит посмотрел на Уоллеса и пингвина, и он чувствовал себя в доме все более и более злым."
+        },
+        {
+          "en": "The next morning Gromit got up early after a night sleeping in a bin in the street.",
+          "ru": "На следующее утро Громит проснулся рано после ночи, проведенной в мусорном баке на улице."
+        },
+        {
+          "en": "At home, in West Wallaby Street, Wallace was happy in his bed.",
+          "ru": "Дома, на улице Уэст Уоллаби, Уоллес был счастлив в своей постели."
+        },
+        {
+          "en": "He opened his eyes slowly.",
+          "ru": "Он медленно открыл глаза."
+        },
+        {
+          "en": "Just then the head of his bed moved up and the door opened in the floor at the foot of the bed.",
+          "ru": "Вдруг голова его кровати поднялась вверх, и дверь открылась в полу у изголовья кровати."
+        },
+        {
+          "en": "Wallace shot out of bed, through the door in the floor and down into the kitchen.",
+          "ru": "Уоллес выскочил из кровати, через дверь в полу и вниз в кухню."
+        },
+        {
+          "en": "But this time he didn’t land in his usual brown trousers, he landed in the Techno-trousers.",
+          "ru": "Но на этот раз он не приземлился в своих обычных коричневых брюках, он приземлился в Техно-брюках."
+        },
+        {
+          "en": "Gromit looked at a sign in a shop window.",
+          "ru": "Громит посмотрел на вывеску в витрине магазина."
+        },
+        {
+          "en": "It said 'SPARE ROOM TO RENT. CHEAP. NO DOGS!'",
+          "ru": "На ней было написано: «Сдается комната. Дешево. Без собак!»"
+        },
+        {
+          "en": "Gromit was in a coffee shop.",
+          "ru": "Громми был в кофейне."
+        },
+        {
+          "en": "He looked over his newspaper at the street, and saw the penguin walking past.",
+          "ru": "Он оглянулся с газеты на улицу и увидел, как по улице идет пингвин."
+        },
+        {
+          "en": "He quickly put his newspaper down, left some money for his coffee on the table, and went out into the street, after the penguin.",
+          "ru": "Он быстро положил газету, оставил немного денег за кофе на столе и вышел на улицу, вслед за пингвином."
+        },
+        {
+          "en": "Soon the penguin stopped in front of a big, old, building.",
+          "ru": "Вскоре пингвин остановился перед большим старым зданием."
+        },
+        {
+          "en": "‘What’s he doing here?’ thought Gromit.",
+          "ru": "«Что он здесь делает?» — подумал Громми."
+        },
+        {
+          "en": "Suddenly the penguin looked behind him.",
+          "ru": "Вдруг пингвин оглянулся."
+        },
+        {
+          "en": "Gromit And then, when the other quickly hid behind some bins.",
+          "ru": "Громит И тогда, когда другой быстро спрятался за некоторыми контейнерами."
+        },
+        {
+          "en": "end of the tape measure",
+          "ru": "конец ленты меры"
+        },
+        {
+          "en": "Then the penguin looked back at the big, old, building went up, the penguin shot and began writing lots of things down in a little book.",
+          "ru": "Затем пингвин посмотрел на большое, старое здание, которое поднялось, пингвин выстрелил и начал записывать много вещей в маленькой книжке."
+        },
+        {
+          "en": "up with it and landed on Gromit got under an old box and moved slowly nearer to the high window ledge.",
+          "ru": "вверх с ним и приземлился на Громит спрятался под старой коробкой и медленно приблизился к высокой подоконнику."
+        },
+        {
+          "en": "Up there on the ledge the penguin looked at the big window in front of him carefully.",
+          "ru": "Вверх на подоконнике пингвин внимательно посмотрел на большое окно перед собой."
+        },
+        {
+          "en": "He measured it from left to right and up and down and he wrote lots more things down in his little book.",
+          "ru": "Он измерил его с лева направо и вверх и вниз, и записал еще больше вещей в свою маленькую книжку."
+        },
+        {
+          "en": "When he finished writing, he put his book under his arm, and he put one end of the tape measure on the window ledge again.",
+          "ru": "Когда он закончил писать, он положил свою книгу под руку, и положил один конец ленты меры на подоконник снова."
+        },
+        {
+          "en": "And then, when the other end of the tape measure went down, the penguin came down with it and landed in the street.",
+          "ru": "И тогда, когда другой конец ленты меры опустился вниз, пингвин спустился с ним и приземлился на улице."
+        },
+        {
+          "en": "He began walking past Gromit’’s box.",
+          "ru": "Он начал идти мимо коробки Громита."
+        },
+        {
+          "en": "ledge a long flat ‘Oh, no! He knows I'm in here,” thought Gromit, and he stone under a window watched and waited.",
+          "ru": "высоко высоко от пола Внезапно он остановился и посмотрел прямо на коробку. подоконник длинная плоская 'Ах, нет! Он знает, что я здесь,' подумал Громит, и он смотрел и ждал."
+        },
+        {
+          "en": "But in the end the penguin only looked at the box for a minute and then walked on.",
+          "ru": "Но в конце концов пингвин смотрел на коробку всего лишь минуту и затем пошел дальше."
+        },
+        {
+          "en": "Soon after that, Gromit came out from under the box and",
+          "ru": "Вскоре после этого Громит вышел из-под коробки и"
+        },
+        {
+          "en": "Then the penguin put the box down, ran back to 62 West Wallaby Street.",
+          "ru": "Затем пингвин положил коробку, побежал обратно на 62 Уэст Валаби Стрит."
+        },
+        {
+          "en": "He got there before the and Gromit saw the red glove on his penguin and at once went upstairs into his old room, now head.",
+          "ru": "Он добрался туда раньше пингвина и сразу же поднялся наверх в свою старую комнату."
         },
         {
           "en": "At once he remembered the penguin’s room. picture of the chicken in the shop window. ‘So he’s the chicken!” thought Gromit, and he hid again quickly. Now the penguin took a red helmet out of the box and put it on Wallace’s head. Wallace slept happily through this. With the control panel of the Techno-trousers the penguin made Wallace get out of bed, walk downstairs and leave the house. Wallace slept through all this. And the penguin walked down the street after him to the town museum. At the same time, back in Wallace's room, the Getting Up Machine began working. The head of the bed moved up, the door opened in the floor at its foot, and Gromit looked down through it. He landed, in Wallace's brown trousers, at the kitchen table and there he got breakfast all over his face. ‘Of course!’ thought Gromit. ‘The penguin wants to get the blue diamond from the museum!’ Just then he heard the back door open and close. ‘Oh no! The penguin’s back!’ thought Gromit. ‘Where can I hide now?’",
           "ru": "Вдруг он вспомнил комнату пингвина. картинку курицы в витрине магазина. «Так он и есть курица!» подумал Громми, и снова быстро спрятался. Теперь пингвин достал из коробки красную каску и напялил ее на голову Уоллеса. Уоллес сладко спал, не замечая этого. С помощью панели управления Техно-брюками пингвин заставил Уоллеса встать с кровати, спуститься вниз по лестнице и выйти из дома. Уоллес спал и во время этого. А пингвин последовал за ним по улице в городской музей. В то же время, в комнате Уоллеса, машина для подъема начала работать. Голова кровати поднялась вверх, дверь открылась в полу у ее основания, и Громми посмотрел вниз сквозь нее. Он приземлился в коричневых брюках Уоллеса за кухонным столом, и там у него на лицо попал завтрак. «Конечно!» подумал Громми. «Пингвин хочет украсть синий алмаз из музея!» В этот момент он услышал, как открылась и закрылась задняя дверь. «О нет! Пингвин вернулся!» подумал Громми. «Куда мне теперь спрятаться?»"
         },
         {
-          "en": "There was no time to run away. So in the end Gromit hid an expensive stone next to Wallace. When he looked out, he saw the no colour penguin bringing a big box into Wallace's room.",
-          "ru": "Убежать не было времени. В конце концов, Громит спрятал дорогую камень рядом с Уоллесом. Когда он выглянул, он увидел чёрно-белого пингвина, который приносит большой ящик в комнату Уоллеса."
+          "en": "There was no time to run away.",
+          "ru": "Убежать не было времени."
         },
         {
-          "en": "Wallace and the penguin walked through the dark streets to the museum. And Wallace didn’t open his eyes once. When they arrived at the museum, the penguin moved some levers on the control panel. Then he jumped up on the Techno-trousers and at once they began to walk up the wall of the museum. Soon the trousers arrived at the high window and here the penguin jumped off and landed on the window ledge. He looked through the window at the beautiful blue diamond and moved some more levers on the control panel.",
-          "ru": "Уоллес и пингвин прошли по тем улицам к музею. И Уоллес ни разу не открыл глаз. Когда они прибыли к музею, пингвин передвинул несколько рычагов на панели управления. Затем он спрыгнул на Техно-брюки, и те сразу же начали подниматься по стене музея. Вскоре брюки добрались до высокого окна, и там пингвин спрыгнул и приземлился на подоконник. Он посмотрел в окно на прекрасный синий алмаз и подвинул еще несколько рычагов на панели управления."
+          "en": "So in the end Gromit hid an expensive stone next to Wallace.",
+          "ru": "В конце концов, Громит спрятал дорогую камень рядом с Уоллесом."
         },
         {
-          "en": "They came down through an air vent in the top of a building that stops the ceiling, walked over the ceiling tiles in the long room, and rammed coming in Wallace in them. At last they arrived at the roof. There came nearer and nearer to the diamond room. They walked up, over, and down an air vent, through a hole in a building for hot air to come out or cold air to come in. But Wallace had long arms and the penguin suddenly felt afraid. Those long arms could easily get in front of the alarm and make it ring. So he stopped the trousers for a time. In the end Wallace moved his arms in his sleep, and the penguin quickly moved some levers on the control panel and walked him past the alarm. Now the diamond was under him. Then the penguin hit a button on the control panel and the red helmet on Wallace's head opened and a steel machine claw came down out of it. After that the penguin hit a different button and moved some of the levers on the control panel. The trousers moved and the machine claw went down to the diamond and opened over it. At the same time a big steel door closed in front of him.",
-          "ru": "Они спустились по вентиляционному отверстию в верхней части здания, которое останавливает потолок, прошли по плиткам потолка в длинной комнате и врезались в него, заставляя Уоллеса двигаться в техно-брюках. Наконец они добрались до крыши. Они все ближе и ближе подходили к комнате с алмазом. Они поднялись, перешли и спустились по вентиляционному отверстию, через отверстие в здании для выхода горячего воздуха или входа холодного воздуха. Но Уоллес имел длинные руки, и пингвин внезапно испугался. Эти длинные руки могли легко попасть перед сигнализацией и заставить ее зазвонить. Поэтому он остановил брюки на некоторое время. В конце концов Уоллес шевельнулся руками во сне, и пингвин быстро переключил несколько рычагов на панели управления и провел его мимо сигнализации. Теперь алмаз был под ним. Затем пингвин нажал кнопку на панели управления, и красная шлем на голове Уоллеса открылся, и стальная механическая лапа опустилась из него. После этого пингвин нажал другую кнопку и переключил несколько рычагов на панели управления. Брюки двигались, и механическая лапа опустилась к алмазу и открылась над ним. В то же время большая стальная дверь закрылась перед ним."
+          "en": "When he looked out, he saw the no colour penguin bringing a big box into Wallace's room.",
+          "ru": "Когда он выглянул, он увидел чёрно-белого пингвина, который приносит большой ящик в комнату Уоллеса."
         },
         {
-          "en": "How could the penguin get the diamond out of the museum now? The air vent was in the long room behind the steel door. ‘Gromit! Gromit!’ cried Wallace. The penguin hit some buttons and moved some levers on the control panel. The Techno-trousers walked to the window and stood on it. At once the window opened and Wallace was out in the cold, standing on a high window looking up at the night sky. Now the trousers moved and he could see the dark street under him. ‘Get me down!’ cried Wallace. ‘Help!’ Then the penguin jumped on Wallace's back and the Techno-trousers quickly walked down the wall and ran away. penguin hit some more buttons. The claw, with the diamond in it, slowly began to go up into Wallace’s helmet. Then, suddenly, the diamond shot out of the claw. At once the penguin moved a lever and hit a button. The steel claw shot down and closed on the diamond again before it hit the floor. Once again the penguin hit some more buttons and the claw moved up into the helmet with the diamond in it. Then it happened. One of the ceiling tiles came off the ceiling, and with it came one of the feet of the Techno-trousers. At the same time the helmet opened again and the steel claw with the diamond in moved down in front of the alarm. The alarm began to ring. Lights began to go on and off, Wallace opened his eyes. ‘Where am I?’",
-          "ru": "Как пингвин мог вытащить алмаз из музея? Вентиляция находилась в длинной комнате за стальной дверью. «Громит! Громит!» закричал Уоллес. Пингвин нажал несколько кнопок и подвинул несколько рычагов на панели управления. Техно-брюки подошли к окну и встали на него. В тот же миг окно открылось, и Уоллес оказался на холоде, стоя на высоком окне и глядя на ночное небо. Теперь брюки двигались, и он мог видеть темную улицу под собой. «Спустите меня!» закричал Уоллес. «Помогите!» Затем пингвин прыгнул на спину Уоллеса, и Техно-брюки быстро спустились по стене и убежали. Пингвин нажал еще несколько кнопок. Крюк с алмазом медленно начал подниматься в шлем Уоллеса. Затем, внезапно, алмаз вылетел из крюка. В тот же миг пингвин подвинул рычаг и нажал кнопку. Стальной крюк спустился вниз и захватил алмаз снова, прежде чем он упал на пол. Еще раз пингвин нажал несколько кнопок, и крюк поднялся в шлем с алмазом. И вот что произошло. Одна из плиток потолка отвалилась от потолка, и вместе с ней отвалилась одна из ног Техно-брюк. В то же время шлем снова открылся, и стальной крюк с алмазом опустился перед сигнализацией. Сигнализация зазвонила. Лампочки начали мигать, Уоллес открыл глаза. «Где я?»"
+          "en": "Wallace and the penguin walked through the dark streets to the museum.",
+          "ru": "Уоллес и пингвин прошли по тем улицам к музею."
+        },
+        {
+          "en": "And Wallace didn’t open his eyes once.",
+          "ru": "И Уоллес ни разу не открыл глаз."
+        },
+        {
+          "en": "When they arrived at the museum, the penguin moved some levers on the control panel.",
+          "ru": "Когда они прибыли к музею, пингвин передвинул несколько рычагов на панели управления."
+        },
+        {
+          "en": "Then he jumped up on the Techno-trousers and at once they began to walk up the wall of the museum.",
+          "ru": "Затем он спрыгнул на Техно-брюки, и те сразу же начали подниматься по стене музея."
+        },
+        {
+          "en": "Soon the trousers arrived at the high window and here the penguin jumped off and landed on the window ledge.",
+          "ru": "Вскоре брюки добрались до высокого окна, и там пингвин спрыгнул и приземлился на подоконник."
+        },
+        {
+          "en": "He looked through the window at the beautiful blue diamond and moved some more levers on the control panel.",
+          "ru": "Он посмотрел в окно на прекрасный синий алмаз и подвинул еще несколько рычагов на панели управления."
+        },
+        {
+          "en": "They came down through an air vent in the top of a building that stops the ceiling, walked over the ceiling tiles in the long room, and rammed coming in Wallace in them.",
+          "ru": "Они спустились по вентиляционному отверстию в верхней части здания, которое останавливает потолок, прошли по плиткам потолка в длинной комнате и врезались в него, заставляя Уоллеса двигаться в техно-брюках."
+        },
+        {
+          "en": "At last they arrived at the roof.",
+          "ru": "Наконец они добрались до крыши."
+        },
+        {
+          "en": "There came nearer and nearer to the diamond room.",
+          "ru": "Они все ближе и ближе подходили к комнате с алмазом."
+        },
+        {
+          "en": "They walked up, over, and down an air vent, through a hole in a building for hot air to come out or cold air to come in.",
+          "ru": "Они поднялись, перешли и спустились по вентиляционному отверстию, через отверстие в здании для выхода горячего воздуха или входа холодного воздуха."
+        },
+        {
+          "en": "But Wallace had long arms and the penguin suddenly felt afraid.",
+          "ru": "Но Уоллес имел длинные руки, и пингвин внезапно испугался."
+        },
+        {
+          "en": "Those long arms could easily get in front of the alarm and make it ring.",
+          "ru": "Эти длинные руки могли легко попасть перед сигнализацией и заставить ее зазвонить."
+        },
+        {
+          "en": "So he stopped the trousers for a time.",
+          "ru": "Поэтому он остановил брюки на некоторое время."
+        },
+        {
+          "en": "In the end Wallace moved his arms in his sleep, and the penguin quickly moved some levers on the control panel and walked him past the alarm.",
+          "ru": "В конце концов Уоллес шевельнулся руками во сне, и пингвин быстро переключил несколько рычагов на панели управления и провел его мимо сигнализации."
+        },
+        {
+          "en": "Now the diamond was under him.",
+          "ru": "Теперь алмаз был под ним."
+        },
+        {
+          "en": "Then the penguin hit a button on the control panel and the red helmet on Wallace's head opened and a steel machine claw came down out of it.",
+          "ru": "Затем пингвин нажал кнопку на панели управления, и красная шлем на голове Уоллеса открылся, и стальная механическая лапа опустилась из него."
+        },
+        {
+          "en": "After that the penguin hit a different button and moved some of the levers on the control panel.",
+          "ru": "После этого пингвин нажал другую кнопку и переключил несколько рычагов на панели управления."
+        },
+        {
+          "en": "The trousers moved and the machine claw went down to the diamond and opened over it.",
+          "ru": "Брюки двигались, и механическая лапа опустилась к алмазу и открылась над ним."
+        },
+        {
+          "en": "At the same time a big steel door closed in front of him.",
+          "ru": "В то же время большая стальная дверь закрылась перед ним."
+        },
+        {
+          "en": "How could the penguin get the diamond out of the museum now?",
+          "ru": "Как пингвин мог вытащить алмаз из музея?"
+        },
+        {
+          "en": "The air vent was in the long room behind the steel door.",
+          "ru": "Вентиляция находилась в длинной комнате за стальной дверью."
+        },
+        {
+          "en": "‘Gromit! Gromit!’ cried Wallace.",
+          "ru": "«Громит! Громит!» закричал Уоллес."
+        },
+        {
+          "en": "The penguin hit some buttons and moved some levers on the control panel.",
+          "ru": "Пингвин нажал несколько кнопок и подвинул несколько рычагов на панели управления."
+        },
+        {
+          "en": "The Techno-trousers walked to the window and stood on it.",
+          "ru": "Техно-брюки подошли к окну и встали на него."
+        },
+        {
+          "en": "At once the window opened and Wallace was out in the cold, standing on a high window looking up at the night sky.",
+          "ru": "В тот же миг окно открылось, и Уоллес оказался на холоде, стоя на высоком окне и глядя на ночное небо."
+        },
+        {
+          "en": "Now the trousers moved and he could see the dark street under him.",
+          "ru": "Теперь брюки двигались, и он мог видеть темную улицу под собой."
+        },
+        {
+          "en": "‘Get me down!’ cried Wallace.",
+          "ru": "«Спустите меня!» закричал Уоллес."
+        },
+        {
+          "en": "‘Help!’",
+          "ru": "«Помогите!»"
+        },
+        {
+          "en": "Then the penguin jumped on Wallace's back and the Techno-trousers quickly walked down the wall and ran away.",
+          "ru": "Затем пингвин прыгнул на спину Уоллеса, и Техно-брюки быстро спустились по стене и убежали."
+        },
+        {
+          "en": "penguin hit some more buttons.",
+          "ru": "Пингвин нажал еще несколько кнопок."
+        },
+        {
+          "en": "The claw, with the diamond in it, slowly began to go up into Wallace’s helmet.",
+          "ru": "Крюк с алмазом медленно начал подниматься в шлем Уоллеса."
+        },
+        {
+          "en": "Then, suddenly, the diamond shot out of the claw.",
+          "ru": "Затем, внезапно, алмаз вылетел из крюка."
+        },
+        {
+          "en": "At once the penguin moved a lever and hit a button.",
+          "ru": "В тот же миг пингвин подвинул рычаг и нажал кнопку."
+        },
+        {
+          "en": "The steel claw shot down and closed on the diamond again before it hit the floor.",
+          "ru": "Стальной крюк спустился вниз и захватил алмаз снова, прежде чем он упал на пол."
+        },
+        {
+          "en": "Once again the penguin hit some more buttons and the claw moved up into the helmet with the diamond in it.",
+          "ru": "Еще раз пингвин нажал несколько кнопок, и крюк поднялся в шлем с алмазом."
+        },
+        {
+          "en": "Then it happened.",
+          "ru": "И вот что произошло."
+        },
+        {
+          "en": "One of the ceiling tiles came off the ceiling, and with it came one of the feet of the Techno-trousers.",
+          "ru": "Одна из плиток потолка отвалилась от потолка, и вместе с ней отвалилась одна из ног Техно-брюк."
+        },
+        {
+          "en": "At the same time the helmet opened again and the steel claw with the diamond in moved down in front of the alarm.",
+          "ru": "В то же время шлем снова открылся, и стальной крюк с алмазом опустился перед сигнализацией."
+        },
+        {
+          "en": "The alarm began to ring.",
+          "ru": "Сигнализация зазвонила."
+        },
+        {
+          "en": "Lights began to go on and off, Wallace opened his eyes.",
+          "ru": "Лампочки начали мигать, Уоллес открыл глаза."
+        },
+        {
+          "en": "‘Where am I?’",
+          "ru": "«Где я?»"
         },
         {
           "en": "What's that noise?’ he cried. Wallace and the penguin walked to the museum. The penguin jumps on to the Techno-trousers and then jumps off them onto the ledge under the high window. Wallace is sleeping in the Techno-trousers. The trousers walk up past the penguin and then down into the museum. They walk into a long room with a diamond in it. Then the penguin hits the control panel. Something comes out of the machine on Wallace's head. It's a machine hand! The hand takes the diamond but suddenly there is a ringing noise and Wallace opens his eyes. The alarm tiles and the Techno-trousers, with Wallace in them, leave the museum through the window.",
           "ru": "Что это за шум? — закричал он. Уоллес и пингвин пошли в музей. Пингвин прыгнул на Техноштаны, а затем спрыгнул с них на ledge под высоким окном. Уоллес спал в Техноштанах. Штаны пошли мимо пингвина, а затем вниз в музей. Они вошли в длинную комнату с алмазом. Затем пингвин ударил по панели управления. Из машины на голове Уоллеса выскочила рука-машина! Рука взяла алмаз, но вдруг раздался звон, и Уоллес открыл глаза. Сигнализация и Техноштаны, с Уоллесом внутри, покинули музей через окно."
         },
         {
-          "en": "The penguin and Wallace go to West Wallaby Street. Wallace takes the diamond. Gromit runs after the penguin. The penguin leaves the country. Wallace and Gromit get the penguin. Wallace and Gromit get a thousand pounds. The Techno-trousers stay at West Wallaby Street. In the dark Gromit began to put his hands down the front of the Techno-trousers. ‘What are you doing?’ cried Wallace, ‘Be careful, lad!’ The penguin took Wallace back to his room at 62 West Wallaby Street. There, Wallace took off the helmet and put it down. There, too, the penguin took the red glove off his head. The legs of the Techno-trousers began to move up and down, faster and faster. Soon the wardrobe broke away from the floor and the trousers walked it out of the room with Wallace and Gromit in it. ‘Oh! It's you!' said Wallace, for he saw now it wasn't a chicken standing in front of him, but the penguin. Then he got angry. ‘Get me out of these trousers this minute,’ he said.",
-          "ru": "Пингвин и Уоллес идут по улице Вест Валлаби. Уоллес забирает алмаз. Громит бежит за пингвином. Пингвин покидает страну. Уоллес и Громит возвращают пингвина. Уоллес и Громит получают тысячу фунтов. Техноштаны остаются на улице Вест Валлаби. В темноте Громит начал засовывать руки в переднюю часть Техноштанов. «Что ты делаешь?» закричал Уоллес, «Будь осторожен, парень!» Пингвин отвёз Уоллеса в его комнату по адресу 62 Вест Валлаби-стрит. Там Уоллес снял шлем и положил его. Там же пингвин снял красный перчатку с головы. Ноги Техноштанов начали двигаться вверх и вниз, всё быстрее и быстрее. Вскоре шкаф отделился от пола, и штаны вынесли его из комнаты с Уоллесом и Громитом. «О! Это ты!» - сказал Уоллес, потому что он понял, что перед ним не курица, а пингвин. Тогда он рассердился. «Вытащи меня из этих штанов прямо сейчас», - сказал он."
+          "en": "The penguin and Wallace go to West Wallaby Street.",
+          "ru": "Пингвин и Уоллес идут по улице Вест Валлаби."
         },
         {
-          "en": "Then the wardrobe door opened and Gromit came out. In answer the penguin quickly put Wallace into a wardrobe, and closed the door behind him. The penguin jumped on the banister and went down it with the gun in his hand, and the diamond bag on his back. He landed on the front of Wallace's toy train. ‘Help! Open this door at once!’ cried Wallace from in the wardrobe. The penguin took the diamond from the helmet and put it in a bag. Then he walked to the door. Gromit jumped up at once and caught the door. He was angry and he had a big rolling pin in his hands. At once the penguin took out a big black gun. When he saw that, Gromit put his rolling pin down.",
-          "ru": "Дверь шкафа распахнулась, и из него вышел Громми. В ответ пингвин быстро затолкал Уоллеса в шкаф и закрыл за ним дверь. Пингвин спрыгнул с перил и спустился по ним с пистолетом в руке и мешком с бриллиантами на спине. Он приземлился на переднюю часть игрушечного поезда Уоллеса. — Помогите! Откройте эту дверь немедленно! — закричал Уоллес изнутри шкафа. Пингвин вынул бриллиант из шлема и положил его в мешок. Затем он направился к двери. Громми тут же подскочил и схватил дверь. Он был зол и держал в руках большой скалкой. В тот же момент пингвин достал большой черный пистолет. Увидев это, Громми положил свою скалку."
+          "en": "Wallace takes the diamond.",
+          "ru": "Уоллес забирает алмаз."
         },
         {
-          "en": "Now the penguin opened the wardrobe door, Gromit got in with Wallace, and the penguin closed the door again. The penguin was now behind the little blue train machine at the front of a train engine. He looked back and shot at Gromit again and put out his hand and took the gun from the penguin, but suddenly the Techno-trousers hit the wall and Wallace came out of them, went through a hole in the wall, and landed on a kitchen trolley. At once Gromit took the lamp off his head and began to move to the front of the train. ‘Oh no! The penguin’s going to get away!’ he thought. Wallace went past him again. This time he was on his trolley, and he had a net in his hands. He hit a red button by the track and the train went off to the left. ‘I’m going to get that penguin now!’ he cried. ‘It’s OK Gromit,’ cried Wallace. He now stood on the last car at the end of the train on one leg of the Techno-trousers, but then Wallace’s net hit something on the wall and this knocked him off the trolley.",
-          "ru": "Пингвин открыл дверцу гардероба, Громит вместе с Уоллесом вошел внутрь, и пингвин снова закрыл дверцу. Пингвин теперь стоял за маленькой синей машиной-поездом впереди настоящего паровоза. Он обернулся и снова выстрелил в Громита, но вдруг Уоллес вытащил пистолет из рук пингвина, но внезапно Техноштаны ударились о стену, и Уоллес выскочил из них, проскочил сквозь дыру в стене и приземлился на кухонный тележку. Громит тут же снял лампу с головы и начал двигаться к передней части поезда. «Ой, нет! Пингвин собирается убежать!» — подумал он. Уоллес снова проскочил мимо него. На этот раз он стоял на своей тележке и держал в руках сеть. Он нажал красную кнопку у рельс, и поезд поехал влево. «Я сейчас поймаю этого пингвина!» — крикнул он. «Всё в порядке, Громит!» — крикнул Уоллес. Он теперь стоял на последнем вагоне в конце поезда на одной ноге в Техноштанах, но затем сеть Уоллеса ударилась о что-то на стене, и это сбросило его с тележки."
+          "en": "Gromit runs after the penguin.",
+          "ru": "Громит бежит за пингвином."
         },
         {
-          "en": "Wallace and Gromit leave 62 West Wallaby Street. After some time Wallace and Gromit go for catching the penguin. They get £1,000 and moves to the front of it. In the end The Techno-trousers catch the penguin.",
-          "ru": "Уоллес и Громит покидают 62 Уэст Уоллаби Стрит. Через некоторое время Уоллес и Громит отправляются ловить пингвина. Они получают £1000 и переезжают на переднюю часть. В конце концов Техно-брюки ловят пингвина."
+          "en": "The penguin leaves the country.",
+          "ru": "Пингвин покидает страну."
+        },
+        {
+          "en": "Wallace and Gromit get the penguin.",
+          "ru": "Уоллес и Громит возвращают пингвина."
+        },
+        {
+          "en": "Wallace and Gromit get a thousand pounds.",
+          "ru": "Уоллес и Громит получают тысячу фунтов."
+        },
+        {
+          "en": "The Techno-trousers stay at West Wallaby Street.",
+          "ru": "Техноштаны остаются на улице Вест Валлаби."
+        },
+        {
+          "en": "In the dark Gromit began to put his hands down the front of the Techno-trousers.",
+          "ru": "В темноте Громит начал засовывать руки в переднюю часть Техноштанов."
+        },
+        {
+          "en": "'What are you doing?' cried Wallace, 'Be careful, lad!'",
+          "ru": "«Что ты делаешь?» закричал Уоллес, «Будь осторожен, парень!»"
+        },
+        {
+          "en": "The penguin took Wallace back to his room at 62 West Wallaby Street.",
+          "ru": "Пингвин отвёз Уоллеса в его комнату по адресу 62 Вест Валлаби-стрит."
+        },
+        {
+          "en": "There, Wallace took off the helmet and put it down.",
+          "ru": "Там Уоллес снял шлем и положил его."
+        },
+        {
+          "en": "There, too, the penguin took the red glove off his head.",
+          "ru": "Там же пингвин снял красный перчатку с головы."
+        },
+        {
+          "en": "The legs of the Techno-trousers began to move up and down, faster and faster.",
+          "ru": "Ноги Техноштанов начали двигаться вверх и вниз, всё быстрее и быстрее."
+        },
+        {
+          "en": "Soon the wardrobe broke away from the floor and the trousers walked it out of the room with Wallace and Gromit in it.",
+          "ru": "Вскоре шкаф отделился от пола, и штаны вынесли его из комнаты с Уоллесом и Громитом."
+        },
+        {
+          "en": "'Oh! It's you!' said Wallace, for he saw now it wasn't a chicken standing in front of him, but the penguin.",
+          "ru": "«О! Это ты!» - сказал Уоллес, потому что он понял, что перед ним не курица, а пингвин."
+        },
+        {
+          "en": "Then he got angry.",
+          "ru": "Тогда он рассердился."
+        },
+        {
+          "en": "'Get me out of these trousers this minute,' he said.",
+          "ru": "«Вытащи меня из этих штанов прямо сейчас», - сказал он."
+        },
+        {
+          "en": "Then the wardrobe door opened and Gromit came out.",
+          "ru": "Дверь шкафа распахнулась, и из него вышел Громми."
+        },
+        {
+          "en": "In answer the penguin quickly put Wallace into a wardrobe, and closed the door behind him.",
+          "ru": "В ответ пингвин быстро затолкал Уоллеса в шкаф и закрыл за ним дверь."
+        },
+        {
+          "en": "The penguin jumped on the banister and went down it with the gun in his hand, and the diamond bag on his back.",
+          "ru": "Пингвин спрыгнул с перил и спустился по ним с пистолетом в руке и мешком с бриллиантами на спине."
+        },
+        {
+          "en": "He landed on the front of Wallace's toy train.",
+          "ru": "Он приземлился на переднюю часть игрушечного поезда Уоллеса."
+        },
+        {
+          "en": "'Help! Open this door at once!' cried Wallace from in the wardrobe.",
+          "ru": "— Помогите! Откройте эту дверь немедленно! — закричал Уоллес изнутри шкафа."
+        },
+        {
+          "en": "The penguin took the diamond from the helmet and put it in a bag.",
+          "ru": "Пингвин вынул бриллиант из шлема и положил его в мешок."
+        },
+        {
+          "en": "Then he walked to the door.",
+          "ru": "Затем он направился к двери."
+        },
+        {
+          "en": "Gromit jumped up at once and caught the door.",
+          "ru": "Громми тут же подскочил и схватил дверь."
+        },
+        {
+          "en": "He was angry and he had a big rolling pin in his hands.",
+          "ru": "Он был зол и держал в руках большой скалкой."
+        },
+        {
+          "en": "At once the penguin took out a big black gun.",
+          "ru": "В тот же момент пингвин достал большой черный пистолет."
+        },
+        {
+          "en": "When he saw that, Gromit put his rolling pin down.",
+          "ru": "Увидев это, Громми положил свою скалку."
+        },
+        {
+          "en": "Now the penguin opened the wardrobe door, Gromit got in with Wallace, and the penguin closed the door again.",
+          "ru": "Пингвин открыл дверцу гардероба, Громит вместе с Уоллесом вошел внутрь, и пингвин снова закрыл дверцу."
+        },
+        {
+          "en": "The penguin was now behind the little blue train machine at the front of a train engine.",
+          "ru": "Пингвин теперь стоял за маленькой синей машиной-поездом впереди настоящего паровоза."
+        },
+        {
+          "en": "He looked back and shot at Gromit again and put out his hand and took the gun from the penguin, but suddenly the Techno-trousers hit the wall and Wallace came out of them, went through a hole in the wall, and landed on a kitchen trolley.",
+          "ru": "Он обернулся и снова выстрелил в Громита, но внезапно Уоллес вытащил пистолет из рук пингвина, но внезапно Техноштаны ударились о стену, и Уоллес выскочил из них, проскочил сквозь дыру в стене и приземлился на кухонный тележку."
+        },
+        {
+          "en": "At once Gromit took the lamp off his head and began to move to the front of the train.",
+          "ru": "Громит тут же снял лампу с головы и начал двигаться к передней части поезда."
+        },
+        {
+          "en": "'Oh no! The penguin’s going to get away!' he thought.",
+          "ru": "«Ой, нет! Пингвин собирается убежать!» — подумал он."
+        },
+        {
+          "en": "Wallace went past him again. This time he was on his trolley, and he had a net in his hands.",
+          "ru": "Уоллес снова проскочил мимо него. На этот раз он стоял на своей тележке и держал в руках сеть."
+        },
+        {
+          "en": "He hit a red button by the track and the train went off to the left.",
+          "ru": "Он нажал красную кнопку у рельс, и поезд поехал влево."
+        },
+        {
+          "en": "'I’m going to get that penguin now!' he cried.",
+          "ru": "«Я сейчас поймаю этого пингвина!» — крикнул он."
+        },
+        {
+          "en": "'It’s OK Gromit,' cried Wallace.",
+          "ru": "«Всё в порядке, Громит!» — крикнул Уоллес."
+        },
+        {
+          "en": "He now stood on the last car at the end of the train on one leg of the Techno-trousers, but then Wallace’s net hit something on the wall and this knocked him off the trolley.",
+          "ru": "Он теперь стоял на последнем вагоне в конце поезда на одной ноге в Техноштанах, но затем сеть Уоллеса ударилась о что-то на стене, и это сбросило его с тележки."
+        },
+        {
+          "en": "Wallace and Gromit leave 62 West Wallaby Street.",
+          "ru": "Уоллес и Громит покидают 62 Уэст Уоллаби Стрит."
+        },
+        {
+          "en": "After some time Wallace and Gromit go for catching the penguin.",
+          "ru": "Через некоторое время Уоллес и Громит отправляются ловить пингвина."
+        },
+        {
+          "en": "They get £1,000 and moves to the front of it.",
+          "ru": "Они получают £1000 и переезжают на переднюю часть."
+        },
+        {
+          "en": "In the end The Techno-trousers catch the penguin.",
+          "ru": "В конце концов Техно-брюки ловят пингвина."
         }
       ]
     }
