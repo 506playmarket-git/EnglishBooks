@@ -1,0 +1,668 @@
+[
+  {
+    "id": "a1-burnett-frances-hodgson-a-little-princess",
+    "level": "A1",
+    "title": "Burnett Frances Hodgson A Little Princess",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 19,
+    "path": "books/a1/burnett-frances-hodgson-a-little-princess.json"
+  },
+  {
+    "id": "a1-escott-john-girl-on-a-motorcycle-oxford-bookworms-starters",
+    "level": "A1",
+    "title": "Escott John Girl On A Motorcycle Oxford Bookworms Starters",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 6,
+    "path": "books/a1/escott-john-girl-on-a-motorcycle-oxford-bookworms-starters.json"
+  },
+  {
+    "id": "a1-escott-john-goodbye-mr-hollywood",
+    "level": "A1",
+    "title": "Escott John Goodbye Mr Hollywood",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 37,
+    "path": "books/a1/escott-john-goodbye-mr-hollywood.json"
+  },
+  {
+    "id": "a1-escott-john-star-reporter",
+    "level": "A1",
+    "title": "Escott John Star Reporter",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 3,
+    "path": "books/a1/escott-john-star-reporter.json"
+  },
+  {
+    "id": "a1-football-forever",
+    "level": "A1",
+    "title": "Football Forever",
+    "author": "Graded Reader",
+    "chaptersCount": 6,
+    "sentencesCount": 20,
+    "path": "books/a1/football-forever.json"
+  },
+  {
+    "id": "a1-irving-nicole-hachiko-japans-most-faithful-dog",
+    "level": "A1",
+    "title": "Irving Nicole Hachiko Japans Most Faithful Dog",
+    "author": "Graded Reader",
+    "chaptersCount": 2,
+    "sentencesCount": 7,
+    "path": "books/a1/irving-nicole-hachiko-japans-most-faithful-dog.json"
+  },
+  {
+    "id": "a1-john-escott-london-oxford-bookworms-1",
+    "level": "A1",
+    "title": "John.Escott-London(Oxford.Bookworms.",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 11,
+    "path": "books/a1/john-escott-london-oxford-bookworms-1.json"
+  },
+  {
+    "id": "a1-lindop-christine-sallys-phone",
+    "level": "A1",
+    "title": "Lindop Christine Sallys Phone",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 6,
+    "path": "books/a1/lindop-christine-sallys-phone.json"
+  },
+  {
+    "id": "a1-margaret-iggulden-african-adventure",
+    "level": "A1",
+    "title": "Margaret Iggulden - African Adventure",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 21,
+    "path": "books/a1/margaret-iggulden-african-adventure.json"
+  },
+  {
+    "id": "a1-oxford-dominoes-0-skateboarder",
+    "level": "A1",
+    "title": "Oxford Dominoes 0 Skateboarder",
+    "author": "Graded Reader",
+    "chaptersCount": 4,
+    "sentencesCount": 15,
+    "path": "books/a1/oxford-dominoes-0-skateboarder.json"
+  },
+  {
+    "id": "a1-oxford-dominoes-1-wrong-trousers",
+    "level": "A1",
+    "title": "Oxford Dominoes 1 Wrong Trousers",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 22,
+    "path": "books/a1/oxford-dominoes-1-wrong-trousers.json"
+  },
+  {
+    "id": "a1-peter-viney-life-lines",
+    "level": "A1",
+    "title": "Peter Viney - Life Lines",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 12,
+    "path": "books/a1/peter-viney-life-lines.json"
+  },
+  {
+    "id": "a1-spyri-johanna-heidi",
+    "level": "A1",
+    "title": "Spyri Johanna Heidi",
+    "author": "Graded Reader",
+    "chaptersCount": 3,
+    "sentencesCount": 8,
+    "path": "books/a1/spyri-johanna-heidi.json"
+  },
+  {
+    "id": "a1-tim-vicary-the-coldest-place-on-earth",
+    "level": "A1",
+    "title": "Tim Vicary - The Coldest Place On Earth",
+    "author": "Graded Reader",
+    "chaptersCount": 8,
+    "sentencesCount": 26,
+    "path": "books/a1/tim-vicary-the-coldest-place-on-earth.json"
+  },
+  {
+    "id": "a2-alison-baxter-the-usa",
+    "level": "A2",
+    "title": "Alison Baxter - The Usa",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 25,
+    "path": "books/a2/alison-baxter-the-usa.json"
+  },
+  {
+    "id": "a2-anne-of-the-green-gables-montogomery",
+    "level": "A2",
+    "title": "Anne Of The Green Gables Montogomery",
+    "author": "Graded Reader",
+    "chaptersCount": 41,
+    "sentencesCount": 360,
+    "path": "books/a2/anne-of-the-green-gables-montogomery.json"
+  },
+  {
+    "id": "a2-daniel-defoe-robinson-crusoe",
+    "level": "A2",
+    "title": "Daniel Defoe - Robinson Crusoe",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 27,
+    "path": "books/a2/daniel-defoe-robinson-crusoe.json"
+  },
+  {
+    "id": "a2-jules-verne-round-the-world-in-80-days",
+    "level": "A2",
+    "title": "Jules Verne - Round The World In 80 Days",
+    "author": "Graded Reader",
+    "chaptersCount": 13,
+    "sentencesCount": 36,
+    "path": "books/a2/jules-verne-round-the-world-in-80-days.json"
+  },
+  {
+    "id": "a2-kupdf-net-inventions-that-changed-the-world-david-maule-penguin",
+    "level": "A2",
+    "title": "Inventions That Changed The World David Maule Penguin",
+    "author": "Graded Reader",
+    "chaptersCount": 6,
+    "sentencesCount": 65,
+    "path": "books/a2/kupdf-net-inventions-that-changed-the-world-david-maule-penguin.json"
+  },
+  {
+    "id": "a2-lauder-scott-mcgregor-walter-the-boyking-tutankhamun",
+    "level": "A2",
+    "title": "Lauder Scott Mcgregor Walter The Boyking Tutankhamun",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 21,
+    "path": "books/a2/lauder-scott-mcgregor-walter-the-boyking-tutankhamun.json"
+  },
+  {
+    "id": "a2-little-house-on-the-prairie-laura-ingalls-wilder",
+    "level": "A2",
+    "title": "Little House On The Prairie-Laura Ingalls Wilder",
+    "author": "Graded Reader",
+    "chaptersCount": 10,
+    "sentencesCount": 59,
+    "path": "books/a2/little-house-on-the-prairie-laura-ingalls-wilder.json"
+  },
+  {
+    "id": "a2-mr-bean",
+    "level": "A2",
+    "title": "Mr Bean",
+    "author": "Graded Reader",
+    "chaptersCount": 6,
+    "sentencesCount": 29,
+    "path": "books/a2/mr-bean.json"
+  },
+  {
+    "id": "a2-nesbit-edith-the-railway-children",
+    "level": "A2",
+    "title": "Nesbit Edith The Railway Children",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 37,
+    "path": "books/a2/nesbit-edith-the-railway-children.json"
+  },
+  {
+    "id": "a2-oceans",
+    "level": "A2",
+    "title": "Oceans",
+    "author": "Graded Reader",
+    "chaptersCount": 2,
+    "sentencesCount": 30,
+    "path": "books/a2/oceans.json"
+  },
+  {
+    "id": "a2-the-drive-to-dubai",
+    "level": "A2",
+    "title": "The Drive To Dubai",
+    "author": "Graded Reader",
+    "chaptersCount": 7,
+    "sentencesCount": 54,
+    "path": "books/a2/the-drive-to-dubai.json"
+  },
+  {
+    "id": "a2-the-story-of-the-treasure-seekers-level-2",
+    "level": "A2",
+    "title": "The Story Of The Treasure Seekers",
+    "author": "Graded Reader",
+    "chaptersCount": 6,
+    "sentencesCount": 27,
+    "path": "books/a2/the-story-of-the-treasure-seekers-level-2.json"
+  },
+  {
+    "id": "a2-the-swiss-family-robinson",
+    "level": "A2",
+    "title": "The Swiss Family Robinson",
+    "author": "Graded Reader",
+    "chaptersCount": 2,
+    "sentencesCount": 19,
+    "path": "books/a2/the-swiss-family-robinson.json"
+  },
+  {
+    "id": "a2-the-wave-level-2",
+    "level": "A2",
+    "title": "The Wave",
+    "author": "Graded Reader",
+    "chaptersCount": 12,
+    "sentencesCount": 29,
+    "path": "books/a2/the-wave-level-2.json"
+  },
+  {
+    "id": "a2-titanic",
+    "level": "A2",
+    "title": "Titanic",
+    "author": "Graded Reader",
+    "chaptersCount": 14,
+    "sentencesCount": 32,
+    "path": "books/a2/titanic.json"
+  },
+  {
+    "id": "a2-vicary-tim-the-everest-story",
+    "level": "A2",
+    "title": "Vicary Tim The Everest Story",
+    "author": "Graded Reader",
+    "chaptersCount": 2,
+    "sentencesCount": 43,
+    "path": "books/a2/vicary-tim-the-everest-story.json"
+  },
+  {
+    "id": "a2-vicary-tom-kings-and-queens-of-britain",
+    "level": "A2",
+    "title": "Vicary Tom Kings And Queens Of Britain",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 15,
+    "path": "books/a2/vicary-tom-kings-and-queens-of-britain.json"
+  },
+  {
+    "id": "b1-amazing-aviators-by-f-h-cornish",
+    "level": "B1",
+    "title": "Amazing Aviators By F.H. Cornish",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 39,
+    "path": "books/b1/amazing-aviators-by-f-h-cornish.json"
+  },
+  {
+    "id": "b1-bassett-j-changing-their-skies",
+    "level": "B1",
+    "title": "Bassett J Changing Their Skies",
+    "author": "Graded Reader",
+    "chaptersCount": 2,
+    "sentencesCount": 32,
+    "path": "books/b1/bassett-j-changing-their-skies.json"
+  },
+  {
+    "id": "b1-burnett-frances-hodgson-the-secret-garden",
+    "level": "B1",
+    "title": "Burnett Frances Hodgson The Secret Garden",
+    "author": "Graded Reader",
+    "chaptersCount": 2,
+    "sentencesCount": 43,
+    "path": "books/b1/burnett-frances-hodgson-the-secret-garden.json"
+  },
+  {
+    "id": "b1-forrest-gump-level-3",
+    "level": "B1",
+    "title": "Forrest.Gump(Level",
+    "author": "Graded Reader",
+    "chaptersCount": 13,
+    "sentencesCount": 42,
+    "path": "books/b1/forrest-gump-level-3.json"
+  },
+  {
+    "id": "b1-future-energy-by-alex-raynham",
+    "level": "B1",
+    "title": "Future Energy By Alex Raynham",
+    "author": "Graded Reader",
+    "chaptersCount": 12,
+    "sentencesCount": 49,
+    "path": "books/b1/future-energy-by-alex-raynham.json"
+  },
+  {
+    "id": "b1-how-to-be-an-alien-level-3",
+    "level": "B1",
+    "title": "How To Be An Alien",
+    "author": "Graded Reader",
+    "chaptersCount": 13,
+    "sentencesCount": 41,
+    "path": "books/b1/how-to-be-an-alien-level-3.json"
+  },
+  {
+    "id": "b1-jack-london-the-call-of-the-wild",
+    "level": "B1",
+    "title": "Jack London - The Call Of The Wild",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 44,
+    "path": "books/b1/jack-london-the-call-of-the-wild.json"
+  },
+  {
+    "id": "b1-jennifer-bassett-milo",
+    "level": "B1",
+    "title": "Jennifer Bassett - Milo",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 19,
+    "path": "books/b1/jennifer-bassett-milo.json"
+  },
+  {
+    "id": "b1-oxford-bookworms-factfiles-stage-3-www-frenglish-ru-recycling",
+    "level": "B1",
+    "title": "Recycling",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 20,
+    "path": "books/b1/oxford-bookworms-factfiles-stage-3-www-frenglish-ru-recycling.json"
+  },
+  {
+    "id": "b1-stories-of-courage",
+    "level": "B1",
+    "title": "Stories Of Courage",
+    "author": "Graded Reader",
+    "chaptersCount": 16,
+    "sentencesCount": 53,
+    "path": "books/b1/stories-of-courage.json"
+  },
+  {
+    "id": "b1-the-book-of-heroic-failures-level-3",
+    "level": "B1",
+    "title": "The Book Of Heroic Failures",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 26,
+    "path": "books/b1/the-book-of-heroic-failures-level-3.json"
+  },
+  {
+    "id": "b1-the-long-white-cloud",
+    "level": "B1",
+    "title": "The Long White Cloud",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 47,
+    "path": "books/b1/the-long-white-cloud.json"
+  },
+  {
+    "id": "b1-the-secret-life-of-walter-mitty",
+    "level": "B1",
+    "title": "The Secret Life Of Walter Mitty",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 3,
+    "path": "books/b1/the-secret-life-of-walter-mitty.json"
+  },
+  {
+    "id": "b1-the-wind-in-the-willows-1",
+    "level": "B1",
+    "title": "The Wind In The Willows",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 44,
+    "path": "books/b1/the-wind-in-the-willows-1.json"
+  },
+  {
+    "id": "b1-vicary-tim-the-bronte-story",
+    "level": "B1",
+    "title": "Vicary Tim The Bronte Story",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 44,
+    "path": "books/b1/vicary-tim-the-bronte-story.json"
+  },
+  {
+    "id": "b1-white-fang",
+    "level": "B1",
+    "title": "White Fang",
+    "author": "Graded Reader",
+    "chaptersCount": 8,
+    "sentencesCount": 27,
+    "path": "books/b1/white-fang.json"
+  },
+  {
+    "id": "b2-alcott-louisa-little-women",
+    "level": "B2",
+    "title": "Alcott Louisa Little Women",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 50,
+    "path": "books/b2/alcott-louisa-little-women.json"
+  },
+  {
+    "id": "b2-cinderella-man-level-4",
+    "level": "B2",
+    "title": "Cinderella Man",
+    "author": "Graded Reader",
+    "chaptersCount": 9,
+    "sentencesCount": 83,
+    "path": "books/b2/cinderella-man-level-4.json"
+  },
+  {
+    "id": "b2-management-gurus-level-4",
+    "level": "B2",
+    "title": "Management Gurus",
+    "author": "Graded Reader",
+    "chaptersCount": 3,
+    "sentencesCount": 67,
+    "path": "books/b2/management-gurus-level-4.json"
+  },
+  {
+    "id": "b2-marryat-frederick-the-children-of-the-new-forest",
+    "level": "B2",
+    "title": "Marryat Frederick The Children Of The New Forest",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 28,
+    "path": "books/b2/marryat-frederick-the-children-of-the-new-forest.json"
+  },
+  {
+    "id": "b2-oxford-bookworms-stage-4-www-frenglish-ru-silver-sword",
+    "level": "B2",
+    "title": "Silver-Sword",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 53,
+    "path": "books/b2/oxford-bookworms-stage-4-www-frenglish-ru-silver-sword.json"
+  },
+  {
+    "id": "b2-robert-louis-stevenson-kidnapped",
+    "level": "B2",
+    "title": "Robert Louis Stevenson - Kidnapped",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 29,
+    "path": "books/b2/robert-louis-stevenson-kidnapped.json"
+  },
+  {
+    "id": "b2-the-prince-and-the-pauper-by-mark-twain",
+    "level": "B2",
+    "title": "The Prince And The Pauper By Mark Twain",
+    "author": "Graded Reader",
+    "chaptersCount": 12,
+    "sentencesCount": 26,
+    "path": "books/b2/the-prince-and-the-pauper-by-mark-twain.json"
+  },
+  {
+    "id": "b2-twain-mark-huckleberry-finn",
+    "level": "B2",
+    "title": "Twain Mark Huckleberry Finn",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 25,
+    "path": "books/b2/twain-mark-huckleberry-finn.json"
+  },
+  {
+    "id": "b2-twain-mark-the-adventures-of-tom-sawyer",
+    "level": "B2",
+    "title": "Twain Mark The Adventures Of Tom Sawyer",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 22,
+    "path": "books/b2/twain-mark-the-adventures-of-tom-sawyer.json"
+  },
+  {
+    "id": "b2-verne-jules-journey-to-the-centre-of-the-earth",
+    "level": "B2",
+    "title": "Verne Jules Journey To The Centre Of The Earth",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 4,
+    "path": "books/b2/verne-jules-journey-to-the-centre-of-the-earth.json"
+  },
+  {
+    "id": "b2-vicary-tim-chemical-secret",
+    "level": "B2",
+    "title": "Vicary Tim Chemical Secret",
+    "author": "Graded Reader",
+    "chaptersCount": 5,
+    "sentencesCount": 44,
+    "path": "books/b2/vicary-tim-chemical-secret.json"
+  },
+  {
+    "id": "c1-a-space-odysey-level-5",
+    "level": "C1",
+    "title": "A Space Odysey",
+    "author": "Graded Reader",
+    "chaptersCount": 45,
+    "sentencesCount": 120,
+    "path": "books/c1/a-space-odysey-level-5.json"
+  },
+  {
+    "id": "c1-airport-level-5",
+    "level": "C1",
+    "title": "Airport",
+    "author": "Graded Reader",
+    "chaptersCount": 45,
+    "sentencesCount": 153,
+    "path": "books/c1/airport-level-5.json"
+  },
+  {
+    "id": "c1-benetton-level-5",
+    "level": "C1",
+    "title": "Benetton",
+    "author": "Graded Reader",
+    "chaptersCount": 7,
+    "sentencesCount": 104,
+    "path": "books/c1/benetton-level-5.json"
+  },
+  {
+    "id": "c1-business-at-the-speed-of-thought-level-6",
+    "level": "C1",
+    "title": "Business At The Speed Of Thought",
+    "author": "Graded Reader",
+    "chaptersCount": 5,
+    "sentencesCount": 141,
+    "path": "books/c1/business-at-the-speed-of-thought-level-6.json"
+  },
+  {
+    "id": "c1-david-evans-women-in-business",
+    "level": "C1",
+    "title": "David Evans - Women In Business",
+    "author": "Graded Reader",
+    "chaptersCount": 7,
+    "sentencesCount": 70,
+    "path": "books/c1/david-evans-women-in-business.json"
+  },
+  {
+    "id": "c1-dickens-charles-david-copperfield",
+    "level": "C1",
+    "title": "Dickens Charles David Copperfield",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 101,
+    "path": "books/c1/dickens-charles-david-copperfield.json"
+  },
+  {
+    "id": "c1-great-expectations-level-6",
+    "level": "C1",
+    "title": "Great Expectations",
+    "author": "Graded Reader",
+    "chaptersCount": 60,
+    "sentencesCount": 770,
+    "path": "books/c1/great-expectations-level-6.json"
+  },
+  {
+    "id": "c1-isaac-asimov-i-robot-book-1-englishonlineclub-com",
+    "level": "C1",
+    "title": "Isaac Asimov - I, Robot",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 63,
+    "path": "books/c1/isaac-asimov-i-robot-book-1-englishonlineclub-com.json"
+  },
+  {
+    "id": "c1-kathy-burke-moby-dick",
+    "level": "C1",
+    "title": "Kathy Burke - Moby Dick",
+    "author": "Graded Reader",
+    "chaptersCount": 6,
+    "sentencesCount": 48,
+    "path": "books/c1/kathy-burke-moby-dick.json"
+  },
+  {
+    "id": "c1-nicholas-nickleby",
+    "level": "C1",
+    "title": "Nicholas Nickleby",
+    "author": "Graded Reader",
+    "chaptersCount": 10,
+    "sentencesCount": 64,
+    "path": "books/c1/nicholas-nickleby.json"
+  },
+  {
+    "id": "c1-oliver-twist-1",
+    "level": "C1",
+    "title": "Oliver Twist",
+    "author": "Graded Reader",
+    "chaptersCount": 1,
+    "sentencesCount": 111,
+    "path": "books/c1/oliver-twist-1.json"
+  },
+  {
+    "id": "c1-on-the-road-level-5",
+    "level": "C1",
+    "title": "On The Road",
+    "author": "Graded Reader",
+    "chaptersCount": 9,
+    "sentencesCount": 81,
+    "path": "books/c1/on-the-road-level-5.json"
+  },
+  {
+    "id": "c1-prentice-nina-saladin",
+    "level": "C1",
+    "title": "Prentice Nina Saladin",
+    "author": "Graded Reader",
+    "chaptersCount": 7,
+    "sentencesCount": 58,
+    "path": "books/c1/prentice-nina-saladin.json"
+  },
+  {
+    "id": "c1-reasons-to-stay-alive-hc",
+    "level": "C1",
+    "title": "Reasons To Stay Alive",
+    "author": "Graded Reader",
+    "chaptersCount": 16,
+    "sentencesCount": 164,
+    "path": "books/c1/reasons-to-stay-alive-hc.json"
+  },
+  {
+    "id": "c1-the-red-badge-of-courage",
+    "level": "C1",
+    "title": "The Red Badge Of Courage",
+    "author": "Graded Reader",
+    "chaptersCount": 14,
+    "sentencesCount": 58,
+    "path": "books/c1/the-red-badge-of-courage.json"
+  },
+  {
+    "id": "c1-the-story-of-the-internet-level-5",
+    "level": "C1",
+    "title": "The Story Of The Internet",
+    "author": "Graded Reader",
+    "chaptersCount": 3,
+    "sentencesCount": 78,
+    "path": "books/c1/the-story-of-the-internet-level-5.json"
+  }
+]
