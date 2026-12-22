@@ -8,20 +8,124 @@
       "title": "Chapter 1",
       "sentences": [
         {
-          "en": "Our story begins on May 24th 1863, at a little house in Hamburg, Germany. On that day, Professor Otto Lidenbrock comes home from work early. ‘Look!’ he says to his nephew, Axel. ‘This wonderful book comes from the old shop near here, and it’s got Arne Saknussemm’s name in the front.’  ‘Who’s Arne Saknussemm? And what’s the book about?’ asks Axel. ‘I can’t read it!’ ‘That’s because it’s in old Icelandic. Saknussemm’s an old Icelandic scientist from the 1500s.’",
-          "ru": "Наша история начинается 24 мая 1863 года в маленьком домике в Гамбурге, Германия. В этот день профессор Отто Лиденброк возвращается с работы раньше обычного. ‘Посмотри!’ - говорит он своему племяннику Акселю. ‘Этот замечательный том я купил в старом магазине неподалеку, и в нем написано имя Арне Сакнуссема.’  ‘Кто такой Арне Сакнуссем? И о чем эта книга?’ - спрашивает Аксель. ‘Я не могу ее прочитать!’ ‘Потому что она написана на древнем исландском языке. Сакнуссем - это старый исландский ученый из 1500-х годов.’"
+          "en": "Our story begins on May 24th 1863, at a little house in Hamburg, Germany.",
+          "ru": "Наша история начинается 24 мая 1863 года в маленьком домике в Гамбурге, Германия."
         },
         {
-          "en": "And this book’s more than four hundred years older than him!’ Just then, they find a dirty, old paper in the book. ‘Look!’ says Professor Lidenbrock. ‘It’s a secret message – I’m sure!’ ‘It’s no good!’ says the professor angrily that evening. ‘I can’t understand it.’ And he goes out of the house for a walk.  Now Axel understands the message, he’s afraid. Just then, his uncle comes home. Axel is afraid of his uncle, too. ‘It is a secret message – from Arne Saknussemm,’ he thinks. ‘But it’s backwards.’ The professor reads the message: ‘Well, Axel,’ says Lidenbrock, ‘can you understand the message now?’ ‘Er... Yes, Uncle,’ says Axel. ‘You must read it backwards.’ ‘Of course,’ says Professor Lidenbrock. ‘Good boy!’",
-          "ru": "И эта книга старше его более чем на четыреста лет! Вдруг они находят в книге грязный, старый листок бумаги. «Посмотрите!» — говорит профессор Лиденброк. — «Это секретное послание — я уверен!» «Это бесполезно!» — гневно произносит профессор вечером. — «Я не могу его понять». И он выходит из дома прогуляться. Теперь Аксель понимает послание, он боится. Вдруг домой возвращается его дядя. Аксель боится и своего дядюшки. «Это секретное послание — от Арне Сакнуссема», — думает он. «Но оно написано наоборот». Профессор читает послание: «Ну, Аксель, — говорит Лиденброк, — теперь ты можешь понять послание?» «Э... Да, дядя», — отвечает Аксель. — «Его нужно читать наоборот». «Конечно», — говорит профессор Лиденброк. — «Молодец!»"
+          "en": "On that day, Professor Otto Lidenbrock comes home from work early.",
+          "ru": "В этот день профессор Отто Лиденброк возвращается с работы раньше обычного."
+        },
+        {
+          "en": "‘Look!’ he says to his nephew, Axel.",
+          "ru": "‘Посмотри!’ - говорит он своему племяннику Акселю."
+        },
+        {
+          "en": "‘This wonderful book comes from the old shop near here, and it’s got Arne Saknussemm’s name in the front.’",
+          "ru": "‘Этот замечательный том я купил в старом магазине неподалеку, и в нем написано имя Арне Сакнуссема.’"
+        },
+        {
+          "en": "‘Who’s Arne Saknussemm? And what’s the book about?’ asks Axel.",
+          "ru": "‘Кто такой Арне Сакнуссем? И о чем эта книга?’ - спрашивает Аксель."
+        },
+        {
+          "en": "‘I can’t read it!’",
+          "ru": "‘Я не могу ее прочитать!’"
+        },
+        {
+          "en": "‘That’s because it’s in old Icelandic. Saknussemm’s an old Icelandic scientist from the 1500s.’",
+          "ru": "‘Потому что она написана на древнем исландском языке. Сакнуссем - это старый исландский ученый из 1500-х годов.’"
+        },
+        {
+          "en": "And this book’s more than four hundred years older than him!",
+          "ru": "И эта книга старше его более чем на четыреста лет!"
+        },
+        {
+          "en": "Just then, they find a dirty, old paper in the book.",
+          "ru": "Вдруг они находят в книге грязный, старый листок бумаги."
+        },
+        {
+          "en": "'Look!' says Professor Lidenbrock.",
+          "ru": "«Посмотрите!» — говорит профессор Лиденброк."
+        },
+        {
+          "en": "'It’s a secret message – I’m sure!'",
+          "ru": "«Это секретное послание — я уверен!»"
+        },
+        {
+          "en": "'It’s no good!' says the professor angrily that evening.",
+          "ru": "«Это бесполезно!» — гневно произносит профессор вечером."
+        },
+        {
+          "en": "'I can’t understand it.'",
+          "ru": "«Я не могу его понять»."
+        },
+        {
+          "en": "And he goes out of the house for a walk.",
+          "ru": "И он выходит из дома прогуляться."
+        },
+        {
+          "en": "Now Axel understands the message, he’s afraid.",
+          "ru": "Теперь Аксель понимает послание, он боится."
+        },
+        {
+          "en": "Just then, his uncle comes home.",
+          "ru": "Вдруг домой возвращается его дядя."
+        },
+        {
+          "en": "Axel is afraid of his uncle, too.",
+          "ru": "Аксель боится и своего дядюшки."
+        },
+        {
+          "en": "'It is a secret message – from Arne Saknussemm,’ he thinks.",
+          "ru": "«Это секретное послание — от Арне Сакнуссема», — думает он."
+        },
+        {
+          "en": "'But it’s backwards.'",
+          "ru": "«Но оно написано наоборот»."
+        },
+        {
+          "en": "The professor reads the message: 'Well, Axel,' says Lidenbrock, 'can you understand the message now?'",
+          "ru": "Профессор читает послание: «Ну, Аксель, — говорит Лиденброк, — теперь ты можешь понять послание?»"
+        },
+        {
+          "en": "'Er... Yes, Uncle,' says Axel.",
+          "ru": "«Э... Да, дядя», — отвечает Аксель."
+        },
+        {
+          "en": "'You must read it backwards.'",
+          "ru": "«Его нужно читать наоборот»."
+        },
+        {
+          "en": "'Of course,' says Professor Lidenbrock.",
+          "ru": "«Конечно», — говорит профессор Лиденброк."
+        },
+        {
+          "en": "'Good boy!'",
+          "ru": "«Молодец!»"
         },
         {
           "en": "That’s it!’ Saknussemm. ‘Where’s Snæfells?’ ‘In Iceland,’ answers Lidenbrock. ‘It’s an old volcano.’ ‘But Uncle, nobody can go to the centre of the Earth and come back alive,’ says Axel. ‘It’s very hot and dark down there – I’m sure.’ ‘Yes, they can. Arne Saknussemm’s ‘Now remember, Axel, this is a secret,’ says Lidenbrock. ‘We want to be the first scientists of our time to go to the centre of the Earth!’ He tells her about his uncle’s secret plan to go to the centre of the Earth. ‘I don’t want to go,’ he says. ‘I want to stay here with you.’ ‘Of course you must go,’ says Gräuben. ‘What a wonderful journey! And when you come back, you can marry me.’ All the next day Lidenbrock and Axel get different things for the journey. At last, late that evening, everything is ready.",
           "ru": "«Вот и всё!» — сказал Сакнуссемм. «Огонь — это красный и горячий, и он сжигает огромную, широкую яму в центре, в обратном порядке, начиная с последней тени — тёмной формы, которую солнце бросает на землю, на которой мы живём, с этого символа и двигаясь к первому. Отец твой (или мать твоя) падает вниз.  — брат 3 4247184 Journey FP.indd 3 31/7/09 16:12:06 — «Дядя,» — спросил Аксель у профессора. — «Где находится Снейфеллс?» — «В Исландии,» — ответил Лиденброк. — «Это старая вулкан». — «Но дядя, никто не может спуститься в центр Земли и вернуться живым,» — сказал Аксель. — «Там очень жарко и темно — я уверен». — «Да, они могут. Сообщение Арне Сакнуссемма говорит нам об этом,» — сказал Лиденброк. — «Но правда ли его сообщение? Мы должны отправиться в Исландию и посмотреть». — «Помни, Аксель, это секрет,» — сказал Лиденброк. — «Мы хотим быть первыми учёными нашего времени, которые спустились в центр Земли!» вулкан — гора, из которой иногда вырывается огонь и камни 4247184 Journey FP.indd 4 31/7/09 16:12:09 Позже Аксель встречает свою невесту, Грабойен. Он рассказывает ей о секретном плане своего дяди отправиться в центр Земли. — «Я не хочу идти,» — говорит он. — «Я хочу остаться здесь с тобой». — «Конечно, ты должен идти,» — говорит Грабойен. — «Какое замечательное путешествие! И когда ты вернешься, мы поженимся». В течение всего следующего дня Лиденброк и Аксель собирают разные вещи для путешествия. Наконец, поздним вечером всё готово."
         },
         {
-          "en": "At half past five the next morning, the professor and Axel leave for Iceland. ‘Goodbye, Axel,’ says Gräuben. ‘Remember, I’m waiting for you.’ ‘Be quick, Axel,’ calls Lidenbrock. ‘Our train leaves Hamburg at six o’clock. We must be on it.’",
-          "ru": "В половине шестого утра следующего дня профессор и Аксель отправляются в Исландию. «Прощай, Аксель», — говорит Граубен. — «Не забудь, я жду тебя». «Поспеши, Аксель», — кричит Лиденброк. — «Наш поезд уходит из Гамбурга в шесть часов. Мы должны быть на нем»"
+          "en": "At half past five the next morning, the professor and Axel leave for Iceland.",
+          "ru": "В половине шестого утра следующего дня профессор и Аксель отправляются в Исландию."
+        },
+        {
+          "en": "‘Goodbye, Axel,’ says Gräuben.",
+          "ru": "«Прощай, Аксель», — говорит Граубен."
+        },
+        {
+          "en": "‘Remember, I’m waiting for you.’",
+          "ru": "— «Не забудь, я жду тебя»."
+        },
+        {
+          "en": "‘Be quick, Axel,’ calls Lidenbrock.",
+          "ru": "«Поспеши, Аксель», — кричит Лиденброк."
+        },
+        {
+          "en": "‘Our train leaves Hamburg at six o’clock. We must be on it.’",
+          "ru": "— «Наш поезд уходит из Гамбурга в шесть часов. Мы должны быть на нем»"
         }
       ]
     }
