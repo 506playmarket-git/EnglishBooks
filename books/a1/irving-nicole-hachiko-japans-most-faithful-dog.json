@@ -8,8 +8,68 @@
       "title": "CHAPTER ONE",
       "sentences": [
         {
-          "en": "Soon, the puppies were bigger, and they needed to leave their mother and go to their new homes. So one day, the farmer went to the train station with the professor’s puppy in a box, and spoke to the driver of the Tokyo train. “My friend Professor Ueno lives in Tokyo,” he said, “and this puppy is for him. The professor is going to meet the train at Shibuya Station. The driver carefully took the box and put it in the train. At first, the little puppy cried, but the driver opened the box, put his hand on the dog’s head and said, “Don’t chew things — only my old shoes. And the professor put the two old shoes next to the puppy’s bed. “Now I must go to work. Later that morning, Mrs. Ueno put some clothes on the washing line in the yard. The puppy was tired, and he went to sleep in the sun. “I’m sorry, Hachiko,” Mrs. Ueno said. “I was angry with you yesterday, but you’re a good puppy. She went shopping, and left Hachiko in the yard. After Mrs. Ueno left, Hachiko opened his eyes and looked at the washing line. The clothes on the line moved in the wind, and he watched them. They moved again. How exciting! Hachiko wanted to see better so he went nearer. There was a chair under the line, and he jumped onto it, and took a white shirt in his teeth.",
-          "ru": "Вскоре щенки подросли, и им пора было уйти от матери и отправиться в свои новые дома. Так однажды фермер отправился на вокзал с щенком профессора в коробке и поговорил с машинистом поезда в Токио. «Мой друг профессор Уэно живет в Токио, — сказал он, — и этот щенок для него. Профессор будет встречать поезд на станции Сибуя». Машинист аккуратно взял коробку и положил ее в поезд. Сначала маленький щенок заплакал, но машинист открыл коробку, положил руку на голову собаки и сказал: «Не будешь же ты учиться всему на свете сегодня». — сказал он щенку. «Не грызи вещи — только мои старые ботинки». А профессор положил два старых ботинка рядом с кроватью щенка. «Теперь мне пора на работу». Позже утром миссис Уэно повесила одежду на веревку во дворе. Щенок был уставшим, и он уснул на солнце. «Прости меня, Хачико, — сказала миссис Уэно. — Я вчера была злой на тебя, но ты хороший щенок». Она пошла по магазинам и оставила Хачико во дворе. После того, как миссис Уэно ушла, Хачико открыл глаза и посмотрел на веревку. Одежду на веревке раскачивало ветер, и он смотрел на нее. Она снова зашевелилась. Как интересно! Хачико захотел лучше разглядеть, поэтому подошел ближе. Под веревкой стоял стул, и он запрыгнул на него и схватил белую рубашку зубами."
+          "en": "Soon, the puppies were bigger, and they needed to leave their mother and go to their new homes.",
+          "ru": "Вскоре щенки подросли, и им пора было уйти от матери и отправиться в свои новые дома."
+        },
+        {
+          "en": "So one day, the farmer went to the train station with the professor’s puppy in a box, and spoke to the driver of the Tokyo train.",
+          "ru": "Так однажды фермер отправился на вокзал с щенком профессора в коробке и поговорил с машинистом поезда в Токио."
+        },
+        {
+          "en": "\"My friend Professor Ueno lives in Tokyo,\" he said, \"and this puppy is for him. The professor is going to meet the train at Shibuya Station.\"",
+          "ru": "«Мой друг профессор Уэно живет в Токио, — сказал он, — и этот щенок для него. Профессор будет встречать поезд на станции Сибуя»."
+        },
+        {
+          "en": "The driver carefully took the box and put it in the train.",
+          "ru": "Машинист аккуратно взял коробку и положил ее в поезд."
+        },
+        {
+          "en": "At first, the little puppy cried, but the driver opened the box, put his hand on the dog’s head and said, “Don’t chew things — only my old shoes.”",
+          "ru": "Сначала маленький щенок заплакал, но машинист открыл коробку, положил руку на голову собаки и сказал: «Не грызи вещи — только мои старые ботинки»."
+        },
+        {
+          "en": "And the professor put the two old shoes next to the puppy’s bed.",
+          "ru": "А профессор положил два старых ботинка рядом с кроватью щенка."
+        },
+        {
+          "en": "\"Now I must go to work.\"",
+          "ru": "«Теперь мне пора на работу»."
+        },
+        {
+          "en": "Later that morning, Mrs. Ueno put some clothes on the washing line in the yard.",
+          "ru": "Позже утром миссис Уэно повесила одежду на веревку во дворе."
+        },
+        {
+          "en": "The puppy was tired, and he went to sleep in the sun.",
+          "ru": "Щенок был уставшим, и он уснул на солнце."
+        },
+        {
+          "en": "\"I’m sorry, Hachiko,\" Mrs. Ueno said. \"I was angry with you yesterday, but you’re a good puppy.\"",
+          "ru": "«Прости меня, Хачико, — сказала миссис Уэно. — Я вчера была злой на тебя, но ты хороший щенок»."
+        },
+        {
+          "en": "She went shopping, and left Hachiko in the yard.",
+          "ru": "Она пошла по магазинам и оставила Хачико во дворе."
+        },
+        {
+          "en": "After Mrs. Ueno left, Hachiko opened his eyes and looked at the washing line.",
+          "ru": "После того, как миссис Уэно ушла, Хачико открыл глаза и посмотрел на веревку."
+        },
+        {
+          "en": "The clothes on the line moved in the wind, and he watched them.",
+          "ru": "Одежду на веревке раскачивало ветер, и он смотрел на нее."
+        },
+        {
+          "en": "They moved again. How exciting!",
+          "ru": "Она снова зашевелилась. Как интересно!"
+        },
+        {
+          "en": "Hachiko wanted to see better so he went nearer.",
+          "ru": "Хачико захотел лучше разглядеть, поэтому подошел ближе."
+        },
+        {
+          "en": "There was a chair under the line, and he jumped onto it, and took a white shirt in his teeth.",
+          "ru": "Под веревкой стоял стул, и он запрыгнул на него и схватил белую рубашку зубами."
         },
         {
           "en": "He took a second shirt, and then a third, and soon the clothes were all over the yard! Hachiko ran and played with them. “Oh, no! Mrs. Ueno said angrily when she came. The professor told us all about this when he came to our stall in the evenings. I loved to hear his stories about his mother. But when my father came home, I heard him. He told my mother, “I saw Hachiko this evening. He went to the station at five past six, and waited there for his master for hours and hours. When a train came in, he stood up and wagged his tail. “Oh, poor Hachiko,” my mother said. “I went and saw him before I left,” my father told her. “I said, ‘Go home, Hachiko. He isn’t coming. I’m sorry.’ But he didn’t go home. Every evening after that, when we were at our stall, we saw Hachiko. He arrived at the station at five past six. When a train came out of the station, he stood and watched. Hachiko’s new master put the dog in the yard. but he could not find the dog. Then the old man went to the station and saw Hachiko. He was sitting near the ticket office. “Come on, Hachiko,” Mrs. Ueno’s uncle said. “The professor isn’t coming. We need to go home. He took Hachiko back to his house, but every evening for two or three weeks, Hachiko jumped over the high wall and went to the station. He wanted to go and wait there for",
@@ -25,20 +85,116 @@
           "ru": "Однажды, примерно через два года после публикации истории в Asahi Shimbun, мама сказала мне и сестре: «Приходите к ларьку после школы сегодня, Нобу и Кейко. В Shibuya Station будет вечеринка для Хатико». «Вечеринка?» — спросили мы. «Почему у Хатико вечеринка?» Но мама улыбнулась и сказала: «Подождите и увидите». Когда мы пошли с мамой на станцию в тот день, там было много людей на вечеринке Хатико. Там были мужчины с фотоаппаратами из газет, работники станции и много людей из ларьков Shibuya. Пришли некоторые друзья Хатико из вечерних поездов, и были там и члены семьи профессора Уэно. Сначала мы не могли найти Хатико. Но когда мы его нашли, мы поняли, почему была вечеринка. Хатико сидел рядом с новой статуей. Это была статуя собаки — статуя Хатико — и она стояла перед кассой. «Посмотрите!» — сказала Кейко. «Теперь, когда Хатико каждый день приходит на станцию, он может сидеть и ждать своего хозяина рядом со статуей!» После этой замечательной вечеринки и всех разных новостных историй о нем Хатико стал еще более знаменитым. Хатико был уже старой собакой. Когда Кейко и я ходили его навещать на станции по вечерам, он часто спал. Иногда мы приносили ему вкусную еду. Он открывал глаза, вставал медленно, вилял хвостом и ел еду."
         },
         {
-          "en": "But he was very old, and very tired. One evening in 1935, our father came home early, and quietly said to my mother, Keiko, and me: “Come and sit with me. I must tell you something. I’m sorry, but I lachikeo died today. I found him in a little street near the afation. It’s very sad. My little sister Keiko cried then, and my mother took her hand, “He lived a long time,” she told Keiko, “and he had some happy times... “And he was free, Keiko,” I said. My father looked at me, and he said, “You’re right, Nobu. He was free. He wanted to wait for his master.”",
-          "ru": "Но он был очень старый и очень уставший. Однажды вечером в 1935 году наш отец вернулся домой рано и тихо сказал маме, Кэико, и мне: «Присаживайтесь со мной. Мне нужно вам кое-что сказать. Мне жаль, но я нашел лачикао сегодня. Я нашел его на маленькой улице недалеко от афationen. Это очень грустно. Моя маленькая сестра Кэико заплакала, и мама взяла ее за руку. «Он прожил долгую жизнь», - сказала Кэико, «и у него были счастливые времена... «И он был свободным, Кэико», - сказал я. Отец посмотрел на меня и сказал: «Ты прав, Нобу. Он был свободным. Он хотел ждать своего хозяина.»"
+          "en": "But he was very old, and very tired.",
+          "ru": "Но он был очень старый и очень уставший."
+        },
+        {
+          "en": "One evening in 1935, our father came home early, and quietly said to my mother, Keiko, and me:",
+          "ru": "Однажды вечером в 1935 году наш отец вернулся домой рано и тихо сказал маме, Кэико, и мне:"
+        },
+        {
+          "en": "“Come and sit with me. I must tell you something.",
+          "ru": "«Присаживайтесь со мной. Мне нужно вам кое-что сказать."
+        },
+        {
+          "en": "I’m sorry, but I lachikeo died today.",
+          "ru": "Мне жаль, но я нашел лачикао сегодня."
+        },
+        {
+          "en": "I found him in a little street near the afation.",
+          "ru": "Я нашел его на маленькой улице недалеко от афationen."
+        },
+        {
+          "en": "It’s very sad.",
+          "ru": "Это очень грустно."
+        },
+        {
+          "en": "My little sister Keiko cried then, and my mother took her hand,",
+          "ru": "Моя маленькая сестра Кэико заплакала, и мама взяла ее за руку,"
+        },
+        {
+          "en": "“He lived a long time,” she told Keiko,",
+          "ru": "«Он прожил долгую жизнь», - сказала Кэико,"
+        },
+        {
+          "en": "“and he had some happy times... “",
+          "ru": "и у него были счастливые времена... «"
+        },
+        {
+          "en": "And he was free, Keiko,” I said.",
+          "ru": "И он был свободным, Кэико», - сказал я."
+        },
+        {
+          "en": "My father looked at me, and he said,",
+          "ru": "Отец посмотрел на меня и сказал,"
+        },
+        {
+          "en": "“You’re right, Nobu. He was free.",
+          "ru": "«Ты прав, Нобу. Он был свободным."
+        },
+        {
+          "en": "He wanted to wait for his master.”",
+          "ru": "Он хотел ждать своего хозяина.»"
         },
         {
           "en": "This statue is of Hachiko with Professor Ueno: the dog with his master again, after all those years.",
           "ru": "Эта статуя изображает Хатико с профессором Уэно: собака снова вместе со своим хозяином, спустя все эти годы."
         },
         {
-          "en": "Greyfriars Bobby was the dog of a man in Edinburgh, Scotland, called John Gray. John Gray was in the Edinburgh police in the 1850s. Every night, John went and worked in the cold, dark streets. Bobby lived with John for two years, and went with John when he worked. But in 1858, John died. John’s grave was at a place called Greyfriars, and after his master died, Bobby went to John’s grave and stayed there. He stayed there for fourteen years. People came to the grave because they wanted to see the little dog, and he was always there, at Greyfriars. The people at a coffee shop there gave him food every day, and many people were nice to him. This faithful little dog was about sixteen years old when he died in 1872.",
-          "ru": "Грейфрейрз Бобби был собакой человека из Эдинбурга, Шотландия, по имени Джон Грей. Джон Грей работал в полиции Эдинбурга в 1850-х годах. Каждый вечер Джон ходил и работал на холодных, темных улицах. Бобби жил с Джоном два года и ходил с ним на работу. Но в 1858 году Джон умер. Могила Джона находилась в месте, называемом Грейфрейрз, и после смерти своего хозяина Бобби пошел к могиле Джона и остался там. Он провел там четырнадцать лет. Люди приходили к могиле, чтобы увидеть маленькую собаку, и он всегда был там, в Грейфрейрз. Люди из кафе там кормили его каждый день, и многие были добры к нему. Эта верная маленькая собака умерла в 1872 году в возрасте около шестнадцати лет."
+          "en": "Greyfriars Bobby was the dog of a man in Edinburgh, Scotland, called John Gray.",
+          "ru": "Грейфрейрз Бобби был собакой человека из Эдинбурга, Шотландия, по имени Джон Грей."
         },
         {
-          "en": "Professor Ueno said, “I’m going to teach him.”\nEvery Sunday, the professor took the train to work.\nProfessor Ueno always played with Hachiko in the yard before he left for work.\nNow’s father said to his son: “The professor is a good man = he’s very kind to people and very kind to animals. He always",
-          "ru": "Профессор Уэно сказал: «Я его научу».\nКаждый воскресенье профессор ездил на работу на поезде.\nПеред тем как уйти на работу, профессор Уэно всегда играл с Хатико во дворе.\nОтец Ноу сказал сыну: «Профессор — хороший человек, он очень добр к людям и очень добр к животным. Он всегда"
+          "en": "John Gray was in the Edinburgh police in the 1850s.",
+          "ru": "Джон Грей работал в полиции Эдинбурга в 1850-х годах."
+        },
+        {
+          "en": "Every night, John went and worked in the cold, dark streets.",
+          "ru": "Каждый вечер Джон ходил и работал на холодных, темных улицах."
+        },
+        {
+          "en": "Bobby lived with John for two years, and went with John when he worked.",
+          "ru": "Бобби жил с Джоном два года и ходил с ним на работу."
+        },
+        {
+          "en": "But in 1858, John died.",
+          "ru": "Но в 1858 году Джон умер."
+        },
+        {
+          "en": "John’s grave was at a place called Greyfriars, and after his master died, Bobby went to John’s grave and stayed there.",
+          "ru": "Могила Джона находилась в месте, называемом Грейфрейрз, и после смерти своего хозяина Бобби пошел к могиле Джона и остался там."
+        },
+        {
+          "en": "He stayed there for fourteen years.",
+          "ru": "Он провел там четырнадцать лет."
+        },
+        {
+          "en": "People came to the grave because they wanted to see the little dog, and he was always there, at Greyfriars.",
+          "ru": "Люди приходили к могиле, чтобы увидеть маленькую собаку, и он всегда был там, в Грейфрейрз."
+        },
+        {
+          "en": "The people at a coffee shop there gave him food every day, and many people were nice to him.",
+          "ru": "Люди из кафе там кормили его каждый день, и многие были добры к нему."
+        },
+        {
+          "en": "This faithful little dog was about sixteen years old when he died in 1872.",
+          "ru": "Эта верная маленькая собака умерла в 1872 году в возрасте около шестнадцати лет."
+        },
+        {
+          "en": "Professor Ueno said, “I’m going to teach him.”",
+          "ru": "Профессор Уэно сказал: «Я его научу»."
+        },
+        {
+          "en": "Every Sunday, the professor took the train to work.",
+          "ru": "Каждый воскресенье профессор ездил на работу на поезде."
+        },
+        {
+          "en": "Professor Ueno always played with Hachiko in the yard before he left for work.",
+          "ru": "Перед тем как уйти на работу, профессор Уэно всегда играл с Хатико во дворе."
+        },
+        {
+          "en": "Now’s father said to his son: “The professor is a good man = he’s very kind to people and very kind to animals. He always",
+          "ru": "Отец Ноу сказал сыну: «Профессор — хороший человек, он очень добр к людям и очень добр к животным. Он всегда"
         }
       ]
     }
