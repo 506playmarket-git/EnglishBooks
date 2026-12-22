@@ -8,20 +8,248 @@
       "title": "Chapter 1",
       "sentences": [
         {
-          "en": "The land was white and silent, and without life. This was the Arctic. But there was life on the land. A group of dogs pulled a sled, and on the sled was a long, narrow box. In front of the dogs, a man walked with his head down against the cold. Another man walked behind the sled. A third man was in the box. Dead. He was a young English lord and they were taking him across country for his funeral. The thin light of the day was going fast when they heard the first soft, far-away cry. The front man turned and looked ‘They’re coming after us, Bill,” the front man said. ‘They want food, Henry,” his friend answered. When was dark, they made their camp under some trees, and both men and dogs stayed near the fire. ‘How many dogs have we got, Henry?’ Bill asked. ‘Six,” Henry replied. ‘Well, T took six fish out of the bag to feed them,” Bill said. ‘And Big Ear didn’t get any fish.’ ‘But there’s only six dogs now,” Henry said. ‘Well, T saw seven,” Bill said. ‘The other one ran away.’ Henry finished eating, then said, ‘Was it . . . A long, sad cry came from somewhere out in the darkness. . a wolf?’ The cries of wolves came from every side. Suddenly, Bill saw a pair of eyes in the darkness. Henry saw them, too. Soon there was a circle of eyes around their camp. The two men slept side by side. The fire burned down and the circle of eyes got nearer.",
-          "ru": "Земля была белая и безмолвная, лишенная жизни. Это был Арктика. Но на земле была жизнь. Группа собак тянула сани, а на санях лежал длинный, узкий ящик. Впереди собак шел мужчина, склонив голову против холода. За санями шел другой мужчина. Третий мужчина находился в ящике. Мертвый. Он был молодым английским лордом, и его везли через страну на похороны. Тонкий свет дня быстро угасал, когда они услышали первый мягкий, далекий крик. Лидирующий мужчина повернулся и посмотрел. «Они идут за нами, Билл», — сказал мужчина впереди. «Они хотят еды, Генри», — ответил его друг. Когда стемнело, они разбили лагерь под деревьями, и мужчины и собаки оставались возле костра. «Сколько у нас собак, Генри?», — спросил Билл. «Шесть», — ответил Генри. «Ну, я вынул шесть рыб из сумки, чтобы их накормить», — сказал Билл. «И Большой Ухо не получил ни одной рыбы». «Но у нас осталось только шесть собак», — сказал Генри. «Ну, я видел семь», — сказал Билл. «Другой убежал». Генри закончил есть и сказал: «Это было…». Из какой-то части тьмы донесся длинный, печальный крик. …волк?» Крики волков раздавались со всех сторон. Внезапно Билл увидел пару глаз в темноте. Генри тоже их увидел. Вскоре вокруг их лагеря образовался круг глаз. Два мужчины спали бок о бок. Огонь погас, и круг глаз стал ближе."
+          "en": "The land was white and silent, and without life.",
+          "ru": "Земля была белая и безмолвная, лишенная жизни."
+        },
+        {
+          "en": "This was the Arctic.",
+          "ru": "Это был Арктика."
+        },
+        {
+          "en": "But there was life on the land.",
+          "ru": "Но на земле была жизнь."
+        },
+        {
+          "en": "A group of dogs pulled a sled, and on the sled was a long, narrow box.",
+          "ru": "Группа собак тянула сани, а на санях лежал длинный, узкий ящик."
+        },
+        {
+          "en": "In front of the dogs, a man walked with his head down against the cold.",
+          "ru": "Впереди собак шел мужчина, склонив голову против холода."
+        },
+        {
+          "en": "Another man walked behind the sled.",
+          "ru": "За санями шел другой мужчина."
+        },
+        {
+          "en": "A third man was in the box.",
+          "ru": "Третий мужчина находился в ящике."
+        },
+        {
+          "en": "Dead.",
+          "ru": "Мертвый."
+        },
+        {
+          "en": "He was a young English lord and they were taking him across country for his funeral.",
+          "ru": "Он был молодым английским лордом, и его везли через страну на похороны."
+        },
+        {
+          "en": "The thin light of the day was going fast when they heard the first soft, far-away cry.",
+          "ru": "Тонкий свет дня быстро угасал, когда они услышали первый мягкий, далекий крик."
+        },
+        {
+          "en": "The front man turned and looked ‘They’re coming after us, Bill,” the front man said.",
+          "ru": "Лидирующий мужчина повернулся и посмотрел. «Они идут за нами, Билл», — сказал мужчина впереди."
+        },
+        {
+          "en": "‘They want food, Henry,” his friend answered.",
+          "ru": "«Они хотят еды, Генри», — ответил его друг."
+        },
+        {
+          "en": "When was dark, they made their camp under some trees, and both men and dogs stayed near the fire.",
+          "ru": "Когда стемнело, они разбили лагерь под деревьями, и мужчины и собаки оставались возле костра."
+        },
+        {
+          "en": "‘How many dogs have we got, Henry?’ Bill asked.",
+          "ru": "«Сколько у нас собак, Генри?», — спросил Билл."
+        },
+        {
+          "en": "‘Six,” Henry replied.",
+          "ru": "«Шесть», — ответил Генри."
+        },
+        {
+          "en": "‘Well, T took six fish out of the bag to feed them,” Bill said.",
+          "ru": "«Ну, я вынул шесть рыб из сумки, чтобы их накормить», — сказал Билл."
+        },
+        {
+          "en": "‘And Big Ear didn’t get any fish.’",
+          "ru": "«И Большой Ухо не получил ни одной рыбы»."
+        },
+        {
+          "en": "‘But there’s only six dogs now,” Henry said.",
+          "ru": "«Но у нас осталось только шесть собак», — сказал Генри."
+        },
+        {
+          "en": "‘Well, T saw seven,” Bill said.",
+          "ru": "«Ну, я видел семь», — сказал Билл."
+        },
+        {
+          "en": "‘The other one ran away.’",
+          "ru": "«Другой убежал»."
+        },
+        {
+          "en": "Henry finished eating, then said, ‘Was it . . . A long, sad cry came from somewhere out in the darkness. . a wolf?’",
+          "ru": "Генри закончил есть и сказал: «Это было…». Из какой-то части тьмы донесся длинный, печальный крик. …волк?»"
+        },
+        {
+          "en": "The cries of wolves came from every side.",
+          "ru": "Крики волков раздавались со всех сторон."
+        },
+        {
+          "en": "Suddenly, Bill saw a pair of eyes in the darkness.",
+          "ru": "Внезапно Билл увидел пару глаз в темноте."
+        },
+        {
+          "en": "Henry saw them, too.",
+          "ru": "Генри тоже их увидел."
+        },
+        {
+          "en": "Soon there was a circle of eyes around their camp.",
+          "ru": "Вскоре вокруг их лагеря образовался круг глаз."
+        },
+        {
+          "en": "The two men slept side by side.",
+          "ru": "Два мужчины спали бок о бок."
+        },
+        {
+          "en": "The fire burned down and the circle of eyes got nearer.",
+          "ru": "Огонь погас, и круг глаз стал ближе."
         },
         {
           "en": "She gets a dog to follow her, then the other wolves jump on it and eat. That's what happened to Frog and Fatty. A noise came from the fire and the she-wolf ran back into the darkness. In the morning, Henry cooked breakfast, then woke. ‘Spanker’s gone,’ he said. ‘He broke his rope and the wolves have him now.’ Light came at nine o’clock. At twelve o’clock there was sun in the south. Then came the grey afternoon. Henry was behind the sled. He gave a whistle, and Bill turned and looked. The she-wolf was following about a hundred metres behind them. When they stopped, the she-wolf stopped. ‘What a strange colour!’ Bill said. ‘I've never seen a red wolf before. He got his gun from the sled, but the wolf ran away. They made their camp early that night. The dogs were tired, but there were still three of them in the morning. In the middle of the day the sled turned over. While the men were trying to turn it up the right way, One Ear ran away across the snow. The she-wolf was waiting. A minute later, about ten more wolves came out of the trees. They ran after One Ear, and Bill quickly got his gun from the sled and ran after them. Soon after, Henry heard the sound of the gun. Three times. He heard the angry growling of the wolves. A minute later he heard One Ear’s cry of pain, and a man’s scream. And that was all. The land was silent again. Henry sat for a long time on the sled.",
           "ru": "Она заставила собаку следовать за ней, затем другие волки прыгнули на нее и съели ее. Так случилось с Жабой и Толстяком. Из огня раздался шум, и волчица вернулась в темноту. Утром Генри приготовил завтрак, а затем проснулся. «Спанкер пропал», - сказал он. «Он порвал свою верёвку, и волки забрали его». Свет появился в девять часов. В двенадцать часов солнце было на юге. Затем наступила серая послеполуденная тьма. Генри был позади саней. Он свистнул, и Билл повернулся и посмотрел. Волчица следовала примерно в ста метрах позади них. Когда они остановились, волчица остановилась. «Какого цвета!», - сказал Билл. «Я никогда раньше не видел красную волчицу». Он достал свою винтовку из саней, но волчица убежала. Они разбили лагерь рано вечером. Собаки были уставшими, но утром их было все еще трое. В середине дня санки перевернулись. Пока мужчины пытались перевернуть их в правильное положение, Один Ухо убежал по снегу. Волчица ждала. Через минуту из деревьев вышли еще около десяти волков. Они бросились за Одним Ухом, и Билл быстро достал свою винтовку из саней и побежал за ними. Вскоре после этого Генри услышал звук выстрела. Три раза. Он услышал грозный рык волков. Через минуту он услышал крик боли Одним Ухом и крик мужчины. И все. Земля снова замолчала. Генри сидел на санках очень долго."
         },
         {
-          "en": "At last he got up and tied the two dogs to the sled. But he did not go far. As soon as it started to get dark, he stopped and made his camp for the night. He made a fire, and the two dogs slept near him. He could see the circle of wolves in the darkness, and he did not sleep. Next morning he used some rope to pull the long box up into the trees. ‘They got Bill, and perhaps they’ll get me,” he said to the dead lord. ‘But they won’t get you, young man.’ The she-wolf followed them all that day, and she was there again that night. It was too dangerous to sleep, so Henry made a big fire and sat beside it with the dogs. The she-wolf watched him, only a metre or two away. Henry took a stick from the fire and threw it at her, and she showed her fangs and moved away. In the morning Henry tried to get to the sled, but the she-wolf jumped at him. It was now too dangerous to leave the He sat there for two days and two nights, throwing sticks from the fire when the wolves tried to get to him. Once, he felt the she-wolf’s teeth on his arm. At last, he was too tired to fight them off and he went to sleep. He woke once, and saw the she-wolf watching him. Then he woke again, a little later. Something was different. Suddenly he understood. The wolves weren’t there! He heard the sound of men and sleds in the snow. Minutes later, they stopped at his camp in the trees. ‘Red she-wolf . . .",
-          "ru": "Наконец он поднялся и привязал двух собак к саням. Но он не далеко ушел. Как только стемнело, он остановился и развел костер на ночлег. Он развел огонь, и две собаки спали рядом с ним. Он видел круг волков во тьме, и не спал. На следующее утро он использовал веревку, чтобы подтянуть большой ящик на деревья. «Они забрали Билла, и, возможно, они заберут меня», - сказал он мертвому лорду. «Но они не заберут тебя, молодой человек». Шерсть-волчица следовала за ними весь день, и она снова была там ночью. Слишком опасно было спать, поэтому Генри развел большой огонь и сидел у него с собаками. Шерсть-волчица наблюдала за ним, всего в метре или двух. Генри взял палку из огня и бросил ее ей, и она показала клыки и отошла. Утром Генри попытался добраться до саней, но шерсть-волчица бросилась на него. Теперь было слишком опасно уходить. Он сидел там два дня и две ночи, бросая палки из огня, когда волки пытались добраться до него. Однажды он почувствовал, как клыки шерсть-волчицы зацепились за его руку. Наконец, он был слишком уставшим, чтобы бороться с ними, и уснул. Он проснулся, и увидел, как шерсть-волчица наблюдает за ним. Потом он снова проснулся, немного позже. Что-то было не так. Вдруг он понял. Волков больше не было! Он услышал звук людей и саней в снегу. Через несколько минут они остановились у его лагеря на деревьях. «Красная шерсть-волчица..."
+          "en": "At last he got up and tied the two dogs to the sled.",
+          "ru": "Наконец он поднялся и привязал двух собак к саням."
         },
         {
-          "en": "Henry told them. ‘First she ate the dog food, then she ate the dogs . . after that, she ate Bill . . ‘Where’s Lord Alfred?” one of the men asked. ‘In a tree,” Henry answered. ‘Dead, and in a box.’ And then his eyes closed, and he was asleep again. Far away came the cry of the hungry wolves looking for food.",
-          "ru": "Генри рассказал им: «Сначала она съела собачье корма, потом съела собак... А потом съела Билла... — Где лорд Альфред? — спросил один из мужчин. — В дереве, — ответил Генри. — Мертвый, и в коробке. » И тогда его глаза закрылись, и он снова уснул. Вдали раздался вой голодных волков, ищущих пищу."
+          "en": "But he did not go far.",
+          "ru": "Но он не далеко ушел."
+        },
+        {
+          "en": "As soon as it started to get dark, he stopped and made his camp for the night.",
+          "ru": "Как только стемнело, он остановился и развел костер на ночлег."
+        },
+        {
+          "en": "He made a fire, and the two dogs slept near him.",
+          "ru": "Он развел огонь, и две собаки спали рядом с ним."
+        },
+        {
+          "en": "He could see the circle of wolves in the darkness, and he did not sleep.",
+          "ru": "Он видел круг волков во тьме, и не спал."
+        },
+        {
+          "en": "Next morning he used some rope to pull the long box up into the trees.",
+          "ru": "На следующее утро он использовал веревку, чтобы подтянуть большой ящик на деревья."
+        },
+        {
+          "en": "'They got Bill, and perhaps they’ll get me,' he said to the dead lord.",
+          "ru": "'Они забрали Билла, и, возможно, они заберут меня', - сказал он мертвому лорду."
+        },
+        {
+          "en": "'But they won’t get you, young man.'",
+          "ru": "«Но они не заберут тебя, молодой человек»."
+        },
+        {
+          "en": "The she-wolf followed them all that day, and she was there again that night.",
+          "ru": "Шерсть-волчица следовала за ними весь день, и она снова была там ночью."
+        },
+        {
+          "en": "It was too dangerous to sleep, so Henry made a big fire and sat beside it with the dogs.",
+          "ru": "Слишком опасно было спать, поэтому Генри развел большой огонь и сидел у него с собаками."
+        },
+        {
+          "en": "The she-wolf watched him, only a metre or two away.",
+          "ru": "Шерсть-волчица наблюдала за ним, всего в метре или двух."
+        },
+        {
+          "en": "Henry took a stick from the fire and threw it at her, and she showed her fangs and moved away.",
+          "ru": "Генри взял палку из огня и бросил ее ей, и она показала клыки и отошла."
+        },
+        {
+          "en": "In the morning Henry tried to get to the sled, but the she-wolf jumped at him.",
+          "ru": "Утром Генри попытался добраться до саней, но шерсть-волчица бросилась на него."
+        },
+        {
+          "en": "It was now too dangerous to leave the He sat there for two days and two nights, throwing sticks from the fire when the wolves tried to get to him.",
+          "ru": "Теперь было слишком опасно уходить. Он сидел там два дня и две ночи, бросая палки из огня, когда волки пытались добраться до него."
+        },
+        {
+          "en": "Once, he felt the she-wolf’s teeth on his arm.",
+          "ru": "Однажды он почувствовал, как клыки шерсть-волчицы зацепились за его руку."
+        },
+        {
+          "en": "At last, he was too tired to fight them off and he went to sleep.",
+          "ru": "Наконец, он был слишком уставшим, чтобы бороться с ними, и уснул."
+        },
+        {
+          "en": "He woke once, and saw the she-wolf watching him.",
+          "ru": "Он проснулся, и увидел, как шерсть-волчица наблюдает за ним."
+        },
+        {
+          "en": "Then he woke again, a little later.",
+          "ru": "Потом он снова проснулся, немного позже."
+        },
+        {
+          "en": "Something was different.",
+          "ru": "Что-то было не так."
+        },
+        {
+          "en": "Suddenly he understood.",
+          "ru": "Вдруг он понял."
+        },
+        {
+          "en": "The wolves weren’t there!",
+          "ru": "Волков больше не было!"
+        },
+        {
+          "en": "He heard the sound of men and sleds in the snow.",
+          "ru": "Он услышал звук людей и саней в снегу."
+        },
+        {
+          "en": "Minutes later, they stopped at his camp in the trees.",
+          "ru": "Через несколько минут они остановились у его лагеря на деревьях."
+        },
+        {
+          "en": "'Red she-wolf . . .",
+          "ru": "«Красная шерсть-волчица..."
+        },
+        {
+          "en": "Henry told them.",
+          "ru": "Генри рассказал им:"
+        },
+        {
+          "en": "‘First she ate the dog food, then she ate the dogs . . after that, she ate Bill . . ‘",
+          "ru": "«Сначала она съела собачье корма, потом съела собак... А потом съела Билла..."
+        },
+        {
+          "en": "‘Where’s Lord Alfred?”",
+          "ru": "— Где лорд Альфред?"
+        },
+        {
+          "en": "one of the men asked.",
+          "ru": "— спросил один из мужчин."
+        },
+        {
+          "en": "‘In a tree,”",
+          "ru": "— В дереве,"
+        },
+        {
+          "en": "Henry answered.",
+          "ru": "— ответил Генри."
+        },
+        {
+          "en": "‘Dead, and in a box.’",
+          "ru": "— Мертвый, и в коробке."
+        },
+        {
+          "en": "And then his eyes closed, and he was asleep again.",
+          "ru": "И тогда его глаза закрылись, и он снова уснул."
+        },
+        {
+          "en": "Far away came the cry of the hungry wolves looking for food.",
+          "ru": "Вдали раздался вой голодных волков, ищущих пищу."
         }
       ]
     },
@@ -29,16 +257,256 @@
       "title": "Chapter 2",
       "sentences": [
         {
-          "en": "One Eye the red she-wolf was the first to run away from the man near the fire. Then the rest of the pack followed. A large young grey wolf ran at the front, next to the she-wolf, and an old wolf with only one eye ran on the other side of her. Both of them wanted to make the red she-wolf their mate, and they showed their teeth and growled at one another. The hungry pack ran for the rest of that day, and all through the night. And they were still running across that dead, white world the next day. Then they found the moose. It was a large animal, and it was alone. Here was meat. The fight began immediately, and it was wild and terrible. Fangs bit into the legs and sides of the moose. But the large animal killed four of the wolves, breaking open their heads with his great feet. At last he fell to the ground, and the she-wolf bit into his neck. The other wolves were quick to follow. They started to pull his body open and eat him before he was fully dead. Their stomachs full, the pack rested and slept for the rest of that day. Next morning, the she-wolf, the young grey wolf, and One Eye took half the pack down to the Mackenzie River and across the country to the east. But slowly, in he-wolf and she-wolf pairs, the wolves went their different ways. In the end the red she-wolf was alone with the two wolves who wanted her. The fight happened soon after.",
-          "ru": "Однаглазая рыжая волчица первой убежала от человека у костра. За ней пошла вся стая. Впереди бежал большой молодой серый волк, рядом с волчицей, а слева от неё бежал старый волк с одним глазом. Оба хотели сделать рыжую волчицу своей подругой, и они показывали зубы и рычали друг на друга. Голодная стая бежала весь день и всю ночь. И они всё ещё бежали по этому мёртвому, белому миру на следующий день. Потом они нашли лося. Это было большое животное, и оно было одиноко. Вот и мясо. Схватка началась мгновенно, и она была дикой и ужасной. Клыки впивались в ноги и бока лося. Но большое животное убило четырёх волков, раздавив им головы своими большими ногами. Наконец он упал на землю, и волчица укусила его в шею. Другие волки быстро последовали её примеру. Они начали рвать его тело и есть его, пока он не умер совсем. Наевшись, стая отдохнула и спала весь оставшийся день. На следующее утро, волчица, молодой серый волк и Однаглазый взяли половину стаи к реке Маккензи и через страну на восток. Но медленно, попарно, самцы и самки расходились. В конце концов, рыжая волчица осталась одна с двумя волками, которые хотели её. Схватка произошла вскоре после этого."
+          "en": "One Eye the red she-wolf was the first to run away from the man near the fire.",
+          "ru": "Однаглазая рыжая волчица первой убежала от человека у костра."
         },
         {
-          "en": "It was fast, and to the death. The younger wolf was stronger, but old One Eye was cleverer and he was soon the winner. The she-wolf sat and watched the fight. She was happy for One Eye to be the father of her cubs. They hunted and killed, and ate their meat together. They travelled across country until they came back to the Mackenzie River again. When April came, the she-wolf looked for a place to have her cubs. She was getting very heavy, and had to run slowly. Then she found a narrow cave. She looked round it carefully before sitting down to rest inside it. One Eye looked in at her, and then lay across the front of the cave. He was tired, and he slept for a time. He was hungry, too, but his mate was too tired to hunt with him. So he went out under the warm April sun alone. He came back eight hours later, hungrier than when he went out. He stopped outside the cave. Soft, strange sounds came from inside, and they were not the sounds of his mate. When he looked in, he saw five small cubs with their mother. He tried to go into the cave, but the she-wolf growled and showed her teeth, so he went away again. Four of the cubs had red hair like the she-wolf, but one was grey, like One Eye. This cub was also the strongest, but like most animals in the wild he soon learned what being very hungry was like.",
-          "ru": "Это была быстрая и смертельная схватка. Младший волк был сильнее, но старый Один Глаз был хитрее, и вскоре победил. Самка-волчица сидела и наблюдала за схваткой. Она была рада, что Один Глаз станет отцом ее щенков. Они охотились и убивали, а затем ели свою добычу вместе. Они путешествовали по стране, пока не вернулись к реке Маккензи. Когда наступил апрель, самка-волчица искала место, где бы родить своих щенков. Она сильно поправилась и вынуждена была бегать медленно. Тогда она нашла узкую пещеру. Она осмотрела ее внимательно, прежде чем присесть отдохнуть внутри. Один Глаз заглянул к ней, а затем легла поперек входа в пещеру. Он был уставшим и некоторое время спал. Он также был голодным, но его подруга была слишком уставшей, чтобы охотиться с ним. Поэтому он вышел на теплом апрельском солнце в одиночестве. Он вернулся через восемь часов, более голодным, чем когда уходил. Он остановился у входа в пещеру. Изнутри доносились мягкие, странные звуки, и они не были голосами его подруги. Когда он заглянул внутрь, он увидел пять маленьких щенков с их матерью. Он попытался войти в пещеру, но самка-волчица зарычала и показала свои зубы, поэтому он снова ушел. Четыре щенка были рыжими, как самка-волчица, но один был серым, как Один Глаз. Этот щенок был также самым сильным, но, как и большинство животных в дикой природе, он вскоре узнал, что такое сильная голод."
+          "en": "Then the rest of the pack followed.",
+          "ru": "За ней пошла вся стая."
         },
         {
-          "en": "Every day One Eye went out to hunt, but there were no animals and there was no meat for him to bring back to the cave. The cubs became weak and tired, and soon all they could do was sleep. Only the grey cub opened his eyes again. The other four died before One Eye could find food. It was soon after this that the old wolf died fighting a lynx. Later the she-wolf went hunting for meat and she found old One Eye’s body near the lynx’s cave. She did not go into the cave. The mother-lynx was inside with her cubs, and was too dangerous to fight. One day while the she-wolf was out hunting, the grey wolf cub went to the mouth of the cave. He looked out at the world for the first time. The light was very bright, but he saw the trees and the river. He saw the mountain and the sky above. At first he was afraid, and the hairs on his back stood up. But nothing happened, and after a time he moved outside — and immediately fell half a metre down to the ground below! He hit his nose on the ground and cried out. Then he rolled down a hill. Over and over he went until at last he stopped. For a minute or two the grey cub was afraid to move. He sat and looked around him. Then he got up and began walking. He walked into things or fell over them, and he hurt his feet on stones and his head on trees. He came to a stream and looked into the water.",
-          "ru": "Каждый день Одного Глаза выходил на охоту, но не было ни животных, ни мяса, чтобы принести его обратно в пещеру. Детеныши стали слабыми и уставшими, и вскоре все, что они могли делать, это спать. Только серая детёныш снова открыл глаза. Четыре других умерли, прежде чем Один Глаз мог найти еду. Вскоре после этого старый волк умер, сражаясь с рысью. Позже самка-волчица отправилась на охоту за мясом и нашла тело старого Одного Глаза возле пещеры рыси. Она не зашла в пещеру. Мать-рысь была внутри со своими детенышами, и сражаться с ней было слишком опасно. Однажды, когда самка-волчица была на охоте, серый волчий детеныш подошел к устью пещеры. Он впервые посмотрел на мир. Свет был очень ярким, но он увидел деревья и реку. Он увидел гору и небо наверху. Сначала он испугался, и шерсть на его спине встала дыбом. Но ничего не произошло, и через некоторое время он вышел наружу — и сразу же упал на полметра вниз на землю! Он ударился носом о землю и закричал. Затем он покатился вниз по склону. Он катался снова и снова, пока наконец не остановился. На минуту или две серый детеныш боялся двигаться. Он сидел и смотрел по сторонам. Затем он поднялся и начал идти. Он врезался в предметы или спотыкался о них, и он ушиб ноги о камни и голову о деревья. Он подошел к ручью и посмотрел в воду."
+          "en": "A large young grey wolf ran at the front, next to the she-wolf, and an old wolf with only one eye ran on the other side of her.",
+          "ru": "Впереди бежал большой молодой серый волк, рядом с волчицей, а слева от неё бежал старый волк с одним глазом."
+        },
+        {
+          "en": "Both of them wanted to make the red she-wolf their mate, and they showed their teeth and growled at one another.",
+          "ru": "Оба хотели сделать рыжую волчицу своей подругой, и они показывали зубы и рычали друг на друга."
+        },
+        {
+          "en": "The hungry pack ran for the rest of that day, and all through the night.",
+          "ru": "Голодная стая бежала весь день и всю ночь."
+        },
+        {
+          "en": "And they were still running across that dead, white world the next day.",
+          "ru": "И они всё ещё бежали по этому мёртвому, белому миру на следующий день."
+        },
+        {
+          "en": "Then they found the moose.",
+          "ru": "Потом они нашли лося."
+        },
+        {
+          "en": "It was a large animal, and it was alone.",
+          "ru": "Это было большое животное, и оно было одиноко."
+        },
+        {
+          "en": "Here was meat.",
+          "ru": "Вот и мясо."
+        },
+        {
+          "en": "The fight began immediately, and it was wild and terrible.",
+          "ru": "Схватка началась мгновенно, и она была дикой и ужасной."
+        },
+        {
+          "en": "Fangs bit into the legs and sides of the moose.",
+          "ru": "Клыки впивались в ноги и бока лося."
+        },
+        {
+          "en": "But the large animal killed four of the wolves, breaking open their heads with his great feet.",
+          "ru": "Но большое животное убило четырёх волков, раздавив им головы своими большими ногами."
+        },
+        {
+          "en": "At last he fell to the ground, and the she-wolf bit into his neck.",
+          "ru": "Наконец он упал на землю, и волчица укусила его в шею."
+        },
+        {
+          "en": "The other wolves were quick to follow.",
+          "ru": "Другие волки быстро последовали её примеру."
+        },
+        {
+          "en": "They started to pull his body open and eat him before he was fully dead.",
+          "ru": "Они начали рвать его тело и есть его, пока он не умер совсем."
+        },
+        {
+          "en": "Their stomachs full, the pack rested and slept for the rest of that day.",
+          "ru": "Наевшись, стая отдохнула и спала весь оставшийся день."
+        },
+        {
+          "en": "Next morning, the she-wolf, the young grey wolf, and One Eye took half the pack down to the Mackenzie River and across the country to the east.",
+          "ru": "На следующее утро, волчица, молодой серый волк и Однаглазый взяли половину стаи к реке Маккензи и через страну на восток."
+        },
+        {
+          "en": "But slowly, in he-wolf and she-wolf pairs, the wolves went their different ways.",
+          "ru": "Но медленно, попарно, самцы и самки расходились."
+        },
+        {
+          "en": "In the end the red she-wolf was alone with the two wolves who wanted her.",
+          "ru": "В конце концов, рыжая волчица осталась одна с двумя волками, которые хотели её."
+        },
+        {
+          "en": "The fight happened soon after.",
+          "ru": "Схватка произошла вскоре после этого."
+        },
+        {
+          "en": "It was fast, and to the death.",
+          "ru": "Это была быстрая и смертельная схватка."
+        },
+        {
+          "en": "The younger wolf was stronger, but old One Eye was cleverer and he was soon the winner.",
+          "ru": "Младший волк был сильнее, но старый Один Глаз был хитрее, и вскоре победил."
+        },
+        {
+          "en": "The she-wolf sat and watched the fight.",
+          "ru": "Самка-волчица сидела и наблюдала за схваткой."
+        },
+        {
+          "en": "She was happy for One Eye to be the father of her cubs.",
+          "ru": "Она была рада, что Один Глаз станет отцом ее щенков."
+        },
+        {
+          "en": "They hunted and killed, and ate their meat together.",
+          "ru": "Они охотились и убивали, а затем ели свою добычу вместе."
+        },
+        {
+          "en": "They travelled across country until they came back to the Mackenzie River again.",
+          "ru": "Они путешествовали по стране, пока не вернулись к реке Маккензи."
+        },
+        {
+          "en": "When April came, the she-wolf looked for a place to have her cubs.",
+          "ru": "Когда наступил апрель, самка-волчица искала место, где бы родить своих щенков."
+        },
+        {
+          "en": "She was getting very heavy, and had to run slowly.",
+          "ru": "Она сильно поправилась и вынуждена была бегать медленно."
+        },
+        {
+          "en": "Then she found a narrow cave.",
+          "ru": "Тогда она нашла узкую пещеру."
+        },
+        {
+          "en": "She looked round it carefully before sitting down to rest inside it.",
+          "ru": "Она осмотрела ее внимательно, прежде чем присесть отдохнуть внутри."
+        },
+        {
+          "en": "One Eye looked in at her, and then lay across the front of the cave.",
+          "ru": "Один Глаз заглянул к ней, а затем легла поперек входа в пещеру."
+        },
+        {
+          "en": "He was tired, and he slept for a time.",
+          "ru": "Он был уставшим и некоторое время спал."
+        },
+        {
+          "en": "He was hungry, too, but his mate was too tired to hunt with him.",
+          "ru": "Он также был голодным, но его подруга была слишком уставшей, чтобы охотиться с ним."
+        },
+        {
+          "en": "So he went out under the warm April sun alone.",
+          "ru": "Поэтому он вышел на теплом апрельском солнце в одиночестве."
+        },
+        {
+          "en": "He came back eight hours later, hungrier than when he went out.",
+          "ru": "Он вернулся через восемь часов, более голодным, чем когда уходил."
+        },
+        {
+          "en": "He stopped outside the cave.",
+          "ru": "Он остановился у входа в пещеру."
+        },
+        {
+          "en": "Soft, strange sounds came from inside, and they were not the sounds of his mate.",
+          "ru": "Изнутри доносились мягкие, странные звуки, и они не были голосами его подруги."
+        },
+        {
+          "en": "When he looked in, he saw five small cubs with their mother.",
+          "ru": "Когда он заглянул внутрь, он увидел пять маленьких щенков с их матерью."
+        },
+        {
+          "en": "He tried to go into the cave, but the she-wolf growled and showed her teeth, so he went away again.",
+          "ru": "Он попытался войти в пещеру, но самка-волчица зарычала и показала свои зубы, поэтому он снова ушел."
+        },
+        {
+          "en": "Four of the cubs had red hair like the she-wolf, but one was grey, like One Eye.",
+          "ru": "Четыре щенка были рыжими, как самка-волчица, но один был серым, как Один Глаз."
+        },
+        {
+          "en": "This cub was also the strongest, but like most animals in the wild he soon learned what being very hungry was like.",
+          "ru": "Этот щенок был также самым сильным, но, как и большинство животных в дикой природе, он вскоре узнал, что такое сильная голод."
+        },
+        {
+          "en": "Every day One Eye went out to hunt, but there were no animals and there was no meat for him to bring back to the cave.",
+          "ru": "Каждый день Одного Глаза выходил на охоту, но не было ни животных, ни мяса, чтобы принести его обратно в пещеру."
+        },
+        {
+          "en": "The cubs became weak and tired, and soon all they could do was sleep.",
+          "ru": "Детеныши стали слабыми и уставшими, и вскоре все, что они могли делать, это спать."
+        },
+        {
+          "en": "Only the grey cub opened his eyes again.",
+          "ru": "Только серая детёныш снова открыл глаза."
+        },
+        {
+          "en": "The other four died before One Eye could find food.",
+          "ru": "Четыре других умерли, прежде чем Один Глаз мог найти еду."
+        },
+        {
+          "en": "It was soon after this that the old wolf died fighting a lynx.",
+          "ru": "Вскоре после этого старый волк умер, сражаясь с рысью."
+        },
+        {
+          "en": "Later the she-wolf went hunting for meat and she found old One Eye’s body near the lynx’s cave.",
+          "ru": "Позже самка-волчица отправилась на охоту за мясом и нашла тело старого Одного Глаза возле пещеры рыси."
+        },
+        {
+          "en": "She did not go into the cave.",
+          "ru": "Она не зашла в пещеру."
+        },
+        {
+          "en": "The mother-lynx was inside with her cubs, and was too dangerous to fight.",
+          "ru": "Мать-рысь была внутри со своими детенышами, и сражаться с ней было слишком опасно."
+        },
+        {
+          "en": "One day while the she-wolf was out hunting, the grey wolf cub went to the mouth of the cave.",
+          "ru": "Однажды, когда самка-волчица была на охоте, серый волчий детеныш подошел к устью пещеры."
+        },
+        {
+          "en": "He looked out at the world for the first time.",
+          "ru": "Он впервые посмотрел на мир."
+        },
+        {
+          "en": "The light was very bright, but he saw the trees and the river.",
+          "ru": "Свет был очень ярким, но он увидел деревья и реку."
+        },
+        {
+          "en": "He saw the mountain and the sky above.",
+          "ru": "Он увидел гору и небо наверху."
+        },
+        {
+          "en": "At first he was afraid, and the hairs on his back stood up.",
+          "ru": "Сначала он испугался, и шерсть на его спине встала дыбом."
+        },
+        {
+          "en": "But nothing happened, and after a time he moved outside — and immediately fell half a metre down to the ground below!",
+          "ru": "Но ничего не произошло, и через некоторое время он вышел наружу — и сразу же упал на полметра вниз на землю!"
+        },
+        {
+          "en": "He hit his nose on the ground and cried out.",
+          "ru": "Он ударился носом о землю и закричал."
+        },
+        {
+          "en": "Then he rolled down a hill.",
+          "ru": "Затем он покатился вниз по склону."
+        },
+        {
+          "en": "Over and over he went until at last he stopped.",
+          "ru": "Он катался снова и снова, пока наконец не остановился."
+        },
+        {
+          "en": "For a minute or two the grey cub was afraid to move.",
+          "ru": "На минуту или две серый детеныш боялся двигаться."
+        },
+        {
+          "en": "He sat and looked around him.",
+          "ru": "Он сидел и смотрел по сторонам."
+        },
+        {
+          "en": "Then he got up and began walking.",
+          "ru": "Затем он поднялся и начал идти."
+        },
+        {
+          "en": "He walked into things or fell over them, and he hurt his feet on stones and his head on trees.",
+          "ru": "Он врезался в предметы или спотыкался о них, и он ушиб ноги о камни и голову о деревья."
+        },
+        {
+          "en": "He came to a stream and looked into the water.",
+          "ru": "Он подошел к ручью и посмотрел в воду."
         }
       ]
     },
@@ -46,16 +514,276 @@
       "title": "Chapter 3",
       "sentences": [
         {
-          "en": "White Fang The world outside the cave was full of surprises for the little grey cub, but his world with his mother was a happy one. Then one morning the cub woke up and left the cave to run down to the stream for a drink. He was still half asleep after a night out hunting for meat. Suddenly, he saw five strange animals sitting under the trees. They did not jump up or show their teeth, and they did not growl. They sat silently watching him, and he felt very small and weak. The five men were Indians. One of the Indians got up and walked across to the cub. He put out his hand, and the cub growled and showed his fangs. The Indian laughed. ‘Look!” he said. ‘White fangs!’ The other Indians laughed loudly. ‘Bring him here!” they said. The first man put his hand near the cub again — and the cub moved quickly to bite Immediately the Indian hit the cub on the head and knocked him to the ground. The four other Indians started to laugh again, but they stopped when they heard a noise. The cub heard it, too. It was his mother coming. The angry she-wolf ran into the middle of the group and growled loudly. The men quickly moved away from the cub. Then one of them looked at the she-wolf in surprise. ‘Kiche!’ he called. The she-wolf stopped growling and a strange light came into her eyes. ‘Kiche!” the man said again. And now the she-wolf became quiet and lay down on her stomach.",
-          "ru": "Мир за пределами пещеры был полон сюрпризов для маленького серого котенка, но его мир с матерью был счастливым. Однажды утром котенок проснулся и вышел из пещеры, чтобы побежать к ручью за питьем. Он все еще спал после ночной охоты на мясо. Внезапно он увидел пять странных животных, сидящих под деревьями. Они не прыгали и не показывали своих зубов, и не рычали. Они молча наблюдали за ним, и он чувствовал себя очень маленьким и слабым. Пятеро мужчин были индейцами. Один из индейцев встал и подошел к котенку. Он протянул руку, и котенок зарычал и показал свои клыки. Индеец рассмеялся. «Посмотри!» - сказал он. «Белые клыки!» Другие индейцы громко рассмеялись. «Принесите его сюда!» - сказали они. Первый мужчина снова протянул руку к котенку, - и котенок быстро бросился кусать. Немедленно индеец ударил котенка по голове и сбросил его на землю. Четыре других индейца снова начали смеяться, но остановились, услышав шум. Котенок тоже его услышал. Это была его мать. Злая волчица бросилась в середину группы и громко зарычала. Мужчины быстро отошли от котенка. Затем один из них посмотрел на волчицу с удивлением. «Киче!» - крикнул он. Волчица перестала рычать, и в ее глазах загорелся странный свет. «Киче!» - снова сказал мужчина. И теперь волчица успокоилась и легла на живот."
+          "en": "White Fang The world outside the cave was full of surprises for the little grey cub, but his world with his mother was a happy one.",
+          "ru": "Мир за пределами пещеры был полон сюрпризов для маленького серого котенка, но его мир с матерью был счастливым."
         },
         {
-          "en": "Indian put his hand on the she-wolf’s head, and even more surprised when she didn’t bite him. After this, the other men came across and touched the she-wolf and spoke to her. ‘Her father was a wolf, but her mother was a dog,” one of the Indians said. ‘Do you remember, Three Eagles?’ ‘Yes, Grey Beaver,” a second man said. ‘She ran away a year ago.’ ‘Yes. Because there was no food for the dogs,” Grey Beaver said. ‘And since then she has lived with the wolves.’ He put his hand on the cub, and the cub growled and showed his fangs. Grey Beaver immediately hit him on the nose and the cub closed his mouth. Then the Indian rubbed the cub’s head between the ears, and up and down his back. ‘His father was a wolf,” Grey Beaver said. ‘This cub is more wolf than dog. His fangs are white, so his name will be White Fang. He is my dog because Kiche was my brother’s dog, and my brother is dead.’ Grey Beaver tied Kiche to a small tree. White Fang watched him, then went and lay down beside his mother. After a time, more man-animals arrived. There were about forty men, women and children, and everyone was carrying something. There were dogs and young puppies, too, and these dogs carried heavy bags on their backs. They saw the wolf cub and ran and jumped on him, but the Indians chased them away. White Fang learned something from this.",
-          "ru": "Индеец положил руку на голову волчицы и был ещё более удивлён, когда она его не укусила. После этого другие мужчины подошли и коснулись волчицы, говоря с ней. «Её отец был волком, но мать — собакой», — сказал один из индейцев. «Ты помнишь, Три Орла?» «Да, Серый Лось», — ответил второй мужчина. «Она убежала год назад». «Да. Потому что для собак не было еды», — сказал Серый Лось. «И с тех пор она жила с волками». Он положил руку на птенца, и тот зарычал и показал свои клыки. Серый Лось немедленно ударил его по носу, и птенец закрыл пасть. Затем индеец погладил голову птенца между ушами и по спине. «Его отец был волком», — сказал Серый Лось. «Этот птенец — больше волк, чем собака. Его клыки белые, поэтому его имя будет Белый Fang. Он моя собака, потому что Киче была собакой моего брата, и мой брат умер». Серый Лось привязал Киче к маленькому дереву. Белый Fang наблюдал за ним, а затем лег рядом с матерью. Через некоторое время прибыли ещё люди. Их было около сорока мужчин, женщин и детей, и каждый несет что-то. Там были и собаки, и молодые щенки, и эти собаки несли тяжелые сумки на своих спинах. Они увидели волчонка и бросились на него, но индейцы отгоняли их. Белый Fang чему-то научился."
+          "en": "Then one morning the cub woke up and left the cave to run down to the stream for a drink.",
+          "ru": "Однажды утром котенок проснулся и вышел из пещеры, чтобы побежать к ручью за питьем."
         },
         {
-          "en": "These mananimals did not bite or fight, but they had power over other animals. The group of Indians started to move away, and a small boy took Kiche and walked with her. White Fang followed them, worried about this new adventure. They walked along beside the stream until it met the Mackenzie River. Here the Indians made their camp. White Fang watched. For him, it was all new and interesting. He moved away from his mother to look around. After a minute or two, a puppy came up to him. The dog’s name was Lip-lip, and he liked to fight. White Fang was ready to be friendly until Lip-lip showed his teeth. Then, suddenly, the young dog jumped at White Fang and bit him, three or four times. White Fang ran to his mother, crying. To White Fang, the man-animals were like gods. When they walked, he got out of their way. When they called, he came. One day, Three Eagles got ready to go on a journey up the Mackenzie River, and Grey Beaver gave him Kiche to take with him. White Fang watched Three Eagles take his mother on to a canoe. He jumped into the water and started to swim after them. ‘Come back! Grey Beaver shouted to him. The Indian got into his canoe and went after the cub. It did not take him long to catch White Fang and pull him out of the water. Holding him above the boat, Grey Beaver hit him hard. At first White Fang was surprised, then he was angry.",
-          "ru": "Эти люди-животные не кусали и не дрались, но они имели власть над другими животными. Группа индейцев начала уходить, и маленький мальчик взял Кичу и пошел с ней. Вайт Фанг следовал за ними, беспокоясь о новом приключении. Они шли вдоль ручья, пока он не влился в реку Маккензи. Здесь индейцы разбили лагерь. Вайт Фанг наблюдал. Для него все было новым и интересным. Он отошел от матери, чтобы посмотреть вокруг. Через минуту или две к нему подошел щенок. Собаку звали Лип-лип, и он любил драться. Вайт Фанг был готов к дружбе, пока Лип-лип не показал свои зубы. Тогда внезапно молодой пес бросился на Вайта Фанга и укусил его три или четыре раза. Вайт Фанг побежал к матери, плача. Для Вайта Фанга люди-животные были как боги. Когда они шли, он уходил с их пути. Когда они звали, он приходил. Однажды Три Орла готовились отправиться в путешествие вверх по реке Маккензи, и Грей Бивер дал ему Кичу. Вайт Фанг наблюдал, как Три Орлы уносят его мать на каноэ. Он прыгнул в воду и начал плыть за ними. «Вернись!» - крикнул ему Грей Бивер. Индеец сел в свой каноэ и погнался за щенком. Ему не понадобилось много времени, чтобы поймать Вайта Фанга и вытащить его из воды. Подняв его над лодкой, Грей Бивер сильно ударил его. Сначала Вайт Фанг был удивлен, потом он рассердился."
+          "en": "He was still half asleep after a night out hunting for meat.",
+          "ru": "Он все еще спал после ночной охоты на мясо."
+        },
+        {
+          "en": "Suddenly, he saw five strange animals sitting under the trees.",
+          "ru": "Внезапно он увидел пять странных животных, сидящих под деревьями."
+        },
+        {
+          "en": "They did not jump up or show their teeth, and they did not growl.",
+          "ru": "Они не прыгали и не показывали своих зубов, и не рычали."
+        },
+        {
+          "en": "They sat silently watching him, and he felt very small and weak.",
+          "ru": "Они молча наблюдали за ним, и он чувствовал себя очень маленьким и слабым."
+        },
+        {
+          "en": "The five men were Indians.",
+          "ru": "Пятеро мужчин были индейцами."
+        },
+        {
+          "en": "One of the Indians got up and walked across to the cub.",
+          "ru": "Один из индейцев встал и подошел к котенку."
+        },
+        {
+          "en": "He put out his hand, and the cub growled and showed his fangs.",
+          "ru": "Он протянул руку, и котенок зарычал и показал свои клыки."
+        },
+        {
+          "en": "The Indian laughed.",
+          "ru": "Индеец рассмеялся."
+        },
+        {
+          "en": "'Look!' he said. 'White fangs!'",
+          "ru": "'Посмотри!' - сказал он. 'Белые клыки!'"
+        },
+        {
+          "en": "The other Indians laughed loudly.",
+          "ru": "Другие индейцы громко рассмеялись."
+        },
+        {
+          "en": "'Bring him here!' they said.",
+          "ru": "'Принесите его сюда!' - сказали они."
+        },
+        {
+          "en": "The first man put his hand near the cub again — and the cub moved quickly to bite",
+          "ru": "Первый мужчина снова протянул руку к котенку, - и котенок быстро бросился кусать"
+        },
+        {
+          "en": "Immediately the Indian hit the cub on the head and knocked him to the ground.",
+          "ru": "Немедленно индеец ударил котенка по голове и сбросил его на землю."
+        },
+        {
+          "en": "The four other Indians started to laugh again, but they stopped when they heard a noise.",
+          "ru": "Четыре других индейца снова начали смеяться, но остановились, услышав шум."
+        },
+        {
+          "en": "The cub heard it, too. It was his mother coming.",
+          "ru": "Котенок тоже его услышал. Это была его мать."
+        },
+        {
+          "en": "The angry she-wolf ran into the middle of the group and growled loudly.",
+          "ru": "Злая волчица бросилась в середину группы и громко зарычала."
+        },
+        {
+          "en": "The men quickly moved away from the cub.",
+          "ru": "Мужчины быстро отошли от котенка."
+        },
+        {
+          "en": "Then one of them looked at the she-wolf in surprise.",
+          "ru": "Затем один из них посмотрел на волчицу с удивлением."
+        },
+        {
+          "en": "'Kiche!' he called.",
+          "ru": "'Киче!' - крикнул он."
+        },
+        {
+          "en": "The she-wolf stopped growling and a strange light came into her eyes.",
+          "ru": "Волчица перестала рычать, и в ее глазах загорелся странный свет."
+        },
+        {
+          "en": "'Kiche!' the man said again.",
+          "ru": "'Киче!' - снова сказал мужчина."
+        },
+        {
+          "en": "And now the she-wolf became quiet and lay down on her stomach.",
+          "ru": "И теперь волчица успокоилась и легла на живот."
+        },
+        {
+          "en": "Indian put his hand on the she-wolf’s head, and even more surprised when she didn’t bite him.",
+          "ru": "Индеец положил руку на голову волчицы и был ещё более удивлён, когда она его не укусила."
+        },
+        {
+          "en": "After this, the other men came across and touched the she-wolf and spoke to her.",
+          "ru": "После этого другие мужчины подошли и коснулись волчицы, говоря с ней."
+        },
+        {
+          "en": "‘Her father was a wolf, but her mother was a dog,” one of the Indians said.",
+          "ru": "«Её отец был волком, но мать — собакой», — сказал один из индейцев."
+        },
+        {
+          "en": "‘Do you remember, Three Eagles?’",
+          "ru": "«Ты помнишь, Три Орла?»"
+        },
+        {
+          "en": "‘Yes, Grey Beaver,” a second man said.",
+          "ru": "«Да, Серый Лось», — ответил второй мужчина."
+        },
+        {
+          "en": "‘She ran away a year ago.’",
+          "ru": "«Она убежала год назад»."
+        },
+        {
+          "en": "‘Yes. Because there was no food for the dogs,” Grey Beaver said.",
+          "ru": "«Да. Потому что для собак не было еды», — сказал Серый Лось."
+        },
+        {
+          "en": "‘And since then she has lived with the wolves.’",
+          "ru": "«И с тех пор она жила с волками»."
+        },
+        {
+          "en": "He put his hand on the cub, and the cub growled and showed his fangs.",
+          "ru": "Он положил руку на птенца, и тот зарычал и показал свои клыки."
+        },
+        {
+          "en": "Grey Beaver immediately hit him on the nose and the cub closed his mouth.",
+          "ru": "Серый Лось немедленно ударил его по носу, и птенец закрыл пасть."
+        },
+        {
+          "en": "Then the Indian rubbed the cub’s head between the ears, and up and down his back.",
+          "ru": "Затем индеец погладил голову птенца между ушами и по спине."
+        },
+        {
+          "en": "‘His father was a wolf,” Grey Beaver said.",
+          "ru": "«Его отец был волком», — сказал Серый Лось."
+        },
+        {
+          "en": "‘This cub is more wolf than dog. His fangs are white, so his name will be White Fang. He is my dog because Kiche was my brother’s dog, and my brother is dead.’",
+          "ru": "«Этот птенец — больше волк, чем собака. Его клыки белые, поэтому его имя будет Белый Fang. Он моя собака, потому что Киче была собакой моего брата, и мой брат умер»."
+        },
+        {
+          "en": "Grey Beaver tied Kiche to a small tree.",
+          "ru": "Серый Лось привязал Киче к маленькому дереву."
+        },
+        {
+          "en": "White Fang watched him, then went and lay down beside his mother.",
+          "ru": "Белый Fang наблюдал за ним, а затем лег рядом с матерью."
+        },
+        {
+          "en": "After a time, more man-animals arrived.",
+          "ru": "Через некоторое время прибыли ещё люди."
+        },
+        {
+          "en": "There were about forty men, women and children, and everyone was carrying something.",
+          "ru": "Их было около сорока мужчин, женщин и детей, и каждый несет что-то."
+        },
+        {
+          "en": "There were dogs and young puppies, too, and these dogs carried heavy bags on their backs.",
+          "ru": "Там были и собаки, и молодые щенки, и эти собаки несли тяжелые сумки на своих спинах."
+        },
+        {
+          "en": "They saw the wolf cub and ran and jumped on him, but the Indians chased them away.",
+          "ru": "Они увидели волчонка и бросились на него, но индейцы отгоняли их."
+        },
+        {
+          "en": "White Fang learned something from this.",
+          "ru": "Белый Fang чему-то научился."
+        },
+        {
+          "en": "These mananimals did not bite or fight, but they had power over other animals.",
+          "ru": "Эти люди-животные не кусали и не дрались, но они имели власть над другими животными."
+        },
+        {
+          "en": "The group of Indians started to move away, and a small boy took Kiche and walked with her.",
+          "ru": "Группа индейцев начала уходить, и маленький мальчик взял Кичу и пошел с ней."
+        },
+        {
+          "en": "White Fang followed them, worried about this new adventure.",
+          "ru": "Вайт Фанг следовал за ними, беспокоясь о новом приключении."
+        },
+        {
+          "en": "They walked along beside the stream until it met the Mackenzie River.",
+          "ru": "Они шли вдоль ручья, пока он не влился в реку Маккензи."
+        },
+        {
+          "en": "Here the Indians made their camp.",
+          "ru": "Здесь индейцы разбили лагерь."
+        },
+        {
+          "en": "White Fang watched.",
+          "ru": "Вайт Фанг наблюдал."
+        },
+        {
+          "en": "For him, it was all new and interesting.",
+          "ru": "Для него все было новым и интересным."
+        },
+        {
+          "en": "He moved away from his mother to look around.",
+          "ru": "Он отошел от матери, чтобы посмотреть вокруг."
+        },
+        {
+          "en": "After a minute or two, a puppy came up to him.",
+          "ru": "Через минуту или две к нему подошел щенок."
+        },
+        {
+          "en": "The dog’s name was Lip-lip, and he liked to fight.",
+          "ru": "Собаку звали Лип-лип, и он любил драться."
+        },
+        {
+          "en": "White Fang was ready to be friendly until Lip-lip showed his teeth.",
+          "ru": "Вайт Фанг был готов к дружбе, пока Лип-лип не показал свои зубы."
+        },
+        {
+          "en": "Then, suddenly, the young dog jumped at White Fang and bit him, three or four times.",
+          "ru": "Тогда внезапно молодой пес бросился на Вайта Фанга и укусил его три или четыре раза."
+        },
+        {
+          "en": "White Fang ran to his mother, crying.",
+          "ru": "Вайт Фанг побежал к матери, плача."
+        },
+        {
+          "en": "To White Fang, the man-animals were like gods.",
+          "ru": "Для Вайта Фанга люди-животные были как боги."
+        },
+        {
+          "en": "When they walked, he got out of their way.",
+          "ru": "Когда они шли, он уходил с их пути."
+        },
+        {
+          "en": "When they called, he came.",
+          "ru": "Когда они звали, он приходил."
+        },
+        {
+          "en": "One day, Three Eagles got ready to go on a journey up the Mackenzie River, and Grey Beaver gave him Kiche to take with him.",
+          "ru": "Однажды Три Орла готовились отправиться в путешествие вверх по реке Маккензи, и Грей Бивер дал ему Кичу."
+        },
+        {
+          "en": "White Fang watched Three Eagles take his mother on to a canoe.",
+          "ru": "Вайт Фанг наблюдал, как Три Орлы уносят его мать на каноэ."
+        },
+        {
+          "en": "He jumped into the water and started to swim after them.",
+          "ru": "Он прыгнул в воду и начал плыть за ними."
+        },
+        {
+          "en": "'Come back!' Grey Beaver shouted to him.",
+          "ru": "«Вернись!» - крикнул ему Грей Бивер."
+        },
+        {
+          "en": "The Indian got into his canoe and went after the cub.",
+          "ru": "Индеец сел в свой каноэ и погнался за щенком."
+        },
+        {
+          "en": "It did not take him long to catch White Fang and pull him out of the water.",
+          "ru": "Ему не понадобилось много времени, чтобы поймать Вайта Фанга и вытащить его из воды."
+        },
+        {
+          "en": "Holding him above the boat, Grey Beaver hit him hard.",
+          "ru": "Подняв его над лодкой, Грей Бивер сильно ударил его."
+        },
+        {
+          "en": "At first White Fang was surprised, then he was angry.",
+          "ru": "Сначала Вайт Фанг был удивлен, потом он рассердился."
         }
       ]
     },
@@ -63,16 +791,272 @@
       "title": "Chapter 4",
       "sentences": [
         {
-          "en": "There was always something interesting happening in the camp and White Fang was quick to learn. Most of all, he learned how to fight. His worst enemy was Lip-lip. White Fang was brave, but Lip-lip was bigger and stronger, and was always looking for a fight. The other dogs were unfriendly, too. They joined Lip-lip and started fights with the little wolf cub. And when it was time to eat, they chased him away. So White Fang learned how to fight harder and faster, and to hurt others quickly. He learned how to steal their food. And he became braver and angrier and more dangerous every day. In the autumn of the year, the Indians took down their tepees, packed their bags and got their canoes ready to go hunting. White Fang watched some of the canoes go down the river. He understood what was happening and quickly decided not to go with them. Now he could be free! When nobody was looking, he ran through the trees and into a stream. The water was very cold, but he wanted to hide his trail. After some time, he climbed out of the stream and found a place in the undergrowth to lie down and sleep. Later, he woke up to the sound of Grey Beaver's voice. White Fang did not move. Again and again Grey Beaver called his name, but at last everything went quiet. For a time, White Fang played between the trees, happy to be free. Then it got dark and everything was silent.",
-          "ru": "В лагере всегда происходило что-то интересное, и Уайт Фанг быстро учился. Прежде всего, он научился драться. Его главным врагом был Лип-лип. Уайт Фанг был храбрым, но Лип-лип был больше и сильнее, и всегда искал драку. Другие собаки тоже были недружелюбны. Они присоединились к Лип-липу и начали драться с маленьким волчатом. А когда наступало время есть, они гоняли его прочь. Так Уайт Фанг научился драться сильнее и быстрее, и быстро причинять боль другим. Он научился воровать их еду. И он становился все более храбрым, злым и опасным с каждым днем. Осенью индейцы разобрали свои юрты, собрали свои вещи и подготовили свои каноэ для охоты. Уайт Фанг наблюдал, как некоторые каноэ спускаются по реке. Он понял, что происходит, и быстро решил не идти с ними. Теперь он мог быть свободным! Когда никто не смотрел, он пробежал сквозь деревья и бросился в ручей. Вода была очень холодной, но он хотел скрыть свой след. Через некоторое время он выбрался из ручья и нашел место в зарослях, чтобы лечь и поспать. Позже он проснулся от голоса Грея Бивера. Уайт Фанг не двигался. Грей Бивер снова и снова звал его по имени, но наконец все стихло. На некоторое время Уайт Фанг играл между деревьями, счастлив быть свободным. Потом стемнело, и все затихло."
+          "en": "There was always something interesting happening in the camp and White Fang was quick to learn.",
+          "ru": "В лагере всегда происходило что-то интересное, и Уайт Фанг быстро учился."
         },
         {
-          "en": "Only the trees made noises above him. He was cold, but there was no warm side of a tepee to sleep against. And he was hungry. He remembered the pieces of meat and the fish which the men threw to him in the camp. White Fang ran back to the Indian village, but there was nobody there. Suddenly, he felt lonely and afraid. The next morning he started to run along the river bank. He ran all day without resting. He climbed mountains and swam across streams, always following the big river. It started to snow, but he ran all that night and again the next day. By now he was weak and hungry. When he was nearly too tired to stand up, he heard the sounds of the camp. Then, near the river bank he saw the fire! And he could smell food cooking! Grey Beaver sat next to the fire. He looked up and saw the little grey cub. White Fang crawled slowly across to the Indian. He lay down beside him and waited for Grey Beaver to hit him or shout at him. But Grey Beaver did not hit him, he gave White Fang some meat. White Fang smelled carefully, then started to eat. He was not afraid now. When was the middle of December, Grey Beaver went on a journey up the Mackenzie River. His son, Mit-sah, and his wife, Kloo-kooch, went with him. They took two sleds. Grey Beaver was driving the bigger sled, and Mit-sah was driving the smaller sled.",
-          "ru": "Только деревья шумели над ним. Ему было холодно, но не было теплого места в юрте, где можно было бы спать. И он был голоден. Он вспомнил куски мяса и рыбу, которые люди бросали ему в лагере. Белый Fang побежал обратно в индейский поселок, но там никого не было. Внезапно он почувствовал себя одиноким и испуганным. На следующее утро он начал бежать вдоль берега реки. Он бежал целый день, не отдыхая. Он карабкался по горам и переплывал ручьи, всегда следуя за большой рекой. Начался снег, но он бежал всю ночь и снова на следующий день. К этому времени он был слабым и голодным. Когда он был почти слишком уставшим, чтобы стоять, он услышал звуки лагеря. Затем, неподалеку от берега реки, он увидел огонь! И он почувствовал запах готовящейся еды! Серый Лось сидел рядом с огнем. Он поднял голову и увидел маленького серого щенка. Белый Fang медленно полз к индейцу. Он легла рядом с ним и ждала, пока Серый Лось не ударит его или не закричит на него. Но Серый Лось не ударил его, он дал Белому Fang кусок мяса. Белый Fang осторожно нюхнул, а затем начал есть. Он больше не боялся. Когда наступил середина декабря, Серый Лось отправился в путешествие вверх по реке Маккензи. С ним отправились его сын, Мит-са, и его жена, Клу-куч. Они взяли две сани. Серый Лось управлял большей саней, а Мит-са - меньшей."
+          "en": "Most of all, he learned how to fight.",
+          "ru": "Прежде всего, он научился драться."
         },
         {
-          "en": "White Fang was only eight months old, and Grey Beaver tied him to Mit-sah’s sled. Lip-lip ran at the front, with White Fang and five other puppies behind him. White Fang learned to be afraid of men’s hands. It was true that they sometimes threw him meat, but more often they threw sticks at him or hurt him. And in the village of Great Slave Lake, White Fang learned a new lesson. A boy was cutting up some meat when some of it fell on the ground near White Fang. Meat that fell on the ground was usually for the dogs, so the young wolf cub immediately started to eat it. Then he saw the boy put down his knife and pick up a large, heavy stick. White Fang did not understand. He ran away, but the boy chased him and tried to hit him. White Fang became angry. Without stopping to think, he turned and bit the boy’s hand. Immediately he was sorry and afraid. He knew that it was wrong to bite the hand of a man-animal. Later, the boy and his family came to see Grey Beaver. But Grey Beaver, Klookooch and Mit-sah all spoke angrily to the boy and his family. ‘The boy was wrong to hit White Fang,” Grey Beaver told them. And after they went away, he did not hit the young cub. So White Fang learned that there were his gods, and there were other gods. His gods could hit him at any time, but other gods must not hit him when he was doing nothing wrong.",
-          "ru": "Белый Fang был только восьмимесячным щенком, и Грей Бивер привязал его к саням Мит-са. Лип-лип бежал впереди, за ним следовали Белый Fang и еще пять щенков. Белый Fang научился бояться рук людей. Иногда они бросали ему мясо, но чаще — палки или били его. И в деревне у Большого Славского озера Белый Fang выучил новый урок. Мальчик резал мясо, когда часть его упала на землю рядом с Белым Fang. Мясо, упавшее на землю, обычно доставалось собакам, поэтому молодой волчонок тут же принялся его есть. Потом он увидел, как мальчик положил нож и взял большую, тяжелую палку. Белый Fang не понял. Он убежал, но мальчик преследовал его и пытался ударить его. Белый Fang рассердился. Не думая, он повернулся и укусил руку мальчика. Немедленно он пожалел и испугался. Он знал, что неправильно кусать руку человека-животного. Позже мальчик и его семья пришли к Грей Биверу. Но Грей Бивер, КLOOKOOCH и Мит-са все гневно говорили с мальчиком и его семьей. «Мальчик был неправ, ударив Белого Fang», — сказал им Грей Бивер. И после того, как они ушли, он больше не бил маленького волчонка. Так Белый Fang понял, что есть его боги, и есть другие боги. Его боги могли бить его в любое время, но другие боги не должны бить его, когда он ничего не делал плохого."
+          "en": "His worst enemy was Lip-lip.",
+          "ru": "Его главным врагом был Лип-лип."
+        },
+        {
+          "en": "White Fang was brave, but Lip-lip was bigger and stronger, and was always looking for a fight.",
+          "ru": "Уайт Фанг был храбрым, но Лип-лип был больше и сильнее, и всегда искал драку."
+        },
+        {
+          "en": "The other dogs were unfriendly, too.",
+          "ru": "Другие собаки тоже были недружелюбны."
+        },
+        {
+          "en": "They joined Lip-lip and started fights with the little wolf cub.",
+          "ru": "Они присоединились к Лип-липу и начали драться с маленьким волчатом."
+        },
+        {
+          "en": "And when it was time to eat, they chased him away.",
+          "ru": "А когда наступало время есть, они гоняли его прочь."
+        },
+        {
+          "en": "So White Fang learned how to fight harder and faster, and to hurt others quickly.",
+          "ru": "Так Уайт Фанг научился драться сильнее и быстрее, и быстро причинять боль другим."
+        },
+        {
+          "en": "He learned how to steal their food.",
+          "ru": "Он научился воровать их еду."
+        },
+        {
+          "en": "And he became braver and angrier and more dangerous every day.",
+          "ru": "И он становился все более храбрым, злым и опасным с каждым днем."
+        },
+        {
+          "en": "In the autumn of the year, the Indians took down their tepees, packed their bags and got their canoes ready to go hunting.",
+          "ru": "Осенью индейцы разобрали свои юрты, собрали свои вещи и подготовили свои каноэ для охоты."
+        },
+        {
+          "en": "White Fang watched some of the canoes go down the river.",
+          "ru": "Уайт Фанг наблюдал, как некоторые каноэ спускаются по реке."
+        },
+        {
+          "en": "He understood what was happening and quickly decided not to go with them.",
+          "ru": "Он понял, что происходит, и быстро решил не идти с ними."
+        },
+        {
+          "en": "Now he could be free!",
+          "ru": "Теперь он мог быть свободным!"
+        },
+        {
+          "en": "When nobody was looking, he ran through the trees and into a stream.",
+          "ru": "Когда никто не смотрел, он пробежал сквозь деревья и бросился в ручей."
+        },
+        {
+          "en": "The water was very cold, but he wanted to hide his trail.",
+          "ru": "Вода была очень холодной, но он хотел скрыть свой след."
+        },
+        {
+          "en": "After some time, he climbed out of the stream and found a place in the undergrowth to lie down and sleep.",
+          "ru": "Через некоторое время он выбрался из ручья и нашел место в зарослях, чтобы лечь и поспать."
+        },
+        {
+          "en": "Later, he woke up to the sound of Grey Beaver's voice.",
+          "ru": "Позже он проснулся от голоса Грея Бивера."
+        },
+        {
+          "en": "White Fang did not move.",
+          "ru": "Уайт Фанг не двигался."
+        },
+        {
+          "en": "Again and again Grey Beaver called his name, but at last everything went quiet.",
+          "ru": "Грей Бивер снова и снова звал его по имени, но наконец все стихло."
+        },
+        {
+          "en": "For a time, White Fang played between the trees, happy to be free.",
+          "ru": "На некоторое время Уайт Фанг играл между деревьями, счастлив быть свободным."
+        },
+        {
+          "en": "Then it got dark and everything was silent.",
+          "ru": "Потом стемнело, и все затихло."
+        },
+        {
+          "en": "Only the trees made noises above him.",
+          "ru": "Только деревья шумели над ним."
+        },
+        {
+          "en": "He was cold, but there was no warm side of a tepee to sleep against.",
+          "ru": "Ему было холодно, но не было теплого места в юрте, где можно было бы спать."
+        },
+        {
+          "en": "And he was hungry.",
+          "ru": "И он был голоден."
+        },
+        {
+          "en": "He remembered the pieces of meat and the fish which the men threw to him in the camp.",
+          "ru": "Он вспомнил куски мяса и рыбу, которые люди бросали ему в лагере."
+        },
+        {
+          "en": "White Fang ran back to the Indian village, but there was nobody there.",
+          "ru": "Белый Fang побежал обратно в индейский поселок, но там никого не было."
+        },
+        {
+          "en": "Suddenly, he felt lonely and afraid.",
+          "ru": "Внезапно он почувствовал себя одиноким и испуганным."
+        },
+        {
+          "en": "The next morning he started to run along the river bank.",
+          "ru": "На следующее утро он начал бежать вдоль берега реки."
+        },
+        {
+          "en": "He ran all day without resting.",
+          "ru": "Он бежал целый день, не отдыхая."
+        },
+        {
+          "en": "He climbed mountains and swam across streams, always following the big river.",
+          "ru": "Он карабкался по горам и переплывал ручьи, всегда следуя за большой рекой."
+        },
+        {
+          "en": "It started to snow, but he ran all that night and again the next day.",
+          "ru": "Начался снег, но он бежал всю ночь и снова на следующий день."
+        },
+        {
+          "en": "By now he was weak and hungry.",
+          "ru": "К этому времени он был слабым и голодным."
+        },
+        {
+          "en": "When he was nearly too tired to stand up, he heard the sounds of the camp.",
+          "ru": "Когда он был почти слишком уставшим, чтобы стоять, он услышал звуки лагеря."
+        },
+        {
+          "en": "Then, near the river bank he saw the fire!",
+          "ru": "Затем, неподалеку от берега реки, он увидел огонь!"
+        },
+        {
+          "en": "And he could smell food cooking!",
+          "ru": "И он почувствовал запах готовящейся еды!"
+        },
+        {
+          "en": "Grey Beaver sat next to the fire.",
+          "ru": "Серый Лось сидел рядом с огнем."
+        },
+        {
+          "en": "He looked up and saw the little grey cub.",
+          "ru": "Он поднял голову и увидел маленького серого щенка."
+        },
+        {
+          "en": "White Fang crawled slowly across to the Indian.",
+          "ru": "Белый Fang медленно полз к индейцу."
+        },
+        {
+          "en": "He lay down beside him and waited for Grey Beaver to hit him or shout at him.",
+          "ru": "Он легла рядом с ним и ждала, пока Серый Лось не ударит его или не закричит на него."
+        },
+        {
+          "en": "But Grey Beaver did not hit him, he gave White Fang some meat.",
+          "ru": "Но Серый Лось не ударил его, он дал Белому Fang кусок мяса."
+        },
+        {
+          "en": "White Fang smelled carefully, then started to eat.",
+          "ru": "Белый Fang осторожно нюхнул, а затем начал есть."
+        },
+        {
+          "en": "He was not afraid now.",
+          "ru": "Он больше не боялся."
+        },
+        {
+          "en": "When was the middle of December, Grey Beaver went on a journey up the Mackenzie River.",
+          "ru": "Когда наступил середина декабря, Серый Лось отправился в путешествие вверх по реке Маккензи."
+        },
+        {
+          "en": "His son, Mit-sah, and his wife, Kloo-kooch, went with him.",
+          "ru": "С ним отправились его сын, Мит-са, и его жена, Клу-куч."
+        },
+        {
+          "en": "They took two sleds.",
+          "ru": "Они взяли две сани."
+        },
+        {
+          "en": "Grey Beaver was driving the bigger sled, and Mit-sah was driving the smaller sled.",
+          "ru": "Серый Лось управлял большей саней, а Мит-са - меньшей."
+        },
+        {
+          "en": "White Fang was only eight months old, and Grey Beaver tied him to Mit-sah’s sled.",
+          "ru": "Белый Fang был только восьмимесячным щенком, и Грей Бивер привязал его к саням Мит-са."
+        },
+        {
+          "en": "Lip-lip ran at the front, with White Fang and five other puppies behind him.",
+          "ru": "Лип-лип бежал впереди, за ним следовали Белый Fang и еще пять щенков."
+        },
+        {
+          "en": "White Fang learned to be afraid of men’s hands.",
+          "ru": "Белый Fang научился бояться рук людей."
+        },
+        {
+          "en": "It was true that they sometimes threw him meat, but more often they threw sticks at him or hurt him.",
+          "ru": "Иногда они бросали ему мясо, но чаще — палки или били его."
+        },
+        {
+          "en": "And in the village of Great Slave Lake, White Fang learned a new lesson.",
+          "ru": "И в деревне у Большого Славского озера Белый Fang выучил новый урок."
+        },
+        {
+          "en": "A boy was cutting up some meat when some of it fell on the ground near White Fang.",
+          "ru": "Мальчик резал мясо, когда часть его упала на землю рядом с Белым Fang."
+        },
+        {
+          "en": "Meat that fell on the ground was usually for the dogs, so the young wolf cub immediately started to eat it.",
+          "ru": "Мясо, упавшее на землю, обычно доставалось собакам, поэтому молодой волчонок тут же принялся его есть."
+        },
+        {
+          "en": "Then he saw the boy put down his knife and pick up a large, heavy stick.",
+          "ru": "Потом он увидел, как мальчик положил нож и взял большую, тяжелую палку."
+        },
+        {
+          "en": "White Fang did not understand.",
+          "ru": "Белый Fang не понял."
+        },
+        {
+          "en": "He ran away, but the boy chased him and tried to hit him.",
+          "ru": "Он убежал, но мальчик преследовал его и пытался ударить его."
+        },
+        {
+          "en": "White Fang became angry.",
+          "ru": "Белый Fang рассердился."
+        },
+        {
+          "en": "Without stopping to think, he turned and bit the boy’s hand.",
+          "ru": "Не думая, он повернулся и укусил руку мальчика."
+        },
+        {
+          "en": "Immediately he was sorry and afraid.",
+          "ru": "Немедленно он пожалел и испугался."
+        },
+        {
+          "en": "He knew that it was wrong to bite the hand of a man-animal.",
+          "ru": "Он знал, что неправильно кусать руку человека-животного."
+        },
+        {
+          "en": "Later, the boy and his family came to see Grey Beaver.",
+          "ru": "Позже мальчик и его семья пришли к Грей Биверу."
+        },
+        {
+          "en": "But Grey Beaver, Klookooch and Mit-sah all spoke angrily to the boy and his family.",
+          "ru": "Но Грей Бивер, КLOOKOOCH и Мит-са все гневно говорили с мальчиком и его семьей."
+        },
+        {
+          "en": "'The boy was wrong to hit White Fang,' Grey Beaver told them.",
+          "ru": "«Мальчик был неправ, ударив Белого Fang», — сказал им Грей Бивер."
+        },
+        {
+          "en": "And after they went away, he did not hit the young cub.",
+          "ru": "И после того, как они ушли, он больше не бил маленького волчонка."
+        },
+        {
+          "en": "So White Fang learned that there were his gods, and there were other gods.",
+          "ru": "Так Белый Fang понял, что есть его боги, и есть другие боги."
+        },
+        {
+          "en": "His gods could hit him at any time, but other gods must not hit him when he was doing nothing wrong.",
+          "ru": "Его боги могли бить его в любое время, но другие боги не должны бить его, когда он ничего не делал плохого."
         }
       ]
     },
@@ -80,16 +1064,252 @@
       "title": "Chapter 5",
       "sentences": [
         {
-          "en": "The Famine It was April when Grey Beaver finished his long journey and arrived at his home village. White Fang was now a year old. His coat was a wolf-grey colour, and he looked like a wolf. He was strong, and he could fight with the older dogs and win. When White Fang first came to live with Grey Beaver, one of the oldest dogs always chased him away. That dog’s name was Baseek. But things were changing now. Baseek was getting older and weaker while White Fang was getting stronger every day. White Fang first came to know this when he was eating some moose meat alone, away from the other dogs. It was a large piece of meat on the bone, and Baseek wanted He ran to take it from between White Fang’s paws. Without thinking, the wolf cub jumped on Baseek and bit his neck. Baseek was surprised, but he growled at White Fang and suddenly saw fear in the young wolf cub’s eyes. Braver now, Baseek walked across to the meat and started to eat it. The fear went from White Fang's eyes when he saw this. Now he was angry. It was his bone, not Baseek’s! He jumped on the old dog and bit off his ear! Then he bit him in the neck, on the shoulder, and on the nose. Baseek dropped the bone and walked away with his head down. The months went past and White Fang grew bigger and stronger. But he was not like the other dogs.",
-          "ru": "Великий голод Апрельским месяцем Грей Бивер закончил свое долгое путешествие и прибыл в свой родной поселок. Белый Fang уже был годиком. Его шерсть была серо-волчьей, и он выглядел как волк. Он был сильным, и мог сражаться с более старыми собаками и выигрывать. Когда Белый Fang впервые пришел жить к Грей Биверу, одна из самых старых собак всегда гоняла его прочь. Имя этой собаки было Басек. Но времена менялись. Басек становился старше и слабее, в то время как Белый Fang становился сильнее с каждым днем. Белый Fang впервые узнал об этом, когда ел немного оленьего мяса в одиночестве, вдали от других собак. Это была большая кусок мяса на кости, и Басек захотел. Он побежал, чтобы забрать его из-под лап Белого Fang. Не думая, волчата прыгнул на Басека и укусил его в шею. Басек был удивлен, но он зарычал на Белого Fang и вдруг увидел страх в глазах молодого волчонка. Теперь более смелый, Басек перешел к мясу и начал его есть. Страх исчез из глаз Белого Fang, когда он это увидел. Теперь он был зол. Это была его кость, а не Басека! Он прыгнул на старую собаку и откусил у него ухо! Затем он укусил его в шею, на плечо и на нос. Басек уронил кость и ушел с опущенной головой. Месяцы шли, и Белый Fang становился все больше и сильнее. Но он был не похож на других собак."
+          "en": "The Famine It was April when Grey Beaver finished his long journey and arrived at his home village.",
+          "ru": "Великий голод Апрельским месяцем Грей Бивер закончил свое долгое путешествие и прибыл в свой родной поселок."
         },
         {
-          "en": "The wolf in him made him very different and much more dangerous, and so the other dogs left him alone. One thing made White Fang very angry. He did not like people to laugh at him. They could laugh at other things, but not at him. When they did, he became angry and very dangerous, and the other dogs ran away from him. There were no wild animals to kill, and no fish in the rivers or lakes. It was a terrible time, when only the strong survived. The older and weaker Indians in the village began to die, and the children cried because they were hungry. The women left the little food there was for the men. They went out to hunt, looking everywhere for animal trails, but they came home with little or no meat. Dogs began to eat other dogs, and the Indians started to eat their animals.  White Fang lived in the woods. He could run faster and was a better hunter than the other dogs. He could catch the animals that were too small or too quick for the Indian hunters to. Because of this, he did not die when others were dying. One day he saw a young wolf in the woods. The wolf was thin and weak, but for a short time White Fang thought about going with him. He thought about joining his wild brothers in the wolf pack. But his stomach was empty and he was too hungry to think for long. After a minute, he killed the young wolf and ate him. Another day, ten or twelve wolves saw him and chased him.",
-          "ru": "Волк в нем делал его очень другим и гораздо опаснее, поэтому другие собаки его избегали. Одна вещь очень злила Белого Пса. Он не любил, когда люди смеялись над ним. Они могли смеяться над другими вещами, но не над ним. Когда они это делали, он становился злым и очень опасным, и другие собаки убегали от него. Не было диких животных, чтобы убить, и в реках или озерах не было рыбы. Это был ужасный период, когда выживали только сильные. Пожилые и слабые индейцы в деревне начали умирать, и дети плакали от голода. Женщины оставляли немного еды, которая была, для мужчин. Они выходили на охоту, искали повсюду следы животных, но возвращались домой с немного или совсем без мяса. Собаки стали есть других собак, а индейцы начали есть своих животных. Белый Пс жил в лесу. Он мог бегать быстрее и был лучшим охотником, чем другие собаки. Он мог ловить животных, которые были слишком малы или слишком быстры для индейских охотников. Из-за этого он не умер, когда другие умирали. Однажды он увидел молодого волка в лесу. Волк был худым и слабым, но на короткое время Белый Пс подумал о том, чтобы пойти с ним. Он подумал о том, чтобы присоединиться к своим диким братьям в волчьей стае. Но его живот был пустым, и он был слишком голоден, чтобы долго думать. Через минуту он убил молодого волка и съел его. В другой день десять или двенадцать волков увидели его и преследовали."
+          "en": "White Fang was now a year old.",
+          "ru": "Белый Fang уже был годиком."
         },
         {
-          "en": "But White Fang's luck was with him. That morning he was feeling strong after killing and eating a lynx. So he could run faster than the weak and hungry wolves, and he got away from them without any trouble. In the last days of the famine, White Fang met Lip-lip. Each animal was surprised to see the other, and they both growled and got ready to attack. Lip-lip was also living in the woods at that time. But he was not a good hunter like White Fang, so he was not as strong. Because of this, the fight didn’t last long. White Fang attacked fast and hard. He threw Lip-lip to the ground and began to bite into his neck. Lip-lip was too weak to fight back, and he died quickly. White Fang looked at him for a minute or two, then he walked away. One day, not long after this, White Fang looked out from the woods and saw a clearing. The clearing was near the Mackenzie River, and he saw the tepees and fires of an Indian village there. White Fang looked down on After a time, he recognized some of the sounds, and some of the faces. It was the old village, but was now in a new place. He also recognized the smell of fish cooking, so he knew that there was food to eat. White Fang came out from the trees and trotted into the village. He soon found Grey Beaver’s tepee and went inside. Grey Beaver was not there, but Kloo-kooch was happy to see him and gave him some fish.",
-          "ru": "У Белого Пса повезло. Той утром он чувствовал себя сильным после того, как убил и съел рысь. Поэтому он мог бежать быстрее слабых и голодных волков, и ушел от них без проблем. В последние дни голода Белый Пс встретил Лип-липа. Каждое животное было удивлено, увидев другого, и оба рычали и готовились напасть. Лип-лип также жил в лесу в то время. Но он не был таким хорошим охотником, как Белый Пс, поэтому он был не таким сильным. Из-за этого бой не длился долго. Белый Пс напал быстро и сильно. Он бросил Лип-липа на землю и начал кусать его в шею. Лип-лип был слишком слаб, чтобы сражаться, и он быстро умер. Белый Пс посмотрел на него минуту или две, а затем ушел. Однажды, недолго спустя, Белый Пс выглянул из леса и увидел поляну. Поляна находилась недалеко от реки Маккензи, и он увидел там юрты и костры индейского поселения. Белый Пс посмотрел вниз. Через некоторое время он узнал некоторые звуки и некоторые лица. Это было старое поселение, но теперь оно находилось в новом месте. Он также узнал запах рыбы, готовящейся к еде, поэтому он знал, что есть еду. Белый Пс вышел из деревьев и направился к деревне. Вскоре он нашел юрту Грея Бивера и вошел внутрь. Грея Бивера там не было, но Клу-куч был рад его видеть и дал ему немного рыбы."
+          "en": "His coat was a wolf-grey colour, and he looked like a wolf.",
+          "ru": "Его шерсть была серо-волчьей, и он выглядел как волк."
+        },
+        {
+          "en": "He was strong, and he could fight with the older dogs and win.",
+          "ru": "Он был сильным, и мог сражаться с более старыми собаками и выигрывать."
+        },
+        {
+          "en": "When White Fang first came to live with Grey Beaver, one of the oldest dogs always chased him away.",
+          "ru": "Когда Белый Fang впервые пришел жить к Грей Биверу, одна из самых старых собак всегда гоняла его прочь."
+        },
+        {
+          "en": "That dog’s name was Baseek.",
+          "ru": "Имя этой собаки было Басек."
+        },
+        {
+          "en": "But things were changing now.",
+          "ru": "Но времена менялись."
+        },
+        {
+          "en": "Baseek was getting older and weaker while White Fang was getting stronger every day.",
+          "ru": "Басек становился старше и слабее, в то время как Белый Fang становился сильнее с каждым днем."
+        },
+        {
+          "en": "White Fang first came to know this when he was eating some moose meat alone, away from the other dogs.",
+          "ru": "Белый Fang впервые узнал об этом, когда ел немного оленьего мяса в одиночестве, вдали от других собак."
+        },
+        {
+          "en": "It was a large piece of meat on the bone, and Baseek wanted He ran to take it from between White Fang’s paws.",
+          "ru": "Это была большая кусок мяса на кости, и Басек захотел. Он побежал, чтобы забрать его из-под лап Белого Fang."
+        },
+        {
+          "en": "Without thinking, the wolf cub jumped on Baseek and bit his neck.",
+          "ru": "Не думая, волчата прыгнул на Басека и укусил его в шею."
+        },
+        {
+          "en": "Baseek was surprised, but he growled at White Fang and suddenly saw fear in the young wolf cub’s eyes.",
+          "ru": "Басек был удивлен, но он зарычал на Белого Fang и вдруг увидел страх в глазах молодого волчонка."
+        },
+        {
+          "en": "Braver now, Baseek walked across to the meat and started to eat it.",
+          "ru": "Теперь более смелый, Басек перешел к мясу и начал его есть."
+        },
+        {
+          "en": "The fear went from White Fang's eyes when he saw this.",
+          "ru": "Страх исчез из глаз Белого Fang, когда он это увидел."
+        },
+        {
+          "en": "Now he was angry.",
+          "ru": "Теперь он был зол."
+        },
+        {
+          "en": "It was his bone, not Baseek’s!",
+          "ru": "Это была его кость, а не Басека!"
+        },
+        {
+          "en": "He jumped on the old dog and bit off his ear!",
+          "ru": "Он прыгнул на старую собаку и откусил у него ухо!"
+        },
+        {
+          "en": "Then he bit him in the neck, on the shoulder, and on the nose.",
+          "ru": "Затем он укусил его в шею, на плечо и на нос."
+        },
+        {
+          "en": "Baseek dropped the bone and walked away with his head down.",
+          "ru": "Басек уронил кость и ушел с опущенной головой."
+        },
+        {
+          "en": "The months went past and White Fang grew bigger and stronger.",
+          "ru": "Месяцы шли, и Белый Fang становился все больше и сильнее."
+        },
+        {
+          "en": "But he was not like the other dogs.",
+          "ru": "Но он был не похож на других собак."
+        },
+        {
+          "en": "The wolf in him made him very different and much more dangerous, and so the other dogs left him alone.",
+          "ru": "Волк в нем делал его очень другим и гораздо опаснее, поэтому другие собаки его избегали."
+        },
+        {
+          "en": "One thing made White Fang very angry.",
+          "ru": "Одна вещь очень злила Белого Пса."
+        },
+        {
+          "en": "He did not like people to laugh at him.",
+          "ru": "Он не любил, когда люди смеялись над ним."
+        },
+        {
+          "en": "They could laugh at other things, but not at him.",
+          "ru": "Они могли смеяться над другими вещами, но не над ним."
+        },
+        {
+          "en": "When they did, he became angry and very dangerous, and the other dogs ran away from him.",
+          "ru": "Когда они это делали, он становился злым и очень опасным, и другие собаки убегали от него."
+        },
+        {
+          "en": "There were no wild animals to kill, and no fish in the rivers or lakes.",
+          "ru": "Не было диких животных, чтобы убить, и в реках или озерах не было рыбы."
+        },
+        {
+          "en": "It was a terrible time, when only the strong survived.",
+          "ru": "Это был ужасный период, когда выживали только сильные."
+        },
+        {
+          "en": "The older and weaker Indians in the village began to die, and the children cried because they were hungry.",
+          "ru": "Пожилые и слабые индейцы в деревне начали умирать, и дети плакали от голода."
+        },
+        {
+          "en": "The women left the little food there was for the men.",
+          "ru": "Женщины оставляли немного еды, которая была, для мужчин."
+        },
+        {
+          "en": "They went out to hunt, looking everywhere for animal trails, but they came home with little or no meat.",
+          "ru": "Они выходили на охоту, искали повсюду следы животных, но возвращались домой с немного или совсем без мяса."
+        },
+        {
+          "en": "Dogs began to eat other dogs, and the Indians started to eat their animals.",
+          "ru": "Собаки стали есть других собак, а индейцы начали есть своих животных."
+        },
+        {
+          "en": "White Fang lived in the woods.",
+          "ru": "Белый Пс жил в лесу."
+        },
+        {
+          "en": "He could run faster and was a better hunter than the other dogs.",
+          "ru": "Он мог бегать быстрее и был лучшим охотником, чем другие собаки."
+        },
+        {
+          "en": "He could catch the animals that were too small or too quick for the Indian hunters to.",
+          "ru": "Он мог ловить животных, которые были слишком малы или слишком быстры для индейских охотников."
+        },
+        {
+          "en": "Because of this, he did not die when others were dying.",
+          "ru": "Из-за этого он не умер, когда другие умирали."
+        },
+        {
+          "en": "One day he saw a young wolf in the woods.",
+          "ru": "Однажды он увидел молодого волка в лесу."
+        },
+        {
+          "en": "The wolf was thin and weak, but for a short time White Fang thought about going with him.",
+          "ru": "Волк был худым и слабым, но на короткое время Белый Пс подумал о том, чтобы пойти с ним."
+        },
+        {
+          "en": "He thought about joining his wild brothers in the wolf pack.",
+          "ru": "Он подумал о том, чтобы присоединиться к своим диким братьям в волчьей стае."
+        },
+        {
+          "en": "But his stomach was empty and he was too hungry to think for long.",
+          "ru": "Но его живот был пустым, и он был слишком голоден, чтобы долго думать."
+        },
+        {
+          "en": "After a minute, he killed the young wolf and ate him.",
+          "ru": "Через минуту он убил молодого волка и съел его."
+        },
+        {
+          "en": "Another day, ten or twelve wolves saw him and chased him.",
+          "ru": "В другой день десять или двенадцать волков увидели его и преследовали."
+        },
+        {
+          "en": "But White Fang's luck was with him.",
+          "ru": "У Белого Пса повезло."
+        },
+        {
+          "en": "That morning he was feeling strong after killing and eating a lynx.",
+          "ru": "Той утром он чувствовал себя сильным после того, как убил и съел рысь."
+        },
+        {
+          "en": "So he could run faster than the weak and hungry wolves, and he got away from them without any trouble.",
+          "ru": "Поэтому он мог бежать быстрее слабых и голодных волков, и ушел от них без проблем."
+        },
+        {
+          "en": "In the last days of the famine, White Fang met Lip-lip.",
+          "ru": "В последние дни голода Белый Пс встретил Лип-липа."
+        },
+        {
+          "en": "Each animal was surprised to see the other, and they both growled and got ready to attack.",
+          "ru": "Каждое животное было удивлено, увидев другого, и оба рычали и готовились напасть."
+        },
+        {
+          "en": "Lip-lip was also living in the woods at that time.",
+          "ru": "Лип-лип также жил в лесу в то время."
+        },
+        {
+          "en": "But he was not a good hunter like White Fang, so he was not as strong.",
+          "ru": "Но он не был таким хорошим охотником, как Белый Пс, поэтому он был не таким сильным."
+        },
+        {
+          "en": "Because of this, the fight didn’t last long.",
+          "ru": "Из-за этого бой не длился долго."
+        },
+        {
+          "en": "White Fang attacked fast and hard.",
+          "ru": "Белый Пс напал быстро и сильно."
+        },
+        {
+          "en": "He threw Lip-lip to the ground and began to bite into his neck.",
+          "ru": "Он бросил Лип-липа на землю и начал кусать его в шею."
+        },
+        {
+          "en": "Lip-lip was too weak to fight back, and he died quickly.",
+          "ru": "Лип-лип был слишком слаб, чтобы сражаться, и он быстро умер."
+        },
+        {
+          "en": "White Fang looked at him for a minute or two, then he walked away.",
+          "ru": "Белый Пс посмотрел на него минуту или две, а затем ушел."
+        },
+        {
+          "en": "One day, not long after this, White Fang looked out from the woods and saw a clearing.",
+          "ru": "Однажды, недолго спустя, Белый Пс выглянул из леса и увидел поляну."
+        },
+        {
+          "en": "The clearing was near the Mackenzie River, and he saw the tepees and fires of an Indian village there.",
+          "ru": "Поляна находилась недалеко от реки Маккензи, и он увидел там юрты и костры индейского поселения."
+        },
+        {
+          "en": "White Fang looked down on After a time, he recognized some of the sounds, and some of the faces.",
+          "ru": "Белый Пс посмотрел вниз. Через некоторое время он узнал некоторые звуки и некоторые лица."
+        },
+        {
+          "en": "It was the old village, but was now in a new place.",
+          "ru": "Это было старое поселение, но теперь оно находилось в новом месте."
+        },
+        {
+          "en": "He also recognized the smell of fish cooking, so he knew that there was food to eat.",
+          "ru": "Он также узнал запах рыбы, готовящейся к еде, поэтому он знал, что есть еду."
+        },
+        {
+          "en": "White Fang came out from the trees and trotted into the village.",
+          "ru": "Белый Пс вышел из деревьев и направился к деревне."
+        },
+        {
+          "en": "He soon found Grey Beaver’s tepee and went inside.",
+          "ru": "Вскоре он нашел юрту Грея Бивера и вошел внутрь."
+        },
+        {
+          "en": "Grey Beaver was not there, but Kloo-kooch was happy to see him and gave him some fish.",
+          "ru": "Грея Бивера там не было, но Клу-куч был рад его видеть и дал ему немного рыбы."
         }
       ]
     },
@@ -97,12 +1317,160 @@
       "title": "Chapter 6",
       "sentences": [
         {
-          "en": "When White Fang was nearly five years old, Grey Beaver took him on another great journey. They went down the Yukon River and Grey Beaver arrived at Fort Yukon in the summer of 1898. At this time, thousands of men were going up the Yukon River to Dawson City and the Klondike to look for gold. Grey Beaver knew about this. He had clothes and shoes made from animal skins with him to sell to these people. In Fort Yukon, White Fang saw white men for the first time. To begin with he did not go near these strange new gods. But he felt sure that they were different. They had more power than the Indians he knew. They too were interested in him, and what was more they did not hurt him. Only a few white men lived in Fort Yukon, but a steamer arrived every two or three days. It stopped for five or six hours, and then went away again. Many more white men came and went on the steamer. There was no work for White Fang to do. Grey Beaver was busy selling things to the white men and getting rich. So White Fang spent his time starting fights with the white men’s dogs. None of them could fight well. They made a lot of noise and ran and jumped at White Fang, but he threw them off or bit them. Then he left them for the other Indian dogs to kill. This was the right thing to do because the white gods were always angry when their dogs died in a fight.",
-          "ru": "Когда Белый Fang был почти пяти лет, Грей Бивер взял его в очередное большое путешествие. Они спустились по реке Юкон, и Грей Бивер прибыл в Форт-Юкон летом 1898 года. В это время тысячи мужчин поднимались по реке Юкон в город Дэйсон и в Клондайк, чтобы искать золото. Грей Бивер знал об этом. У него были одежда и обувь из шкур животных, которые он собирался продать этим людям. В Форт-Юкон Белый Fang впервые увидел белых людей. Сначала он не подходил к этим странным новым богам. Но он был уверен, что они разные. У них была больше сила, чем у индейцев, которых он знал. Они тоже интересовались им, и что еще более важно, они его не трогали. В Форт-Юкон жило только несколько белых мужчин, но пароход прибывал каждые два или три дня. Он останавливался на пять или шесть часов, а затем уходил снова. На пароходе приезжали и уходили еще больше белых мужчин. Для Белого Fang не было работы. Грей Бивер был занят продажей вещей белым людям и обогащением. Поэтому Белый Fang проводил свое время, затевая драки с собаками белых людей. Ни одна из них не умела хорошо драться. Они много шумели и бегали, прыгая на Белого Fang, но он сбрасывал их или кусал. Затем он оставлял их для других индейских собак, чтобы те их убили. Это было правильное дело, потому что белые боги всегда были злы, когда их собаки умирали в драке."
+          "en": "When White Fang was nearly five years old, Grey Beaver took him on another great journey.",
+          "ru": "Когда Белый Fang был почти пяти лет, Грей Бивер взял его в очередное большое путешествие."
         },
         {
-          "en": "When it happened, the men chased the Indian dogs and hit them with heavy sticks while White Fang watched. He enjoyed the fights and they were easy to start. When the dogs came off the steamer and saw him, they immediately recognized a wild and dangerous animal. And because, soon after they were born, they learned to kill wild things, they attacked him. The white men in Fort Yukon did not like the gold-hunters who came off the steamer, but they liked to take their money. And they were always happy to see the white men’s dogs chased and killed by the Indian dogs. One man liked the fights more than any of the others. As soon as he heard a steamer coming, he ran down to the dock to meet him. His name was Smith. Nobody knew his first name, but the men in the town called him ‘Beauty’ because he was not beautiful. He was a small man with large yellow eyes and big yellow teeth like fangs. He did the cooking and washed the dishes for the other men, but they did not like him. He was a coward, and like many cowards, he was a cruel man, too. Beauty Smith watched White Fang fighting, and he wanted to buy the wolf-dog. He tried to make a friend of the animal, but White Fang did not like this man. White Fang was in Grey Beaver’s camp when Beauty Smith first visited. He watched the two men talking together for a long time. The Indian did not want to sell White Fang. He was rich and did not need the money.",
-          "ru": "Когда это произошло, мужчины гоняли индейских собак и били их тяжелыми палками, наблюдая за этим Белый Fang. Ему нравились драки, и их было легко разжечь. Когда собаки вышли из парохода и увидели его, они сразу же узнали дикое и опасное животное. И потому что, вскоре после рождения, они научились убивать диких зверей, они напали на него. Белые мужчины в Форт-Юконе не любили золотоискателей, которые вышли из парохода, но им нравилось брать их деньги. И они всегда были рады видеть, как собак белых мужчин гонят и убивают индейские собаки. Один мужчина любил драки больше всех остальных. Как только он слышал, что подходит пароход, он бежал к причалу, чтобы встретить его. Его звали Смит. Никто не знал его имени, но мужчины в городе называли его «Красавчик» потому что он не был красив. Он был маленького роста с большими желтыми глазами и большими желтыми зубами, похожими на клыки. Он готовил еду и мыл посуду для других мужчин, но они его не любили. Он был трусом, и как многие трусы, он был также жестоким человеком. Красавчик Смит наблюдал за тем, как Белый Fang дрался, и захотел купить волкособаку. Он пытался подружиться с животным, но Белый Fang не любил этого человека. Белый Fang был в лагере Грея Бивера, когда Красавчик Смит впервые его посетил. Он наблюдал, как два мужчины долго разговаривают. Индеец не хотел продавать Белого Fang. Он был богат и не нуждался в деньгах."
+          "en": "They went down the Yukon River and Grey Beaver arrived at Fort Yukon in the summer of 1898.",
+          "ru": "Они спустились по реке Юкон, и Грей Бивер прибыл в Форт-Юкон летом 1898 года."
+        },
+        {
+          "en": "At this time, thousands of men were going up the Yukon River to Dawson City and the Klondike to look for gold.",
+          "ru": "В это время тысячи мужчин поднимались по реке Юкон в город Дэйсон и в Клондайк, чтобы искать золото."
+        },
+        {
+          "en": "Grey Beaver knew about this.",
+          "ru": "Грей Бивер знал об этом."
+        },
+        {
+          "en": "He had clothes and shoes made from animal skins with him to sell to these people.",
+          "ru": "У него были одежда и обувь из шкур животных, которые он собирался продать этим людям."
+        },
+        {
+          "en": "In Fort Yukon, White Fang saw white men for the first time.",
+          "ru": "В Форт-Юкон Белый Fang впервые увидел белых людей."
+        },
+        {
+          "en": "To begin with he did not go near these strange new gods.",
+          "ru": "Сначала он не подходил к этим странным новым богам."
+        },
+        {
+          "en": "But he felt sure that they were different.",
+          "ru": "Но он был уверен, что они разные."
+        },
+        {
+          "en": "They had more power than the Indians he knew.",
+          "ru": "У них была больше сила, чем у индейцев, которых он знал."
+        },
+        {
+          "en": "They too were interested in him, and what was more they did not hurt him.",
+          "ru": "Они тоже интересовались им, и что еще более важно, они его не трогали."
+        },
+        {
+          "en": "Only a few white men lived in Fort Yukon, but a steamer arrived every two or three days.",
+          "ru": "В Форт-Юкон жило только несколько белых мужчин, но пароход прибывал каждые два или три дня."
+        },
+        {
+          "en": "It stopped for five or six hours, and then went away again.",
+          "ru": "Он останавливался на пять или шесть часов, а затем уходил снова."
+        },
+        {
+          "en": "Many more white men came and went on the steamer.",
+          "ru": "На пароходе приезжали и уходили еще больше белых мужчин."
+        },
+        {
+          "en": "There was no work for White Fang to do.",
+          "ru": "Для Белого Fang не было работы."
+        },
+        {
+          "en": "Grey Beaver was busy selling things to the white men and getting rich.",
+          "ru": "Грей Бивер был занят продажей вещей белым людям и обогащением."
+        },
+        {
+          "en": "So White Fang spent his time starting fights with the white men’s dogs.",
+          "ru": "Поэтому Белый Fang проводил свое время, затевая драки с собаками белых людей."
+        },
+        {
+          "en": "None of them could fight well.",
+          "ru": "Ни одна из них не умела хорошо драться."
+        },
+        {
+          "en": "They made a lot of noise and ran and jumped at White Fang, but he threw them off or bit them.",
+          "ru": "Они много шумели и бегали, прыгая на Белого Fang, но он сбрасывал их или кусал."
+        },
+        {
+          "en": "Then he left them for the other Indian dogs to kill.",
+          "ru": "Затем он оставлял их для других индейских собак, чтобы те их убили."
+        },
+        {
+          "en": "This was the right thing to do because the white gods were always angry when their dogs died in a fight.",
+          "ru": "Это было правильное дело, потому что белые боги всегда были злы, когда их собаки умирали в драке."
+        },
+        {
+          "en": "When it happened, the men chased the Indian dogs and hit them with heavy sticks while White Fang watched.",
+          "ru": "Когда это произошло, мужчины гоняли индейских собак и били их тяжелыми палками, наблюдая за этим Белый Fang."
+        },
+        {
+          "en": "He enjoyed the fights and they were easy to start.",
+          "ru": "Ему нравились драки, и их было легко разжечь."
+        },
+        {
+          "en": "When the dogs came off the steamer and saw him, they immediately recognized a wild and dangerous animal.",
+          "ru": "Когда собаки вышли из парохода и увидели его, они сразу же узнали дикое и опасное животное."
+        },
+        {
+          "en": "And because, soon after they were born, they learned to kill wild things, they attacked him.",
+          "ru": "И потому что, вскоре после рождения, они научились убивать диких зверей, они напали на него."
+        },
+        {
+          "en": "The white men in Fort Yukon did not like the gold-hunters who came off the steamer, but they liked to take their money.",
+          "ru": "Белые мужчины в Форт-Юконе не любили золотоискателей, которые вышли из парохода, но им нравилось брать их деньги."
+        },
+        {
+          "en": "And they were always happy to see the white men’s dogs chased and killed by the Indian dogs.",
+          "ru": "И они всегда были рады видеть, как собак белых мужчин гонят и убивают индейские собаки."
+        },
+        {
+          "en": "One man liked the fights more than any of the others.",
+          "ru": "Один мужчина любил драки больше всех остальных."
+        },
+        {
+          "en": "As soon as he heard a steamer coming, he ran down to the dock to meet him.",
+          "ru": "Как только он слышал, что подходит пароход, он бежал к причалу, чтобы встретить его."
+        },
+        {
+          "en": "His name was Smith.",
+          "ru": "Его звали Смит."
+        },
+        {
+          "en": "Nobody knew his first name, but the men in the town called him ‘Beauty’ because he was not beautiful.",
+          "ru": "Никто не знал его имени, но мужчины в городе называли его «Красавчик» потому что он не был красив."
+        },
+        {
+          "en": "He was a small man with large yellow eyes and big yellow teeth like fangs.",
+          "ru": "Он был маленького роста с большими желтыми глазами и большими желтыми зубами, похожими на клыки."
+        },
+        {
+          "en": "He did the cooking and washed the dishes for the other men, but they did not like him.",
+          "ru": "Он готовил еду и мыл посуду для других мужчин, но они его не любили."
+        },
+        {
+          "en": "He was a coward, and like many cowards, he was a cruel man, too.",
+          "ru": "Он был трусом, и как многие трусы, он был также жестоким человеком."
+        },
+        {
+          "en": "Beauty Smith watched White Fang fighting, and he wanted to buy the wolf-dog.",
+          "ru": "Красавчик Смит наблюдал за тем, как Белый Fang дрался, и захотел купить волкособаку."
+        },
+        {
+          "en": "He tried to make a friend of the animal, but White Fang did not like this man.",
+          "ru": "Он пытался подружиться с животным, но Белый Fang не любил этого человека."
+        },
+        {
+          "en": "White Fang was in Grey Beaver’s camp when Beauty Smith first visited.",
+          "ru": "Белый Fang был в лагере Грея Бивера, когда Красавчик Смит впервые его посетил."
+        },
+        {
+          "en": "He watched the two men talking together for a long time.",
+          "ru": "Он наблюдал, как два мужчины долго разговаривают."
+        },
+        {
+          "en": "The Indian did not want to sell White Fang.",
+          "ru": "Индеец не хотел продавать Белого Fang."
+        },
+        {
+          "en": "He was rich and did not need the money.",
+          "ru": "Он был богат и не нуждался в деньгах."
         },
         {
           "en": "But Beauty Smith visited Grey Beaver's camp often, and there were always one or two bottles of whiskey under his coat. Grey Beaver liked the whiskey, and soon more and more of his money went on it. After a short time, he had no money left. Then Beauty Smith spoke to him again about White Fang, and persuaded Grey Beaver to sell the dog to him for more of the bottles. ‘You catch him,’ said the Indian, ‘and you can have him.’ After two days, Beauty Smith went back to Grey Beaver. ‘You catch him,” he said. White Fang trotted into the camp that evening and Grey Beaver tied a long thin piece of leather to him. The Indian sat down with a bottle of whiskey and drank for an hour before Beauty Smith arrived. The white man stood above White Fang and put out a hand to rub the animal’s head. White Fang tried to bite and Grey Beaver hit him on the head. Beauty Smith was angry and afraid. He went away and on the ground and the man took the leather and pulled Now White Fang followed him. At his home, Beauty Smith tied White Fang to a door with the leather and went to bed. White Fang waited an hour. Then he started to bite the leather. After a minute he was free, and he went back to Grey Beaver’s camp. In the morning, Grey Beaver took him back to Beauty Smith. The white man hit White Fang hard, then tied him with a thick rope.",
@@ -114,24 +1482,456 @@
       "title": "Chapter 7",
       "sentences": [
         {
-          "en": "Cherokee White Fang hated Beauty Smith more than anyone. The little man did everything he could think of to make White Fang angry. He hurt him and he laughed at him. He did this because he knew that angry dogs were the best fighters, and Smith wanted a good fighting dog. He kept White Fang in a pen, and one day, a group of men came to look at him. White Fang ran round the inside of the pen, growling and jumping up at them. Then the door of the pen opened and Beauty Smith pushed a big dog inside. White Fang immediately jumped on the dog and bit. Blood came from the dog’s neck, but it growled and tried to catch White Fang. The wolf was too fast for him. He turned and jumped, and bit the dog’s ears and face. There was more and knocked White Fang away from the dead animal before pulling it outside. Then the men began to pay him money for their bets. White Fang was a prisoner in his pen. He could not hunt or pull a sled, but he enjoyed the cruel and deadly fights. And Smith enjoyed taking money from the men who came to watch them. When the first of the snow fell, Beauty Smith took White Fang on a steamer up the Yukon River to Dawson City. There were always men round his cage on the steamer. They pushed sticks into the cage to make him growl and jump at them, then they laughed at him. This made him even angrier. When the steamer arrived at Dawson, Smith kept White Fang in the cage.",
-          "ru": "Чроки, Белый Fang ненавидел Красавчика Смита больше всех. Маленький человек делал все, что мог, чтобы разозлить Белого Фанга. Он его бил и смеялся над ним. Он делал это, потому что знал, что разъяренные собаки были лучшими бойцами, и Смит хотел хорошую боевую собаку. Он держал Белого Фанга в вольере, и однажды группа мужчин пришла посмотреть на него. Белый Фанг бегал по внутренней части вольера, рыча и прыгая на них. Затем дверь вольера открылась, и Красавчик Смит толкнул большую собаку внутрь. Белый Фанг сразу же прыгнул на собаку и укусил. Кровь вытекла из шеи собаки, но она зарычала и попыталась поймать Белого Фанга. Волк был слишком быстр для него. Он повернулся и прыгнул, укусив уши и морду собаки. Было больше, и оттолкнул Белого Фанга от мертвого животного, прежде чем вытащить его наружу. Затем мужчины начали платить ему деньги за свои ставки. Белый Фанг был заключен в тюрьму в своем вольере. Он не мог охотиться или тянуть сани, но он наслаждался жестокими и смертельными боями. И Смит получал удовольствие от того, что брал деньги у мужчин, которые приходили смотреть на них. Когда выпал первый снег, Красавчик Смит взял Белого Фанга на пароход по реке Юкон в город Дэйсон. Вокруг его клетки на пароходе всегда были мужчины. Они толкали палки в клетку, чтобы он рычал и прыгал на них, а затем смеялись над ним. Это еще больше его злило. Когда пароход прибыл в Дэйсон, Смит держал Белого Фанга в клетке."
+          "en": "Cherokee White Fang hated Beauty Smith more than anyone.",
+          "ru": "Чроки, Белый Fang ненавидел Красавчика Смита больше всех."
         },
         {
-          "en": "Men paid half a dollar in gold to see ‘The Fighting Wolf’. When White Fang tried to sleep, they pushed sticks into the cage to wake him up. Some nights, Beauty Smith took him into the woods outside the town. When morning came, a lot of men arrived. Always, one or more of them came with dogs for White Fang to fight. Usually he killed the dogs, or he chased and bit them until they were too weak to fight any more. He knew more about fighting than they did, and he was too fast and too clever for them. Then there was a fight with a lynx, and White Fang nearly died. After the lynx, there were no more animals left who could fight him. Until the spring. And a dog called Cherokee. Cherokee was a strange dog. He was short and heavy, and he belonged to a man called Tim Keenan. ‘Go to him, Cherokee!” the men shouted. ‘Eat the Fighting Wolf!’ Cherokee did not move. He was not afraid, he was lazy.  Then Tim Keenan put a hand on Cherokee’s back and began to rub him there. This made Cherokee angry, and he started to growl. The growling got louder and louder, and it made White Fang growl. Keenan pushed Cherokee, and the dog began to run. Immediately, White Fang jumped on him and bit the back of his neck. Blood came from behind Cherokee’s ear, but he made no sound. He turned and followed White Fang. Again and again White Fang jumped on Cherokee and bit him.",
-          "ru": "Мужчины платили полдоллара из золота, чтобы посмотреть на «Борца-Волка». Когда пытался спать Белый Fang, они толкали палки в клетку, чтобы разбудить его. Некоторые ночи Красавица Смит брала его в лес за городом. Когда наступало утро, прибывало много мужчин. Всегда один или несколько из них приходили с собаками, чтобы Белый Fang дрался. Обычно он убивал собак, или гонял и кусал их, пока они не становились слишком слабыми, чтобы сражаться. Он знал больше о драках, чем они, и был слишком быстр и слишком хитёр для них. Потом была драка с рысью, и Белый Fang чуть не умер. После рыси больше не осталось животных, которые могли бы сражаться с ним. До весны. И собака по имени Чероки. Чероки был странной собакой. Он был низкорослым и толстым, и принадлежал мужчине по имени Тим Кинэн. «Иди к нему, Чероки!» кричали мужчины. «Съешь Борца-Волка!» Чероки не двигался. Он не был напуган, он был ленивым. Потом Тим Кинэн положил руку на спину Чероки и начал тереть его там. Это разозлило Чероки, и он начал рычать. Рычание становилось всё громче и громче, и это заставило рычать Белого Fang. Кинэн толкнул Чероки, и собака начала бежать. Немедленно Белый Fang прыгнул на него и укусил его за затылок. Кровь вытекла из-за уха Чероки, но он не издавал ни звука. Он повернулся и последовал за Белым Fang. Снова и снова Белый Fang прыгал на Чероки и кусал его."
+          "en": "The little man did everything he could think of to make White Fang angry.",
+          "ru": "Маленький человек делал все, что мог, чтобы разозлить Белого Фанга."
         },
         {
-          "en": "Now there was blood on the dog’s face, but he did not cry out with pain. Again and again Cherokee turned and followed the wolf. He did not hurry. White Fang tried to knock Cherokee to the ground, but Cherokee was too short and heavy. Then the dog turned his head to look at the men. White Fang ran at him and tried to push him to the ground. But this time he moved too quickly and pushed too hard. He went over Cherokee’s back and crashed to the ground, his paws in the air! He got back on his feet quickly, but Cherokee attacked! He bit White Fang hard, and his teeth stayed in the wolf’s neck. White Fang ran wildly round and round, but the dog’s teeth stayed in his neck and it was bleeding. White Fang stopped when he was too tired to run any more. At first he lay on his side, but Cherokee pushed him on to his back and sat on top of him. The dog’s teeth were still in White Fang’s neck, and the wolf was getting weaker and weaker from loss of blood. The men with bets on Cherokee cheered loudly. Then Beauty Smith pushed through them and started laughing at White Fang. White Fang went wild with anger. He pulled himself up on to his feet and began to move round inside the circle of men. Round and round he went, falling and getting up on to his feet again. But soon he was too weak to get up any more. Then Beauty Smith ran to White Fang and began to kick him.",
-          "ru": "На морде собаки была кровь, но он не вопил от боли. Повторяя свои действия, Черроки поворачивался и следовал за волком. Он не торопился. Уайт Фанг пытался сбить Черроки с ног, но тот был слишком низкорослым и тяжелым. Затем собака повернула голову, чтобы посмотреть на мужчин. Уайт Фанг бросился на него и попытался сбросить с ног. Но на этот раз он слишком быстро и сильно двинулся. Он перелетел через спину Черроки и упал на землю, его лапы были в воздухе! Он быстро поднялся на ноги, но Черроки напал! Он сильно укусил Уайт Фанга, и его зубы застряли в шее волка. Уайт Фанг бегал бешено кругами, но зубы собаки остались в его шее, и он кровоточил. Уайт Фанг остановился, когда был слишком уставшим, чтобы бежать дальше. Сначала он лежал на боку, но Черроки толкнул его на спину и сел на него. Зубы собаки все еще были в шее Уайт Фанга, и волк становился все слабее и слабее от потери крови. Мужчины, которые поставили деньги на Черроки, громко зааплодировали. Затем Биути Смит пробился сквозь них и начал смеяться над Уайт Фангом. Уайт Фанг пришел в ярость. Он поднялся на ноги и начал двигаться по кругу вокруг мужчин. Круг за кругом он ходил, падая и снова поднимаясь на ноги. Но вскоре он был слишком слаб, чтобы подняться. Тогда Биути Смит бросился к Уайт Фангу и начал его бить."
+          "en": "He hurt him and he laughed at him.",
+          "ru": "Он его бил и смеялся над ним."
         },
         {
-          "en": "Suddenly, a tall young man pushed through the people ‘You coward!” he shouted, and then he punched Beauty Smith in the face. Smith fell to the ground. Next, the young man turned and called to a friend, ‘Matt, come and help me. Another man came across, and they tried to pull Cherokee off White Fang. But the dog’s teeth stayed in White Fang's neck. ‘We've got to get his mouth open, Mr Scott,” Matt said. He took a gun from his coat and put it between the dog’’s teeth. Using the gun as a lever, he opened Cherokee’s mouth. At the same time, Weedon Scott carefully pulled White Fang's neck out. ‘Take your dog! Matt told Tim Keenan. Keenan moved quickly to get his dog, and took him away. White Fang tried to get up on his feet, but he was too weak. He lay in the snow with his eyes half-shut. ‘Matt, how much does a good sled-dog cost? Scott asked. ‘Three hundred dollars,” Matt answered. ‘And how much for this one now, after the fight? Scott asked. ‘Half of that,” Matt said. Scott turned to Beauty Smith, who was on his feet again. ‘Did you hear that?” he said. ‘I'm going to take your dog, and I'm going to give you a hundred and fifty dollars for him.’ ‘I'm not selling him,” Smith said. ‘Oh yes, you are! Weedon Scott said. ‘Here's the money. Take it, or punch you again.’ After a minute, Scott finally persuaded Smith to take the money, and then he walked away.",
-          "ru": "Внезапно, высокий молодой человек прорвался сквозь толпу. «Ты трус!» — крикнул он и ударил Beauty Smith в лицо. Смит упал на землю. Затем молодой человек повернулся и позвал друга: «Мэтт, подойди и помоги мне». Другой человек подошел, и они попытались оторвать Черроки от Уайт Фанга. Но зубы собаки застряли в шее Уайт Фанга. «Нам нужно открыть его пасть, мистер Скотт», — сказал Мэтт. Он достал пистолет из куртки и положил его между зубов собаки. Используя пистолет как рычаг, он открыл пасть Черроки. В то же время Уэдон Скотт осторожно вытащил шею Уайт Фанга. «Возьми свою собаку!» — сказал Мэтт Тиму Киннену. Киннен быстро подошел, чтобы забрать свою собаку, и ушел с ней. Уайт Фанг попытался подняться на ноги, но был слишком слаб. Он лежал в снегу с полузакрытыми глазами. «Мэтт, сколько стоит хорошая ездовая собака?» — спросил Скотт. «Триста долларов», — ответил Мэтт. «А сколько стоит этот сейчас, после драки?» — спросил Скотт. «Половина от того», — сказал Мэтт. Скотт повернулся к Beauty Smith, который снова встал на ноги. «Ты слышал это?» — сказал он. «Я возьму твою собаку, и я дам тебе сто пятьдесят долларов за нее». «Я не продаю его», — сказал Смит. «О да, ты продаешь!» — сказал Уэдон Скотт. «Вот деньги. Возьми их, или я снова тебя ударю». Через минуту Скотт наконец убедил Смита взять деньги, и затем он ушел."
+          "en": "He did this because he knew that angry dogs were the best fighters, and Smith wanted a good fighting dog.",
+          "ru": "Он делал это, потому что знал, что разъяренные собаки были лучшими бойцами, и Смит хотел хорошую боевую собаку."
         },
         {
-          "en": "When White Fang was strong again, there was no pen to keep him a prisoner. At first he was afraid of Weedon Scott and Matt. When Scott tried to be friendly, White Fang bit his hand, then waited for the man-god to hurt him. But nothing happened. The next day, Scott came with a piece of meat, which he threw on the ground. White Fang smelled the meat, but looked at Scott. After a minute he ate the meat. The man-god talked to him in a quiet, kind voice. Then he put his hand on White Fang’s head and rubbed it. This was something new and strange to White Fang. But he liked it, and it was the beginning of a new life for him. In the spring, Scott went away. White Fang waited all night did not come. White Fang pined for the first time in his Matt wrote to Weedon Scott: The wolf won’t pull a sled and he won't eat. He wants to know where you are, but how can I tell him? 1 think he’s going to And then, one night, White Fang made a soft whining sound and looked up at the door. Seconds later, the door opened and Scott came in. He saw White Fang and called him. The wolf came quickly, and there was a strange light in his eyes. Scott rubbed White Fang’s head and ears. The wolf growled happily. For the first time in his life, he felt a very strong love for someone.",
-          "ru": "Когда Уайт Фанг снова окреп, его уже ничто не могло удержать в плену. Сначала он боялся Уэдона Скотта и Мэтта. Когда Скотт пытался быть дружелюбным, Уайт Фанг укусил его за руку, а затем ждал, когда этот божественный человек причинит ему боль. Но ничего не произошло. На следующий день Скотт пришел с куском мяса, который бросил на землю. Уайт Фанг почувствовал запах мяса, но смотрел на Скотта. Через минуту он съел мясо. Божественный человек говорил с ним тихим, добрым голосом. Затем он положил руку на голову Уайт Фанга и погладил его. Это было что-то новое и странное для Уайт Фанга. Но он это любил, и это было началом новой жизни для него. Весной Скотт уехал. Уайт Фанг всю ночь ждал, но он не пришел. Уайт Фанг впервые в своей жизни тосковал. Мэтт написал Уэдону Скотту: «Волк не тянет сани и не ест. Он хочет знать, где ты, но как мне это ему сказать? Я думаю, он собирается…». И вот однажды ночью Уайт Фанг издал мягкий стон и посмотрел на дверь. Через несколько секунд дверь открылась, и вошел Скотт. Он увидел Уайт Фанга и позвал его. Волк быстро подошел, и в его глазах горел странный свет. Скотт погладил голову и уши Уайт Фанга. Волк радостно зарычал. Впервые в своей жизни он почувствовал очень сильную любовь к кому-то."
+          "en": "He kept White Fang in a pen, and one day, a group of men came to look at him.",
+          "ru": "Он держал Белого Фанга в вольере, и однажды группа мужчин пришла посмотреть на него."
+        },
+        {
+          "en": "White Fang ran round the inside of the pen, growling and jumping up at them.",
+          "ru": "Белый Фанг бегал по внутренней части вольера, рыча и прыгая на них."
+        },
+        {
+          "en": "Then the door of the pen opened and Beauty Smith pushed a big dog inside.",
+          "ru": "Затем дверь вольера открылась, и Красавчик Смит толкнул большую собаку внутрь."
+        },
+        {
+          "en": "White Fang immediately jumped on the dog and bit.",
+          "ru": "Белый Фанг сразу же прыгнул на собаку и укусил."
+        },
+        {
+          "en": "Blood came from the dog’s neck, but it growled and tried to catch White Fang.",
+          "ru": "Кровь вытекла из шеи собаки, но она зарычала и попыталась поймать Белого Фанга."
+        },
+        {
+          "en": "The wolf was too fast for him.",
+          "ru": "Волк был слишком быстр для него."
+        },
+        {
+          "en": "He turned and jumped, and bit the dog’s ears and face.",
+          "ru": "Он повернулся и прыгнул, укусив уши и морду собаки."
+        },
+        {
+          "en": "There was more and knocked White Fang away from the dead animal before pulling it outside.",
+          "ru": "Было больше, и оттолкнул Белого Фанга от мертвого животного, прежде чем вытащить его наружу."
+        },
+        {
+          "en": "Then the men began to pay him money for their bets.",
+          "ru": "Затем мужчины начали платить ему деньги за свои ставки."
+        },
+        {
+          "en": "White Fang was a prisoner in his pen.",
+          "ru": "Белый Фанг был заключен в тюрьму в своем вольере."
+        },
+        {
+          "en": "He could not hunt or pull a sled, but he enjoyed the cruel and deadly fights.",
+          "ru": "Он не мог охотиться или тянуть сани, но он наслаждался жестокими и смертельными боями."
+        },
+        {
+          "en": "And Smith enjoyed taking money from the men who came to watch them.",
+          "ru": "И Смит получал удовольствие от того, что брал деньги у мужчин, которые приходили смотреть на них."
+        },
+        {
+          "en": "When the first of the snow fell, Beauty Smith took White Fang on a steamer up the Yukon River to Dawson City.",
+          "ru": "Когда выпал первый снег, Красавчик Смит взял Белого Фанга на пароход по реке Юкон в город Дэйсон."
+        },
+        {
+          "en": "There were always men round his cage on the steamer.",
+          "ru": "Вокруг его клетки на пароходе всегда были мужчины."
+        },
+        {
+          "en": "They pushed sticks into the cage to make him growl and jump at them, then they laughed at him.",
+          "ru": "Они толкали палки в клетку, чтобы он рычал и прыгал на них, а затем смеялись над ним."
+        },
+        {
+          "en": "This made him even angrier.",
+          "ru": "Это еще больше его злило."
+        },
+        {
+          "en": "When the steamer arrived at Dawson, Smith kept White Fang in the cage.",
+          "ru": "Когда пароход прибыл в Дэйсон, Смит держал Белого Фанга в клетке."
+        },
+        {
+          "en": "Men paid half a dollar in gold to see ‘The Fighting Wolf’.",
+          "ru": "Мужчины платили полдоллара из золота, чтобы посмотреть на «Борца-Волка»."
+        },
+        {
+          "en": "When White Fang tried to sleep, they pushed sticks into the cage to wake him up.",
+          "ru": "Когда пытался спать Белый Fang, они толкали палки в клетку, чтобы разбудить его."
+        },
+        {
+          "en": "Some nights, Beauty Smith took him into the woods outside the town.",
+          "ru": "Некоторые ночи Красавица Смит брала его в лес за городом."
+        },
+        {
+          "en": "When morning came, a lot of men arrived.",
+          "ru": "Когда наступало утро, прибывало много мужчин."
+        },
+        {
+          "en": "Always, one or more of them came with dogs for White Fang to fight.",
+          "ru": "Всегда один или несколько из них приходили с собаками, чтобы Белый Fang дрался."
+        },
+        {
+          "en": "Usually he killed the dogs, or he chased and bit them until they were too weak to fight any more.",
+          "ru": "Обычно он убивал собак, или гонял и кусал их, пока они не становились слишком слабыми, чтобы сражаться."
+        },
+        {
+          "en": "He knew more about fighting than they did, and he was too fast and too clever for them.",
+          "ru": "Он знал больше о драках, чем они, и был слишком быстр и слишком хитёр для них."
+        },
+        {
+          "en": "Then there was a fight with a lynx, and White Fang nearly died.",
+          "ru": "Потом была драка с рысью, и Белый Fang чуть не умер."
+        },
+        {
+          "en": "After the lynx, there were no more animals left who could fight him.",
+          "ru": "После рыси больше не осталось животных, которые могли бы сражаться с ним."
+        },
+        {
+          "en": "Until the spring.",
+          "ru": "До весны."
+        },
+        {
+          "en": "And a dog called Cherokee.",
+          "ru": "И собака по имени Чероки."
+        },
+        {
+          "en": "Cherokee was a strange dog.",
+          "ru": "Чероки был странной собакой."
+        },
+        {
+          "en": "He was short and heavy, and he belonged to a man called Tim Keenan.",
+          "ru": "Он был низкорослым и толстым, и принадлежал мужчине по имени Тим Кинэн."
+        },
+        {
+          "en": "'Go to him, Cherokee!” the men shouted.",
+          "ru": "«Иди к нему, Чероки!» кричали мужчины."
+        },
+        {
+          "en": "'Eat the Fighting Wolf!’",
+          "ru": "«Съешь Борца-Волка!»"
+        },
+        {
+          "en": "Cherokee did not move.",
+          "ru": "Чероки не двигался."
+        },
+        {
+          "en": "He was not afraid, he was lazy.",
+          "ru": "Он не был напуган, он был ленивым."
+        },
+        {
+          "en": "Then Tim Keenan put a hand on Cherokee’s back and began to rub him there.",
+          "ru": "Потом Тим Кинэн положил руку на спину Чероки и начал тереть его там."
+        },
+        {
+          "en": "This made Cherokee angry, and he started to growl.",
+          "ru": "Это разозлило Чероки, и он начал рычать."
+        },
+        {
+          "en": "The growling got louder and louder, and it made White Fang growl.",
+          "ru": "Рычание становилось всё громче и громче, и это заставило рычать Белого Fang."
+        },
+        {
+          "en": "Keenan pushed Cherokee, and the dog began to run.",
+          "ru": "Кинэн толкнул Чероки, и собака начала бежать."
+        },
+        {
+          "en": "Immediately, White Fang jumped on him and bit the back of his neck.",
+          "ru": "Немедленно Белый Fang прыгнул на него и укусил его за затылок."
+        },
+        {
+          "en": "Blood came from behind Cherokee’s ear, but he made no sound.",
+          "ru": "Кровь вытекла из-за уха Чероки, но он не издавал ни звука."
+        },
+        {
+          "en": "He turned and followed White Fang.",
+          "ru": "Он повернулся и последовал за Белым Fang."
+        },
+        {
+          "en": "Again and again White Fang jumped on Cherokee and bit him.",
+          "ru": "Снова и снова Белый Fang прыгал на Чероки и кусал его."
+        },
+        {
+          "en": "Now there was blood on the dog’s face, but he did not cry out with pain.",
+          "ru": "На морде собаки была кровь, но он не вопил от боли."
+        },
+        {
+          "en": "Again and again Cherokee turned and followed the wolf.",
+          "ru": "Повторяя свои действия, Черроки поворачивался и следовал за волком."
+        },
+        {
+          "en": "He did not hurry.",
+          "ru": "Он не торопился."
+        },
+        {
+          "en": "White Fang tried to knock Cherokee to the ground, but Cherokee was too short and heavy.",
+          "ru": "Уайт Фанг пытался сбить Черроки с ног, но тот был слишком низкорослым и тяжелым."
+        },
+        {
+          "en": "Then the dog turned his head to look at the men.",
+          "ru": "Затем собака повернула голову, чтобы посмотреть на мужчин."
+        },
+        {
+          "en": "White Fang ran at him and tried to push him to the ground.",
+          "ru": "Уайт Фанг бросился на него и попытался сбросить с ног."
+        },
+        {
+          "en": "But this time he moved too quickly and pushed too hard.",
+          "ru": "Но на этот раз он слишком быстро и сильно двинулся."
+        },
+        {
+          "en": "He went over Cherokee’s back and crashed to the ground, his paws in the air!",
+          "ru": "Он перелетел через спину Черроки и упал на землю, его лапы были в воздухе!"
+        },
+        {
+          "en": "He got back on his feet quickly, but Cherokee attacked!",
+          "ru": "Он быстро поднялся на ноги, но Черроки напал!"
+        },
+        {
+          "en": "He bit White Fang hard, and his teeth stayed in the wolf’s neck.",
+          "ru": "Он сильно укусил Уайт Фанга, и его зубы застряли в шее волка."
+        },
+        {
+          "en": "White Fang ran wildly round and round, but the dog’s teeth stayed in his neck and it was bleeding.",
+          "ru": "Уайт Фанг бегал бешено кругами, но зубы собаки остались в его шее, и он кровоточил."
+        },
+        {
+          "en": "White Fang stopped when he was too tired to run any more.",
+          "ru": "Уайт Фанг остановился, когда был слишком уставшим, чтобы бежать дальше."
+        },
+        {
+          "en": "At first he lay on his side, but Cherokee pushed him on to his back and sat on top of him.",
+          "ru": "Сначала он лежал на боку, но Черроки толкнул его на спину и сел на него."
+        },
+        {
+          "en": "The dog’s teeth were still in White Fang’s neck, and the wolf was getting weaker and weaker from loss of blood.",
+          "ru": "Зубы собаки все еще были в шее Уайт Фанга, и волк становился все слабее и слабее от потери крови."
+        },
+        {
+          "en": "The men with bets on Cherokee cheered loudly.",
+          "ru": "Мужчины, которые поставили деньги на Черроки, громко зааплодировали."
+        },
+        {
+          "en": "Then Beauty Smith pushed through them and started laughing at White Fang.",
+          "ru": "Затем Биути Смит пробился сквозь них и начал смеяться над Уайт Фангом."
+        },
+        {
+          "en": "White Fang went wild with anger.",
+          "ru": "Уайт Фанг пришел в ярость."
+        },
+        {
+          "en": "He pulled himself up on to his feet and began to move round inside the circle of men.",
+          "ru": "Он поднялся на ноги и начал двигаться по кругу вокруг мужчин."
+        },
+        {
+          "en": "Round and round he went, falling and getting up on to his feet again.",
+          "ru": "Круг за кругом он ходил, падая и снова поднимаясь на ноги."
+        },
+        {
+          "en": "But soon he was too weak to get up any more.",
+          "ru": "Но вскоре он был слишком слаб, чтобы подняться."
+        },
+        {
+          "en": "Then Beauty Smith ran to White Fang and began to kick him.",
+          "ru": "Тогда Биути Смит бросился к Уайт Фангу и начал его бить."
+        },
+        {
+          "en": "Suddenly, a tall young man pushed through the people ‘You coward!” he shouted, and then he punched Beauty Smith in the face.",
+          "ru": "Внезапно, высокий молодой человек прорвался сквозь толпу. «Ты трус!» — крикнул он и ударил Beauty Smith в лицо."
+        },
+        {
+          "en": "Smith fell to the ground.",
+          "ru": "Смит упал на землю."
+        },
+        {
+          "en": "Next, the young man turned and called to a friend, ‘Matt, come and help me.",
+          "ru": "Затем молодой человек повернулся и позвал друга: «Мэтт, подойди и помоги мне»"
+        },
+        {
+          "en": "Another man came across, and they tried to pull Cherokee off White Fang.",
+          "ru": "Другой человек подошел, и они попытались оторвать Черроки от Уайт Фанга."
+        },
+        {
+          "en": "But the dog’s teeth stayed in White Fang's neck.",
+          "ru": "Но зубы собаки застряли в шее Уайт Фанга."
+        },
+        {
+          "en": "‘We've got to get his mouth open, Mr Scott,” Matt said.",
+          "ru": "«Нам нужно открыть его пасть, мистер Скотт», — сказал Мэтт."
+        },
+        {
+          "en": "He took a gun from his coat and put it between the dog’’s teeth.",
+          "ru": "Он достал пистолет из куртки и положил его между зубов собаки."
+        },
+        {
+          "en": "Using the gun as a lever, he opened Cherokee’s mouth.",
+          "ru": "Используя пистолет как рычаг, он открыл пасть Черроки."
+        },
+        {
+          "en": "At the same time, Weedon Scott carefully pulled White Fang's neck out.",
+          "ru": "В то же время Уэдон Скотт осторожно вытащил шею Уайт Фанга."
+        },
+        {
+          "en": "‘Take your dog! Matt told Tim Keenan.",
+          "ru": "«Возьми свою собаку!» — сказал Мэтт Тиму Киннену."
+        },
+        {
+          "en": "Keenan moved quickly to get his dog, and took him away.",
+          "ru": "Киннен быстро подошел, чтобы забрать свою собаку, и ушел с ней."
+        },
+        {
+          "en": "White Fang tried to get up on his feet, but he was too weak.",
+          "ru": "Уайт Фанг попытался подняться на ноги, но был слишком слаб."
+        },
+        {
+          "en": "He lay in the snow with his eyes half-shut.",
+          "ru": "Он лежал в снегу с полузакрытыми глазами."
+        },
+        {
+          "en": "‘Matt, how much does a good sled-dog cost? Scott asked.",
+          "ru": "«Мэтт, сколько стоит хорошая ездовая собака?» — спросил Скотт."
+        },
+        {
+          "en": "‘Three hundred dollars,” Matt answered.",
+          "ru": "«Триста долларов», — ответил Мэтт."
+        },
+        {
+          "en": "‘And how much for this one now, after the fight? Scott asked.",
+          "ru": "«А сколько стоит этот сейчас, после драки?» — спросил Скотт."
+        },
+        {
+          "en": "‘Half of that,” Matt said.",
+          "ru": "«Половина от того», — сказал Мэтт."
+        },
+        {
+          "en": "Scott turned to Beauty Smith, who was on his feet again.",
+          "ru": "Скотт повернулся к Beauty Smith, который снова встал на ноги."
+        },
+        {
+          "en": "‘Did you hear that?” he said.",
+          "ru": "«Ты слышал это?» — сказал он."
+        },
+        {
+          "en": "‘I'm going to take your dog, and I'm going to give you a hundred and fifty dollars for him.’",
+          "ru": "«Я возьму твою собаку, и я дам тебе сто пятьдесят долларов за нее»"
+        },
+        {
+          "en": "‘I'm not selling him,” Smith said.",
+          "ru": "«Я не продаю его», — сказал Смит."
+        },
+        {
+          "en": "‘Oh yes, you are! Weedon Scott said.",
+          "ru": "«О да, ты продаешь!» — сказал Уэдон Скотт."
+        },
+        {
+          "en": "‘Here's the money. Take it, or punch you again.’",
+          "ru": "«Вот деньги. Возьми их, или я снова тебя ударю»"
+        },
+        {
+          "en": "After a minute, Scott finally persuaded Smith to take the money, and then he walked away.",
+          "ru": "Через минуту Скотт наконец убедил Смита взять деньги, и затем он ушел."
+        },
+        {
+          "en": "When White Fang was strong again, there was no pen to keep him a prisoner.",
+          "ru": "Когда Уайт Фанг снова окреп, его уже ничто не могло удержать в плену."
+        },
+        {
+          "en": "At first he was afraid of Weedon Scott and Matt.",
+          "ru": "Сначала он боялся Уэдона Скотта и Мэтта."
+        },
+        {
+          "en": "When Scott tried to be friendly, White Fang bit his hand, then waited for the man-god to hurt him.",
+          "ru": "Когда Скотт пытался быть дружелюбным, Уайт Фанг укусил его за руку, а затем ждал, когда этот божественный человек причинит ему боль."
+        },
+        {
+          "en": "But nothing happened.",
+          "ru": "Но ничего не произошло."
+        },
+        {
+          "en": "The next day, Scott came with a piece of meat, which he threw on the ground.",
+          "ru": "На следующий день Скотт пришел с куском мяса, который бросил на землю."
+        },
+        {
+          "en": "White Fang smelled the meat, but looked at Scott.",
+          "ru": "Уайт Фанг почувствовал запах мяса, но смотрел на Скотта."
+        },
+        {
+          "en": "After a minute he ate the meat.",
+          "ru": "Через минуту он съел мясо."
+        },
+        {
+          "en": "The man-god talked to him in a quiet, kind voice.",
+          "ru": "Божественный человек говорил с ним тихим, добрым голосом."
+        },
+        {
+          "en": "Then he put his hand on White Fang’s head and rubbed it.",
+          "ru": "Затем он положил руку на голову Уайт Фанга и погладил его."
+        },
+        {
+          "en": "This was something new and strange to White Fang.",
+          "ru": "Это было что-то новое и странное для Уайт Фанга."
+        },
+        {
+          "en": "But he liked it, and it was the beginning of a new life for him.",
+          "ru": "Но он это любил, и это было началом новой жизни для него."
+        },
+        {
+          "en": "In the spring, Scott went away.",
+          "ru": "Весной Скотт уехал."
+        },
+        {
+          "en": "White Fang waited all night did not come.",
+          "ru": "Уайт Фанг всю ночь ждал, но он не пришел."
+        },
+        {
+          "en": "White Fang pined for the first time in his Matt wrote to Weedon Scott: The wolf won’t pull a sled and he won't eat.",
+          "ru": "Уайт Фанг впервые в своей жизни тосковал. Мэтт написал Уэдону Скотту: «Волк не тянет сани и не ест."
+        },
+        {
+          "en": "He wants to know where you are, but how can I tell him?",
+          "ru": "Он хочет знать, где ты, но как мне это ему сказать?"
+        },
+        {
+          "en": "1 think he’s going to And then, one night, White Fang made a soft whining sound and looked up at the door.",
+          "ru": "Я думаю, он собирается…». И вот однажды ночью Уайт Фанг издал мягкий стон и посмотрел на дверь."
+        },
+        {
+          "en": "Seconds later, the door opened and Scott came in.",
+          "ru": "Через несколько секунд дверь открылась, и вошел Скотт."
+        },
+        {
+          "en": "He saw White Fang and called him.",
+          "ru": "Он увидел Уайт Фанга и позвал его."
+        },
+        {
+          "en": "The wolf came quickly, and there was a strange light in his eyes.",
+          "ru": "Волк быстро подошел, и в его глазах горел странный свет."
+        },
+        {
+          "en": "Scott rubbed White Fang’s head and ears.",
+          "ru": "Скотт погладил голову и уши Уайт Фанга."
+        },
+        {
+          "en": "The wolf growled happily.",
+          "ru": "Волк радостно зарычал."
+        },
+        {
+          "en": "For the first time in his life, he felt a very strong love for someone.",
+          "ru": "Впервые в своей жизни он почувствовал очень сильную любовь к кому-то."
         },
         {
           "en": "And when I went back to visit, the Wolf was in the house.",
@@ -143,12 +1943,176 @@
       "title": "Chapter 8",
       "sentences": [
         {
-          "en": "The family were sitting outside the house when White Fang ran up to Judge Scott and began growling. ‘Go away and lie down!” the judge said.  White Fang grabbed her dress with his teeth. ‘Something’s happened to Weedon!’ she said. They all got up quickly and followed White Fang to help Scott. After this, they all loved White Fang. In the second winter at Sierra Vista, Collie became more friendly with White Fang. One day they ran together in the woods like White Fang's mother Kiche and old One Eye all those years before. Around about this time, a prisoner got out of San Quentin prison. His name was Jim Hall, and he was dangerous. For days the police tried to catch him, but he was too quick and too clever for them. The women in the Scott family were afraid. ‘You sent Jim Hall to prison and he hates you for they said to Judge Scott. ‘Perhaps he’ll come here to attack you.’ The judge told them not to worry. But the women were right and he was wrong. One night, White Fang woke up and heard someone moving inside the house. He smelled a strange god and the hairs on his neck bristled. The stranger walked softly, but White Fang followed him silently to the bottom of the stairs. The stranger stopped and listened. White Fang knew that his master’s bedroom was at the top of the stairs, and he knew that he had to protect his master from this stranger.",
-          "ru": "Семья сидела снаружи дома, когда Уайт Фанг подбежал к судье Скотту и начал рычать. «Уходи и ложись!» — сказал судья. Уайт Фанг схватил ее платье зубами. «С Weedon что-то случилось!» — сказала она. Все быстро встали и последовали за Уайт Фангом, чтобы помочь Скотту. После этого они все полюбили Уайт Фанга. Вторая зима в Сиерра-Висте Collie стал более дружелюбным с Уайт Фангом. Однажды они бегали вместе в лесу, как мать Уайт Фанга Кич и старый Один Глаз много лет назад. Примерно в это время из тюрьмы Сан-Квентин сбежал заключенный. Его звали Джим Холл, и он был опасен. В течение нескольких дней полиция пыталась его поймать, но он был слишком быстр и слишком хитёр для них. Женщины из семьи Скотта были напуганы. «Ты посадил Джима Холла в тюрьму, и он ненавидит тебя за это», — сказали они судье Скотту. «Возможно, он придёт сюда, чтобы напасть на тебя». Судья сказал им не беспокоиться. Но женщины были правы, а он был неправ. Однажды ночью Уайт Фанг проснулся и услышал, как кто-то двигается внутри дома. Он почувствовал странный запах, и волосы на его шее зашевелились. Незнакомец шел тихо, но Уайт Фанг следовал за ним молча к низу лестницы. Незнакомец остановился и прислушался. Уайт Фанг знал, что спальня его хозяина находится наверху лестницы, и он знал, что должен защитить своего хозяина от этого незнакомца."
+          "en": "The family were sitting outside the house when White Fang ran up to Judge Scott and began growling.",
+          "ru": "Семья сидела снаружи дома, когда Уайт Фанг подбежал к судье Скотту и начал рычать."
         },
         {
-          "en": "As soon as the man put a foot on the stairs, White Fang sprang! The two of them crashed to the floor, and White Fang bit the man’s neck. The family woke up to the noise of crashing furniture. Soon after this there were sounds of gunshots, and a man’s scream. Then everything went quiet. Weedon Scott put on a light, then he and Judge Scott came downstairs with guns in their hands. A dead man with a bleeding neck lay at the bottom of the stairs. Judge Scott approached and looked at his face. ‘It’s Jim Hall,” he said. White Fang was lying next to the criminal with his eyes closed, and three gunshot wounds in his side. He was weak from loss of blood. White Fang did not die. He survived. He slept for many long hours, for many weeks and his wounds closed. At last after some months he got up and stood on his four legs. All the family followed him outside and watched. Very slowly, White Fang walked to the stable. Collie lay near the stable door, and six fat puppies were crawling about and playing beside in a low voice and he did not go near them. One of the women put an arm round Collie to prevent her from moving, then Weedon Scott picked up one of the little dogs and put it down next to White Fang. Collie watched and growled again. Then White Fang put his nose next to the puppy’s nose. Weedon Scott and the family laughed and cheered.",
-          "ru": "Как только мужчина ступил на ступеньки, Уайт Фанг бросился! Они оба рухнули на пол, и Уайт Фанг укусил мужчину за шею. Семья проснулась от грохота падающих предметов. Вскоре после этого раздались выстрелы, и крик мужчины. Потом все затихло. Уэдон Скотт включил свет, и он с судьей Скоттом спустились вниз с ружьями в руках. У подножия лестницы лежал мертвый мужчина с кровоточащей шеей. Судья Скотт подошел и посмотрел на его лицо. «Это Джим Холл», - сказал он. Уайт Фанг лежал рядом с преступником с закрытыми глазами и тремя пулевыми ранениями в боку. Он был слаб от потери крови. Уайт Фанг не умер. Он выжил. Он спал много-много часов, много недель, и его раны зажили. Наконец, через несколько месяцев он встал на все четыре лапы. Вся семья последовали за ним наружу и наблюдали. Очень медленно Уайт Фанг направился к конюшне. Колли лежала у двери конюшни, а шестеро толстых щенков ползали и играли рядом, тихонько, и он не подходил к ним. Одна из женщин обхватила Колли рукой, чтобы не дать ей двигаться, затем Уэдон Скотт поднял одного из маленьких щенков и положил его рядом с Уайт Фангом. Колли смотрела и снова зарычала. Тогда Уайт Фанг приложил свой нос к носу щенка. Уэдон Скотт и семья рассмеялись и зааплодировали."
+          "en": "‘Go away and lie down!” the judge said.",
+          "ru": "«Уходи и ложись!» — сказал судья."
+        },
+        {
+          "en": "White Fang grabbed her dress with his teeth.",
+          "ru": "Уайт Фанг схватил ее платье зубами."
+        },
+        {
+          "en": "‘Something’s happened to Weedon!’ she said.",
+          "ru": "«С Weedon что-то случилось!» — сказала она."
+        },
+        {
+          "en": "They all got up quickly and followed White Fang to help Scott.",
+          "ru": "Все быстро встали и последовали за Уайт Фангом, чтобы помочь Скотту."
+        },
+        {
+          "en": "After this, they all loved White Fang.",
+          "ru": "После этого они все полюбили Уайт Фанга."
+        },
+        {
+          "en": "In the second winter at Sierra Vista, Collie became more friendly with White Fang.",
+          "ru": "Вторая зима в Сиерра-Висте Collie стал более дружелюбным с Уайт Фангом."
+        },
+        {
+          "en": "One day they ran together in the woods like White Fang's mother Kiche and old One Eye all those years before.",
+          "ru": "Однажды они бегали вместе в лесу, как мать Уайт Фанга Кич и старый Один Глаз много лет назад."
+        },
+        {
+          "en": "Around about this time, a prisoner got out of San Quentin prison.",
+          "ru": "Примерно в это время из тюрьмы Сан-Квентин сбежал заключенный."
+        },
+        {
+          "en": "His name was Jim Hall, and he was dangerous.",
+          "ru": "Его звали Джим Холл, и он был опасен."
+        },
+        {
+          "en": "For days the police tried to catch him, but he was too quick and too clever for them.",
+          "ru": "В течение нескольких дней полиция пыталась его поймать, но он был слишком быстр и слишком хитёр для них."
+        },
+        {
+          "en": "The women in the Scott family were afraid.",
+          "ru": "Женщины из семьи Скотта были напуганы."
+        },
+        {
+          "en": "‘You sent Jim Hall to prison and he hates you for they said to Judge Scott.",
+          "ru": "«Ты посадил Джима Холла в тюрьму, и он ненавидит тебя за это», — сказали они судье Скотту."
+        },
+        {
+          "en": "‘Perhaps he’ll come here to attack you.’",
+          "ru": "«Возможно, он придёт сюда, чтобы напасть на тебя»."
+        },
+        {
+          "en": "The judge told them not to worry.",
+          "ru": "Судья сказал им не беспокоиться."
+        },
+        {
+          "en": "But the women were right and he was wrong.",
+          "ru": "Но женщины были правы, а он был неправ."
+        },
+        {
+          "en": "One night, White Fang woke up and heard someone moving inside the house.",
+          "ru": "Однажды ночью Уайт Фанг проснулся и услышал, как кто-то двигается внутри дома."
+        },
+        {
+          "en": "He smelled a strange god and the hairs on his neck bristled.",
+          "ru": "Он почувствовал странный запах, и волосы на его шее зашевелились."
+        },
+        {
+          "en": "The stranger walked softly, but White Fang followed him silently to the bottom of the stairs.",
+          "ru": "Незнакомец шел тихо, но Уайт Фанг следовал за ним молча к низу лестницы."
+        },
+        {
+          "en": "The stranger stopped and listened.",
+          "ru": "Незнакомец остановился и прислушался."
+        },
+        {
+          "en": "White Fang knew that his master’s bedroom was at the top of the stairs, and he knew that he had to protect his master from this stranger.",
+          "ru": "Уайт Фанг знал, что спальня его хозяина находится наверху лестницы, и он знал, что должен защитить своего хозяина от этого незнакомца."
+        },
+        {
+          "en": "As soon as the man put a foot on the stairs, White Fang sprang!",
+          "ru": "Как только мужчина ступил на ступеньки, Уайт Фанг бросился!"
+        },
+        {
+          "en": "The two of them crashed to the floor, and White Fang bit the man’s neck.",
+          "ru": "Они оба рухнули на пол, и Уайт Фанг укусил мужчину за шею."
+        },
+        {
+          "en": "The family woke up to the noise of crashing furniture.",
+          "ru": "Семья проснулась от грохота падающих предметов."
+        },
+        {
+          "en": "Soon after this there were sounds of gunshots, and a man’s scream.",
+          "ru": "Вскоре после этого раздались выстрелы, и крик мужчины."
+        },
+        {
+          "en": "Then everything went quiet.",
+          "ru": "Потом все затихло."
+        },
+        {
+          "en": "Weedon Scott put on a light, then he and Judge Scott came downstairs with guns in their hands.",
+          "ru": "Уэдон Скотт включил свет, и он с судьей Скоттом спустились вниз с ружьями в руках."
+        },
+        {
+          "en": "A dead man with a bleeding neck lay at the bottom of the stairs.",
+          "ru": "У подножия лестницы лежал мертвый мужчина с кровоточащей шеей."
+        },
+        {
+          "en": "Judge Scott approached and looked at his face.",
+          "ru": "Судья Скотт подошел и посмотрел на его лицо."
+        },
+        {
+          "en": "'It’s Jim Hall,” he said.",
+          "ru": "«Это Джим Холл», - сказал он."
+        },
+        {
+          "en": "White Fang was lying next to the criminal with his eyes closed, and three gunshot wounds in his side.",
+          "ru": "Уайт Фанг лежал рядом с преступником с закрытыми глазами и тремя пулевыми ранениями в боку."
+        },
+        {
+          "en": "He was weak from loss of blood.",
+          "ru": "Он был слаб от потери крови."
+        },
+        {
+          "en": "White Fang did not die.",
+          "ru": "Уайт Фанг не умер."
+        },
+        {
+          "en": "He survived.",
+          "ru": "Он выжил."
+        },
+        {
+          "en": "He slept for many long hours, for many weeks and his wounds closed.",
+          "ru": "Он спал много-много часов, много недель, и его раны зажили."
+        },
+        {
+          "en": "At last after some months he got up and stood on his four legs.",
+          "ru": "Наконец, через несколько месяцев он встал на все четыре лапы."
+        },
+        {
+          "en": "All the family followed him outside and watched.",
+          "ru": "Вся семья последовали за ним наружу и наблюдали."
+        },
+        {
+          "en": "Very slowly, White Fang walked to the stable.",
+          "ru": "Очень медленно Уайт Фанг направился к конюшне."
+        },
+        {
+          "en": "Collie lay near the stable door, and six fat puppies were crawling about and playing beside in a low voice and he did not go near them.",
+          "ru": "Колли лежала у двери конюшни, а шестеро толстых щенков ползали и играли рядом, тихонько, и он не подходил к ним."
+        },
+        {
+          "en": "One of the women put an arm round Collie to prevent her from moving, then Weedon Scott picked up one of the little dogs and put it down next to White Fang.",
+          "ru": "Одна из женщин обхватила Колли рукой, чтобы не дать ей двигаться, затем Уэдон Скотт поднял одного из маленьких щенков и положил его рядом с Уайт Фангом."
+        },
+        {
+          "en": "Collie watched and growled again.",
+          "ru": "Колли смотрела и снова зарычала."
+        },
+        {
+          "en": "Then White Fang put his nose next to the puppy’s nose.",
+          "ru": "Тогда Уайт Фанг приложил свой нос к носу щенка."
+        },
+        {
+          "en": "Weedon Scott and the family laughed and cheered.",
+          "ru": "Уэдон Скотт и семья рассмеялись и зааплодировали."
         }
       ]
     }
