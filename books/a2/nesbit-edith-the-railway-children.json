@@ -8,76 +8,904 @@
       "title": "Chapter 1",
       "sentences": [
         {
-          "en": "The change in their lives comes very suddenly. One minute they are all a happy family, with everything that they want. The next minute, Father has to go away — ‘on business’, Mother says. But her face is white, and the children know that it’s bad news. They have to leave their nice home in London, and go and live in a little house in the country. They are poor now, Mother says. She tries to sound happy, but her eyes are sad and worried. Roberta, Peter, and Phyllis also worry about Father, but no one can be sad all the time. A new life is beginning, with adventures around every corner.",
-          "ru": "Изменение в их жизни наступает очень внезапно. Одна минута — они все счастливая семья, с всем, что им нужно. Следующая минута — отцу приходится уехать — «по делам», говорит мать. Но ее лицо белеет, и дети понимают, что это плохие новости. Им приходится покинуть их прекрасный дом в Лондоне и переехать жить в маленький домик в деревне. Теперь они бедные, — говорит мать. Она пытается звучать радостно, но ее глаза грустны и встревожены. Роберта, Питер и Филлис также беспокоятся за отца, но никто не может быть грустным все время. Начинается новая жизнь, полная приключений за каждым углом."
+          "en": "The change in their lives comes very suddenly.",
+          "ru": "Изменение в их жизни наступает очень внезапно."
+        },
+        {
+          "en": "One minute they are all a happy family, with everything that they want.",
+          "ru": "Одна минута — они все счастливая семья, с всем, что им нужно."
+        },
+        {
+          "en": "The next minute, Father has to go away — ‘on business’, Mother says.",
+          "ru": "Следующая минута — отцу приходится уехать — «по делам», говорит мать."
+        },
+        {
+          "en": "But her face is white, and the children know that it’s bad news.",
+          "ru": "Но ее лицо белеет, и дети понимают, что это плохие новости."
+        },
+        {
+          "en": "They have to leave their nice home in London, and go and live in a little house in the country.",
+          "ru": "Им приходится покинуть их прекрасный дом в Лондоне и переехать жить в маленький домик в деревне."
+        },
+        {
+          "en": "They are poor now, Mother says.",
+          "ru": "Теперь они бедные, — говорит мать."
+        },
+        {
+          "en": "She tries to sound happy, but her eyes are sad and worried.",
+          "ru": "Она пытается звучать радостно, но ее глаза грустны и встревожены."
+        },
+        {
+          "en": "Roberta, Peter, and Phyllis also worry about Father, but no one can be sad all the time.",
+          "ru": "Роберта, Питер и Филлис также беспокоятся за отца, но никто не может быть грустным все время."
+        },
+        {
+          "en": "A new life is beginning, with adventures around every corner.",
+          "ru": "Начинается новая жизнь, полная приключений за каждым углом."
         },
         {
           "en": "And there, down the hill from their new house, is the railway, with its shining lines leading all the way back to London; and the black mouth of the tunnel, where trains come screaming out of the darkness like great wild animals . . .",
           "ru": "И там, внизу, по склону холма от их нового дома, находилась железная дорога с блестящими рельсами, уходящими прямо в Лондон; и черная пасть тоннеля, из которого поезда вырывались, вопя, из темноты, словно дикие звери..."
         },
         {
-          "en": "They were not railway children at the beginning. They lived with their father and mother in London. There were three of them. Roberta - she was always called Bobbie, and was the oldest. Next came Peter, who wanted to be an engineer when he grew up. And the youngest was Phyllis, who was always trying to be good. Mother was almost always at home, ready to play with the children, or to read to them. And she wrote stories, then read them to the children after tea. These three lucky children had everything that they needed. Pretty clothes, a warm house, and lots of toys.",
-          "ru": "Вначале они не были ребятами из железнодорожной семьи. Они жили с отцом и матерью в Лондоне. Их было трое. Роберта - ее всегда звали Бобби, и она была старшей. Затем был Питер, который хотел стать инженером, когда вырастет. А младшей была Филлис, которая всегда старалась быть хорошей. Мама почти всегда была дома, готова поиграть с детьми или почитать им. И она писала истории, а потом читала их детям после чая. У этих трех счастливых детей было все, что им нужно. Красивая одежда, теплый дом и много игрушек."
+          "en": "They were not railway children at the beginning.",
+          "ru": "Вначале они не были ребятами из железнодорожной семьи."
         },
         {
-          "en": "They also had a wonderful father who was never angry, and always ready to play a game. There were three of them — Bobbie, Peter, and Phyllis. It was Peter’s birthday, and he was ten years old. Among his presents was a toy steam engine, and it quickly became his favourite toy. But after three days, the engine went BANG! Peter was very unhappy about his broken toy. The others said he cried, but Peter said his eyes were red because he had a cold. When Father came home that day, Peter told him the sad story about his engine, and Father looked at it very carefully.",
-          "ru": "У них был замечательный отец, который никогда не злился и всегда был готов поиграть. Их было трое — Бобби, Питер и Филлис. Питеру исполнилось десять лет, и в числе его подарков был игрушечный паровозик, который быстро стал его любимой игрушкой. Но через три дня паровозик сломался. Питер был очень расстроен из-за своей сломанной игрушки. Другие говорили, что он плакал, но Питер сказал, что его глаза красные, потому что у него простуда. Когда отец вернулся домой, Питер рассказал ему грустную историю о своем паровозике, и отец внимательно его осмотрел."
+          "en": "They lived with their father and mother in London.",
+          "ru": "Они жили с отцом и матерью в Лондоне."
+        },
+        {
+          "en": "There were three of them.",
+          "ru": "Их было трое."
+        },
+        {
+          "en": "Roberta - she was always called Bobbie, and was the oldest.",
+          "ru": "Роберта - ее всегда звали Бобби, и она была старшей."
+        },
+        {
+          "en": "Next came Peter, who wanted to be an engineer when he grew up.",
+          "ru": "Затем был Питер, который хотел стать инженером, когда вырастет."
+        },
+        {
+          "en": "And the youngest was Phyllis, who was always trying to be good.",
+          "ru": "А младшей была Филлис, которая всегда старалась быть хорошей."
+        },
+        {
+          "en": "Mother was almost always at home, ready to play with the children, or to read to them.",
+          "ru": "Мама почти всегда была дома, готова поиграть с детьми или почитать им."
+        },
+        {
+          "en": "And she wrote stories, then read them to the children after tea.",
+          "ru": "И она писала истории, а потом читала их детям после чая."
+        },
+        {
+          "en": "These three lucky children had everything that they needed.",
+          "ru": "У этих трех счастливых детей было все, что им нужно."
+        },
+        {
+          "en": "Pretty clothes, a warm house, and lots of toys.",
+          "ru": "Красивая одежда, теплый дом и много игрушек."
+        },
+        {
+          "en": "They also had a wonderful father who was never angry, and always ready to play a game.",
+          "ru": "У них был замечательный отец, который никогда не злился и всегда был готов поиграть."
+        },
+        {
+          "en": "There were three of them — Bobbie, Peter, and Phyllis.",
+          "ru": "Их было трое — Бобби, Питер и Филлис."
+        },
+        {
+          "en": "It was Peter’s birthday, and he was ten years old.",
+          "ru": "Питеру исполнилось десять лет"
+        },
+        {
+          "en": "Among his presents was a toy steam engine, and it quickly became his favourite toy.",
+          "ru": "в числе его подарков был игрушечный паровозик, который быстро стал его любимой игрушкой."
+        },
+        {
+          "en": "But after three days, the engine went BANG!",
+          "ru": "Но через три дня паровозик сломался."
+        },
+        {
+          "en": "Peter was very unhappy about his broken toy.",
+          "ru": "Питер был очень расстроен из-за своей сломанной игрушки."
+        },
+        {
+          "en": "The others said he cried, but Peter said his eyes were red because he had a cold.",
+          "ru": "Другие говорили, что он плакал, но Питер сказал, что его глаза красные, потому что у него простуда."
+        },
+        {
+          "en": "When Father came home that day, Peter told him the sad story about his engine, and Father looked at it very carefully.",
+          "ru": "Когда отец вернулся домой, Питер рассказал ему грустную историю о своем паровозике, и отец внимательно его осмотрел."
         },
         {
           "en": "Mother and the children waited. ‘He wants you to go in, ma’am,’ she said. ‘I think he’s had bad news. Be ready for the worst.’ Mother went into the next room, and there was more talking. Soon after, the children heard Ruth call a taxi, then there was the sound of feet going outside and down the steps. Mother came back, and her face was white. ‘It’s time to go to bed,’ she said to the children. ‘Ruth will take you upstairs.’ ‘But, Father— began Phyllis. ‘Father’s had to go away on business,” said Mother. ‘Now, go to bed, darlings.’ Bobbie whispered, ‘It wasn’t bad news, was it?’ ‘No, darling,” said Mother. ‘I can’t tell you anything tonight. Please go now.’",
           "ru": "Мать и дети ждали. «Он хочет, чтобы вы вошли, мадам», — сказала она. «Я думаю, у него плохие новости. Будьте готовы к худшему». Мать вошла в следующую комнату, и там разговаривали. Вскоре дети услышали, как Рут вызвала такси, затем послышались шаги, идущие наружу и вниз по лестнице. Мать вернулась, и ее лицо было белым. «Время ложиться спать», — сказала она детям. «Рут отведет вас наверх». «Но папа — начала Филлис. «Папе пришлось уехать по делам», — сказала мать. «Теперь ложитесь спать, мои хорошие». Бобби прошептал: «Это не были плохие новости, правда?» «Нет, милый», — сказала мать. «Я не могу тебе ничего сказать сегодня вечером. Пожалуйста, иди сейчас."
         },
         {
-          "en": "Mother asked, “Where’s Mrs Viney?” Bobbie replied, “Who’s she?” “A woman from the village. I asked her to clean the place and make our supper,” said Mother.  The man with the cart said, “Your train was late. She’s probably gone home.” “You’ve often wanted something to happen,” said Mother. “But she has the key,” said Mother, lighting the candle again. ‘And now it has. This is an adventure, isn’t it? I told Mrs Viney to leave our supper ready. I suppose she’s put it in the other room. Let’s go and see.’ They went inside the dark house. There was a large kitchen with a stone floor, but there was no fire, and the room was cold. There was a candle on the table, and the man lit it. Then a noise seemed to come from inside the house. “It’ll be under the doorstep,” said the man. He went to look. ‘Yes, here it is.” They went inside the dark house. There was a large kitchen with a stone floor, but there was no fire, and the room was cold. There was a candle on the table, and the man lit it. Then a noise seemed to come from inside the house. “It’ll be under the doorstep,” said the man. He went to look. ‘Yes, here it is.” They looked in the other room, but found no supper. ‘What a horrible woman!’ said Mother. ‘She’s taken the money, but got us nothing to eat at all!’ “Then we can’t have any supper,” said Phyllis, unhappily. “Yes, we can,” said Mother. ‘“We can unpack one of the boxes. There’s some food from the old house.’ They found candles in the box, and the girls lit them. Then Bobbie fetched coal and wood, and lit a fire. It was a strange supper — tomatoes, potato chips, dried fruit and cake. And they drank water out of tea-cups.",
-          "ru": "Мать спросила: «Где миссис Вайни?» Бобби ответила: «Кто она?» «Женщина из деревни. Я попросила ее убрать дом и приготовить нам ужин», — сказала мать. Мужчина с телегой сказал: «Ваш поезд опоздал. Она, вероятно, уже ушла домой». «Ты часто хотела, чтобы что-то произошло», — сказала мать. «Но у нее есть ключ», — сказала мать, зажгла свечу. «И теперь это случилось. Это приключение, не так ли? Я сказала миссис Вайни оставить наш ужин готовым. Предполагаю, она положила его в другую комнату. Давайте посмотрим». Они вошли в темный дом. Там была большая кухня с каменным полом, но в ней не было огня, и комната была холодной. На столе стояла свеча, и мужчина зажег ее. Затем послышался шум, будто изнутри дома. «Она будет под дверью», — сказал мужчина. Он пошел посмотреть. «Да, вот она». Они вошли в темный дом. Там была большая кухня с каменным полом, но в ней не было огня, и комната была холодной. На столе стояла свеча, и мужчина зажег ее. Затем послышался шум, будто изнутри дома. «Она будет под дверью», — сказал мужчина. Он пошел посмотреть. «Да, вот она». Они посмотрели в другую комнату, но не нашли ужина. «Какая ужасная женщина!» — сказала мать. «Она забрала деньги, но не дала нам ничего поесть!» «Тогда у нас не будет ужина», — сказала Филлис, грустно. «Да, мы можем», — сказала мать. «Мы можем вскрыть один из ящиков. В нем есть еда из старого дома». Они нашли свечи в ящике, и девочки зажгли их. Затем Бобби принесла уголь и дрова и разжигала огонь. Это был странный ужин — помидоры, картофельные чипсы, сушеные фрукты и торт. И они пили воду из чашек для чая."
+          "en": "Mother asked, “Where’s Mrs Viney?”",
+          "ru": "Мать спросила: «Где миссис Вайни?»"
         },
         {
-          "en": "After supper, they put sheets and blankets on the beds, then Mother went to her own room. There was a candle on the table, and the man lit it. Very early next morning, Bobbie pulled Phyllis’s hair to wake her. ‘Wake up!’ she said. “‘We’re in the new house, don’t you remember?’ They wanted to surprise their mother and get the breakfast ready, but first they went to look outside. The house seemed to stand in a field near the top of a hill, and they could see a long way. “This place is much prettier than our house in London,’ said Phyllis. They saw the railway line at the bottom of the hill, and the big black opening of a tunnel. Further away, they could see a high bridge between the hills, but the station was too far away to see. ‘Let’s go and look at the railway,” said Peter. ‘Perhaps there are trains passing.’ “We can see them from here,’ said Bobbie. So they sat down on a big, flat, comfortable stone in the grass. And when Mother came to look for them at eight o’clock, they were asleep in the sun. ‘I've found another room,” Mother told them. “The door is in the kitchen. Last night, we thought it was a cupboard.’ There was a table in the little square room, and on the table was their supper. All day, they helped Mother to unpack and arrange everything in the rooms.",
-          "ru": "После ужина они постелили простыни и одеяла на кровати, затем мать ушла в свою комнату. На столе горела свеча, и мужчина зажег ее. Очень рано утром Бобби потянула за волосы Филлис, чтобы разбудить ее. «Проснись!» - сказала она. «Мы в новом доме, не помнишь?» Они хотели удивить мать и приготовить завтрак, но сначала пошли посмотреть наружу. Дом казался стоящим на поле у самого верха холма, и они могли видеть далеко. «Это место гораздо красивее нашего дома в Лондоне», - сказала Филлис. Они увидели железнодорожные пути внизу холма и большое черное отверстие тоннеля. Вдали они могли увидеть высокий мост между холмами, но вокзал был слишком далеко, чтобы его было видно. «Давай пойдем посмотреть на железную дорогу», - сказал Питер. «Может быть, там проезжают поезда». «Мы можем видеть их отсюда», - сказала Бобби. Так они уселись на большой, плоский, удобный камень в траве. И когда мать пришла их искать в восемь часов, они спали на солнце. «Я нашла еще одну комнату», - сказала им мать. «Дверь находится на кухне. Вчера вечером мы думали, что это шкаф». В маленькой квадратной комнате стоял стол, и на столе был их ужин. В течение всего дня они помогали матери распаковать и разложить все вещи в комнатах."
+          "en": "Bobbie replied, “Who’s she?”",
+          "ru": "Бобби ответила: «Кто она?»"
+        },
+        {
+          "en": "\"A woman from the village. I asked her to clean the place and make our supper,\" said Mother.",
+          "ru": "\"Женщина из деревни. Я попросила ее убрать дом и приготовить нам ужин\", — сказала мать."
+        },
+        {
+          "en": "The man with the cart said, “Your train was late. She’s probably gone home.”",
+          "ru": "Мужчина с телегой сказал: «Ваш поезд опоздал. Она, вероятно, уже ушла домой»."
+        },
+        {
+          "en": "\"You’ve often wanted something to happen,\" said Mother.",
+          "ru": "\"Ты часто хотела, чтобы что-то произошло\", — сказала мать."
+        },
+        {
+          "en": "\"But she has the key,\" said Mother, lighting the candle again.",
+          "ru": "\"Но у нее есть ключ\", — сказала мать, зажгла свечу."
+        },
+        {
+          "en": "‘And now it has. This is an adventure, isn’t it? I told Mrs Viney to leave our supper ready. I suppose she’s put it in the other room. Let’s go and see.’",
+          "ru": "«И теперь это случилось. Это приключение, не так ли? Я сказала миссис Вайни оставить наш ужин готовым. Предполагаю, она положила его в другую комнату. Давайте посмотрим»."
+        },
+        {
+          "en": "They went inside the dark house.",
+          "ru": "Они вошли в темный дом."
+        },
+        {
+          "en": "There was a large kitchen with a stone floor, but there was no fire, and the room was cold.",
+          "ru": "Там была большая кухня с каменным полом, но в ней не было огня, и комната была холодной."
+        },
+        {
+          "en": "There was a candle on the table, and the man lit it.",
+          "ru": "На столе стояла свеча, и мужчина зажег ее."
+        },
+        {
+          "en": "Then a noise seemed to come from inside the house.",
+          "ru": "Затем послышался шум, будто изнутри дома."
+        },
+        {
+          "en": "\"It’ll be under the doorstep,\" said the man.",
+          "ru": "\"Она будет под дверью\", — сказал мужчина."
+        },
+        {
+          "en": "He went to look.",
+          "ru": "Он пошел посмотреть."
+        },
+        {
+          "en": "‘Yes, here it is.”",
+          "ru": "«Да, вот она»."
+        },
+        {
+          "en": "They went inside the dark house.",
+          "ru": "Они вошли в темный дом."
+        },
+        {
+          "en": "There was a large kitchen with a stone floor, but there was no fire, and the room was cold.",
+          "ru": "Там была большая кухня с каменным полом, но в ней не было огня, и комната была холодной."
+        },
+        {
+          "en": "There was a candle on the table, and the man lit it.",
+          "ru": "На столе стояла свеча, и мужчина зажег ее."
+        },
+        {
+          "en": "Then a noise seemed to come from inside the house.",
+          "ru": "Затем послышался шум, будто изнутри дома."
+        },
+        {
+          "en": "\"It’ll be under the doorstep,\" said the man.",
+          "ru": "\"Она будет под дверью\", — сказал мужчина."
+        },
+        {
+          "en": "He went to look.",
+          "ru": "Он пошел посмотреть."
+        },
+        {
+          "en": "‘Yes, here it is.”",
+          "ru": "«Да, вот она»."
+        },
+        {
+          "en": "They looked in the other room, but found no supper.",
+          "ru": "Они посмотрели в другую комнату, но не нашли ужина."
+        },
+        {
+          "en": "‘What a horrible woman!’ said Mother.",
+          "ru": "«Какая ужасная женщина!» — сказала мать."
+        },
+        {
+          "en": "‘She’s taken the money, but got us nothing to eat at all!’",
+          "ru": "«Она забрала деньги, но не дала нам ничего поесть!»"
+        },
+        {
+          "en": "\"Then we can’t have any supper,\" said Phyllis, unhappily.",
+          "ru": "«Тогда у нас не будет ужина», — сказала Филлис, грустно."
+        },
+        {
+          "en": "\"Yes, we can,\" said Mother.",
+          "ru": "«Да, мы можем», — сказала мать."
+        },
+        {
+          "en": "‘“We can unpack one of the boxes. There’s some food from the old house.’",
+          "ru": "«Мы можем вскрыть один из ящиков. В нем есть еда из старого дома»."
+        },
+        {
+          "en": "They found candles in the box, and the girls lit them.",
+          "ru": "Они нашли свечи в ящике, и девочки зажгли их."
+        },
+        {
+          "en": "Then Bobbie fetched coal and wood, and lit a fire.",
+          "ru": "Затем Бобби принесла уголь и дрова и разжигала огонь."
+        },
+        {
+          "en": "It was a strange supper — tomatoes, potato chips, dried fruit and cake.",
+          "ru": "Это был странный ужин — помидоры, картофельные чипсы, сушеные фрукты и торт."
+        },
+        {
+          "en": "And they drank water out of tea-cups.",
+          "ru": "И они пили воду из чашек для чая."
+        },
+        {
+          "en": "After supper, they put sheets and blankets on the beds, then Mother went to her own room.",
+          "ru": "После ужина они постелили простыни и одеяла на кровати, затем мать ушла в свою комнату."
+        },
+        {
+          "en": "There was a candle on the table, and the man lit it.",
+          "ru": "На столе горела свеча, и мужчина зажег ее."
+        },
+        {
+          "en": "Very early next morning, Bobbie pulled Phyllis’s hair to wake her.",
+          "ru": "Очень рано утром Бобби потянула за волосы Филлис, чтобы разбудить ее."
+        },
+        {
+          "en": "'Wake up!' she said.",
+          "ru": "«Проснись!» - сказала она."
+        },
+        {
+          "en": "\"‘We’re in the new house, don’t you remember?’",
+          "ru": "«Мы в новом доме, не помнишь?»"
+        },
+        {
+          "en": "They wanted to surprise their mother and get the breakfast ready, but first they went to look outside.",
+          "ru": "Они хотели удивить мать и приготовить завтрак, но сначала пошли посмотреть наружу."
+        },
+        {
+          "en": "The house seemed to stand in a field near the top of a hill, and they could see a long way.",
+          "ru": "Дом казался стоящим на поле у самого верха холма, и они могли видеть далеко."
+        },
+        {
+          "en": "\"This place is much prettier than our house in London,’ said Phyllis.",
+          "ru": "«Это место гораздо красивее нашего дома в Лондоне», - сказала Филлис."
+        },
+        {
+          "en": "They saw the railway line at the bottom of the hill, and the big black opening of a tunnel.",
+          "ru": "Они увидели железнодорожные пути внизу холма и большое черное отверстие тоннеля."
+        },
+        {
+          "en": "Further away, they could see a high bridge between the hills, but the station was too far away to see.",
+          "ru": "Вдали они могли увидеть высокий мост между холмами, но вокзал был слишком далеко, чтобы его было видно."
+        },
+        {
+          "en": "'Let’s go and look at the railway,” said Peter.",
+          "ru": "«Давай пойдем посмотреть на железную дорогу», - сказал Питер."
+        },
+        {
+          "en": "'Perhaps there are trains passing.’",
+          "ru": "«Может быть, там проезжают поезда»."
+        },
+        {
+          "en": "\"We can see them from here,’ said Bobbie.",
+          "ru": "«Мы можем видеть их отсюда», - сказала Бобби."
+        },
+        {
+          "en": "So they sat down on a big, flat, comfortable stone in the grass.",
+          "ru": "Так они уселись на большой, плоский, удобный камень в траве."
+        },
+        {
+          "en": "And when Mother came to look for them at eight o’clock, they were asleep in the sun.",
+          "ru": "И когда мать пришла их искать в восемь часов, они спали на солнце."
+        },
+        {
+          "en": "'I've found another room,” Mother told them.",
+          "ru": "«Я нашла еще одну комнату», - сказала им мать."
+        },
+        {
+          "en": "\"The door is in the kitchen. Last night, we thought it was a cupboard.’",
+          "ru": "«Дверь находится на кухне. Вчера вечером мы думали, что это шкаф»."
+        },
+        {
+          "en": "There was a table in the little square room, and on the table was their supper.",
+          "ru": "В маленькой квадратной комнате стоял стол, и на столе был их ужин."
+        },
+        {
+          "en": "All day, they helped Mother to unpack and arrange everything in the rooms.",
+          "ru": "В течение всего дня они помогали матери распаковать и разложить все вещи в комнатах."
         },
         {
           "en": "It was late in the afternoon when Mother said, ‘That’s enough work for today. I’ll go and lie down for an hour, before supper.’ The children looked at each other. ‘Cold meat and apple pie for breakfast!” laughed Peter. ‘Where shall we go?’ said Bobbie, although she already knew the answer. But their supper made a wonderful breakfast. “To the railway, of course!’ cried Peter.  At the bottom of the hill there was a wooden fence. And there was the railway, with its shining lines, telegraph wires and posts, and signals. They all climbed on to the top of the fence. Suddenly, they heard a noise, which grew louder every second. They looked along the line towards the dark opening of the tunnel. The next moment, the railway lines began to shake and a train came screaming out of the tunnel. ‘Oh!’ said Bobbie, when it had gone. ‘It was like a great wild animal going by!’ ‘It was very exciting!” said Peter. ‘I wonder if it was going to London,’ said Bobbie. ‘London is where Father is.’ ‘Let’s go down to the station and find out,’ said Peter. They walked along the edge of the line, beneath the telegraph wires, to the station.",
           "ru": "Поздним вечером мать сказала: «На сегодня достаточно работы. Я пойду полежать на час, перед ужином». Дети посмотрели друг на друга. «Холодное мясо и яблочный пирог на завтрак!» рассмеялся Петя. «Куда мы пойдем?» спросила Бобби, хотя уже знала ответ. Но их ужин превратился в чудесный завтрак. «Конечно же, на железную дорогу!» воскликнул Петя. Внизу холма была деревянная ограда. И там была железная дорога, с ее блестящими рельсами, телеграфными проводами и столбами, и сигналами. Все они забрались наверх ограды. Внезапно они услышали шум, который становился все громче каждую секунду. Они посмотрели по направлению к темной проходке тоннеля. В следующее мгновение рельсы начали дрожать, и поезд выскочил из тоннеля с пронзительным свистом. «О!» — воскликнула Бобби, когда поезд проехал. «Это было как дикое животное, проносящееся мимо!» «Это было очень волнительно!» — сказал Петя. «Интересно, ехал ли он в Лондон?» — спросила Бобби. «Лондон — там, где папа». «Давай пойдем на станцию и узнаем», — сказал Петя. Они шли вдоль края пути, под телеграфными проводами, к станции."
         },
         {
-          "en": "They went up on to the platform, and took a quick look into the Porter’s room. Inside, the Porter was half asleep behind a newspaper. There were a great many railway lines at the station. On one side of the big station yard was a large heap of coal, which the steam trains used for their engines. There was a white line on the wall behind, near the top of the heap. Later, when the Porter came out on to the platform, Peter asked about the white line. ‘It’s to show how much coal there is in the heap,’ said the Porter. ‘So we shall know if anybody steals some.’ The Porter was smiling, and Peter thought he was a nice, friendly person. And there was the railway, with its shining lines, telegraph wires and posts, and signals. The children laughed silently and said nothing. And so the days passed. The children did not go to school now, and Mother spent every day in her room, writing stories. Sometimes she managed to sell a story to a magazine, and then there were cakes for tea. But then came the awful night when the Station Master was waiting for Peter in the station yard. He watched Peter climb on to the large heap of coal by the wall and start to fill",
-          "ru": "Они поднялись на платформу и быстро заглянули в комнату Портье. Внутри Портье спал, прикрывшись газетой. На станции было множество железнодорожных путей. С одной стороны большой станции находилась большая куча угля, которую паровозы использовали для своих двигателей. На стене позади, у самого верха кучи, была белая линия. Позже, когда Портье вышел на платформу, Питер спросил его о белой линии. «Это показывает, сколько угля в куче», — сказал Портье. «Так мы узнаем, если кто-нибудь украдет немного. Портье улыбался, и Питер подумал, что он приятный и дружелюбный человек. И вот была железная дорога с ее блестящими путями, телеграфными проводами и столбами, а также сигналами. Дети молча засмеялись и ничего не сказали. И так прошли дни. Дети больше не ходили в школу, а Мать проводила каждый день в своей комнате, сочиняя истории. Иногда ей удавалось продать историю в журнал, и тогда на чай были пирожные. Но вот наступила ужасная ночь, когда начальник станции ждал Питера на станции. Он наблюдал, как Питер забирается на большую кучу угля у стены и начинает ее заполнять"
+          "en": "They went up on to the platform, and took a quick look into the Porter’s room.",
+          "ru": "Они поднялись на платформу и быстро заглянули в комнату Портье."
         },
         {
-          "en": "The children did not forget their father, but they did not talk about him much because they knew that Mother was unhappy. Several times, she had told them that they were poor now. But it was difficult to believe this because there was always enough to eat, and they wore the same nice clothes. But then there were three wet days, when the rain came down, and it was very cold. ‘Can we light a fire?’ asked Bobbie. ‘We can’t have fires in June,’ said Mother. ‘Coal is very expensive.’ After tea, Peter told his sisters, ‘I have an idea. I'll tell you about it later, when I know if it’s a good one.’ And two nights later, Peter said to the girls, ‘Come and help me.’ On the hill, just above the station, there were some big stones in the grass. Between the stones, the girls saw a small heap of coal. ‘I found it,” said Peter. ‘Help me carry it up to the house.’ After three journeys up the hill, the coal was added to the heap by the back door of the house. The children told nobody. A week later, Mrs Viney looked at the heap by the back door and said, ‘There’s more coal here than I thought there was.’ ‘I’m not a thief,” said Peter, but he did not sound very sure about it.",
-          "ru": "Дети не забывали отца, но они мало о нем говорили, потому что знали, что мать несчастна. Несколько раз она говорила им, что они теперь бедные. Но это было трудно поверить, потому что всегда было достаточно еды, и они носили те же хорошие вещи. Но потом наступили три дождливых дня, когда лил дождь, и было очень холодно. — Можно развести огонь? — спросила Бобби. — В июне мы не можем разводить огонь, — сказала мать. — Уголь очень дорогой. После чая Петя сказал своим сестрам: — У меня есть идея. Я расскажу вам о ней позже, когда узнаю, хорошая ли она. И через два вечера Петя сказал девочкам: — Помогите мне. На холме, прямо над станцией, были большие камни в траве. Между камнями девочки увидели небольшой кучу угля. — Я нашел его, — сказал Петя. — Помогите мне донести его до дома. После трех походов на холм уголь был добавлен к куче у задней двери дома. Дети никому не сказали. Через неделю миссис Вайни посмотрела на кучу у задней двери и сказала: — Здесь больше угля, чем я думала. — Я не вор, — сказал Петя, но он не звучал очень уверенно."
+          "en": "Inside, the Porter was half asleep behind a newspaper.",
+          "ru": "Внутри Портье спал, прикрывшись газетой."
         },
         {
-          "en": "Peter was sent to fetch the doctor. ‘Good morning,’ said Peter. ‘I expect you want to be nurse,” Dr Forrest said to Bobbie, after he had seen Mother. ‘Your mother is ill and must stay in bed. I’ll send some medicine for her, but she will need fruit and milk, and some other special things that I’ll write down on a piece of paper for you.’ When the doctor had gone, Bobbie showed Mother the piece of paper. Mother tried to laugh. ‘Impossible!’ she said. ‘We can’t buy all those things! We’re poor, remember?’ Later, the children talked together. ‘Mother must have those things,” said Bobbie. ‘The doctor said so. How can we get them for her? Think, everybody, just as hard as you can.’ They did think. And later, when Bobbie was sitting with Mother, the other two were busy with a white sheet, some black paint and a paint brush. The next morning, the 9.15 came out of the tunnel and the old gentleman put down his newspaper, ready to wave at the three children. But this morning there was only one child. It was Peter. Peter was showing him the large white sheet that was fixed to the fence.",
-          "ru": "Петра отправили за доктором. — Доброе утро, — сказал Петр. — Думаю, вы хотите быть медсестрой, — сказал доктор Форест Боби, после того как осмотрел Мать. — Ваша мать больна и должна лежать в постели. Я пришлю ей лекарства, но ей понадобятся фрукты, молоко и некоторые другие специальные вещи, которые я запишу на этом листе для вас. Когда доктор ушел, Боби показал Матери лист. Мать попыталась улыбнуться. — Невозможно! — сказала она. — Мы не можем купить все эти вещи! Мы бедные, помните? Позже дети поговорили вместе. — Маме нужны эти вещи, — сказала Боби. — Доктор сказал об этом. Как мы можем достать их для нее? Подумайте, все, как можно усерднее. Они подумали. И позже, когда Боби сидела с Матерью, другие двое были заняты белым листом, черной краской и кисточкой. На следующее утро 9.15 выехал из тоннеля, и старый господин положил газету, готовясь махнуть трем детям. Но сегодня утром был только один ребенок. Это был Петр. Петр показывал ему большой белый лист, который был прикреплен к забору."
+          "en": "There were a great many railway lines at the station.",
+          "ru": "На станции было множество железнодорожных путей."
         },
         {
-          "en": "On the sheet were thick black letters that ‘I thought I was going to miss you!’ she shouted, and read: LOOK OUT AT THE STATION. pushed a letter into his hand, through the window, as the train moved away.  A lot of people did look out at the station, but they saw nothing strange. But as the train was getting ready to leave, the old gentleman saw Phyllis running towards him. The old gentleman sat back in his seat and opened the letter. This is what he read: Dear Mr (we do not know your name), Mother is ill and the doctor says we must give her these things at the end of the letter, but we haven’t got enough money to get them. We do not know anybody here except you, because Father is away and we do not know his address. Father will pay you, or if he has lost all his money, Peter will pay you when he is a man. We promise it. Please give the things to the Station Master, because we do not know which train you come back on. Tell him the things are for Peter, the boy who was sorry about the coal, then he will understand. Bobbie Phyllis Peter  Written below the letter were all the things the doctor had ordered, and the old gentleman read through them. His eyes opened wide with surprise, but he smiled. At about six o’clock that evening, there was a knock at the back door.",
-          "ru": "На листе были толстые черные буквы, которые она крикнула: «Я думала, что пропущу вас!» и прочитала: «ВНИМАНИЕ НА ПLATФОРМЕ». Она всунула письмо в его руку, через окно, когда поезд уходил. Много людей смотрели на станцию, но они ничего странного не видели. Но когда поезд собирался уехать, старый господин увидел, как Филлис бежит к нему. Старый господин сел обратно на свое место и открыл письмо. Вот что он прочитал: «Уважаемый господин (мы не знаем вашего имени), Мама больна, и доктор сказал, что нам нужно дать ей эти вещи в конце письма, но у нас недостаточно денег, чтобы их купить. Мы не знаем никого здесь, кроме вас, потому что отец уехал, и мы не знаем его адреса. Отец заплатит вам, или если он потерял все деньги, Петя заплатит вам, когда станет мужчиной. Мы обещаем. Пожалуйста, передайте вещи начальнику станции, потому что мы не знаем, на каком поезде вы вернетесь. Скажите ему, что вещи для Питера, мальчика, который был расстроен из-за угля, тогда он поймет. Бобби Филлис Петя  Под письмом были перечислены все вещи, которые доктор прописал, и старый господин прочитал их. Его глаза широко раскрылись от удивления, но он улыбнулся. Около шести часов вечера раздался стук в заднюю дверь."
+          "en": "On one side of the big station yard was a large heap of coal, which the steam trains used for their engines.",
+          "ru": "С одной стороны большой станции находилась большая куча угля, которую паровозы использовали для своих двигателей."
+        },
+        {
+          "en": "There was a white line on the wall behind, near the top of the heap.",
+          "ru": "На стене позади, у самого верха кучи, была белая линия."
+        },
+        {
+          "en": "Later, when the Porter came out on to the platform, Peter asked about the white line.",
+          "ru": "Позже, когда Портье вышел на платформу, Питер спросил его о белой линии."
+        },
+        {
+          "en": "'It’s to show how much coal there is in the heap,' said the Porter.",
+          "ru": "«Это показывает, сколько угля в куче», — сказал Портье."
+        },
+        {
+          "en": "'So we shall know if anybody steals some.'",
+          "ru": "«Так мы узнаем, если кто-нибудь украдет немного."
+        },
+        {
+          "en": "The Porter was smiling, and Peter thought he was a nice, friendly person.",
+          "ru": "Портье улыбался, и Питер подумал, что он приятный и дружелюбный человек."
+        },
+        {
+          "en": "And there was the railway, with its shining lines, telegraph wires and posts, and signals.",
+          "ru": "И вот была железная дорога с ее блестящими путями, телеграфными проводами и столбами, а также сигналами."
+        },
+        {
+          "en": "The children laughed silently and said nothing.",
+          "ru": "Дети молча засмеялись и ничего не сказали."
+        },
+        {
+          "en": "And so the days passed.",
+          "ru": "И так прошли дни."
+        },
+        {
+          "en": "The children did not go to school now, and Mother spent every day in her room, writing stories.",
+          "ru": "Дети больше не ходили в школу, а Мать проводила каждый день в своей комнате, сочиняя истории."
+        },
+        {
+          "en": "Sometimes she managed to sell a story to a magazine, and then there were cakes for tea.",
+          "ru": "Иногда ей удавалось продать историю в журнал, и тогда на чай были пирожные."
+        },
+        {
+          "en": "But then came the awful night when the Station Master was waiting for Peter in the station yard.",
+          "ru": "Но вот наступила ужасная ночь, когда начальник станции ждал Питера на станции."
+        },
+        {
+          "en": "He watched Peter climb on to the large heap of coal by the wall and start to fill",
+          "ru": "Он наблюдал, как Питер забирается на большую кучу угля у стены и начинает ее заполнять"
+        },
+        {
+          "en": "The children did not forget their father, but they did not talk about him much because they knew that Mother was unhappy.",
+          "ru": "Дети не забывали отца, но они мало о нем говорили, потому что знали, что мать несчастна."
+        },
+        {
+          "en": "Several times, she had told them that they were poor now.",
+          "ru": "Несколько раз она говорила им, что они теперь бедные."
+        },
+        {
+          "en": "But it was difficult to believe this because there was always enough to eat, and they wore the same nice clothes.",
+          "ru": "Но это было трудно поверить, потому что всегда было достаточно еды, и они носили те же хорошие вещи."
+        },
+        {
+          "en": "But then there were three wet days, when the rain came down, and it was very cold.",
+          "ru": "Но потом наступили три дождливых дня, когда лил дождь, и было очень холодно."
+        },
+        {
+          "en": "‘Can we light a fire?’ asked Bobbie.",
+          "ru": "— Можно развести огонь? — спросила Бобби."
+        },
+        {
+          "en": "‘We can’t have fires in June,’ said Mother.",
+          "ru": "— В июне мы не можем разводить огонь, — сказала мать."
+        },
+        {
+          "en": "‘Coal is very expensive.’",
+          "ru": "— Уголь очень дорогой."
+        },
+        {
+          "en": "After tea, Peter told his sisters, ‘I have an idea. I'll tell you about it later, when I know if it’s a good one.’",
+          "ru": "После чая Петя сказал своим сестрам: — У меня есть идея. Я расскажу вам о ней позже, когда узнаю, хорошая ли она."
+        },
+        {
+          "en": "And two nights later, Peter said to the girls, ‘Come and help me.’",
+          "ru": "И через два вечера Петя сказал девочкам: — Помогите мне."
+        },
+        {
+          "en": "On the hill, just above the station, there were some big stones in the grass.",
+          "ru": "На холме, прямо над станцией, были большие камни в траве."
+        },
+        {
+          "en": "Between the stones, the girls saw a small heap of coal.",
+          "ru": "Между камнями девочки увидели небольшой кучу угля."
+        },
+        {
+          "en": "‘I found it,” said Peter.",
+          "ru": "— Я нашел его, — сказал Петя."
+        },
+        {
+          "en": "‘Help me carry it up to the house.’",
+          "ru": "— Помогите мне донести его до дома."
+        },
+        {
+          "en": "After three journeys up the hill, the coal was added to the heap by the back door of the house.",
+          "ru": "После трех походов на холм уголь был добавлен к куче у задней двери дома."
+        },
+        {
+          "en": "The children told nobody.",
+          "ru": "Дети никому не сказали."
+        },
+        {
+          "en": "A week later, Mrs Viney looked at the heap by the back door and said, ‘There’s more coal here than I thought there was.’",
+          "ru": "Через неделю миссис Вайни посмотрела на кучу у задней двери и сказала: — Здесь больше угля, чем я думала."
+        },
+        {
+          "en": "‘I’m not a thief,” said Peter, but he did not sound very sure about it.",
+          "ru": "— Я не вор, — сказал Петя, но он не звучал очень уверенно."
+        },
+        {
+          "en": "Peter was sent to fetch the doctor.",
+          "ru": "Петра отправили за доктором."
+        },
+        {
+          "en": "‘Good morning,’ said Peter.",
+          "ru": "— Доброе утро, — сказал Петр."
+        },
+        {
+          "en": "‘I expect you want to be nurse,” Dr Forrest said to Bobbie, after he had seen Mother.",
+          "ru": "— Думаю, вы хотите быть медсестрой, — сказал доктор Форест Боби, после того как осмотрел Мать."
+        },
+        {
+          "en": "‘Your mother is ill and must stay in bed. I’ll send some medicine for her, but she will need fruit and milk, and some other special things that I’ll write down on a piece of paper for you.’",
+          "ru": "— Ваша мать больна и должна лежать в постели. Я пришлю ей лекарства, но ей понадобятся фрукты, молоко и некоторые другие специальные вещи, которые я запишу на этом листе для вас."
+        },
+        {
+          "en": "When the doctor had gone, Bobbie showed Mother the piece of paper.",
+          "ru": "Когда доктор ушел, Боби показал Матери лист."
+        },
+        {
+          "en": "Mother tried to laugh.",
+          "ru": "Мать попыталась улыбнуться."
+        },
+        {
+          "en": "‘Impossible!’ she said.",
+          "ru": "— Невозможно! — сказала она."
+        },
+        {
+          "en": "‘We can’t buy all those things! We’re poor, remember?’",
+          "ru": "— Мы не можем купить все эти вещи! Мы бедные, помните?"
+        },
+        {
+          "en": "Later, the children talked together.",
+          "ru": "Позже дети поговорили вместе."
+        },
+        {
+          "en": "‘Mother must have those things,” said Bobbie.",
+          "ru": "— Маме нужны эти вещи, — сказала Боби."
+        },
+        {
+          "en": "‘The doctor said so. How can we get them for her? Think, everybody, just as hard as you can.’",
+          "ru": "— Доктор сказал об этом. Как мы можем достать их для нее? Подумайте, все, как можно усерднее."
+        },
+        {
+          "en": "They did think. And later, when Bobbie was sitting with Mother, the other two were busy with a white sheet, some black paint and a paint brush.",
+          "ru": "Они подумали. И позже, когда Боби сидела с Матерью, другие двое были заняты белым листом, черной краской и кисточкой."
+        },
+        {
+          "en": "The next morning, the 9.15 came out of the tunnel and the old gentleman put down his newspaper, ready to wave at the three children.",
+          "ru": "На следующее утро 9.15 выехал из тоннеля, и старый господин положил газету, готовясь махнуть трем детям."
+        },
+        {
+          "en": "But this morning there was only one child.",
+          "ru": "Но сегодня утром был только один ребенок."
+        },
+        {
+          "en": "It was Peter.",
+          "ru": "Это был Петр."
+        },
+        {
+          "en": "Peter was showing him the large white sheet that was fixed to the fence.",
+          "ru": "Петр показывал ему большой белый лист, который был прикреплен к забору."
+        },
+        {
+          "en": "On the sheet were thick black letters that ‘I thought I was going to miss you!’ she shouted, and read: LOOK OUT AT THE STATION.",
+          "ru": "На листе были толстые черные буквы, которые она крикнула: «Я думала, что пропущу вас!» и прочитала: «ВНИМАНИЕ НА ПLATФОРМЕ»."
+        },
+        {
+          "en": "She pushed a letter into his hand, through the window, as the train moved away.",
+          "ru": "Она всунула письмо в его руку, через окно, когда поезд уходил."
+        },
+        {
+          "en": "A lot of people did look out at the station, but they saw nothing strange.",
+          "ru": "Много людей смотрели на станцию, но они ничего странного не видели."
+        },
+        {
+          "en": "But as the train was getting ready to leave, the old gentleman saw Phyllis running towards him.",
+          "ru": "Но когда поезд собирался уехать, старый господин увидел, как Филлис бежит к нему."
+        },
+        {
+          "en": "The old gentleman sat back in his seat and opened the letter.",
+          "ru": "Старый господин сел обратно на свое место и открыл письмо."
+        },
+        {
+          "en": "This is what he read: Dear Mr (we do not know your name), Mother is ill and the doctor says we must give her these things at the end of the letter, but we haven’t got enough money to get them.",
+          "ru": "Вот что он прочитал: «Уважаемый господин (мы не знаем вашего имени), Мама больна, и доктор сказал, что нам нужно дать ей эти вещи в конце письма, но у нас недостаточно денег, чтобы их купить."
+        },
+        {
+          "en": "We do not know anybody here except you, because Father is away and we do not know his address.",
+          "ru": "Мы не знаем никого здесь, кроме вас, потому что отец уехал, и мы не знаем его адреса."
+        },
+        {
+          "en": "Father will pay you, or if he has lost all his money, Peter will pay you when he is a man.",
+          "ru": "Отец заплатит вам, или если он потерял все деньги, Петя заплатит вам, когда станет мужчиной."
+        },
+        {
+          "en": "We promise it.",
+          "ru": "Мы обещаем."
+        },
+        {
+          "en": "Please give the things to the Station Master, because we do not know which train you come back on.",
+          "ru": "Пожалуйста, передайте вещи начальнику станции, потому что мы не знаем, на каком поезде вы вернетесь."
+        },
+        {
+          "en": "Tell him the things are for Peter, the boy who was sorry about the coal, then he will understand.",
+          "ru": "Скажите ему, что вещи для Питера, мальчика, который был расстроен из-за угля, тогда он поймет."
+        },
+        {
+          "en": "Bobbie Phyllis Peter",
+          "ru": "Бобби Филлис Петя"
+        },
+        {
+          "en": "Written below the letter were all the things the doctor had ordered, and the old gentleman read through them.",
+          "ru": "Под письмом были перечислены все вещи, которые доктор прописал, и старый господин прочитал их."
+        },
+        {
+          "en": "His eyes opened wide with surprise, but he smiled.",
+          "ru": "Его глаза широко раскрылись от удивления, но он улыбнулся."
+        },
+        {
+          "en": "At about six o’clock that evening, there was a knock at the back door.",
+          "ru": "Около шести часов вечера раздался стук в заднюю дверь."
         },
         {
           "en": "The three children hurried to open it, and there stood Perks, the friendly Porter, with a large box. He put it on the floor. “The old gentleman asked me to bring it,” he said. Perks left, and the children opened the box. Inside were all the things they had asked for, and some they had not — wine, two chickens, twelve big red roses. And there the children could not read it. ‘I think we were right,’ said Phyllis. ‘Of course we were right,’ said Bobbie. ‘I hope Mother thinks we were right, too,’ said Peter. But he didn’t sound very sure. About two weeks later, the old gentleman saw another white sheet with black letters when he looked out of the train. It said: SHE IS NEARLY WELL. THANK YOU. Then it was time for the children to tell Mother what they had done. It was not easy, but they had to do it. And Mother was very angry indeed. ‘Now listen, it’s true that we’re poor,’ she told them, ‘but you must not tell everyone. And you must never, never ask strangers to give you things.’ “We didn’t mean to be bad, Mother,’ cried Bobbie. “We’re sorry,’ said Phyllis and Peter, crying too. Soon, Mother was crying with them. ‘I’ll write a letter to the old gentleman and thank him,’ she said. ‘You can give it to the Station Master to give him.’",
           "ru": "Три ребенка бросились открыть его, и там стоял Перкс, дружелюбный портье, с большим ящиком. Он поставил его на пол. «Старый господин попросил меня принести его», — сказал он. Перкс ушел, и дети открыли ящик. Внутри были все вещи, которые они просили, и некоторые, которых они не просили — вино, две курицы, двенадцать больших красных роз. И там дети не смогли прочитать. «Я думаю, мы были правы», — сказала Филлис. «Конечно, мы были правы», — сказала Бобби. «Надеюсь, мама тоже думает, что мы были правы», — сказал Питер. Но он не звучал очень уверенно.  Примерно через две недели, старый господин увидел еще один белый лист с черными буквами, когда смотрел из поезда. На нем было написано: «Ей почти лучше. Спасибо». Тогда пришло время для детей рассказать матери, что они сделали. Это было нелегко, но им пришлось это сделать. И мать была очень рассержена. «Слушайте, это правда, что мы бедные», — сказала она им, «но вы не должны рассказывать всем. И вы никогда, никогда не должны просить чужих людей дарить вам вещи». «Мы не хотели быть плохими, мама», — всхлипнула Бобби. «Мы сожалеем», — сказали Филлис и Питер, тоже плача. Вскоре мать плакала вместе с ними. «Я напишу письмо старому господину и поблагодарю его», — сказала она. «Вы можете передать его начальнику станции, чтобы он его передал»."
         },
         {
-          "en": "Now we won’t say any more about it. The day after the children took the letter to the station, it There was also some wine, two chickens, and twelve red roses. Bobbie’s ride was Bobbie’s birthday. In the afternoon, she was politely told to go out until tea-time. “You mustn’t see what we’re doing,” said Phyllis. ‘It’s a surprise.’ Bobbie went into the garden, and then she walked across the fields. When she came back, Phyllis and Peter met her at the back door. They were very clean and tidy, and Phyllis was wearing her prettiest dress. There was just enough time for Bobbie to make herself tidy before they called her into the front room. Mother, Peter, and Phyllis were standing near the table, and there were twelve lighted candles on it, one for each of Bobbie’s years. The table was covered with beautiful flowers from the fields and garden, and there were some interesting little boxes, too. ‘Happy birthday, Bobbie!’ they shouted happily. ‘Open your presents!’ They were very nice presents. There was a pretty mean, not all the engine. You. . . you can have half, if you handkerchief with flowers on it, from Phyllis. A lovely little silver brooch of Mother’s, shaped like a rose, which Bobbie had loved for years.",
-          "ru": "Теперь мы больше об этом не будем говорить. На следующий день после того, как дети отнесли письмо на станцию, там было также немного вина, две курицы и двенадцать красных роз. Поездка Боби была днем рождения Боби. Позже днем ​​ее вежливо попросили выйти, пока не наступит время чая. «Ты не должна видеть, что мы делаем», - сказала Филлис. «Это сюрприз». Боби пошла в сад, а затем прошла через поля. Когда она вернулась, Филлис и Питер встретили ее у задней двери. Они были очень чистыми и опрятными, а Филлис была в своем красивейшем платье. У Боби было немного времени, чтобы привести себя в порядок, прежде чем они позвали ее в переднюю комнату. Мать, Питер и Филлис стояли около стола, на котором горели двенадцать свечей, по одной на каждый год Боби. Стол был покрыт красивыми цветами из сада и поля, а также были некоторые интересные маленькие коробки. «С днем ​​рождения, Боби!» - радостно крикнули они. «Открой подарки!» Подарки были очень хорошими. Там была красивая, не вся машина. Ты... ты можешь взять половину, если ты платок с цветами на нем, от Филлис. Прекрасная маленькая серебряная брошь матери, в форме розы, которую Боби любила много лет."
+          "en": "Now we won’t say any more about it.",
+          "ru": "Теперь мы больше об этом не будем говорить."
         },
         {
-          "en": "There were two blue glass vases from And she thought: ‘It was very kind of Peter to give me half Mrs Viney. And there were three birthday cards with pretty pictures. It was a lovely birthday. But later that night, Bobbie came silently down the stairs to get her presents. She saw her mother sitting at the table, with a pen and some writing paper in front of her. ‘She’s writing to Father,” thought Bobbie. But at that moment, Mother wasn’t writing. Her head was on her arms and her arms lay on the table. ‘It’s my birthday, and she doesn’t want me to know she’s unhappy,’ thought Bobbie. ‘Well, I won’t know, I won’t know.’ And she went quietly back to her room. But it was a sad end to the birthday. The next day, Bobbie put Peter’s engine in a box and took it down to the railway. She did not go to the station, but she went along the line to the place where the engines stopped.",
-          "ru": "Были два синих стеклянных вазы от ... И она подумала: «Очень мило с стороны Питера, что он подарил мне половину его двигателя. А еще были три открытки с красивыми картинками. Это был прекрасный день рождения. Но поздно вечером Бобби тихо спустилась по лестнице, чтобы взять свои подарки. Она увидела свою мать, сидящей за столом с ручкой и бумагой для письма перед собой. «Она пишет отцу», — подумала Бобби. Но в этот момент мать не писала. Ее голова лежала на руках, а руки лежали на столе. «Сегодня мой день рождения, и она не хочет, чтобы я знала, что она несчастна», — подумала Бобби. «Ну, я не узнаю, я не узнаю». И она тихо вернулась в свою комнату. Но это был грустный конец дня рождения. На следующий день Бобби положила двигатель Питера в коробку и спустилась к железной дороге. Она не пошла на станцию, но прошла по линии до места, где останавливались поезда."
+          "en": "The day after the children took the letter to the station, it",
+          "ru": "На следующий день после того, как дети отнесли письмо на станцию,"
         },
         {
-          "en": "When the next train came in, Bobbie went across the line and stood beside the engine. She had never been close to one before, and it was very big. The driver and the fireman did not see her. They were talking to Perks, the Porter, who was on the other side of the line. ‘Excuse me,” began Bobbie. But the men did not hear her because the engine was making a lot of steam and noise. Bobbie climbed on to the step of the engine — but at that moment, the train began to move! Bobbie fell inside, on to a heap of coal. ‘Help!’ she cried. But still the men didn’t see or hear her. ‘I shouldn’t be here!” she thought, as the train went faster. ‘I’ll be in terrible trouble!’ She put out a hand and touched the nearest arm, and the driver turned round quickly. “What are you doing here?” he shouted. And Bobbie began to cry. This seemed to worry the two men, and they took several minutes to calm Bobbie down and to stop her crying. Then the fireman said, ‘Now tell us why you’re here. It’s not every day a little girl falls into our steam engine!’",
-          "ru": "Когда прибыл следующий поезд, Бобби перешла дорогу и встала рядом с паровозом. Она никогда раньше не была так близко к нему, и он был очень большим. Драйвер и машинист не видели ее. Они разговаривали с Перксом, кондуктором, который стоял на другой стороне пути. «Извините», — начала Бобби. Но мужчины не услышали ее, потому что паровоз издавал много пара и шума. Бобби залезла на ступеньку паровоза — но в тот момент поезд начал двигаться! Бобби упала внутрь, на кучу угля. «Помогите!» — крикнула она. Но мужчины все равно не видели и не слышали ее. «Я не должна была быть здесь!» — подумала она, когда поезд поехал быстрее. «Я попаду в большие неприятности!» Она протянула руку и коснулась ближайшей руки, и водитель быстро обернулся. «Что ты здесь делаешь?» — закричал он. И Бобби заплакала. Это, казалось, беспокоило двух мужчин, и им понадобилось несколько минут, чтобы успокоить Бобби и заставить ее перестать плакать. Затем машинист сказал: «Теперь расскажи нам, почему ты здесь. Не каждый день маленькая девочка падает в наш паровоз!»"
+          "en": "There was also some wine, two chickens, and twelve red roses.",
+          "ru": "там было также немного вина, две курицы и двенадцать красных роз."
         },
         {
-          "en": "And Peter was very excited when he saw his engine, now as good as new again. Bobbie picked up the box with Peter’s toy engine inside it. I...1I wanted to ask if you could mend this,” she explained, and took the engine out of the box. ‘Everybody on the railway seemed so good and kind. I didn’t think you’d mind.’ The driver took the little engine and the two men looked at it silently, not speaking for several minutes. Bobbie waited. “‘What do you think, Jim?’ said the driver at last. ‘Can we help the little lady?’ The fireman smiled. ‘I should think we can!’ ‘Oh, thank you!’ said Bobbie. ‘But now we must make sure that you get home safely,’ said the driver. Bobbie stayed on the train until it reached Stackpoole Junction.",
-          "ru": "Пётр был очень взволнован, увидев свой паровоз, который теперь был как новенький. Бобби подняла коробку с игрушечным паровозом Петра. «Я...1 хотела спросить, сможете ли вы починить это», — объяснила она и достала паровоз из коробки. «Все на железной дороге казались такими добрыми и приветливыми. Я не думала, что вам это не понравится». Машинист взял маленький паровоз, и двое мужчин молча смотрели на него, не говоря ни слова в течение нескольких минут. Бобби ждала. «Что ты думаешь, Джим?» — наконец спросил машинист. «Можем ли мы помочь маленькой леди?» — улыбнулся кочегар. «Я думаю, что да!» «О, спасибо!» — сказала Бобби. «Но теперь нам нужно убедиться, что вы доберетесь домой в целости и сохранности», — сказал машинист. Бобби осталась на поезде, пока он не добрался до станции Стакпул-Джанкшен."
+          "en": "Bobbie’s ride was Bobbie’s birthday.",
+          "ru": "Поездка Боби была днем рождения Боби."
         },
         {
-          "en": "She asked the two men all about driving a steam train, and they showed her the automatic brake, and the little clock faces that told them how much steam the engine was making. It was all very interesting. At Stackpoole Junction the two railwaymen put her on another train and sent her home. Bobbie was back in time for tea. The girls looked at her. ‘Where have you been?’ they asked. “To the station, of course,” said Bobbie. But she would not say another word. Suddenly, they heard a noise. It was soft, but very clear, and slowly began to get louder. ‘Look at the tree over there!’ cried Peter. The girls looked and saw a tree moving slowly downwards on the opposite side of the railway line! ‘It’s magic!’ said Phyllis. ‘I knew the railway was magic. Look, some other trees are moving, too.’ ‘It’s right across the line!’ said Phyllis, feeling a little frightened now. ‘Yes,’ said Peter, slowly. ‘And the 11.29 hasn’t gone by yet.’",
-          "ru": "Она расспросила двух мужчин обо всем, что касается вождения паровоза, и они показали ей автоматический тормоз и маленькие циферблаты, которые показывали им, сколько пара производит двигатель. Все это было очень интересно. На станции Stackpoole Junction два железнодорожника посадили ее на другой поезд и отправили домой. Бобби успела вернуться к чаю. Девочки посмотрели на нее. «Куда ты была?» - спросили они. «На станцию, конечно же», - ответила Бобби. Но она не сказала ни слова больше. Вдруг они услышали шум. Он был тихим, но очень ясным, и медленно начал усиливаться. «Посмотрите на дерево там!» - закричал Питер. Девочки посмотрели и увидели дерево, медленно сползающее вниз на противоположной стороне железнодорожного пути! «Это магия!» - сказала Филлис. «Я знала, что железная дорога волшебная. Посмотрите, другие деревья тоже двигаются». «Это прямо напротив пути!» - сказала Филлис, немного испугавшись. «Да», - медленно сказал Питер. «И 11.29 еще не проехал»."
+          "en": "In the afternoon, she was politely told to go out until tea-time.",
+          "ru": "Позже днем ​​ее вежливо попросили выйти, пока не наступит время чая."
+        },
+        {
+          "en": "“You mustn’t see what we’re doing,” said Phyllis.",
+          "ru": "«Ты не должна видеть, что мы делаем», - сказала Филлис."
+        },
+        {
+          "en": "‘It’s a surprise.’",
+          "ru": "«Это сюрприз»."
+        },
+        {
+          "en": "Bobbie went into the garden, and then she walked across the fields.",
+          "ru": "Боби пошла в сад, а затем прошла через поля."
+        },
+        {
+          "en": "When she came back, Phyllis and Peter met her at the back door.",
+          "ru": "Когда она вернулась, Филлис и Питер встретили ее у задней двери."
+        },
+        {
+          "en": "They were very clean and tidy, and Phyllis was wearing her prettiest dress.",
+          "ru": "Они были очень чистыми и опрятными, а Филлис была в своем красивейшем платье."
+        },
+        {
+          "en": "There was just enough time for Bobbie to make herself tidy before they called her into the front room.",
+          "ru": "У Боби было немного времени, чтобы привести себя в порядок, прежде чем они позвали ее в переднюю комнату."
+        },
+        {
+          "en": "Mother, Peter, and Phyllis were standing near the table, and there were twelve lighted candles on it, one for each of Bobbie’s years.",
+          "ru": "Мать, Питер и Филлис стояли около стола, на котором горели двенадцать свечей, по одной на каждый год Боби."
+        },
+        {
+          "en": "The table was covered with beautiful flowers from the fields and garden, and there were some interesting little boxes, too.",
+          "ru": "Стол был покрыт красивыми цветами из сада и поля, а также были некоторые интересные маленькие коробки."
+        },
+        {
+          "en": "‘Happy birthday, Bobbie!’ they shouted happily.",
+          "ru": "«С днем ​​рождения, Боби!» - радостно крикнули они."
+        },
+        {
+          "en": "‘Open your presents!’",
+          "ru": "«Открой подарки!»"
+        },
+        {
+          "en": "They were very nice presents.",
+          "ru": "Подарки были очень хорошими."
+        },
+        {
+          "en": "There was a pretty mean, not all the engine.",
+          "ru": "Там была красивая, не вся машина."
+        },
+        {
+          "en": "You. . . you can have half, if you handkerchief with flowers on it, from Phyllis.",
+          "ru": "Ты... ты можешь взять половину, если ты платок с цветами на нем, от Филлис."
+        },
+        {
+          "en": "A lovely little silver brooch of Mother’s, shaped like a rose, which Bobbie had loved for years.",
+          "ru": "Прекрасная маленькая серебряная брошь матери, в форме розы, которую Боби любила много лет."
+        },
+        {
+          "en": "There were two blue glass vases from And she thought: ‘It was very kind of Peter to give me half Mrs Viney.",
+          "ru": "Были два синих стеклянных вазы от ... И она подумала: «Очень мило с стороны Питера, что он подарил мне половину его двигателя."
+        },
+        {
+          "en": "And there were three birthday cards with pretty pictures.",
+          "ru": "А еще были три открытки с красивыми картинками."
+        },
+        {
+          "en": "It was a lovely birthday.",
+          "ru": "Это был прекрасный день рождения."
+        },
+        {
+          "en": "But later that night, Bobbie came silently down the stairs to get her presents.",
+          "ru": "Но поздно вечером Бобби тихо спустилась по лестнице, чтобы взять свои подарки."
+        },
+        {
+          "en": "She saw her mother sitting at the table, with a pen and some writing paper in front of her.",
+          "ru": "Она увидела свою мать, сидящей за столом с ручкой и бумагой для письма перед собой."
+        },
+        {
+          "en": "‘She’s writing to Father,” thought Bobbie.",
+          "ru": "«Она пишет отцу», — подумала Бобби."
+        },
+        {
+          "en": "But at that moment, Mother wasn’t writing.",
+          "ru": "Но в этот момент мать не писала."
+        },
+        {
+          "en": "Her head was on her arms and her arms lay on the table.",
+          "ru": "Ее голова лежала на руках, а руки лежали на столе."
+        },
+        {
+          "en": "‘It’s my birthday, and she doesn’t want me to know she’s unhappy,’ thought Bobbie.",
+          "ru": "«Сегодня мой день рождения, и она не хочет, чтобы я знала, что она несчастна», — подумала Бобби."
+        },
+        {
+          "en": "‘Well, I won’t know, I won’t know.’",
+          "ru": "«Ну, я не узнаю, я не узнаю»."
+        },
+        {
+          "en": "And she went quietly back to her room.",
+          "ru": "И она тихо вернулась в свою комнату."
+        },
+        {
+          "en": "But it was a sad end to the birthday.",
+          "ru": "Но это был грустный конец дня рождения."
+        },
+        {
+          "en": "The next day, Bobbie put Peter’s engine in a box and took it down to the railway.",
+          "ru": "На следующий день Бобби положила двигатель Питера в коробку и спустилась к железной дороге."
+        },
+        {
+          "en": "She did not go to the station, but she went along the line to the place where the engines stopped.",
+          "ru": "Она не пошла на станцию, но прошла по линии до места, где останавливались поезда."
+        },
+        {
+          "en": "When the next train came in, Bobbie went across the line and stood beside the engine.",
+          "ru": "Когда прибыл следующий поезд, Бобби перешла дорогу и встала рядом с паровозом."
+        },
+        {
+          "en": "She had never been close to one before, and it was very big.",
+          "ru": "Она никогда раньше не была так близко к нему, и он был очень большим."
+        },
+        {
+          "en": "The driver and the fireman did not see her.",
+          "ru": "Драйвер и машинист не видели ее."
+        },
+        {
+          "en": "They were talking to Perks, the Porter, who was on the other side of the line.",
+          "ru": "Они разговаривали с Перксом, кондуктором, который стоял на другой стороне пути."
+        },
+        {
+          "en": "‘Excuse me,” began Bobbie.",
+          "ru": "«Извините», — начала Бобби."
+        },
+        {
+          "en": "But the men did not hear her because the engine was making a lot of steam and noise.",
+          "ru": "Но мужчины не услышали ее, потому что паровоз издавал много пара и шума."
+        },
+        {
+          "en": "Bobbie climbed on to the step of the engine — but at that moment, the train began to move!",
+          "ru": "Бобби залезла на ступеньку паровоза — но в тот момент поезд начал двигаться!"
+        },
+        {
+          "en": "Bobbie fell inside, on to a heap of coal.",
+          "ru": "Бобби упала внутрь, на кучу угля."
+        },
+        {
+          "en": "‘Help!’ she cried.",
+          "ru": "«Помогите!» — крикнула она."
+        },
+        {
+          "en": "But still the men didn’t see or hear her.",
+          "ru": "Но мужчины все равно не видели и не слышали ее."
+        },
+        {
+          "en": "‘I shouldn’t be here!” she thought, as the train went faster.",
+          "ru": "«Я не должна была быть здесь!» — подумала она, когда поезд поехал быстрее."
+        },
+        {
+          "en": "‘I’ll be in terrible trouble!’",
+          "ru": "«Я попаду в большие неприятности!»"
+        },
+        {
+          "en": "She put out a hand and touched the nearest arm, and the driver turned round quickly.",
+          "ru": "Она протянула руку и коснулась ближайшей руки, и водитель быстро обернулся."
+        },
+        {
+          "en": "“What are you doing here?” he shouted.",
+          "ru": "«Что ты здесь делаешь?» — закричал он."
+        },
+        {
+          "en": "And Bobbie began to cry.",
+          "ru": "И Бобби заплакала."
+        },
+        {
+          "en": "This seemed to worry the two men, and they took several minutes to calm Bobbie down and to stop her crying.",
+          "ru": "Это, казалось, беспокоило двух мужчин, и им понадобилось несколько минут, чтобы успокоить Бобби и заставить ее перестать плакать."
+        },
+        {
+          "en": "Then the fireman said, ‘Now tell us why you’re here. It’s not every day a little girl falls into our steam engine!’",
+          "ru": "Затем машинист сказал: «Теперь расскажи нам, почему ты здесь. Не каждый день маленькая девочка падает в наш паровоз!»"
+        },
+        {
+          "en": "And Peter was very excited when he saw his engine, now as good as new again.",
+          "ru": "Пётр был очень взволнован, увидев свой паровоз, который теперь был как новенький."
+        },
+        {
+          "en": "Bobbie picked up the box with Peter’s toy engine inside it.",
+          "ru": "Бобби подняла коробку с игрушечным паровозом Петра."
+        },
+        {
+          "en": "I...1I wanted to ask if you could mend this,” she explained, and took the engine out of the box.",
+          "ru": "«Я...1 хотела спросить, сможете ли вы починить это», — объяснила она и достала паровоз из коробки."
+        },
+        {
+          "en": "‘Everybody on the railway seemed so good and kind. I didn’t think you’d mind.’",
+          "ru": "«Все на железной дороге казались такими добрыми и приветливыми. Я не думала, что вам это не понравится»."
+        },
+        {
+          "en": "The driver took the little engine and the two men looked at it silently, not speaking for several minutes.",
+          "ru": "Машинист взял маленький паровоз, и двое мужчин молча смотрели на него, не говоря ни слова в течение нескольких минут."
+        },
+        {
+          "en": "Bobbie waited.",
+          "ru": "Бобби ждала."
+        },
+        {
+          "en": "“‘What do you think, Jim?’ said the driver at last.",
+          "ru": "«Что ты думаешь, Джим?» — наконец спросил машинист."
+        },
+        {
+          "en": "‘Can we help the little lady?’",
+          "ru": "«Можем ли мы помочь маленькой леди?»"
+        },
+        {
+          "en": "The fireman smiled.",
+          "ru": "Улыбнулся кочегар."
+        },
+        {
+          "en": "‘I should think we can!’",
+          "ru": "«Я думаю, что да!»"
+        },
+        {
+          "en": "‘Oh, thank you!’ said Bobbie.",
+          "ru": "«О, спасибо!» — сказала Бобби."
+        },
+        {
+          "en": "‘But now we must make sure that you get home safely,’ said the driver.",
+          "ru": "«Но теперь нам нужно убедиться, что вы доберетесь домой в целости и сохранности», — сказал машинист."
+        },
+        {
+          "en": "Bobbie stayed on the train until it reached Stackpoole Junction.",
+          "ru": "Бобби осталась на поезде, пока он не добрался до станции Стакпул-Джанкшен."
+        },
+        {
+          "en": "She asked the two men all about driving a steam train, and they showed her the automatic brake, and the little clock faces that told them how much steam the engine was making.",
+          "ru": "Она расспросила двух мужчин обо всем, что касается вождения паровоза, и они показали ей автоматический тормоз и маленькие циферблаты, которые показывали им, сколько пара производит двигатель."
+        },
+        {
+          "en": "It was all very interesting.",
+          "ru": "Все это было очень интересно."
+        },
+        {
+          "en": "At Stackpoole Junction the two railwaymen put her on another train and sent her home.",
+          "ru": "На станции Stackpoole Junction два железнодорожника посадили ее на другой поезд и отправили домой."
+        },
+        {
+          "en": "Bobbie was back in time for tea.",
+          "ru": "Бобби успела вернуться к чаю."
+        },
+        {
+          "en": "The girls looked at her.",
+          "ru": "Девочки посмотрели на нее."
+        },
+        {
+          "en": "'Where have you been?' they asked.",
+          "ru": "«Куда ты была?» - спросили они."
+        },
+        {
+          "en": "\"To the station, of course,\" said Bobbie.",
+          "ru": "\"На станцию, конечно же\", - ответила Бобби."
+        },
+        {
+          "en": "But she would not say another word.",
+          "ru": "Но она не сказала ни слова больше."
+        },
+        {
+          "en": "Suddenly, they heard a noise.",
+          "ru": "Вдруг они услышали шум."
+        },
+        {
+          "en": "It was soft, but very clear, and slowly began to get louder.",
+          "ru": "Он был тихим, но очень ясным, и медленно начал усиливаться."
+        },
+        {
+          "en": "'Look at the tree over there!' cried Peter.",
+          "ru": "«Посмотрите на дерево там!» - закричал Питер."
+        },
+        {
+          "en": "The girls looked and saw a tree moving slowly downwards on the opposite side of the railway line!",
+          "ru": "Девочки посмотрели и увидели дерево, медленно сползающее вниз на противоположной стороне железнодорожного пути!"
+        },
+        {
+          "en": "'It's magic!' said Phyllis.",
+          "ru": "«Это магия!» - сказала Филлис."
+        },
+        {
+          "en": "'I knew the railway was magic. Look, some other trees are moving, too.'",
+          "ru": "«Я знала, что железная дорога волшебная. Посмотрите, другие деревья тоже двигаются»."
+        },
+        {
+          "en": "'It's right across the line!' said Phyllis, feeling a little frightened now.",
+          "ru": "«Это прямо напротив пути!» - сказала Филлис, немного испугавшись."
+        },
+        {
+          "en": "'Yes,' said Peter, slowly.",
+          "ru": "«Да», - медленно сказал Питер."
+        },
+        {
+          "en": "'And the 11.29 hasn't gone by yet.'",
+          "ru": "«И 11.29 еще не проехал»."
         },
         {
           "en": "We must let them know at the station, or there will be or two later, everything came crashing down in a big heap an awful accident.’ on the railway line below. ‘There isn’t time,’ said Bobbie. ‘It’s past eleven now.’ They thought for a moment. ‘We need something red. Then we could go down on the line and wave it,” said Peter. ‘Everyone knows that red means danger, and the train would stop.’ ‘Our petticoats!” said Phyllis. ‘They’re red. Let’s take them off.’ The girls did this, then the three of them ran along the line to a corner. When they were round the corner, it was impossible to see the heap of trees and rocks. ‘We’ll need some sticks as well,” said Peter, taking one of the petticoats. ‘Now . . . He took a knife from his pocket. “You’re not going to cut them, are you?’ said Phyllis. “Yes, cut them!’ said Bobbie. ‘If we can’t stop the train, there will be a real accident and people will be killed.’ They cut the petticoats into six pieces and put them on to sticks. Now they had six red flags. Next, they pushed two of the flags into heaps of stones between the lines, then Bobbie and Phyllis each took one, and Peter took the other two. They stood ready to wave them immediately the train appeared.",
@@ -88,40 +916,412 @@
           "ru": "Прошло много времени, прежде чем железные пути начали дрожать, и они услышали приближающийся поезд. — Уберись, Бобби! — крикнул Питер. — Махай своими флагами! — приказал Питер. — Но не стоять на линии, Бобби! Но Бобби не сдвинулась с места. Она махала и махала своими флагами, крича «Стоп, стоп!», когда огромный черный паровоз приближался к ней. Поезд мчался очень быстро. Пути начали дрожать, и два флага, которые были вставлены в кучи камней, вскоре упали, но Бобби побежала и подняла один из них. Питер и Филлис побежали вдоль пути, чтобы предупредить машиниста о деревьях и камнях за поворотом. Но Бобби не могла двигаться, потому что ее ноги слишком сильно дрожали. Ей пришлось сесть на землю. Но они спасли поезд. — Вы храбрые и умные дети, — сказал им машинист. Несколько недель спустя, на маленьком белом домике на холме появилась посылка. Она была адресована Питеру, Бобби и Филлис, и в ней было написано: «Уважаемый сэр и дамы, мы хотели бы поблагодарить вас за спасение поезда и предотвращение серьезного несчастного случая. Пожалуйста, приходите на станцию в три часа дня 30 числа, если этот день вам подходит. Д."
         },
         {
-          "en": "It was to be a very special day indeed. The three children went down to the station at the right time, dressed in their best clothes, and the Station Master came to meet them. ‘Come into the waiting room,” he said.  He took them into the room where people usually waited for the trains — but now there was a carpet on the floor, and flowers above the pictures on the walls. Perks the Porter was there, and several men in high hats and long coats. There were ladies in expensive dresses, and people who had been on the train on ‘red-petticoat day’. The Station Master said, ‘These are from the Northern and Southern Railway Company,’ he said, ‘to say thank you for the brave and sensible thing that you did to save the train.’ It was a wonderful day. A day that seemed more like a dream than real life. Best of all, their own old gentleman was there, and he came across to shake their hands. Then everybody sat down on chairs and an important-looking man got up to speak.",
-          "ru": "Это был очень особенный день. Три ребенка отправились на станцию в назначенное время, одетые в свои лучшие наряды, и начальник станции встретил их. «Пойдем в зал ожидания», — сказал он. Он повел их в комнату, где люди обычно ждали поезда — но теперь на полу был ковер, а над картинами на стенах висели цветы. На станции был помощник начальника станции, а также несколько мужчин в высоких шляпах и длинных пальто. Были дамы в дорогих платьях и люди, которые были на поезде в «день красных юбок». Начальник станции сказал: «Это от компании «Северная и Южная железная дорога», — сказал он, — «чтобы поблагодарить вас за то, что вы храбро и разумно спасли поезд». Это был чудесный день. День, который казался сном, а не реальностью. Лучше всего то, что был там их старый господин, и он подошел, чтобы пожать им руки. Затем все сели на стулья, и важный мужчина встал и начал говорить."
+          "en": "It was to be a very special day indeed.",
+          "ru": "Это был очень особенный день."
         },
         {
-          "en": "He said nice things about the children - how brave and clever they were —and then he sat down. Next, the old gentleman got up and said more nice things about them. Then he called them across and gave each of them a beautiful gold watch. ‘'ve been very pleased to meet you,” Mother said to the old gentleman, when it was time for him to leave. ‘I'm sorry we can’t ask you to come and see us again, but we live very quietly.’ The children thought this was very strange. They had made a friend —a very good friend - and they dearly wanted him to come and see them again. What did the old gentleman think? They didn’t know. He looked closely at Mother and said, ‘I thank you, Madam, for welcoming me to your house today.’ But Bobbie was watching her mother’s face as the old gentleman walked away. It was a sad, tired face. ‘She’s thinking about Father,” thought Bobbie. Then the old gentleman gave each of them a beautiful gold watch.",
-          "ru": "Он говорил приятные вещи о детях — как они храбрые и умные — и потом сел. Затем пожилой господин встал и сказал еще приятные вещи о них. Потом он позвал их к себе и подарил каждому из них красивый золотой часы. «Мне очень приятно было познакомиться с вами», — сказала Мать пожилому господину, когда пришло время ему уходить. «Мне жаль, что мы не можем пригласить вас снова, но мы живем очень тихо». Дети подумали, что это очень странно. Они подружились — очень хорошим другом — и очень хотели, чтобы он снова к ним приехал. Что думал пожилой господин? Они не знали. Он пристально посмотрел на мать и сказал: «Я благодарю вас, мадам, за то, что вы приняли меня в свой дом сегодня». Но Бобби наблюдала за лицом своей матери, когда пожилой господин удалялся. Лицо было печальным, уставшим. «Она думает о папе», — подумала Бобби. Затем пожилой господин подарил каждому из них красивый золотой часы."
+          "en": "The three children went down to the station at the right time, dressed in their best clothes, and the Station Master came to meet them.",
+          "ru": "Три ребенка отправились на станцию в назначенное время, одетые в свои лучшие наряды, и начальник станции встретил их."
         },
         {
-          "en": "It was breakfast-time and Mother was smiling. ‘It’s my birthday tomorrow,’ said old Mrs Ransome at ‘I've sold another story, darlings,’ she said. ‘We can have the Post Office. ‘Nobody will remember mine. Why should cakes for tea.’ I give anything to Perks? Go away!’ The three children looked at each other. Then Bobbie said, ‘Can we have the cakes on Thursday instead of today? But other people gave things —a pipe, a tin of tea, a walking stick — and others promised to give small presents, too. It’s Perks’s birthday on Thursday.’ ‘How do you know?’ asked Mother. ‘I showed him my brooch ~ the one you gave me for my birthday — and I asked him about his birthday. He says he doesn’t keep birthdays any more, because he has other things to keep — his wife and children! But he said it was on the 15th, and that’s Thursday.’ ‘And we thought we could make a birthday tea for him,’ said Peter. ‘He’s been very good to us.’ ‘All right,’ said Mother. But cakes didn’t seem a very exciting birthday present. ‘We can give him flowers,’ said Bobbie, when they were discussing it in the garden, later that day. Then Peter had an idea. ‘Perks is nice to everybody,’ he said. Early the next morning, Bobbie and Phyllis went into the garden and cut some roses. They put them into a box with one of Bobbie’s prettiest handkerchiefs.",
-          "ru": "Завтра у мамы день рождения, — сказала старая миссис Рэнсом. — Я продала еще одну историю, мои дорогие, — добавила она. — Мы можем заказать тортик в почтовом отделении. — Никто не вспомнит о моем. Зачем дарить что-то Перкусу? Убирайтесь! — Три ребенка посмотрели друг на друга. Потом Бобби сказала: — Не могли бы мы съесть торт в четверг, а не сегодня? Но другие дарили подарки — трубку, банку чая, трость — и другие обещали подарить маленькие подарки. День рождения Перкуса на четверг. — Как ты это знаешь? — спросила мама. — Я показала ему мою брошь — ту, которую ты подарила мне на день рождения — и спросила его о его дне рождения. Он сказал, что больше не отмечает дни рождения, потому что у него есть другие вещи, которые нужно хранить — его жена и дети! Но он сказал, что это 15-е число, а это четверг. — Мы подумали, что можем устроить для него чаепитие по случаю дня рождения, — сказал Питер. — Он был очень добр к нам. — Хорошо, — сказала мама. Но торт не казался очень интересным подарком на день рождения. — Мы можем подарить ему цветы, — сказала Бобби, когда они обсуждали это в саду позже днем. Потом у Питера появилась идея. — Перкус добр ко всем, — сказал он. На следующее утро рано утром Бобби и Филлис пошли в сад и нарвали несколько роз. Они положили их в коробку с одной из самых красивых носовых плат Бобби."
+          "en": "‘Come into the waiting room,” he said.",
+          "ru": "«Пойдем в зал ожидания», — сказал он."
         },
         {
-          "en": "Then they wrote on a piece of paper: ‘“There must be lots of people in the village who will want to help us give him a nice birthday. Let’s ask everybody.’ Bobbie and Phyllis took the box down to the Post Office, and put it inside the door when the old woman wasn’t looking. While they were gone, Peter told his mother about Perks’s presents. ‘We’re not doing it because he’s poor,’ said Peter, ‘but because we like him.’ ‘I hope he understands that,’ said Mother. On Thursday morning, the children went to fetch the presents which other people had promised — eggs, meat, tomatoes. The old lady at the Post Office was standing outside as they went by. ‘I want to thank you for the roses,” she said. ‘We're pleased you liked them,’ said Phyllis. ‘And here’s your box,’ said Mrs Ransome, giving it back to them. It was now full of shiny red apples. She smiled. “The Perks’s children will like them. And I’ve got a pram in the back of the shop. It was for my daughter’s first child, but the child died after six months. Id like Mrs Perks to have it for her little boy.”",
-          "ru": "Они написали на бумаге: «“В деревне наверняка найдутся люди, которые захотят помочь нам устроить ему хороший день рождения. Давай попросим всех.”» Бобби и Филлис взяли коробку и положили ее в почтовое отделение, когда старушка не смотрела. Пока они были прочь, Питер рассказал матери о подарках для Перкса. «Мы не делаем это потому, что он бедный, — сказал Питер, — а потому что мы его любим». «Надеюсь, он поймет это», — сказала Мать. В четверг утром дети пошли за подарками, которые другие люди обещали — яйца, мясо, помидоры. Старушка из почтового отделения стояла снаружи, когда они проходили мимо. «Я хочу поблагодарить вас за розы», — сказала она. «Мы рады, что вам понравились розы», — сказала Филлис. «И вот ваша коробка», — сказала миссис Рэнсом, вернув ее им. Теперь она была заполнена блестящими красными яблоками. Она улыбнулась. «Дети Перкса им понравятся. У меня в задней части магазина есть коляска. Она была для первого ребенка моей дочери, но ребенок умер через шесть месяцев. Я бы хотела, чтобы миссис Перкс получила ее для своего маленького мальчика.»"
+          "en": "He took them into the room where people usually waited for the trains — but now there was a carpet on the floor, and flowers above the pictures on the walls.",
+          "ru": "Он повел их в комнату, где люди обычно ждали поезда — но теперь на полу был ковер, а над картинами на стенах висели цветы."
         },
         {
-          "en": "Will you take it?’ ‘Thank you,’ said Bobbie. ‘We will.’ The children put all the presents in the pram, and at three o’clock they pushed it to the Perks’s little yellow house. Mrs Perks and her young children were surprised to see them.  “We know it’s Mr Perks’s birthday,” said Peter. ‘And we’ve brought some presents for him.’ The woman’s eyes got bigger and bigger with surprise as each thing was taken from the pram. ‘Perks has never had a birthday like it!” she said. The cakes and the presents were put on the table, then the children hid in the other room when they heard Perks say, ‘What’s all this?’ ‘What’s that pram doing here?’ His wife explained, but too quietly for the children to hear. But they heard Perks shout, ‘I’m not having any of it! We’ve managed all these years, asking people for nothing, and I'm not going to start taking things now.’",
-          "ru": "— Вы возьмете? — Спасибо, — сказала Бобби. — Мы возьмем. Дети положили все подарки в коляску и в три часа потащили ее к маленькому желтому домику Перков. Миссис Перк и ее маленькие дети были удивлены, увидев их. — Мы знаем, что сегодня день рождения мистера Перка, — сказал Питер. — И мы привезли ему подарки. Глаза женщины становились все шире и шире от удивления, когда каждый предмет извлекался из коляски. — У Перка никогда не было такого дня рождения! — сказала она. Торты и подарки были поставлены на стол, а затем дети спрятались в другой комнате, когда услышали, как Перк сказал: — Что это такое? — Что делает эта коляска здесь? Его жена объяснила, но слишком тихо, чтобы дети могли ее услышать. Но они услышали, как Перк крикнул: — Я не буду этого принимать! Мы все эти годы просили людей о помощи, и я не собираюсь начинать брать вещи сейчас."
+          "en": "Perks the Porter was there, and several men in high hats and long coats.",
+          "ru": "На станции был помощник начальника станции, а также несколько мужчин в высоких шляпах и длинных пальто."
+        },
+        {
+          "en": "There were ladies in expensive dresses, and people who had been on the train on ‘red-petticoat day’.",
+          "ru": "Были дамы в дорогих платьях и люди, которые были на поезде в «день красных юбок»."
+        },
+        {
+          "en": "The Station Master said, ‘These are from the Northern and Southern Railway Company,’ he said, ‘to say thank you for the brave and sensible thing that you did to save the train.’",
+          "ru": "Начальник станции сказал: «Это от компании «Северная и Южная железная дорога», — сказал он, — «чтобы поблагодарить вас за то, что вы храбро и разумно спасли поезд»."
+        },
+        {
+          "en": "It was a wonderful day.",
+          "ru": "Это был чудесный день."
+        },
+        {
+          "en": "A day that seemed more like a dream than real life.",
+          "ru": "День, который казался сном, а не реальностью."
+        },
+        {
+          "en": "Best of all, their own old gentleman was there, and he came across to shake their hands.",
+          "ru": "Лучше всего то, что был там их старый господин, и он подошел, чтобы пожать им руки."
+        },
+        {
+          "en": "Then everybody sat down on chairs and an important-looking man got up to speak.",
+          "ru": "Затем все сели на стулья, и важный мужчина встал и начал говорить."
+        },
+        {
+          "en": "He said nice things about the children - how brave and clever they were —and then he sat down.",
+          "ru": "Он говорил приятные вещи о детях — как они храбрые и умные — и потом сел."
+        },
+        {
+          "en": "Next, the old gentleman got up and said more nice things about them.",
+          "ru": "Затем пожилой господин встал и сказал еще приятные вещи о них."
+        },
+        {
+          "en": "Then he called them across and gave each of them a beautiful gold watch.",
+          "ru": "Потом он позвал их к себе и подарил каждому из них красивый золотой часы."
+        },
+        {
+          "en": "‘'ve been very pleased to meet you,” Mother said to the old gentleman, when it was time for him to leave.",
+          "ru": "«Мне очень приятно было познакомиться с вами», — сказала Мать пожилому господину, когда пришло время ему уходить."
+        },
+        {
+          "en": "‘I'm sorry we can’t ask you to come and see us again, but we live very quietly.’",
+          "ru": "«Мне жаль, что мы не можем пригласить вас снова, но мы живем очень тихо»."
+        },
+        {
+          "en": "The children thought this was very strange.",
+          "ru": "Дети подумали, что это очень странно."
+        },
+        {
+          "en": "They had made a friend —a very good friend - and they dearly wanted him to come and see them again.",
+          "ru": "Они подружились — очень хорошим другом — и очень хотели, чтобы он снова к ним приехал."
+        },
+        {
+          "en": "What did the old gentleman think? They didn’t know.",
+          "ru": "Что думал пожилой господин? Они не знали."
+        },
+        {
+          "en": "He looked closely at Mother and said, ‘I thank you, Madam, for welcoming me to your house today.’",
+          "ru": "Он пристально посмотрел на мать и сказал: «Я благодарю вас, мадам, за то, что вы приняли меня в свой дом сегодня»."
+        },
+        {
+          "en": "But Bobbie was watching her mother’s face as the old gentleman walked away.",
+          "ru": "Но Бобби наблюдала за лицом своей матери, когда пожилой господин удалялся."
+        },
+        {
+          "en": "It was a sad, tired face.",
+          "ru": "Лицо было печальным, уставшим."
+        },
+        {
+          "en": "‘She’s thinking about Father,” thought Bobbie.",
+          "ru": "«Она думает о папе», — подумала Бобби."
+        },
+        {
+          "en": "Then the old gentleman gave each of them a beautiful gold watch.",
+          "ru": "Затем пожилой господин подарил каждому из них красивый золотой часы."
+        },
+        {
+          "en": "It was breakfast-time and Mother was smiling.",
+          "ru": "Завтра у мамы день рождения, — сказала старая миссис Рэнсом."
+        },
+        {
+          "en": "‘It’s my birthday tomorrow,’ said old Mrs Ransome at ‘I've sold another story, darlings,’ she said.",
+          "ru": "— Я продала еще одну историю, мои дорогие, — добавила она."
+        },
+        {
+          "en": "‘We can have the Post Office. ‘Nobody will remember mine. Why should cakes for tea.’",
+          "ru": "— Мы можем заказать тортик в почтовом отделении. — Никто не вспомнит о моем."
+        },
+        {
+          "en": "I give anything to Perks? Go away!’",
+          "ru": "Зачем дарить что-то Перкусу? Убирайтесь!"
+        },
+        {
+          "en": "The three children looked at each other.",
+          "ru": "Три ребенка посмотрели друг на друга."
+        },
+        {
+          "en": "Then Bobbie said, ‘Can we have the cakes on Thursday instead of today?’",
+          "ru": "Потом Бобби сказала: — Не могли бы мы съесть торт в четверг, а не сегодня?"
+        },
+        {
+          "en": "But other people gave things —a pipe, a tin of tea, a walking stick — and others promised to give small presents, too.",
+          "ru": "Но другие дарили подарки — трубку, банку чая, трость — и другие обещали подарить маленькие подарки."
+        },
+        {
+          "en": "It’s Perks’s birthday on Thursday.’",
+          "ru": "День рождения Перкуса на четверг."
+        },
+        {
+          "en": "‘How do you know?’ asked Mother.",
+          "ru": "— Как ты это знаешь? — спросила мама."
+        },
+        {
+          "en": "‘I showed him my brooch ~ the one you gave me for my birthday — and I asked him about his birthday.",
+          "ru": "— Я показала ему мою брошь — ту, которую ты подарила мне на день рождения — и спросила его о его дне рождения."
+        },
+        {
+          "en": "He says he doesn’t keep birthdays any more, because he has other things to keep — his wife and children! But he said it was on the 15th, and that’s Thursday.’",
+          "ru": "Он сказал, что больше не отмечает дни рождения, потому что у него есть другие вещи, которые нужно хранить — его жена и дети! Но он сказал, что это 15-е число, а это четверг."
+        },
+        {
+          "en": "‘And we thought we could make a birthday tea for him,’ said Peter.",
+          "ru": "— Мы подумали, что можем устроить для него чаепитие по случаю дня рождения, — сказал Питер."
+        },
+        {
+          "en": "‘He’s been very good to us.’",
+          "ru": "— Он был очень добр к нам."
+        },
+        {
+          "en": "‘All right,’ said Mother.",
+          "ru": "— Хорошо, — сказала мама."
+        },
+        {
+          "en": "But cakes didn’t seem a very exciting birthday present.",
+          "ru": "Но торт не казался очень интересным подарком на день рождения."
+        },
+        {
+          "en": "‘We can give him flowers,’ said Bobbie, when they were discussing it in the garden, later that day.",
+          "ru": "— Мы можем подарить ему цветы, — сказала Бобби, когда они обсуждали это в саду позже днем."
+        },
+        {
+          "en": "Then Peter had an idea.",
+          "ru": "Потом у Питера появилась идея."
+        },
+        {
+          "en": "‘Perks is nice to everybody,’ he said.",
+          "ru": "— Перкус добр ко всем, — сказал он."
+        },
+        {
+          "en": "Early the next morning, Bobbie and Phyllis went into the garden and cut some roses.",
+          "ru": "На следующее утро рано утром Бобби и Филлис пошли в сад и нарвали несколько роз."
+        },
+        {
+          "en": "They put them into a box with one of Bobbie’s prettiest handkerchiefs.",
+          "ru": "Они положили их в коробку с одной из самых красивых носовых плат Бобби."
+        },
+        {
+          "en": "Then they wrote on a piece of paper: ‘“There must be lots of people in the village who will want to help us give him a nice birthday. Let’s ask everybody.’",
+          "ru": "Они написали на бумаге: «“В деревне наверняка найдутся люди, которые захотят помочь нам устроить ему хороший день рождения. Давай попросим всех.”»"
+        },
+        {
+          "en": "Bobbie and Phyllis took the box down to the Post Office, and put it inside the door when the old woman wasn’t looking.",
+          "ru": "Бобби и Филлис взяли коробку и положили ее в почтовое отделение, когда старушка не смотрела."
+        },
+        {
+          "en": "While they were gone, Peter told his mother about Perks’s presents.",
+          "ru": "Пока они были прочь, Питер рассказал матери о подарках для Перкса."
+        },
+        {
+          "en": "‘We’re not doing it because he’s poor,’ said Peter, ‘but because we like him.’",
+          "ru": "«Мы не делаем это потому, что он бедный, — сказал Питер, — а потому что мы его любим»"
+        },
+        {
+          "en": "‘I hope he understands that,’ said Mother.",
+          "ru": "«Надеюсь, он поймет это», — сказала Мать."
+        },
+        {
+          "en": "On Thursday morning, the children went to fetch the presents which other people had promised — eggs, meat, tomatoes.",
+          "ru": "В четверг утром дети пошли за подарками, которые другие люди обещали — яйца, мясо, помидоры."
+        },
+        {
+          "en": "The old lady at the Post Office was standing outside as they went by.",
+          "ru": "Старушка из почтового отделения стояла снаружи, когда они проходили мимо."
+        },
+        {
+          "en": "‘I want to thank you for the roses,” she said.",
+          "ru": "«Я хочу поблагодарить вас за розы», — сказала она."
+        },
+        {
+          "en": "‘We're pleased you liked them,’ said Phyllis.",
+          "ru": "«Мы рады, что вам понравились розы», — сказала Филлис."
+        },
+        {
+          "en": "‘And here’s your box,’ said Mrs Ransome, giving it back to them.",
+          "ru": "«И вот ваша коробка», — сказала миссис Рэнсом, вернув ее им."
+        },
+        {
+          "en": "It was now full of shiny red apples.",
+          "ru": "Теперь она была заполнена блестящими красными яблоками."
+        },
+        {
+          "en": "She smiled. “The Perks’s children will like them.",
+          "ru": "Она улыбнулась. «Дети Перкса им понравятся,"
+        },
+        {
+          "en": "And I’ve got a pram in the back of the shop.",
+          "ru": "У меня в задней части магазина есть коляска,"
+        },
+        {
+          "en": "It was for my daughter’s first child, but the child died after six months.",
+          "ru": "Она была для первого ребенка моей дочери, но ребенок умер через шесть месяцев,"
+        },
+        {
+          "en": "Id like Mrs Perks to have it for her little boy.”",
+          "ru": "Я бы хотела, чтобы миссис Перкс получила ее для своего маленького мальчика.»"
+        },
+        {
+          "en": "Will you take it?’",
+          "ru": "— Вы возьмете?"
+        },
+        {
+          "en": "‘Thank you,’ said Bobbie.",
+          "ru": "— Спасибо, — сказала Бобби."
+        },
+        {
+          "en": "‘We will.’",
+          "ru": "— Мы возьмем."
+        },
+        {
+          "en": "The children put all the presents in the pram, and at three o’clock they pushed it to the Perks’s little yellow house.",
+          "ru": "Дети положили все подарки в коляску и в три часа потащили ее к маленькому желтому домику Перков."
+        },
+        {
+          "en": "Mrs Perks and her young children were surprised to see them.",
+          "ru": "Миссис Перк и ее маленькие дети были удивлены, увидев их."
+        },
+        {
+          "en": "“We know it’s Mr Perks’s birthday,” said Peter.",
+          "ru": "— Мы знаем, что сегодня день рождения мистера Перка, — сказал Питер."
+        },
+        {
+          "en": "‘And we’ve brought some presents for him.’",
+          "ru": "— И мы привезли ему подарки."
+        },
+        {
+          "en": "The woman’s eyes got bigger and bigger with surprise as each thing was taken from the pram.",
+          "ru": "Глаза женщины становились все шире и шире от удивления, когда каждый предмет извлекался из коляски."
+        },
+        {
+          "en": "‘Perks has never had a birthday like it!” she said.",
+          "ru": "— У Перка никогда не было такого дня рождения! — сказала она."
+        },
+        {
+          "en": "The cakes and the presents were put on the table, then the children hid in the other room when they heard Perks say, ‘What’s all this?’",
+          "ru": "Торты и подарки были поставлены на стол, а затем дети спрятались в другой комнате, когда услышали, как Перк сказал: — Что это такое?"
+        },
+        {
+          "en": "‘What’s that pram doing here?’",
+          "ru": "— Что делает эта коляска здесь?"
+        },
+        {
+          "en": "His wife explained, but too quietly for the children to hear.",
+          "ru": "Его жена объяснила, но слишком тихо, чтобы дети могли ее услышать."
+        },
+        {
+          "en": "But they heard Perks shout, ‘I’m not having any of it! We’ve managed all these years, asking people for nothing, and I'm not going to start taking things now.’",
+          "ru": "Но они услышали, как Перк крикнул: — Я не буду этого принимать! Мы все эти годы просили людей о помощи, и я не собираюсь начинать брать вещи сейчас."
         },
         {
           "en": "We may be poor, but we don’t need charity.’ They’re the best presents of all, aren’t they, Nell?’ Bobbie ran into the other room. ‘We thought you’d be ‘They are!” agreed his wife, happily. pleased!’ she cried. Perks looked at the children. “You’ll stay to tea, won’t you?’ he said. ‘Oh, yes please!’ they said. ‘I = 'l never be kind to anyone again!’ said Phyllis, starting to cry. ‘Don’t you understand?’ said Perks. ‘People in the village will laugh at me. ““Poor Perks, he can’t take care of his own family. We have to give him things. That's what The terrible secret they’ll be saying now.’ ‘No!’ cried Bobbie. ‘It’s not charity! People were happy When the children first went to live at the white house, they to give you birthday presents. The man at the village shop talked about Father a lot and were always asking questions said, “I'm pleased to give something to Mr Perks. He about him. But as time passed, their questions seemed to always pays his bills. And the woman at the Post Ottice make Mother unhappy, so they stopped asking them. But wanted you to have the pram. It was for her grand- they never forgot him. daughter, but the little girl died.’ Bobbie thought about Father often. She knew her mother was unhappy, and she worried a lot about that.",
           "ru": "Мы можем быть бедными, но нам не нужна милостыня. — Они лучшие подарки из всех, не так ли, Нелл? — Боби побежал в другую комнату. — Мы думали, что вы будете рады! — с радостью согласилась его жена. — Вы останетесь на чай, не так ли? — спросил Перкс. — О да, пожалуйста! — сказали они. — Я больше никогда не буду добрым ни к кому! — всхлипнула Филлис. — Вы не понимаете? — сказал Перкс. — Люди в деревне будут смеяться надо мной. — Бедный Перкс, он не может позаботиться о своей семье. Нам нужно давать ему вещи. Так они и будут говорить. — Нет! — закричал Боби. — Это не милостыня! Люди были рады дарить вам подарки на день рождения. Мужчина из деревенской лавки сказал: «Я рад дать что-нибудь господину Перксу. Он всегда платит свои счета. А женщина из почтового отделения хотела, чтобы у вас была коляска. Она была для ее внучки, но девочка умерла». Боби часто думала о отце. Она знала, что ее мать несчастна, и очень беспокоилась об этом."
         },
         {
-          "en": "As she did this, she looked at the newspaper and read some of the words on the page . . . and it was like a terrible dream. ‘Oh, Bobbie!” cried Mother. ‘You don’t believe it, do you? You don’t believe Daddy is a spy?’ ‘No!’ said Bobbie. ‘He’s good and honest and he’s done nothing wrong,’ said Mother. ‘We have to remember that.’ ‘What happened?’ asked Bobbie. ‘You remember the two men who came to see Daddy at the old house, don’t you?’ said Mother. ‘They said he was a spy, and that he’d sold Government secrets to another country. There were some letters in Daddy’s desk at his office. When the police saw them, they were sure Daddy was a spy.’ ‘But how did the letters get into his desk?’ asked Bobbie. ‘Somebody put them there,” said Mother. ‘And that person is the real spy.’ ‘Who?’ said Bobbie.",
-          "ru": "Читая, она посмотрела на газету и прочитала несколько слов на странице... и это было как страшный сон. «О, Бобби!» воскликнула мать. «Ты не веришь, правда? Ты не веришь, что папа — шпион?» «Нет!» сказала Бобби. «Он хороший и честный, и он ничего не сделал плохого», — сказала мать. «Мы должны помнить об этом». «Что случилось?» спросила Бобби. «Ты помнишь двух мужчин, которые приходили к папе в старый дом, правда?» — спросила мать. «Они сказали, что он — шпион, и что он продал государственные секреты другой стране. В столе папы в его офисе были некоторые письма. Когда полиция их увидела, они были уверены, что папа — шпион». «Но как эти письма попали в его стол?» спросила Бобби. «Кто-то положил их туда», — сказала мать. «И этот человек — настоящий шпион». «Кто?» — спросила Бобби."
+          "en": "As she did this, she looked at the newspaper and read some of the words on the page . . . and it was like a terrible dream.",
+          "ru": "Читая, она посмотрела на газету и прочитала несколько слов на странице... и это было как страшный сон."
+        },
+        {
+          "en": "‘Oh, Bobbie!” cried Mother.",
+          "ru": "«О, Бобби!» воскликнула мать."
+        },
+        {
+          "en": "‘You don’t believe it, do you? You don’t believe Daddy is a spy?’",
+          "ru": "«Ты не веришь, правда? Ты не веришь, что папа — шпион?»"
+        },
+        {
+          "en": "‘No!’ said Bobbie.",
+          "ru": "«Нет!» сказала Бобби."
+        },
+        {
+          "en": "‘He’s good and honest and he’s done nothing wrong,’ said Mother.",
+          "ru": "«Он хороший и честный, и он ничего не сделал плохого», — сказала мать."
+        },
+        {
+          "en": "‘We have to remember that.’",
+          "ru": "«Мы должны помнить об этом»."
+        },
+        {
+          "en": "‘What happened?’ asked Bobbie.",
+          "ru": "«Что случилось?» спросила Бобби."
+        },
+        {
+          "en": "‘You remember the two men who came to see Daddy at the old house, don’t you?’ said Mother.",
+          "ru": "«Ты помнишь двух мужчин, которые приходили к папе в старый дом, правда?» — спросила мать."
+        },
+        {
+          "en": "‘They said he was a spy, and that he’d sold Government secrets to another country.",
+          "ru": "«Они сказали, что он — шпион, и что он продал государственные секреты другой стране."
+        },
+        {
+          "en": "There were some letters in Daddy’s desk at his office.",
+          "ru": "В столе папы в его офисе были некоторые письма."
+        },
+        {
+          "en": "When the police saw them, they were sure Daddy was a spy.’",
+          "ru": "Когда полиция их увидела, они были уверены, что папа — шпион»."
+        },
+        {
+          "en": "‘But how did the letters get into his desk?’ asked Bobbie.",
+          "ru": "«Но как эти письма попали в его стол?» спросила Бобби."
+        },
+        {
+          "en": "‘Somebody put them there,” said Mother.",
+          "ru": "«Кто-то положил их туда», — сказала мать."
+        },
+        {
+          "en": "‘And that person is the real spy.’",
+          "ru": "«И этот человек — настоящий шпион»."
+        },
+        {
+          "en": "‘Who?’ said Bobbie.",
+          "ru": "«Кто?» — спросила Бобби."
         },
         {
           "en": "“Who put the letters there?’ ‘I don’t know,’ said Mother. ‘But the man who got Daddy’s job never liked him, and he always wanted Daddy’s job.’\n\n‘Is he an honest man?’ asked Bobbie. Bobbie looked at the newspaper and read some of the words on the page.\n\n‘Daddy was never really sure,’ said Mother.\n\n‘Can’t we explain all this to someone?’ said Bobbie.\n\n‘I’ve tried, but nobody will listen,’ said Mother sadly. ‘I’ve tried everything. There’s nothing we can do except be brave and patient. Now we won’t talk of this any more, my darling. Try not to think of it. It’s easier for me if you can be happy and enjoy things.’\n\nBut Bobbie did think about it. She did not talk to Peter or Phyllis, but she wrote a letter - to the old gentleman.\n\nMy Dear Friend,\n\nYou see what is in this newspaper. It is not true. Father never did it. Mother says someone put the letters in Father’s",
           "ru": "— Кто положил эти письма? — Не знаю, — сказала Мать. — Но тот, кто получил работу папы, никогда его не любил и всегда хотел его работу.\n\n— Он честный человек? — спросила Бобби. Бобби посмотрела на газету и прочитала несколько слов на странице.\n\n— Папа никогда не был уверен, — сказала Мать.\n\n— Не можем ли мы объяснить все это кому-нибудь? — сказала Бобби.\n\n— Я пыталась, но никто не хочет слушать, — грустно сказала Мать. — Я пыталась все. Нам не остается ничего, кроме как быть храбрыми и терпеливыми. Теперь мы больше не будем говорить об этом, моя дорогая. Постарайся не думать об этом. Мне легче, если ты можешь быть счастливой и наслаждаться вещами.\n\nНо Бобби все же думала об этом. Она не говорила с Питером или Филлис, но написала письмо — старому господину.\n\nМой дорогой друг,\n\nТы видишь, что написано в этой газете. Это неправда. Отец никогда этого не делал. Мама говорит, что кто-то положил письма в папу."
         },
         {
-          "en": "It was the first boy from the school. desk, and she thinks it is the man who got Father’s job. But nobody listens to her. You are good and clever. Can you find out the name of the real spy? It is not Father! Peter and Phyllis don’t know he is in prison. Can you help me? Oh, do help me! With love from your friend, Bobbie She put the page of the newspaper with her letter and took it to the station. Bobbie asked the Station Master to give it to the old gentleman the next morning. Now she could only wait and see what happened.",
-          "ru": "Это был первый мальчик из школы.  Она думает, что это тот человек, который получил работу отца. Но никто ее не слушает. Ты хороший и умный. Не можешь ли ты узнать имя настоящего шпиона? Это не отец! Петр и Филлис не знают, что он в тюрьме. Не можешь ли ты мне помочь? О, пожалуйста, помоги мне! С любовью, твоя подруга, Бобби. Она положила страницу газеты со своим письмом и отнесла ее на станцию. Бобби попросила начальника станции передать его старику утром. Теперь она могла только ждать и видеть, что произойдет."
+          "en": "It was the first boy from the school.",
+          "ru": "Это был первый мальчик из школы."
+        },
+        {
+          "en": "desk, and she thinks it is the man who got Father’s job.",
+          "ru": "Она думает, что это тот человек, который получил работу отца."
+        },
+        {
+          "en": "But nobody listens to her.",
+          "ru": "Но никто ее не слушает."
+        },
+        {
+          "en": "You are good and clever.",
+          "ru": "Ты хороший и умный."
+        },
+        {
+          "en": "Can you find out the name of the real spy?",
+          "ru": "Не можешь ли ты узнать имя настоящего шпиона?"
+        },
+        {
+          "en": "It is not Father!",
+          "ru": "Это не отец!"
+        },
+        {
+          "en": "Peter and Phyllis don’t know he is in prison.",
+          "ru": "Петр и Филлис не знают, что он в тюрьме."
+        },
+        {
+          "en": "Can you help me?",
+          "ru": "Не можешь ли ты мне помочь?"
+        },
+        {
+          "en": "Oh, do help me!",
+          "ru": "О, пожалуйста, помоги мне!"
+        },
+        {
+          "en": "With love from your friend, Bobbie",
+          "ru": "С любовью, твоя подруга, Бобби."
+        },
+        {
+          "en": "She put the page of the newspaper with her letter and took it to the station.",
+          "ru": "Она положила страницу газеты со своим письмом и отнесла ее на станцию."
+        },
+        {
+          "en": "Bobbie asked the Station Master to give it to the old gentleman the next morning.",
+          "ru": "Бобби попросила начальника станции передать его старику утром."
+        },
+        {
+          "en": "Now she could only wait and see what happened.",
+          "ru": "Теперь она могла только ждать и видеть, что произойдет."
         },
         {
           "en": "The last boy was wearing a red shirt. “Will they take long to get through the tunnel?” asked Peter. ‘An hour or more,’ guessed one of the men. ‘Let’s go across the top of the hill and see them come out the other end of the tunnel,” Peter said to his sisters. The tunnel was cut through a hill. They climbed over stones and through narrow openings between trees, and at last they reached the very top of the hill. “That’s not the last,” said Peter. ‘The hound in the red shirt isn’t out yet. They waited and waited, but the boy did not appear. “The paper-chase is worth the climb,” said Phyllis. ‘But hurry, or we’ll miss it.’ But there was plenty of time, and they had to wait at the other end of the tunnel. The boy in the red shirt ‘Perhaps he’s had an accident,’ said Peter. ‘Let’s go and look.’ ‘What’s that?’ said Peter.",
@@ -136,24 +1336,300 @@
           "ru": "Пётр выглядел встревоженным. ‘Позволь мне остаться, а ты с Филлис идите.’ — ‘Где он живет?’ — спросил один из них. — ‘В Нортумберленде,’ — ответил Бобби. — ‘Он сказал мне, пока мы ждали.’ — ‘Нет,’ — сказала Бобби. — “Вы двое идите — и одолжите мне нож. Я попытаюсь отрезать ему сапог, прежде чем он снова проснется. Быстро?!” — ‘Я учусь в школе в Мейдбридже,’ — сказал Джим, — ‘Я, наверное, должен вернуться туда.’ Мальчик в красной рубашке — ‘Врач должен осмотреть вас сначала,’ — сказал мужчина. — ‘Принесите его в наш дом,’ — сказала Бобби. — ‘Он недалеко по дороге. Я уверена, что мама скажет, что все в порядке.’ Мама сказала, что все в порядке, хотя сначала она немного удивилась. Потом Бобби объяснила. — ‘Простите, что так беспокою,’ — сказал Джим маме, когда мужчины занесли его. Его лицо было белым от боли. — ‘Не беспокойся, милый,’ — сказала мама. — ‘Ты должен лечь в постель, и я вызову доктора Фореста.’ Мама также отправила сообщение в школу Джима, чтобы сообщить им, что случилось. — ‘Мой дедушка живет неподалеку,’ — сказал Джим. — ‘Тогда я напишу и сообщу ему,’ — сказала мама. — ‘Я уверена, что он захочет знать. Как его зовут?’ На следующий день после завтрака кто-то постучал в переднюю дверь. — ‘Это снова будет доктор,’ — сказала мама. Она вышла из кухни и закрыла дверь. Но это не был доктор. Дети слушали, как мама и гость поднимались наверх."
         },
         {
-          "en": "They heard them talking, and were sure that they knew the voice of the visitor. But who was it? After a while, the bedroom door opened and they heard Mother and the visitor come down and go into the front room of the house. Then they heard Mother calling: ‘Bobbie!’ Mother was in the hall. ‘Jim’s grandfather has come,’ she said. The old gentleman smiled. ‘No,” he said. ‘Your mother is very kind. She has agreed to let Jim stay here. I thought of sending a nurse, but your mother was good enough to agree to be his nurse herself.’ ‘You don’t think Father did it, do you?’ said Bobbie. ‘Oh, say you don’t!’ ‘I’m sure he didn’t,” said the old gentleman. ‘But what about her writing?” said Peter, before anyone could stop him. ‘There won’t be anything for him to eat if she doesn’t write.’ The old gentleman smiled kindly at Mother. ‘She has agreed to stop her writing for a while, and become Head Nurse of my hospital.’ ‘Oh!’ said Phyllis. ‘Will we have to go away from the white house, and the railway and everything?’ ‘No, no, darling,” Mother said quickly. ‘The hospital is  Life at the white house was never quite the same again. Jim’s leg got better and better, and he told them stories about his school.",
-          "ru": "Они слышали, как они разговаривали, и были уверены, что узнали голос гостя. Но кто это был? Через некоторое время дверь спальни открылась, и они услышали, как Мать и гость спустились и вошли в переднюю комнату дома. Затем они услышали, как Мать зовет: «Бобби!» Мать была в прихожей. «Пришел дедушка Джима», - сказала она. Старик улыбнулся. «Нет», - сказал он. «Ваша мать очень добра. Она согласилась, чтобы Джим остался здесь. Я думал о том, чтобы послать медсестру, но ваша мать была достаточно добра, чтобы согласиться быть его медсестрой». «Не думаешь, что папа сделал это?» - спросила Бобби. «О, не говори так!» «Я уверен, что он этого не делал», - сказал старик. «А что насчет ее письма?» - спросил Питер, прежде чем кто-либо успел его остановить. «Если она не напишет, у него не будет ничего поесть». Старик добродушно улыбнулся Матери. «Она согласилась на время прекратить писать и стать заведующей моей больницы». «О!» - воскликнула Филлис. «Нам придется уехать от белого дома, железной дороги и всего остального?» «Нет, нет, милая», - быстро сказала Мать. «Больница находится... Жизнь в белом доме больше не была прежней. Нога Джима становилась все лучше и лучше, и он рассказывал им истории о своей школе."
+          "en": "They heard them talking, and were sure that they knew the voice of the visitor.",
+          "ru": "Они слышали, как они разговаривали, и были уверены, что узнали голос гостя."
+        },
+        {
+          "en": "But who was it?",
+          "ru": "Но кто это был?"
+        },
+        {
+          "en": "After a while, the bedroom door opened and they heard Mother and the visitor come down and go into the front room of the house.",
+          "ru": "Через некоторое время дверь спальни открылась, и они услышали, как Мать и гость спустились и вошли в переднюю комнату дома."
+        },
+        {
+          "en": "Then they heard Mother calling: ‘Bobbie!’",
+          "ru": "Затем они услышали, как Мать зовет: «Бобби!»"
+        },
+        {
+          "en": "Mother was in the hall.",
+          "ru": "Мать была в прихожей."
+        },
+        {
+          "en": "'Jim’s grandfather has come,’ she said.",
+          "ru": "'Пришел дедушка Джима', - сказала она."
+        },
+        {
+          "en": "The old gentleman smiled.",
+          "ru": "Старик улыбнулся."
+        },
+        {
+          "en": "'No,” he said.",
+          "ru": "'Нет', - сказал он."
+        },
+        {
+          "en": "'Your mother is very kind. She has agreed to let Jim stay here.",
+          "ru": "Ваша мать очень добра. Она согласилась, чтобы Джим остался здесь."
+        },
+        {
+          "en": "I thought of sending a nurse, but your mother was good enough to agree to be his nurse herself.’",
+          "ru": "Я думал о том, чтобы послать медсестру, но ваша мать была достаточно добра, чтобы согласиться быть его медсестрой."
+        },
+        {
+          "en": "'You don’t think Father did it, do you?’ said Bobbie.",
+          "ru": "'Не думаешь, что папа сделал это?' - спросила Бобби."
+        },
+        {
+          "en": "'Oh, say you don’t!’",
+          "ru": "'О, не говори так!'"
+        },
+        {
+          "en": "'I’m sure he didn’t,” said the old gentleman.",
+          "ru": "'Я уверен, что он этого не делал', - сказал старик."
+        },
+        {
+          "en": "'But what about her writing?” said Peter, before anyone could stop him.",
+          "ru": "'А что насчет ее письма?' - спросил Питер, прежде чем кто-либо успел его остановить."
+        },
+        {
+          "en": "'There won’t be anything for him to eat if she doesn’t write.’",
+          "ru": "Если она не напишет, у него не будет ничего поесть'."
+        },
+        {
+          "en": "The old gentleman smiled kindly at Mother.",
+          "ru": "Старик добродушно улыбнулся Матери."
+        },
+        {
+          "en": "'She has agreed to stop her writing for a while, and become Head Nurse of my hospital.’",
+          "ru": "'Она согласилась на время прекратить писать и стать заведующей моей больницы'."
+        },
+        {
+          "en": "'Oh!’ said Phyllis.",
+          "ru": "'О!' - воскликнула Филлис."
+        },
+        {
+          "en": "'Will we have to go away from the white house, and the railway and everything?’",
+          "ru": "'Нам придется уехать от белого дома, железной дороги и всего остального?'"
+        },
+        {
+          "en": "'No, no, darling,” Mother said quickly.",
+          "ru": "'Нет, нет, милая', - быстро сказала Мать."
+        },
+        {
+          "en": "'The hospital is  Life at the white house was never quite the same again.",
+          "ru": "Больница находится... Жизнь в белом доме больше не была прежней."
+        },
+        {
+          "en": "Jim’s leg got better and better, and he told them stories about his school.",
+          "ru": "Нога Джима становилась все лучше и лучше, и он рассказывал им истории о своей школе."
         },
         {
           "en": "And now Mother was not writing stories here, at this house. Every day, she was able to teach the children their lessons. ‘And my unlucky Jim is the only one needing a nurse,’ said the old gentleman. ‘But there will be a maid and someone to cook the meals until Jim is well.’ ‘Then will Mother start writing again?’ asked Peter. ‘Perhaps something nice will happen, and she won’t have to,’ said the old gentleman. ‘Take care of your mother, my dears. She’s a woman in a million. Now, perhaps Bobbie can take me to the door?’ So the next morning, they ran down to the fence and watched the 9.15 come out of the tunnel. The two of them went outside, and the old gentleman said, ‘I got your letter, my child, but it wasn’t necessary. When I read about your father in the newspapers at the time, I began trying to find out things. I haven’t done much yet, but I have hopes, my dear — I have hopes.’",
           "ru": "Теперь мать не писала здесь, в этом доме, истории. Каждый день она могла учить детей. ‘А мой несчастный Джим — единственный, кому нужна няня,’ — сказал старый господин. ‘Но будет горничная и кто-то, кто будет готовить еду, пока Джим не поправится.’ ‘А когда мать начнет писать снова?’ — спросил Питер. ‘Может случится что-нибудь хорошее, и ей не придется,’ — сказал старый господин. ‘Берегите свою мать, мои дорогие. Она женщина на миллион. Теперь, может быть, Бобби может проводить меня до двери?’ На следующее утро они побежали к забору и наблюдали, как 9.15 выезжает из тоннеля. Они оба вышли наружу, и старый господин сказал: ‘Я получил ваше письмо, моя дорогая, но это было не обязательно. Когда я читал о вашем отце в газетах в то время, я начал пытаться узнать что-нибудь. Я пока не сделал ничего, но у меня есть надежды, моя дорогая — у меня есть надежды.’"
         },
         {
-          "en": "But now . . . hands and handkerchiefs and ‘Oh!’ said Bobbie, crying a little. newspapers waved from every window of the train, and The man at the station that something was going to happen. Lessons with Mother were difficult for Bobbie that morning. She found it hard to think about them. ‘What is it, my darling?’ asked Mother. ‘You don’t feel ill, do you?’ ‘I don’t know,” answered Bobbie. ‘Perhaps I'd feel better in the garden.’ But the trees and the flowers all seemed to be waiting for something to happen. It was one of those quiet September days, when everything does seem to be waiting. ‘I’ll go down to the station and talk to Perks,’ she thought. Everyone seemed to have a newspaper in their hand that morning. Several people waved theirs at Bobbie, and smiled as she went by — people who never usually waved or smiled at her. ‘How strange,’ she thought. Perks wasn’t anywhere on the platform, and Bobbie had only the station cat to talk to. ‘How kind and friendly everybody is today,’ she said to the cat.",
-          "ru": "Но теперь... из окон поезда махали руками и носовыми платками, и кто-то кричал: «О!» — плакала маленькая Бобби. На станции чувствовалось, что что-то должно произойти. Утром уроки с матерью давались Бобби с трудом. Она никак не могла сосредоточиться. «Что случилось, милая?» — спросила мать. — «Ты не заболела?» «Не знаю», — ответила Бобби. — «Может быть, мне станет лучше в саду». Но деревья и цветы все как будто ждали чего-то. Это был один из тех тихих сентябрьских дней, когда все будто бы ждет чего-то. «Я сйду на станцию и поговорю с Перксом», — подумала она. Утром казалось, что у каждого есть газета в руках. Несколько человек махали газетами Бобби и улыбались, когда она проходила мимо — люди, которые обычно никогда не махали ей рукой или не улыбались. «Как странно», — подумала она. Перкса нигде на платформе не было, и Бобби оставалось только поговорить с котом с вокзала. «Как добры и дружелюбны все сегодня», — сказала она коту."
+          "en": "But now . . . hands and handkerchiefs and ‘Oh!’ said Bobbie, crying a little.",
+          "ru": "Но теперь... из окон поезда махали руками и носовыми платками, и кто-то кричал: «О!» — плакала маленькая Бобби."
         },
         {
-          "en": "Perks appeared when it was time for the 11.54 to arrive. He had a newspaper, too. ‘Hallo,” he said to Bobbie. ‘I saw it in the paper, and I've never been so pleased about anything in all my life.’ Hands and handkerchiefs and newspapers waved from every window of the train. smiling faces looked up at the children on the fence. But already the 11.54 was steaming into the station, and Perks was looking in all the windows. ‘What does it mean?’ said Peter. Only three people got out of the train. The first was a woman with three boxes of chickens. The second was a woman with a brown suitcase. And the third.. .. ‘Oh! my Daddy, my Daddy! cried Bobbie. That scream went like a knife into the heart of everyone on the train. People put their heads out of windows and saw the tall white-faced man and the little girl, with their arms around each other. ‘I knew something wonderful was going to happen,’ said Bobbie, as they went up the road. ‘But I didn’t think it was going to be this. Oh, my Daddy!’ ‘Didn’t Mother get my letter?’ asked Father. ‘There weren’t any letters this morning,” said Bobbie.",
-          "ru": "Перкс появился, когда подошло время для прибытия 11.54. У него был также и газет. «Привет», - сказал он Бобби. «Я видел это в газете, и я никогда не был так рад чему-либо в своей жизни». Из каждого окна поезда махали руками, носовыми платками и газетами. Улыбающиеся лица смотрели на детей на заборе. Но уже 11.54 входил на станцию, и Перкс смотрел во все окна. «Что это значит?» - спросил Питер. Из поезда вышли только трое человек. Первый был женщина с тремя коробками с курицами. Второй был женщина с коричневым чемоданом. И третий... «О! Мой папа, мой папа!» - закричала Бобби. Этот крик вонзил в сердце каждого в поезде, как нож. Люди высунули головы из окон и увидели высокого бледного мужчину и маленькую девочку, обнимающихся. «Я знала, что что-то чудесное должно произойти», - сказала Бобби, когда они шли по дороге. «Но я не думала, что это будет так. О, мой папа!» «Мама не получила моего письма?» - спросил отец. «Сегодня утром не было писем», - сказала Бобби."
+          "en": "newspapers waved from every window of the train, and",
+          "ru": "газеты махали из окон поезда, и"
         },
         {
-          "en": "It really is you, isn’t it?’ He held her hand and said, “You must go in by yourself, and tell Mother very quietly that it’s all right. They’ve caught the man who did it. Everyone knows now that your Daddy isn’t a spy.’ ‘We always knew you weren’t,” said Bobbie. ‘Me and Mother and our old gentleman.’ ‘Yes,’ said Father. ‘It’s him I must thank.’ And now they are going across the field. Bobbie goes into the house, trying to find the right words to tell Mother that Father has come home. Father is walking in the garden - waiting. He is looking at the flowers, but he keeps turning towards the house. Now the door opens. Bobbie’s voice calls: ‘Come in, Daddy. Come in?’ ‘Oh! my Daddy, my Daddy!” cried Bobbie.",
-          "ru": "— Это ты, правда? — Он сжал её руку и сказал: — Ты должна войти одна и очень тихо сказать маме, что всё в порядке. Его поймали. Теперь все знают, что твой папа не шпион. — Мы всегда знали, что ты не шпион, — сказала Бобби. — Я, мама и наш старичок. — Да, — сказал отец. — Ему я должен быть благодарен. И теперь они идут через поле. Бобби входит в дом, пытаясь подобрать слова, чтобы сказать маме, что отец вернулся. Отец гуляет в саду — ждёт. Он смотрит на цветы, но всё время поворачивается к дому. Теперь дверь открывается. Голос Бобби: — Заходи, папа. Заходи! — О, мой папа, мой папа! — воскликнула Бобби."
+          "en": "The man at the station that something was going to happen.",
+          "ru": "на станции чувствовалось, что что-то должно произойти."
+        },
+        {
+          "en": "Lessons with Mother were difficult for Bobbie that morning.",
+          "ru": "Утром уроки с матерью давались Бобби с трудом."
+        },
+        {
+          "en": "She found it hard to think about them.",
+          "ru": "Она никак не могла сосредоточиться."
+        },
+        {
+          "en": "‘What is it, my darling?’ asked Mother.",
+          "ru": "«Что случилось, милая?» — спросила мать."
+        },
+        {
+          "en": "‘You don’t feel ill, do you?’",
+          "ru": "— «Ты не заболела?»"
+        },
+        {
+          "en": "‘I don’t know,” answered Bobbie.",
+          "ru": "«Не знаю», — ответила Бобби."
+        },
+        {
+          "en": "‘Perhaps I'd feel better in the garden.’",
+          "ru": "— «Может быть, мне станет лучше в саду»."
+        },
+        {
+          "en": "But the trees and the flowers all seemed to be waiting for something to happen.",
+          "ru": "Но деревья и цветы все как будто ждали чего-то."
+        },
+        {
+          "en": "It was one of those quiet September days, when everything does seem to be waiting.",
+          "ru": "Это был один из тех тихих сентябрьских дней, когда все будто бы ждет чего-то."
+        },
+        {
+          "en": "‘I’ll go down to the station and talk to Perks,’ she thought.",
+          "ru": "«Я сйду на станцию и поговорю с Перксом», — подумала она."
+        },
+        {
+          "en": "Everyone seemed to have a newspaper in their hand that morning.",
+          "ru": "Утром казалось, что у каждого есть газета в руках."
+        },
+        {
+          "en": "Several people waved theirs at Bobbie, and smiled as she went by — people who never usually waved or smiled at her.",
+          "ru": "Несколько человек махали газетами Бобби и улыбались, когда она проходила мимо — люди, которые обычно никогда не махали ей рукой или не улыбались."
+        },
+        {
+          "en": "‘How strange,’ she thought.",
+          "ru": "«Как странно», — подумала она."
+        },
+        {
+          "en": "Perks wasn’t anywhere on the platform, and Bobbie had only the station cat to talk to.",
+          "ru": "Перкса нигде на платформе не было, и Бобби оставалось только поговорить с котом с вокзала."
+        },
+        {
+          "en": "‘How kind and friendly everybody is today,’ she said to the cat.",
+          "ru": "«Как добры и дружелюбны все сегодня», — сказала она коту."
+        },
+        {
+          "en": "Perks appeared when it was time for the 11.54 to arrive.",
+          "ru": "Перкс появился, когда подошло время для прибытия 11.54."
+        },
+        {
+          "en": "He had a newspaper, too.",
+          "ru": "У него был также и газет."
+        },
+        {
+          "en": "‘Hallo,” he said to Bobbie.",
+          "ru": "«Привет», - сказал он Бобби."
+        },
+        {
+          "en": "‘I saw it in the paper, and I've never been so pleased about anything in all my life.’",
+          "ru": "«Я видел это в газете, и я никогда не был так рад чему-либо в своей жизни»."
+        },
+        {
+          "en": "Hands and handkerchiefs and newspapers waved from every window of the train.",
+          "ru": "Из каждого окна поезда махали руками, носовыми платками и газетами."
+        },
+        {
+          "en": "Smiling faces looked up at the children on the fence.",
+          "ru": "Улыбающиеся лица смотрели на детей на заборе."
+        },
+        {
+          "en": "But already the 11.54 was steaming into the station, and Perks was looking in all the windows.",
+          "ru": "Но уже 11.54 входил на станцию, и Перкс смотрел во все окна."
+        },
+        {
+          "en": "‘What does it mean?’ said Peter.",
+          "ru": "«Что это значит?» - спросил Питер."
+        },
+        {
+          "en": "Only three people got out of the train.",
+          "ru": "Из поезда вышли только трое человек."
+        },
+        {
+          "en": "The first was a woman with three boxes of chickens.",
+          "ru": "Первый был женщина с тремя коробками с курицами."
+        },
+        {
+          "en": "The second was a woman with a brown suitcase.",
+          "ru": "Второй был женщина с коричневым чемоданом."
+        },
+        {
+          "en": "And the third.. ..",
+          "ru": "И третий..."
+        },
+        {
+          "en": "‘Oh! my Daddy, my Daddy! cried Bobbie.",
+          "ru": "«О! Мой папа, мой папа!» - закричала Бобби."
+        },
+        {
+          "en": "That scream went like a knife into the heart of everyone on the train.",
+          "ru": "Этот крик вонзил в сердце каждого в поезде, как нож."
+        },
+        {
+          "en": "People put their heads out of windows and saw the tall white-faced man and the little girl, with their arms around each other.",
+          "ru": "Люди высунули головы из окон и увидели высокого бледного мужчину и маленькую девочку, обнимающихся."
+        },
+        {
+          "en": "‘I knew something wonderful was going to happen,’ said Bobbie, as they went up the road.",
+          "ru": "«Я знала, что что-то чудесное должно произойти», - сказала Бобби, когда они шли по дороге."
+        },
+        {
+          "en": "‘But I didn’t think it was going to be this. Oh, my Daddy!’",
+          "ru": "«Но я не думала, что это будет так. О, мой папа!»"
+        },
+        {
+          "en": "‘Didn’t Mother get my letter?’ asked Father.",
+          "ru": "«Мама не получила моего письма?» - спросил отец."
+        },
+        {
+          "en": "‘There weren’t any letters this morning,” said Bobbie.",
+          "ru": "«Сегодня утром не было писем», - сказала Бобби."
+        },
+        {
+          "en": "It really is you, isn’t it?’",
+          "ru": "— Это ты, правда?"
+        },
+        {
+          "en": "He held her hand and said, “You must go in by yourself, and tell Mother very quietly that it’s all right.",
+          "ru": "Он сжал её руку и сказал: — Ты должна войти одна и очень тихо сказать маме, что всё в порядке."
+        },
+        {
+          "en": "They’ve caught the man who did it.",
+          "ru": "Его поймали."
+        },
+        {
+          "en": "Everyone knows now that your Daddy isn’t a spy.’",
+          "ru": "Теперь все знают, что твой папа не шпион."
+        },
+        {
+          "en": "'We always knew you weren’t,” said Bobbie.",
+          "ru": "— Мы всегда знали, что ты не шпион, — сказала Бобби."
+        },
+        {
+          "en": "'Me and Mother and our old gentleman.’",
+          "ru": "— Я, мама и наш старичок."
+        },
+        {
+          "en": "'Yes,’ said Father.",
+          "ru": "— Да, — сказал отец."
+        },
+        {
+          "en": "'It’s him I must thank.’",
+          "ru": "— Ему я должен быть благодарен."
+        },
+        {
+          "en": "And now they are going across the field.",
+          "ru": "И теперь они идут через поле."
+        },
+        {
+          "en": "Bobbie goes into the house, trying to find the right words to tell Mother that Father has come home.",
+          "ru": "Бобби входит в дом, пытаясь подобрать слова, чтобы сказать маме, что отец вернулся."
+        },
+        {
+          "en": "Father is walking in the garden - waiting.",
+          "ru": "Отец гуляет в саду — ждёт."
+        },
+        {
+          "en": "He is looking at the flowers, but he keeps turning towards the house.",
+          "ru": "Он смотрит на цветы, но всё время поворачивается к дому."
+        },
+        {
+          "en": "Now the door opens.",
+          "ru": "Теперь дверь открывается."
+        },
+        {
+          "en": "Bobbie’s voice calls: ‘Come in, Daddy. Come in?’",
+          "ru": "Голос Бобби: — Заходи, папа. Заходи!"
+        },
+        {
+          "en": "'Oh! my Daddy, my Daddy!” cried Bobbie.",
+          "ru": "— О, мой папа, мой папа! — воскликнула Бобби."
         }
       ]
     }
