@@ -9,11 +9,11 @@
       "sentences": [
         {
           "en": "Mr Bean sat and waited outside a room in the gallery all day.",
-          "ru": "Мистер Бин сидел и ждал у двери комнаты в галерее весь день."
+          "ru": "Мистер Бин весь день сидел и ждал возле комнаты на галерее."
         },
         {
           "en": "He wasn't very good at his job — he usually fell asleep.",
-          "ru": "Он не очень хорошо справлялся со своей работой — обычно засыпал."
+          "ru": "Он не очень хорошо справлялся со своей работой — обычно он засыпал."
         },
         {
           "en": "But why did Mr Walton call him into the room?",
@@ -21,11 +21,11 @@
         },
         {
           "en": "When he walked in, he smiled at everybody.",
-          "ru": "Когда он вошел, он улыбнулся всем."
+          "ru": "Когда он вошел, он всем улыбнулся."
         },
         {
           "en": "They all looked at him ... and started laughing!",
-          "ru": "Все посмотрели на него ... и начали смеяться!"
+          "ru": "Они все посмотрели на него... и начали смеяться!"
         },
         {
           "en": "Mr Bean looked very stupid!",
@@ -33,43 +33,55 @@
         },
         {
           "en": "Mr Walton, the National Gallery’s boss, came into the room and sat down at the table.",
-          "ru": "Мистер Уолтон, начальник Национальной галереи, вошел в комнату и сел за стол."
+          "ru": "Мистер Уолтон, руководитель Национальной галереи, вошел в комнату и сел за стол."
         },
         {
-          "en": "'Excuse me, Mr Bean,' Mr Walton said, 'um ... ah ... something’s coming out of your nose!'",
-          "ru": "«Извините, мистер Бин», — сказал мистер Уолтон, «э-э... что-то вышло из вашего носа!»"
-        },
-        {
-          "en": "It was some of his paper handkerchief!",
-          "ru": "Это была часть его бумажного носового платка!"
+          "en": "‘Excuse me, Mr Bean,” Mr Walton said, ‘um ... ah ... something’s coming out of your nose!’ It was some of his paper handkerchief!",
+          "ru": "«Извините, мистер Бин, — сказал мистер Уолтон, — гм… ах… у вас что-то вылетает из носа!» Это был его бумажный носовой платок!"
         },
         {
           "en": "It looked very funny!",
-          "ru": "Это выглядело очень смешно!"
+          "ru": "Это выглядело очень забавно!"
         },
         {
           "en": "Mr Bean’s face went red and he quickly pulled the paper out of his nose.",
           "ru": "Лицо мистера Бина покраснело, и он быстро вытащил бумагу из носа."
         },
         {
-          "en": "\"Now, Mr Bean. We want to ask you something. It’s important — and very exciting. Would you like to go to America?'",
-          "ru": "«Теперь, мистер Бин. Мы хотим задать вам что-то. Это важно — и очень волнительно. Вы бы хотели поехать в Америку?»"
+          "en": "“Now, Mr Bean.",
+          "ru": "«Теперь, мистер Бин."
         },
         {
-          "en": "\"We all think ...’ 'Be quiet!” shouted Mr Walton angrily.",
-          "ru": "«Мы все думаем... » «Тише!» — гневно крикнул мистер Уолтон."
+          "en": "We want to ask you something.",
+          "ru": "Мы хотим у вас кое-что спросить."
         },
         {
-          "en": "“There’s nothing wrong with Mr Bean! He’s a wonderful young man — one of the best men in the gallery.'",
-          "ru": "«С мистером Бином все в порядке! Он замечательный молодой человек — один из лучших в галерее'."
+          "en": "It’s important — and very exciting.",
+          "ru": "Это важно и очень интересно."
         },
         {
-          "en": "Nobody in the room said a word. They all looked very unhappy.",
-          "ru": "Никто в комнате не сказал ни слова. Все выглядели очень несчастными."
+          "en": "Would you like to go to America?’ “We all think ...’ ‘Be quiet!” shouted Mr Walton angrily.",
+          "ru": "Хотели бы вы поехать в Америку? — Мы все думаем… — Молчи! - сердито крикнул мистер Уолтон."
         },
         {
-          "en": "\"Wait a minute!” somebody suddenly shouted. ‘Of course!’",
-          "ru": "«Подождите!» — вдруг крикнул кто-то. «Конечно!»"
+          "en": "“There’s nothing wrong with Mr Bean!",
+          "ru": "«С мистером Бином все в порядке!"
+        },
+        {
+          "en": "He’s a wonderful young man — one of the best men in the gallery.’ Nobody in the room said a word.",
+          "ru": "Он замечательный молодой человек — один из лучших людей в галерее». Никто в комнате не произнес ни слова."
+        },
+        {
+          "en": "They all looked very unhappy.",
+          "ru": "Все они выглядели очень несчастными."
+        },
+        {
+          "en": "“Wait a minute!” somebody suddenly shouted.",
+          "ru": "«Подожди!» — вдруг крикнул кто-то."
+        },
+        {
+          "en": "‘Of course!’",
+          "ru": "«Конечно!»"
         }
       ]
     },
@@ -78,67 +90,79 @@
       "sentences": [
         {
           "en": "Mr Bean couldn't sleep on the plane because he was too excited.",
-          "ru": "Мистер Биан не мог уснуть в самолете, потому что был слишком возбужден."
+          "ru": "Мистер Бин не мог спать в самолете, потому что был слишком взволнован."
         },
         {
           "en": "He smiled at a woman with a young boy, but she didn't smile back.",
-          "ru": "Он улыбнулся женщине с маленьким мальчиком, но она не улыбнулась ему в ответ."
+          "ru": "Он улыбнулся женщине с маленьким мальчиком, но она не улыбнулась в ответ."
         },
         {
           "en": "The woman said, 'My son's feeling sick.'",
-          "ru": "Женщина сказала: «Мой сын плохо себя чувствует»."
+          "ru": "Женщина сказала: «Мой сын чувствует себя плохо»."
         },
         {
           "en": "Mr Bean accidentally bumped into her — BANG!",
-          "ru": "Мистер Биан случайно столкнулся с ней — БАХ!"
+          "ru": "Мистер Бин случайно наткнулся на нее — БАХ!"
         },
         {
           "en": "'Oh dear!' said Mr Bean.",
-          "ru": "«О, боже мой!» — сказал Мистер Биан."
+          "ru": "«О боже!» - сказал мистер Бин."
         },
         {
           "en": "He was happy and wanted other people to be happy too.",
-          "ru": "Он был счастлив и хотел, чтобы и другие были счастливы."
+          "ru": "Он был счастлив и хотел, чтобы и другие люди были счастливы."
         },
         {
-          "en": "At the airport, Mr Bean shouted, 'Americaaaaaa!! I'm going to Americaaaaaa!!'",
-          "ru": "На аэродроме Мистер Биан крикнул: «Америкааааа!! Я еду в Америкуаааа!!»"
+          "en": "At the airport, Mr Bean shouted, 'Americaaaaaa!!",
+          "ru": "В аэропорту мистер Бин крикнул: «Америкаааааа!!"
+        },
+        {
+          "en": "I'm going to Americaaaaaa!!'",
+          "ru": "Я еду в Америкуааааа!"
         },
         {
           "en": "When the boy looked at him, Mr Bean took the last sweet from his bag and threw it in the air, catching it in his mouth.",
-          "ru": "Когда мальчик посмотрел на него, Мистер Биан взял последнее конфетку из своей сумки и бросил ее в воздух, поймав ее в рот."
+          "ru": "Когда мальчик посмотрел на него, мистер Бин достал из сумки последнюю конфету и подбросил ее в воздух, поймав ртом."
         },
         {
           "en": "He got on the plane and took out his camera.",
-          "ru": "Он сел в самолет и достал свою камеру."
+          "ru": "Он сел в самолет и достал фотоаппарат."
         },
         {
           "en": "This was the beginning of his holiday and he wanted to take pictures.",
-          "ru": "Это был начало его отпуска, и он хотел сделать фотографии."
+          "ru": "Это было начало его отпуска, и ему захотелось сфотографироваться."
         },
         {
-          "en": "Did the boy think it was clever? No.",
-          "ru": "Считал ли мальчик это умным? Нет."
+          "en": "Did the boy think it was clever?",
+          "ru": "Мальчик подумал, что это умно?"
         },
         {
-          "en": "Did the boy laugh or smile? He did not.",
-          "ru": "Смеялся ли мальчик или улыбался? Нет."
+          "en": "No.",
+          "ru": "Нет."
+        },
+        {
+          "en": "Did the boy laugh or smile?",
+          "ru": "Мальчик смеялся или улыбался?"
+        },
+        {
+          "en": "He did not.",
+          "ru": "Он этого не сделал."
         },
         {
           "en": "He looked strangely at Mr Bean.",
-          "ru": "Он странно посмотрел на Мистера Биана."
+          "ru": "Он странно посмотрел на мистера Бина."
         },
         {
           "en": "Mr Bean thought for a minute.",
-          "ru": "Мистер Биан подумал минуту."
+          "ru": "Мистер Бин на минуту задумался."
         },
         {
           "en": "Then he put the sweet bag up to his mouth and began to blow into it.",
-          "ru": "Затем он приложил к своему рту пакет с конфетами и начал дуть в него."
+          "ru": "Затем он поднес сладкий мешочек ко рту и начал в него дуть."
         },
         {
           "en": "He wanted to blow air into the bag and then break it with a loud noise — BANG!",
-          "ru": "Он хотел подуть в пакет и потом разбить его громким звуком — БАХ!"
+          "ru": "Ему хотелось вдуть в мешок воздух, а затем с громким шумом разбить его — БАХ!"
         },
         {
           "en": "Everybody laughs at that.",
@@ -146,15 +170,15 @@
         },
         {
           "en": "But there was something wrong with the bag and the air got out again.",
-          "ru": "Но с пакетом что-то пошло не так, и воздух вырвался наружу."
+          "ru": "Но что-то было не так с пакетом и воздух снова вышел."
         },
         {
           "en": "The boy's face was grey now, and he felt very sick.",
-          "ru": "Лицо мальчика стало седым, и он очень плохо себя чувствовал."
+          "ru": "Лицо мальчика теперь было серым, и ему было очень плохо."
         },
         {
           "en": "Then he saw a white paper bag in the back of the seat in front of him.",
-          "ru": "Затем он увидел белый бумажный пакет в спинке сиденья перед ним."
+          "ru": "Затем он увидел белый бумажный пакет на спинке сиденья перед ним."
         },
         {
           "en": "He took it out and opened it.",
@@ -162,159 +186,159 @@
         },
         {
           "en": "Mr Bean watched him.",
-          "ru": "Мистер Биан наблюдал за ним."
+          "ru": "Мистер Бин наблюдал за ним."
         },
         {
           "en": "His eyes opened wide.",
-          "ru": "Его глаза широко раскрылись."
+          "ru": "Его глаза широко открылись."
         },
         {
-          "en": "Yes! Yes! That bag was OK!",
-          "ru": "Да! Да! Этот пакет был в порядке!"
+          "en": "Yes!",
+          "ru": "Да!"
+        },
+        {
+          "en": "Yes!",
+          "ru": "Да!"
+        },
+        {
+          "en": "That bag was OK!",
+          "ru": "Эта сумка была в порядке!"
         },
         {
           "en": "He turned away and laughed.",
-          "ru": "Он отвернулся и рассмеялся."
+          "ru": "Он отвернулся и засмеялся."
         },
         {
           "en": "'He's a clever boy.'",
-          "ru": "«Он умный мальчик»."
+          "ru": "— Он умный мальчик."
         },
         {
-          "en": "He remembered the bag in the back of the seat!",
-          "ru": "Он вспомнил о сумке на заднем сиденье!"
-        },
-        {
-          "en": "he thought.",
-          "ru": "— подумал он."
+          "en": "He remembered the bag in the back of the seat! he thought.",
+          "ru": "Он вспомнил сумку на спинке сиденья! подумал он."
         },
         {
           "en": "But Mr Bean looked away at the wrong time.",
-          "ru": "Но мистер Биан посмотрел в другую сторону в неподходящий момент."
+          "ru": "Но мистер Бин отвернулся в неподходящий момент."
         },
         {
           "en": "The boy opened the bag quickly — and was sick into it.",
-          "ru": "Мальчик быстро открыл сумку — и заблевал в нее."
+          "ru": "Мальчик быстро открыл сумку — и его тошнило в нее."
         },
         {
           "en": "Mr Bean didn’t see him.",
-          "ru": "Мистер Биан этого не видел."
+          "ru": "Мистер Бин его не видел."
         },
         {
           "en": "A minute later, before the boy could stop him, Mr Bean took the bag.",
-          "ru": "Через минуту, прежде чем мальчик успел его остановить, мистер Биан взял сумку."
+          "ru": "Минуту спустя, прежде чем мальчик успел его остановить, мистер Бин забрал сумку."
         },
         {
           "en": "He quickly blew into it.",
-          "ru": "Он быстро дунул в нее."
+          "ru": "Он быстро влетел в него."
         },
         {
           "en": "Then he put it in front of Mr Tucker’s face.",
-          "ru": "Затем он положил ее перед лицом мистера Такера."
+          "ru": "Затем он поднес его к лицу мистера Такера."
         },
         {
           "en": "With the bag in one hand and a big smile on his face, Mr Bean hit it hard - BANG!",
-          "ru": "С сумкой в одной руке и большой улыбкой на лице мистер Биан ударил по ней — БАХ!"
+          "ru": "С сумкой в ​​руке и широкой улыбкой на лице, Мистер Бин сильно ударил по ней – БАХ!"
         },
         {
           "en": "Mr Tucker was not a happy man.",
-          "ru": "Мистер Такер был не в восторге."
+          "ru": "Мистер Такер не был счастливым человеком."
         },
         {
           "en": "Some time later, the plane arrived in Los Angeles.",
-          "ru": "Через некоторое время самолет приземлился в Лос-Анджелесе."
+          "ru": "Некоторое время спустя самолет прибыл в Лос-Анджелес."
         },
         {
           "en": "Mr Bean looked at the people in the airport.",
-          "ru": "Мистер Биан посмотрел на людей в аэропорту."
+          "ru": "Мистер Бин посмотрел на людей в аэропорту."
         },
         {
-          "en": "'I'm in America!' he thought.",
-          "ru": "‘Я в Америке!’ — подумал он."
+          "en": "‘I'm in America!’ he thought.",
+          "ru": "«Я в Америке!» — подумал он."
         },
         {
-          "en": "“This is wonderful!’",
-          "ru": "“Это замечательно!”"
-        },
-        {
-          "en": "He started taking photos again.",
-          "ru": "Он снова начал фотографировать."
+          "en": "“This is wonderful!’ He started taking photos again.",
+          "ru": "«Это чудесно!» Он снова начал фотографировать."
         },
         {
           "en": "Near a wall there were two policemen.",
-          "ru": "Рядом со стеной стояли два полицейских."
+          "ru": "Возле стены стояли двое полицейских."
         },
         {
           "en": "Mr Bean watched them, and then he saw their guns.",
-          "ru": "Мистер Биан наблюдал за ними, а затем увидел их пистолеты."
+          "ru": "Мистер Бин наблюдал за ними, а затем увидел их оружие."
         },
         {
           "en": "He thought of a game, and smiled.",
-          "ru": "Он придумал игру и улыбнулся."
+          "ru": "Он подумал об игре и улыбнулся."
         },
         {
           "en": "He put one hand slowly inside his jacket and looked for his gun.",
-          "ru": "Он медленно положил одну руку в карман и начал искать свой пистолет."
+          "ru": "Он медленно засунул одну руку под куртку и поискал пистолет."
         },
         {
           "en": "Not really!",
-          "ru": "Не правда!"
+          "ru": "Не совсем!"
         },
         {
           "en": "Mr Bean didn’t have a gun, of course — he only wanted to play a game.",
-          "ru": "Мистер Биан, конечно же, не имел пистолета — он просто хотел поиграть."
+          "ru": "У мистера Бина, конечно, не было пистолета — он всего лишь хотел поиграть."
         },
         {
           "en": "The two policemen suddenly turned and saw him.",
-          "ru": "Два полицейских внезапно повернулись и увидели его."
+          "ru": "Двое полицейских внезапно обернулись и увидели его."
         },
         {
           "en": "They stopped talking and looked carefully at Mr Bean.",
-          "ru": "Они перестали разговаривать и внимательно посмотрели на мистера Биана."
+          "ru": "Они замолчали и внимательно посмотрели на мистера Бина."
         },
         {
           "en": "What was this little man’s game?",
-          "ru": "В чем была игра этого маленького человека?"
+          "ru": "В чем заключалась игра этого маленького человека?"
         },
         {
           "en": "Did he have a gun?",
-          "ru": "У него была ручка?"
+          "ru": "У него был пистолет?"
         },
         {
           "en": "‘Quick!” said one of the policemen.",
-          "ru": "«Быстро!» - крикнул один из полицейских."
+          "ru": "«Быстро!» - сказал один из полицейских."
         },
         {
-          "en": "‘He’s got a gun! Get him!’",
-          "ru": "«У него есть ручка! Ловите его!»"
+          "en": "‘He’s got a gun!",
+          "ru": "«У него есть пистолет!»"
         },
         {
-          "en": "Mr Bean gave them a smile.",
-          "ru": "Мистер Биан улыбнулся им."
+          "en": "Get him!’ Mr Bean gave them a smile.",
+          "ru": "Возьмите его! Мистер Бин улыбнулся им."
         },
         {
           "en": "Then he turned and ran the other way, fast!",
-          "ru": "Потом он повернулся и убежал в другую сторону, быстро!"
+          "ru": "Затем он повернулся и быстро побежал в другую сторону!"
         },
         {
-          "en": "‘Everybody on the floor! Now!” shouted the policemen.",
-          "ru": "«Все на пол! Сейчас!» - закричали полицейские."
+          "en": "‘Everybody on the floor!",
+          "ru": "«Все на пол!»"
+        },
+        {
+          "en": "Now!” shouted the policemen.",
+          "ru": "Сейчас!\" кричали полицейские."
         },
         {
           "en": "Everybody in the airport was afraid.",
-          "ru": "Все в аэропорту были напуганы."
+          "ru": "Все в аэропорту боялись."
         },
         {
           "en": "People fell to the ground.",
-          "ru": "Люди упали на землю."
+          "ru": "Люди падали на землю."
         },
         {
-          "en": "Mr Bean saw them and fell to the ground too!",
-          "ru": "Мистер Биан увидел их и тоже упал на землю!"
-        },
-        {
-          "en": "again.",
-          "ru": "снова."
+          "en": "Mr Bean saw them and fell to the ground too! again.",
+          "ru": "Мистер Бин увидел их и тоже упал на землю! снова."
         },
         {
           "en": "But the policemen ran faster and caught him.",
@@ -322,35 +346,27 @@
         },
         {
           "en": "They stood in front of him with their guns in his face.",
-          "ru": "Они встали перед ним с пистолетами у него в лицо."
+          "ru": "Они стояли перед ним, направляя оружие ему в лицо."
         },
         {
           "en": "‘Slowly take out your gun,’ they told him.",
-          "ru": "«Медленно достань свой пистолет», - сказали они ему."
+          "ru": "«Медленно вынимай пистолет», — сказали ему."
         },
         {
-          "en": "‘Put it on the floor and stand back.’",
-          "ru": "«Положи его на пол и отступи назад»."
-        },
-        {
-          "en": "Mr Bean was very afraid.",
-          "ru": "Мистер Биан был очень напуган."
+          "en": "‘Put it on the floor and stand back.’ Mr Bean was very afraid.",
+          "ru": "«Положи его на пол и отойди». Мистер Бин очень испугался."
         },
         {
           "en": "He carefully put his hand in his jacket ... and took out his two fingers.",
-          "ru": "Он осторожно положил руку в куртку ... и достал два пальца."
+          "ru": "Он осторожно сунул руку в куртку... и вынул два пальца."
         },
         {
           "en": "‘It was only a game,” he said.",
-          "ru": "«Это была просто игра», - сказал он."
+          "ru": "«Это была всего лишь игра», — сказал он."
         },
         {
-          "en": "‘I haven't really got a gun.’",
-          "ru": "«У меня нет настоящего пистолета»."
-        },
-        {
-          "en": "The policemen looked at him.",
-          "ru": "Полицейские посмотрели на него."
+          "en": "‘I haven't really got a gun.’ The policemen looked at him.",
+          "ru": "— У меня действительно нет пистолета. Полицейские посмотрели на него."
         },
         {
           "en": "Who was this strange little man?",
@@ -358,11 +374,11 @@
         },
         {
           "en": "‘Get out of here!’ they shouted angrily.",
-          "ru": "«Убирайтесь отсюда!» - крикнули они сердито."
+          "ru": "«Уйди отсюда!» — кричали они сердито."
         },
         {
           "en": "Mr Bean got out, fast.",
-          "ru": "Мистер Биан быстро ушел."
+          "ru": "Мистер Бин быстро вышел."
         }
       ]
     },
@@ -379,19 +395,75 @@
         },
         {
           "en": "He got up, and moved slowly across the room.",
-          "ru": "Он встал и медленно переместился по комнате."
+          "ru": "Он встал и медленно пошел через комнату."
         },
         {
           "en": "Then he started dancing in front of the fan!",
-          "ru": "Затем он начал танцевать перед вентилятором!"
+          "ru": "Затем он начал танцевать перед фанатом!"
         },
         {
-          "en": "David’s family didn’t like the idea very much. Who was this man? A boring Englishman? No thank you! Then he saw a machine on the wall. ‘Aah, good, a hand-dryer,’ he thought. “That’ll dry them in no time.’ So Alison Langley and the children waited for the Englishman’s visit. Mr Bean jumped up and down, but the machine was too high. The warm air didn’t blow on to his trousers. Then he had an idea. He climbed on to a chair in front of the machine and started to move slowly from left to right. The warm air blew on to his trousers in the right place. The next morning, David took Mr Bean to the Grierson Gallery. ‘My boss, Mr Grierson, would like to meet you at nine o'clock,” he told Mr Bean in the car. ‘And he gets angry when people are late, Dr Bean.’ Mr Bean sat in the car and looked out of the window.",
-          "ru": "Семья Дэвида не очень одобрила эту идею. Кто этот человек? Унылый англичанин? Нет уж! Тогда он увидел на стене машину. «Ах, хорошо, сушилка для рук», - подумал он. «Она высушит их в мгновение ока». Так Алисон Лэнгли и дети ждали визита англичанина. Мистер Биан прыгал вверх и вниз, но машина была слишком высоко. Теплый воздух не дул на его брюки. Потом у него появилась идея. Он забрался на стул перед машиной и начал медленно двигаться из стороны в сторону. Теплый воздух дул на его брюки в нужном месте. На следующее утро Дэвид отвёз мистера Биана в галерею Грирсона. «Мой босс, мистер Грирсон, хотел бы встретиться с вами в девять часов утра», - сказал Дэвид мистеру Биану в машине. «И он злится, когда люди опаздывают, доктор Биан». Мистер Биан сидел в машине и смотрел в окно."
+          "en": "David’s family didn’t like the idea very much.",
+          "ru": "Семье Дэвида эта идея не очень понравилась."
+        },
+        {
+          "en": "Who was this man?",
+          "ru": "Кто был этот человек?"
+        },
+        {
+          "en": "A boring Englishman?",
+          "ru": "Скучный англичанин?"
+        },
+        {
+          "en": "No thank you!",
+          "ru": "Нет, спасибо!"
+        },
+        {
+          "en": "Then he saw a machine on the wall.",
+          "ru": "Затем он увидел машину на стене."
+        },
+        {
+          "en": "‘Aah, good, a hand-dryer,’ he thought.",
+          "ru": "«Ага, хорошо, сушилка для рук», — подумал он."
+        },
+        {
+          "en": "“That’ll dry them in no time.’ So Alison Langley and the children waited for the Englishman’s visit.",
+          "ru": "«Это моментально высушит их». Итак, Элисон Лэнгли и дети стали ждать визита англичанина."
+        },
+        {
+          "en": "Mr Bean jumped up and down, but the machine was too high.",
+          "ru": "Мистер Бин подпрыгивал, но машина была слишком высоко."
+        },
+        {
+          "en": "The warm air didn’t blow on to his trousers.",
+          "ru": "Теплый воздух не дул на его брюки."
+        },
+        {
+          "en": "Then he had an idea.",
+          "ru": "Тогда у него возникла идея."
+        },
+        {
+          "en": "He climbed on to a chair in front of the machine and started to move slowly from left to right.",
+          "ru": "Он забрался на стул перед машиной и начал медленно двигаться слева направо."
+        },
+        {
+          "en": "The warm air blew on to his trousers in the right place.",
+          "ru": "Теплый воздух дул на его брюки в нужном месте."
+        },
+        {
+          "en": "The next morning, David took Mr Bean to the Grierson Gallery.",
+          "ru": "На следующее утро Дэвид повел мистера Бина в галерею Грирсона."
+        },
+        {
+          "en": "‘My boss, Mr Grierson, would like to meet you at nine o'clock,” he told Mr Bean in the car.",
+          "ru": "«Мой босс, мистер Грирсон, хотел бы встретиться с вами в девять часов», — сказал он мистеру Бину в машине."
+        },
+        {
+          "en": "‘And he gets angry when people are late, Dr Bean.’ Mr Bean sat in the car and looked out of the window.",
+          "ru": "— И он злится, когда люди опаздывают, доктор Бин. Мистер Бин сидел в машине и смотрел в окно."
         },
         {
           "en": "David Langley stood outside the Men’s Room and waited for Mr Bean.",
-          "ru": "Дэвид Лэнгли стоял у двери мужского туалета и ждал мистера Бина."
+          "ru": "Дэвид Лэнгли стоял возле мужского туалета и ждал мистера Бина."
         },
         {
           "en": "He looked at his watch.",
@@ -399,19 +471,15 @@
         },
         {
           "en": "It was after nine o'clock.",
-          "ru": "Уже было после девяти."
+          "ru": "Было уже после девяти часов."
         },
         {
           "en": "‘Dr Bean, we're late,” he shouted.",
           "ru": "«Доктор Бин, мы опаздываем», — крикнул он."
         },
         {
-          "en": "‘Mr Grierson will be very angry.’",
-          "ru": "«Грифсон будет очень сердит»."
-        },
-        {
-          "en": "Mr Bean came out of the Men’s Room and followed David.",
-          "ru": "Мистер Бин вышел из туалета и последовал за Дэвидом."
+          "en": "‘Mr Grierson will be very angry.’ Mr Bean came out of the Men’s Room and followed David.",
+          "ru": "— Мистер Грирсон будет очень зол. Мистер Бин вышел из мужского туалета и последовал за Дэвидом."
         },
         {
           "en": "This wasn't funny!",
@@ -419,11 +487,11 @@
         },
         {
           "en": "His trousers weren’t dry — he wanted more time in front of the hand-dryer.",
-          "ru": "Его брюки не высохли — ему нужно было больше времени перед сушкой для рук."
+          "ru": "Его брюки не были сухими — ему хотелось больше времени проводить перед сушилкой для рук."
         },
         {
           "en": "He couldn’t go into Mr Grierson’s office with wet trousers!",
-          "ru": "Он не мог зайти в кабинет Грифсона с мокрыми брюками!"
+          "ru": "Он не мог войти в кабинет мистера Грирсона в мокрых штанах!"
         },
         {
           "en": "What could he do?",
@@ -439,111 +507,119 @@
         },
         {
           "en": "He got up, and moved slowly across the room.",
-          "ru": "Он встал и медленно перешел через комнату."
+          "ru": "Он встал и медленно пошел через комнату."
         },
         {
           "en": "Then he started dancing in front of the fan!",
-          "ru": "Затем он начал танцевать перед вентилятором!"
+          "ru": "Затем он начал танцевать перед фанатом!"
         },
         {
           "en": "Everybody in the room stopped talking and looked at him.",
-          "ru": "Все в комнате перестали говорить и смотрели на него."
+          "ru": "Все в комнате замолчали и посмотрели на него."
         },
         {
           "en": "Mr Grierson’s office was a beautiful room.",
-          "ru": "Кабинет Грифсона был прекрасной комнатой."
+          "ru": "Кабинет мистера Грирсона представлял собой прекрасную комнату."
         },
         {
           "en": "There were paintings everywhere — and on the wall behind the desk was a big poster of Whistler’s Mother.",
-          "ru": "По всей комнате были картины — а на стене за столом висел большой плакат с изображением «Матери» У Whistler."
+          "ru": "Повсюду были картины, а на стене за столом висел большой плакат с изображением матери Уистлера."
         },
         {
           "en": "There were a lot of important people in the room.",
-          "ru": "В комнате находилось много важных людей."
+          "ru": "В зале было много важных людей."
         },
         {
           "en": "Mr Grierson looked at his watch.",
-          "ru": "Мистер Грирсон посмотрел на часы."
+          "ru": "Мистер Грирсон взглянул на часы."
         },
         {
-          "en": "'Ah, David, good morning. And this is our famous Dr Bean from England! How are you, Dr Bean?'",
-          "ru": "'Ах, Дэвид, добрый день. А это наш знаменитый доктор Бин из Англии! Как дела, доктор Бин?'"
+          "en": "‘Ah, David, good morning.",
+          "ru": "«Ах, Дэвид, доброе утро."
         },
         {
-          "en": "'Yes ... right ... um ... Dr Bean,’ said Mr Grierson.",
-          "ru": "'Да… да… э… доктор Бин», — сказал мистер Грирсон."
+          "en": "And this is our famous Dr Bean from England!",
+          "ru": "А это наш знаменитый Доктор Бин из Англии!"
         },
         {
-          "en": "'Please, sit down.",
+          "en": "How are you, Dr Bean?’ ‘Yes ... right ... um ...",
+          "ru": "Как ваши дела, доктор Бин? — Да… верно… гм…"
+        },
+        {
+          "en": "Dr Bean,’ said Mr Grierson.",
+          "ru": "Доктор Бин, — сказал мистер Грирсон."
+        },
+        {
+          "en": "‘Please, sit down.",
           "ru": "«Пожалуйста, садитесь."
         },
         {
-          "en": "Mr Bean said hello to everybody in the room.",
-          "ru": "Мистер Бин поздоровался со всеми в комнате."
+          "en": "Mr Bean said hello to everybody in the room. ...",
+          "ru": "Мистер Бин поздоровался со всеми в комнате. ..."
         },
         {
-          "en": "… Now, when Whistler’s Mother arrives at the gallery, we want you to say something.",
-          "ru": "… Теперь, когда «Мать» У Whistler прибудет в галерею, мы хотим, чтобы вы сказали что-нибудь."
+          "en": "Now, when Whistler’s Mother arrives at the gallery, we want you to say something.",
+          "ru": "Теперь, когда мать Уистлера придет в галерею, мы хотим, чтобы вы что-нибудь сказали."
         },
         {
           "en": "About twenty minutes will be fine.",
-          "ru": "Через двадцать минут будет достаточно."
+          "ru": "Около двадцати минут будет достаточно."
         },
         {
           "en": "You know, talk about the artist and his work.",
-          "ru": "Вы знаете, поговорите об художнике и его работах."
+          "ru": "Знаете, поговорим о художнике и его творчестве."
         },
         {
-          "en": "OK?'",
-          "ru": "Хорошо?"
+          "en": "OK?’ Mr Bean didn’t understand!",
+          "ru": "Хорошо? Мистер Бин не понял!"
         },
         {
-          "en": "Mr Bean didn’t understand!",
-          "ru": "Мистер Бин не понимал!"
+          "en": "Him?",
+          "ru": "Ему?"
         },
         {
-          "en": "Him? Say something?",
-          "ru": "Его? Говорить что-нибудь?"
+          "en": "Say something?",
+          "ru": "Скажите что-то?"
         },
         {
           "en": "But he didn’t know anything about art!",
           "ru": "Но он ничего не знал об искусстве!"
         },
         {
-          "en": "'Er ... yes ... of course,” he said.",
-          "ru": "'Э… да… конечно», — сказал он."
+          "en": "‘Er ... yes ... of course,” he said.",
+          "ru": "— Э… да… конечно, — сказал он."
         },
         {
           "en": "The meeting ended and everybody stood up.",
-          "ru": "Зал собрался, и все встали."
+          "ru": "Встреча закончилась, и все встали."
         },
         {
           "en": "Mr Grierson talked quietly to David.",
-          "ru": "Мистер Грирсон тихо поговорил с Дэвидом."
+          "ru": "Мистер Грирсон тихо разговаривал с Дэвидом."
         },
         {
-          "en": "\"This Dr Bean, David — he’s the National Gallery’s top man, right?'",
-          "ru": "\"Этот доктор Бин, Дэвид — он самый главный человек Национальной галереи, верно?"
+          "en": "“This Dr Bean, David — he’s the National Gallery’s top man, right?’ “That’s right, sir,” David answered.",
+          "ru": "«Этот доктор Бин, Дэвид, он главный человек Национальной галереи, верно?» «Правильно, сэр», — ответил Дэвид."
         },
         {
-          "en": "\"That’s right, sir,” David answered.",
-          "ru": "\"Верно, сэр», — ответил Дэвид."
+          "en": "‘Good.",
+          "ru": "'Хороший."
         },
         {
-          "en": "'Good. This painting, Whistler’s Mother, is very important to the gallery.",
-          "ru": "'Хорошо. Эта картина, «Мать» У Whistler, очень важна для галереи."
+          "en": "This painting, Whistler’s Mother, is very important to the gallery.",
+          "ru": "Эта картина «Мать Уистлера» очень важна для галереи."
         },
         {
-          "en": "You know that. I don’t want anything to go wrong.",
-          "ru": "Вы знаете об этом. Я не хочу, чтобы что-нибудь пошло не так."
+          "en": "You know that.",
+          "ru": "Вы это знаете."
         },
         {
-          "en": "Do you understand me, David?'",
-          "ru": "Вы меня понимаете, Дэвид?'"
+          "en": "I don’t want anything to go wrong.",
+          "ru": "Я не хочу, чтобы что-то пошло не так."
         },
         {
-          "en": "'I understand, sir,” said David.",
-          "ru": "'Я вас понял, сэр», — сказал Дэвид."
+          "en": "Do you understand me, David?’ ‘I understand, sir,” said David.",
+          "ru": "Вы меня понимаете, Дэвид? — Я понимаю, сэр, — сказал Дэвид."
         }
       ]
     },
@@ -551,16 +627,192 @@
       "title": "Chapter 4 — At the Fairground",
       "sentences": [
         {
-          "en": "He sat down and started to work on the computers! “The ride will be “REALLY DANGEROUS” now!” he laughed. That evening, David came home and walked into the kitchen. ‘Hi, Ali,” he said, and put his arm round his wife. ‘Hi,” answered Alison. She looked behind David carefully and then smiled. ‘Oh good! No Dr Bean! I didn't like having that man in our house, dear.’ ‘Ah ... he isn’t here now ... but I'm sorry, dear ... he’s coming,” said David. “What? Jennifer! Kevin! Alison shouted. ‘It’s Plan B!’ “What's Plan B, Ali?’ asked David. ‘Plan B is this, David,” Alison said. “The children and I are not going to stay in the same house as Dr Bean. He's too strange! He makes funny faces! He throws sweets up in the air and catches them in his mouth! He broke my best picture! He’s a very dangerous little man! We're going to my mother’s for the weekend!’ ‘But, Ali, wait a minute ... David cried. But he was too late. Alison and the two children were in her car. He watched them drive away. ‘Oh no!” he thought. ‘Dr Bean will be here all weekend, and I'll have no help from anybody!’ The next day was Saturday and Mr Bean wanted to see Los Angeles. When he got into David’s car, he took out his camera. In the afternoon, they stopped at a fairground in Santa Monica, near Los Angeles. ‘Great!” he shouted excitedly. ‘I'm going to enjoy today!’",
-          "ru": "Он сел и принялся за работу на компьютерах! «Аттракцион будет «ОЧЕНЬ ОПАСНЫМ»!», — рассмеялся он.  Вечером Дэвид вернулся домой и вошел в кухню. «Привет, Али», — сказал он, обнимая свою жену. «Привет», — ответила Алисон. Она осторожно посмотрела за Дэвидом, а затем улыбнулась. «О, хорошо! Нет доктора Бина! Мне не нравилось, когда этот человек был в нашем доме, дорогой». «Ах... он сейчас не здесь... но мне жаль, дорогая... он придет», — сказал Дэвид. «Что? Дженнифер! Кевин!» — закричала Алисон. «Это план Б!» «Что такое план Б, Али?» — спросил Дэвид. «План Б таков, Дэвид», — сказала Алисон. «Дети и я не будем оставаться в том же доме, что и доктор Бин. Он слишком странный! Он делает странные лица! Он бросает сладости вверх и ловит их в рот! Он сломал мою лучшую картину! Он очень опасный маленький человек! Мы поедем к моей матери на выходные!» «Но, Али, подожди минутку...», — воскликнул Дэвид. Но было уже поздно. Алисон и двое детей были в ее машине. Он наблюдал, как они уезжают. «О нет!», — подумал он. «Доктор Бин будет здесь весь уик-энд, и у меня не будет никакой помощи!» На следующий день, в субботу, мистер Бин хотел увидеть Лос-Анджелес. Когда он сел в машину Дэвида, он достал свою камеру. Позже днем они остановились на ярмарке в Санта-Монике, недалеко от Лос-Анджелеса. «Отлично!» — воскликнул он с восторгом. «Я буду наслаждаться сегодняшним днем!»"
+          "en": "He sat down and started to work on the computers!",
+          "ru": "Он сел и начал работать за компьютерами!"
         },
         {
-          "en": "There were rides and sweet shops and people in funny hats. David drove through the city and Mr Bean took photos of everything Mr Bean bought an ice-cream and a hat. and everybody — people, buildings, policemen, dogs, trees, flowers. He was very busy! Then he put the camera up in front of David’s face and took some photos of him too. Some minutes later, David and Mr Bean were in their seats again, ready for the same ride. And this time everybody was really afraid! People flew out of their seats into the air — but Mr Bean enjoyed every minute of it! When they got off the ride, he looked at David. David’s face was green. “That was great!” laughed Mr Bean. “Those computers are much better now!’ But he didn't see the policeman behind him. Later that afternoon, in the police station, Mr Bean stopped laughing, “What did you do to those computers, you stupid little man?’ the policeman shouted. “You hurt a lot of people!’ Mr Bean looked down at the floor and said nothing. The policeman walked angrily out of the room.",
-          "ru": "Были аттракционы, сладкие ларьки и люди в смешных шляпах. Дэвид проехал по городу, а мистер Биан фотографировал всё. Мистер Биан купил мороженое и шляпу. И всех — людей, здания, полицейских, собак, деревья, цветы. Он был очень занят! Потом он направил камеру на лицо Дэвида и сделал несколько фотографий его. Через несколько минут Дэвид и мистер Биан снова оказались на своих местах, готовые к той же аттракциону. И на этот раз все были действительно напуганы! Люди вылетели из своих мест в воздух — но мистер Биан наслаждался каждой минутой! Когда они сошли с аттракциона, он посмотрел на Дэвида. Лицо Дэвида было зелёным. «Это было здорово!» рассмеялся мистер Биан. «Эти компьютеры намного лучше теперь!» Но он не заметил полицейского позади себя. Позже того дня, в полицейском участке, мистер Биан перестал смеяться. «Что ты сделал с этими компьютерами, ты глупый маленький человек?» закричал полицейский. «Ты ранил много людей!» Мистер Биан посмотрел на пол и ничего не сказал. Полицейский рассерженно вышел из комнаты."
+          "en": "“The ride will be “REALLY DANGEROUS” now!” he laughed.",
+          "ru": "«Поездка теперь будет «ДЕЙСТВИТЕЛЬНО ОПАСНОЙ»!» он засмеялся."
+        },
+        {
+          "en": "That evening, David came home and walked into the kitchen.",
+          "ru": "В тот вечер Дэвид пришел домой и зашел на кухню."
+        },
+        {
+          "en": "‘Hi, Ali,” he said, and put his arm round his wife.",
+          "ru": "«Привет, Али», — сказал он и обнял жену."
+        },
+        {
+          "en": "‘Hi,” answered Alison.",
+          "ru": "«Привет», — ответила Элисон."
+        },
+        {
+          "en": "She looked behind David carefully and then smiled.",
+          "ru": "Она внимательно оглянулась на Дэвида, а затем улыбнулась."
+        },
+        {
+          "en": "‘Oh good!",
+          "ru": "«О, хорошо!"
+        },
+        {
+          "en": "No Dr Bean!",
+          "ru": "Нет, доктор Бин!"
+        },
+        {
+          "en": "I didn't like having that man in our house, dear.’ ‘Ah ... he isn’t here now ... but I'm sorry, dear ... he’s coming,” said David.",
+          "ru": "Мне не понравилось, что этот человек был в нашем доме, дорогая. — Ах… его сейчас здесь нет… но мне очень жаль, дорогая… он придет, — сказал Дэвид."
+        },
+        {
+          "en": "“What?",
+          "ru": "«Что?"
+        },
+        {
+          "en": "Jennifer!",
+          "ru": "Дженнифер!"
+        },
+        {
+          "en": "Kevin!",
+          "ru": "Кевин!"
+        },
+        {
+          "en": "Alison shouted.",
+          "ru": "— крикнула Элисон."
+        },
+        {
+          "en": "‘It’s Plan B!’ “What's Plan B, Ali?’ asked David.",
+          "ru": "«Это план Б!» «Что такое план Б, Али?» — спросил Дэвид."
+        },
+        {
+          "en": "‘Plan B is this, David,” Alison said.",
+          "ru": "«План Б таков, Дэвид», — сказала Элисон."
+        },
+        {
+          "en": "“The children and I are not going to stay in the same house as Dr Bean.",
+          "ru": "«Мы с детьми не собираемся оставаться в одном доме с доктором Бином."
+        },
+        {
+          "en": "He's too strange!",
+          "ru": "Он слишком странный!"
+        },
+        {
+          "en": "He makes funny faces!",
+          "ru": "Он делает смешные рожицы!"
+        },
+        {
+          "en": "He throws sweets up in the air and catches them in his mouth!",
+          "ru": "Он подбрасывает сладости в воздух и ловит их ртом!"
+        },
+        {
+          "en": "He broke my best picture!",
+          "ru": "Он сломал мою лучшую картину!"
+        },
+        {
+          "en": "He’s a very dangerous little man!",
+          "ru": "Он очень опасный маленький человек!"
+        },
+        {
+          "en": "We're going to my mother’s for the weekend!’ ‘But, Ali, wait a minute ...",
+          "ru": "Едем к маме на выходные! — Но, Али, погоди..."
+        },
+        {
+          "en": "David cried.",
+          "ru": "Дэвид плакал."
+        },
+        {
+          "en": "But he was too late.",
+          "ru": "Но он опоздал."
+        },
+        {
+          "en": "Alison and the two children were in her car.",
+          "ru": "Элисон и двое детей были в ее машине."
+        },
+        {
+          "en": "He watched them drive away.",
+          "ru": "Он смотрел, как они уезжают."
+        },
+        {
+          "en": "‘Oh no!” he thought.",
+          "ru": "'О, нет!\" подумал он."
+        },
+        {
+          "en": "‘Dr Bean will be here all weekend, and I'll have no help from anybody!’ The next day was Saturday and Mr Bean wanted to see Los Angeles.",
+          "ru": "«Доктор Бин пробудет здесь все выходные, и мне никто не поможет!» На следующий день была суббота, и мистер Бин захотел увидеть Лос-Анджелес."
+        },
+        {
+          "en": "When he got into David’s car, he took out his camera.",
+          "ru": "Когда он сел в машину Дэвида, он достал камеру."
+        },
+        {
+          "en": "In the afternoon, they stopped at a fairground in Santa Monica, near Los Angeles.",
+          "ru": "Днем они остановились на ярмарочной площади в Санта-Монике, недалеко от Лос-Анджелеса."
+        },
+        {
+          "en": "‘Great!” he shouted excitedly.",
+          "ru": "«Отлично!» - взволнованно крикнул он."
+        },
+        {
+          "en": "‘I'm going to enjoy today!’",
+          "ru": "«Я собираюсь насладиться сегодняшним днем!»"
+        },
+        {
+          "en": "There were rides and sweet shops and people in funny hats.",
+          "ru": "Там были аттракционы, кондитерские и люди в забавных шляпах."
+        },
+        {
+          "en": "David drove through the city and Mr Bean took photos of everything Mr Bean bought an ice-cream and a hat. and everybody — people, buildings, policemen, dogs, trees, flowers.",
+          "ru": "Дэвид проезжал по городу, и мистер Бин фотографировал все, что мистер Бин купил, включая мороженое и шляпу. и все — люди, здания, полицейские, собаки, деревья, цветы."
+        },
+        {
+          "en": "He was very busy!",
+          "ru": "Он был очень занят!"
+        },
+        {
+          "en": "Then he put the camera up in front of David’s face and took some photos of him too.",
+          "ru": "Затем он поднес камеру к лицу Дэвида и тоже сфотографировал его."
+        },
+        {
+          "en": "Some minutes later, David and Mr Bean were in their seats again, ready for the same ride.",
+          "ru": "Несколько минут спустя Дэвид и мистер Бин снова сидели на своих местах, готовые к той же поездке."
+        },
+        {
+          "en": "And this time everybody was really afraid!",
+          "ru": "И на этот раз все действительно боялись!"
+        },
+        {
+          "en": "People flew out of their seats into the air — but Mr Bean enjoyed every minute of it!",
+          "ru": "Люди взлетали со своих мест в воздух — но мистер Бин наслаждался каждой минутой!"
+        },
+        {
+          "en": "When they got off the ride, he looked at David.",
+          "ru": "Когда они сошли с аттракциона, он посмотрел на Дэвида."
+        },
+        {
+          "en": "David’s face was green.",
+          "ru": "Лицо Дэвида было зеленым."
+        },
+        {
+          "en": "“That was great!” laughed Mr Bean.",
+          "ru": "\"Это было здорово!\" - рассмеялся мистер Бин."
+        },
+        {
+          "en": "“Those computers are much better now!’ But he didn't see the policeman behind him.",
+          "ru": "«Эти компьютеры теперь намного лучше!» Но он не увидел полицейского позади себя."
+        },
+        {
+          "en": "Later that afternoon, in the police station, Mr Bean stopped laughing, “What did you do to those computers, you stupid little man?’ the policeman shouted.",
+          "ru": "Позже в тот же день, в полицейском участке, мистер Бин перестал смеяться: «Что ты сделал с этими компьютерами, ты, глупый маленький человек?» — крикнул полицейский."
+        },
+        {
+          "en": "“You hurt a lot of people!’ Mr Bean looked down at the floor and said nothing.",
+          "ru": "«Вы причинили боль многим людям!» Мистер Бин посмотрел в пол и ничего не сказал."
+        },
+        {
+          "en": "The policeman walked angrily out of the room.",
+          "ru": "Полицейский сердито вышел из комнаты."
         },
         {
           "en": "Mr Bean looked up and saw a mirror.",
-          "ru": "Мистер Биан посмотрел вверх и увидел зеркало."
+          "ru": "Мистер Бин поднял голову и увидел зеркало."
         },
         {
           "en": "He stood up and started dancing in front of it.",
@@ -568,7 +820,7 @@
         },
         {
           "en": "Then he made funny faces!",
-          "ru": "Потом он сделал несколько смешных гримасов!"
+          "ru": "Потом он корчил смешные рожицы!"
         },
         {
           "en": "But it was a two-way mirror.",
@@ -576,47 +828,47 @@
         },
         {
           "en": "In the next room, the policeman and David stood behind the mirror and watched Mr Bean.",
-          "ru": "В соседней комнате полицейский и Дэвид стояли за зеркалом и наблюдали за мистером Бианом."
+          "ru": "В соседней комнате полицейский и Дэвид стояли за зеркалом и наблюдали за мистером Бином."
         },
         {
-          "en": "\"You say he’s a top man from the National Gallery in London?\" asked the policeman.",
-          "ru": "\"Вы говорите, что он — выдающийся человек из Национальной галереи в Лондоне?\" — спросил полицейский."
+          "en": "“You say he’s a top man from the National Gallery in London?” asked the policeman.",
+          "ru": "«Вы говорите, что он главный человек Национальной галереи в Лондоне?» — спросил полицейский."
         },
         {
-          "en": "\"That wasn’t really dangerous. It was really boring,\" Mr Bean said at the end.",
-          "ru": "\"Это не было действительно опасно. Это было действительно скучно\", — сказал мистер Биан в конце."
+          "en": "“That wasn’t really dangerous.",
+          "ru": "«Это было не так уж и опасно."
         },
         {
-          "en": "\"And he’s very intelligent?\"",
-          "ru": "«И он очень умный?»"
+          "en": "It was really boring,” Mr Bean said at the end.",
+          "ru": "Это было очень скучно», — сказал в конце мистер Бин."
+        },
+        {
+          "en": "“And he’s very intelligent?”",
+          "ru": "— И он очень умный?"
         },
         {
           "en": "They left the ride and walked past the machine room.",
-          "ru": "Они покинули аттракцион и прошли мимо комнаты с механизмами."
+          "ru": "Они покинули аттракцион и прошли мимо машинного отделения."
         },
         {
           "en": "Mr Bean saw the computers and machines in the room — and had an idea!",
-          "ru": "Мистер Биан увидел компьютеры и машины в комнате — и у него появилась идея!"
+          "ru": "Мистер Бин увидел компьютеры и машины в комнате — и ему пришла в голову идея!"
         },
         {
-          "en": "'David, let’s go on that ride again,' he said.",
-          "ru": "'Дэвид, давай снова прокатимся на этом аттракционе', — сказал он."
+          "en": "‘David, let’s go on that ride again,” he said.",
+          "ru": "«Дэвид, давай еще раз прокатимся», — сказал он."
         },
         {
-          "en": "'Go and buy some more tickets.'",
-          "ru": "'Иди купи ещё билетов'."
-        },
-        {
-          "en": "'OK,' said David unhappily.",
-          "ru": "'Хорошо', — сказал Дэвид неохотно."
+          "en": "‘Go and buy some more tickets.’ ‘OK,’ said David unhappily.",
+          "ru": "«Иди и купи еще билеты». «Хорошо», - несчастно сказал Дэвид."
         },
         {
           "en": "He felt sick and wanted to go home.",
-          "ru": "Он чувствовал себя плохо и хотел домой."
+          "ru": "Ему стало плохо, и он захотел пойти домой."
         },
         {
           "en": "Mr Bean walked into the machine room.",
-          "ru": "Мистер Биан вошел в комнату с механизмами."
+          "ru": "Мистер Бин вошел в машинное отделение."
         },
         {
           "en": "Good, nobody there!",
@@ -624,19 +876,207 @@
         },
         {
           "en": "He sat down and started to work on the computers!",
-          "ru": "Он сел и начал работать на компьютерах!"
+          "ru": "Он сел и начал работать за компьютерами!"
         },
         {
-          "en": "\"The ride will be REALLY DANGEROUS now!\" he laughed.",
-          "ru": "\"Аттракцион будет ОЧЕНЬ ОПАСНЫМ» сейчас!» — рассмеялся он."
+          "en": "“The ride will be REALLY DANGEROUS” now!” he laughed.",
+          "ru": "«Теперь поездка будет ДЕЙСТВИТЕЛЬНО ОПАСНОЙ!» он засмеялся."
         },
         {
-          "en": "There was no blue ink now — but where was Mrs Whistler’s face?  At the end of the room, was Whistlers Mother! “Wonderful!” said David, when he saw the painting. Mr Grierson was there and smiled at him. Yes, it’s very beautiful,” he said. ‘A really great work of art. Now, follow me, everybody. We've got to plan the day.’ He turned to Mr Bean. ‘Ah, good morning, Dr Bean. Would you like to stay here and look after the painting?’ ‘Er ... yes ... OK,’ said Mr Bean. Then everybody left — and Mr Bean was the only person in the room with the famous painting! He was bored. He didn't want to look after Whistler’s stupid old mother. He started to walk slowly round the room. When he got near the painting, he looked at it carefully. “This painting’s dirty!” he thought, with his face very near the painting.",
-          "ru": "В конце комнаты висела картина «Мать У Whistler!» «Удивительно!» — сказал Дэвид, увидев картину. Там был и мистер Грирсон, который улыбнулся ему. «Да, это очень красиво», — сказал он. «Это поистине великое произведение искусства. Теперь, следуйте за мной, всем. Нам нужно спланировать день». Он обратился к мистеру Бину. «Ах, добрый день, доктор Бин. Вы хотели бы остаться здесь и присматривать за картиной?» «Э… да… ладно», — сказал мистер Бин. Потом все ушли — и мистер Бин остался один в комнате с знаменитой картиной! Он скучал. Ему не хотелось присматривать за старой дурой матери У Whistler. Он начал медленно ходить по комнате. Когда подошел к картине, внимательно ее рассматривал. «Эта картина грязная!», — подумал он, приставив лицо очень близко к картине."
+          "en": "There was no blue ink now — but where was Mrs Whistler’s face?",
+          "ru": "Синих чернил теперь не было, но где было лицо миссис Уистлер?"
         },
         {
-          "en": "The meeting finished, and David left the room. ‘Right,” he thought. ‘Now I'll get Dr Bean and have another look at our beautiful painting.’ But when he arrived at the room, he couldn’t open the door. ‘Dr Bean,” he shouted. “There’s a problem with the door. Can you open it, please?’ After a long time, Mr Bean opened the door. David looked at him. Mr Bean’s face was grey. “What's wrong?’ he asked. ‘Er ... um ...,” answered Mr Bean. “What? What?’ cried David. Mr Bean looked very afraid. He quickly got his handkerchief out of his jacket — and started to clean the painting. ‘Aagh!” he shouted a minute later. ‘Oh no! How did that happen?’ There was now blue ink all over Mrs Whistler’s face! He looked at his handkerchief. There was wet ink on that too! ‘My pen!” he cried, and took out his pen from his jacket. There was ink everywhere. What could he do? He thought for a minute, then took the painting off the wall. But it was very heavy and fell on to the floor. Then, by mistake, Mr Bean stood on it! ‘Help!” he thought. “This is getting worse and worse!’ He opened the door and looked out of the room. There was nobody there. With great difficulty, he carried the painting out of the room. “The toilet!” he thought. “Water! He got the painting into the Men’s Room, and started to wash it.",
-          "ru": "Встреча закончилась, и Дэвид вышел из комнаты. «Хорошо,» подумал он. «Теперь я позову доктора Бина и еще раз посмотрю на нашу прекрасную картину». Но когда он добрался до комнаты, он не смог открыть дверь. «Доктор Бин,» крикнул он. «С дверью возникла проблема. Не могли бы вы ее открыть, пожалуйста?» Через некоторое время мистер Бин открыл дверь. Дэвид посмотрел на него. Лицо мистера Бина было серое. «Что случилось?» — спросил он. «Э… э…», — ответил мистер Бин. «Что? Что?» — воскликнул Дэвид. Мистер Бин выглядел очень испуганным. Он быстро достал носовой платок из пиджака — и начал чистить картину. «Аах!» — закричал он через минуту. «Ой нет! Как это могло произойти?» Теперь на лице миссис Ухистлер была синяя краска! Он посмотрел на свой носовой платок. На нем тоже была мокрая краска! «Моя ручка!» — закричал он и достал ручку из пиджака. Краска была повсюду. Что он мог сделать? Он подумал минуту, а затем снял картину с стены. Но она была очень тяжелой и упала на пол. Затем, по ошибке, мистер Бин встал на нее! «Помогите!» — подумал он. «Это все хуже и хуже!» Он открыл дверь и выглянул из комнаты. Там никого не было. С большим трудом он вынес картину из комнаты. «Туалет!» — подумал он. «Вода!» Он затащил картину в мужскую комнату и начал ее мыть."
+          "en": "At the end of the room, was Whistlers Mother!",
+          "ru": "В конце комнаты стояла Мать Уистлера!"
+        },
+        {
+          "en": "“Wonderful!” said David, when he saw the painting.",
+          "ru": "“Замечательно!” - сказал Дэвид, когда увидел картину."
+        },
+        {
+          "en": "Mr Grierson was there and smiled at him.",
+          "ru": "Мистер Грирсон был там и улыбался ему."
+        },
+        {
+          "en": "Yes, it’s very beautiful,” he said.",
+          "ru": "Да, это очень красиво», — сказал он."
+        },
+        {
+          "en": "‘A really great work of art.",
+          "ru": "«Действительно великолепное произведение искусства."
+        },
+        {
+          "en": "Now, follow me, everybody.",
+          "ru": "А теперь все следуйте за мной."
+        },
+        {
+          "en": "We've got to plan the day.’ He turned to Mr Bean.",
+          "ru": "Нам нужно спланировать день. — Он повернулся к мистеру Бину."
+        },
+        {
+          "en": "‘Ah, good morning, Dr Bean.",
+          "ru": "«Ах, доброе утро, доктор Бин."
+        },
+        {
+          "en": "Would you like to stay here and look after the painting?’ ‘Er ... yes ...",
+          "ru": "Хотите остаться здесь и присмотреть за картиной? — Э… да…"
+        },
+        {
+          "en": "OK,’ said Mr Bean.",
+          "ru": "Хорошо, — сказал мистер Бин."
+        },
+        {
+          "en": "Then everybody left — and Mr Bean was the only person in the room with the famous painting!",
+          "ru": "Затем все ушли — и мистер Бин был единственным человеком в комнате со знаменитой картиной!"
+        },
+        {
+          "en": "He was bored.",
+          "ru": "Ему было скучно."
+        },
+        {
+          "en": "He didn't want to look after Whistler’s stupid old mother.",
+          "ru": "Он не хотел присматривать за глупой старой матерью Уистлера."
+        },
+        {
+          "en": "He started to walk slowly round the room.",
+          "ru": "Он начал медленно ходить по комнате."
+        },
+        {
+          "en": "When he got near the painting, he looked at it carefully.",
+          "ru": "Подойдя к картине, он внимательно ее рассмотрел."
+        },
+        {
+          "en": "“This painting’s dirty!” he thought, with his face very near the painting.",
+          "ru": "«Эта картина грязная!» — подумал он, стоя очень близко к картине."
+        },
+        {
+          "en": "The meeting finished, and David left the room.",
+          "ru": "Встреча закончилась, и Дэвид вышел из комнаты."
+        },
+        {
+          "en": "‘Right,” he thought.",
+          "ru": "«Правильно», — подумал он."
+        },
+        {
+          "en": "‘Now I'll get Dr Bean and have another look at our beautiful painting.’ But when he arrived at the room, he couldn’t open the door.",
+          "ru": "«Сейчас я приведу доктора Бина и еще раз взгляну на нашу прекрасную картину». Но когда он подошел к комнате, он не смог открыть дверь."
+        },
+        {
+          "en": "‘Dr Bean,” he shouted.",
+          "ru": "«Доктор Бин», — крикнул он."
+        },
+        {
+          "en": "“There’s a problem with the door.",
+          "ru": "«Проблема с дверью."
+        },
+        {
+          "en": "Can you open it, please?’ After a long time, Mr Bean opened the door.",
+          "ru": "Не могли бы вы открыть ее, пожалуйста? Спустя долгое время мистер Бин открыл дверь."
+        },
+        {
+          "en": "David looked at him.",
+          "ru": "Дэвид посмотрел на него."
+        },
+        {
+          "en": "Mr Bean’s face was grey.",
+          "ru": "Лицо мистера Бина было серым."
+        },
+        {
+          "en": "“What's wrong?’ he asked.",
+          "ru": "«Что случилось?» — спросил он."
+        },
+        {
+          "en": "‘Er ... um ...,” answered Mr Bean.",
+          "ru": "— Э… гм… — ответил мистер Бин."
+        },
+        {
+          "en": "“What?",
+          "ru": "«Что?"
+        },
+        {
+          "en": "What?’ cried David.",
+          "ru": "Что? — воскликнул Дэвид."
+        },
+        {
+          "en": "Mr Bean looked very afraid.",
+          "ru": "Мистер Бин выглядел очень испуганным."
+        },
+        {
+          "en": "He quickly got his handkerchief out of his jacket — and started to clean the painting.",
+          "ru": "Он быстро достал из куртки носовой платок — и принялся чистить картину."
+        },
+        {
+          "en": "‘Aagh!” he shouted a minute later.",
+          "ru": "«Ага!» - крикнул он минуту спустя."
+        },
+        {
+          "en": "‘Oh no!",
+          "ru": "'О, нет!"
+        },
+        {
+          "en": "How did that happen?’ There was now blue ink all over Mrs Whistler’s face!",
+          "ru": "Как это произошло?» Теперь все лицо миссис Уистлер было покрыто синими чернилами!"
+        },
+        {
+          "en": "He looked at his handkerchief.",
+          "ru": "Он посмотрел на свой носовой платок."
+        },
+        {
+          "en": "There was wet ink on that too!",
+          "ru": "Там тоже были влажные чернила!"
+        },
+        {
+          "en": "‘My pen!” he cried, and took out his pen from his jacket.",
+          "ru": "«Моя ручка!» — вскричал он и вынул из куртки ручку."
+        },
+        {
+          "en": "There was ink everywhere.",
+          "ru": "Чернила были повсюду."
+        },
+        {
+          "en": "What could he do?",
+          "ru": "Что он мог сделать?"
+        },
+        {
+          "en": "He thought for a minute, then took the painting off the wall.",
+          "ru": "Он подумал минуту, а затем снял картину со стены."
+        },
+        {
+          "en": "But it was very heavy and fell on to the floor.",
+          "ru": "Но он был очень тяжелым и упал на пол."
+        },
+        {
+          "en": "Then, by mistake, Mr Bean stood on it!",
+          "ru": "Затем по ошибке на него встал мистер Бин!"
+        },
+        {
+          "en": "‘Help!” he thought.",
+          "ru": "«Помогите!» подумал он."
+        },
+        {
+          "en": "“This is getting worse and worse!’ He opened the door and looked out of the room.",
+          "ru": "«Все становится все хуже и хуже!» Он открыл дверь и выглянул из комнаты."
+        },
+        {
+          "en": "There was nobody there.",
+          "ru": "Там никого не было."
+        },
+        {
+          "en": "With great difficulty, he carried the painting out of the room.",
+          "ru": "С большим трудом он вынес картину из комнаты."
+        },
+        {
+          "en": "“The toilet!” he thought.",
+          "ru": "«Туалет!» подумал он."
+        },
+        {
+          "en": "“Water!",
+          "ru": "«Вода!"
+        },
+        {
+          "en": "He got the painting into the Men’s Room, and started to wash it.",
+          "ru": "Он отнес картину в мужскую уборную и начал ее стирать."
         }
       ]
     },
@@ -645,27 +1085,27 @@
       "sentences": [
         {
           "en": "Mr Bean went into the sitting-room.",
-          "ru": "Мистер Биан вошел в гостиную."
+          "ru": "Мистер Бин прошел в гостиную."
         },
         {
           "en": "‘Now, where’s David’s card?’ he thought.",
-          "ru": "«Где же карта Дэвида?» — подумал он."
+          "ru": "«Ну и где визитка Дэвида?» — подумал он."
         },
         {
           "en": "‘I can't open the front door without it.",
-          "ru": "«Я не могу открыть входную дверь без нее»"
+          "ru": "— Без него я не смогу открыть входную дверь."
         },
         {
           "en": "It was midnight in the Langleys’ house.",
-          "ru": "В доме Лэнгли было полночь."
+          "ru": "В доме Лэнгли была полночь."
         },
         {
           "en": "Alison and the children were at the gallery.",
-          "ru": "Алисон и дети были в галерее."
+          "ru": "Элисон и дети были в галерее."
         },
         {
           "en": "They didn’t want to be in the same house as the strange Dr Bean, but the children had to go to school.",
-          "ru": "Они не хотели находиться в одном доме с странным доктором Бианом, но детям нужно было идти в школу."
+          "ru": "Им не хотелось находиться в одном доме со странным доктором Бином, но детям нужно было ходить в школу."
         },
         {
           "en": "David was asleep in the sitting-room.",
@@ -673,15 +1113,15 @@
         },
         {
           "en": "Alison was very angry with him and didn’t want him in the bedroom.",
-          "ru": "Алисон была очень рассержена на него и не хотела его в спальне."
+          "ru": "Элисон очень злилась на него и не хотела, чтобы он оставался в спальне."
         },
         {
           "en": "Mr Bean couldn’t sleep.",
-          "ru": "Мистер Биан не мог заснуть."
+          "ru": "Мистер Бин не мог заснуть."
         },
         {
           "en": "He was very unhappy.",
-          "ru": "Он был очень несчастлив."
+          "ru": "Он был очень недоволен."
         },
         {
           "en": "He sat in the kitchen.",
@@ -693,103 +1133,115 @@
         },
         {
           "en": "‘David will lose his job now!” he thought sadly.",
-          "ru": "«Дэвид потеряет работу!» — подумал он с грустью."
+          "ru": "«Дэвид сейчас потеряет работу!» подумал он грустно."
         },
         {
           "en": "At one o'clock, Kevin walked into the kitchen.",
-          "ru": "В один час К evin вошел в кухню."
+          "ru": "В час дня Кевин вошел на кухню."
         },
         {
           "en": "He looked sleepy.",
           "ru": "Он выглядел сонным."
         },
         {
-          "en": "‘Hi, Beanie.’",
-          "ru": "«Привет, Биане»"
+          "en": "‘Hi, Beanie.’ ‘Oh, hello, Kevin.",
+          "ru": "– Привет, Бини. – О, привет, Кевин."
         },
         {
-          "en": "‘Oh, hello, Kevin. Why aren’t you in bed?’",
-          "ru": "«О, привет, К evin. Почему ты не в постели?»"
+          "en": "Why aren’t you in bed?’ ‘I couldn’t sleep.",
+          "ru": "Почему ты не в постели? — Я не мог заснуть."
         },
         {
-          "en": "‘I couldn’t sleep. I can't stop thinking about beautiful women with no clothes on! And you?’ said Kevin.",
-          "ru": "«Я не мог заснуть. Я не могу перестать думать о красивых женщинах без одежды! А ты?» — сказал К evin."
+          "en": "I can't stop thinking about beautiful women with no clothes on!",
+          "ru": "Я не могу перестать думать о красивых женщинах без одежды!"
+        },
+        {
+          "en": "And you?’ said Kevin.",
+          "ru": "А ты? — спросил Кевин."
         },
         {
           "en": "‘I can’t stop thinking about Whistler’s Mother,’ answered Mr Bean.",
-          "ru": "«Я не могу перестать думать о Матере Уитлера», — ответил Мистер Биан."
+          "ru": "«Я не могу перестать думать о матери Уистлера», — ответил мистер Бин."
         },
         {
-          "en": "‘Whistler’s Mother!? Boring! Come up to my room, Beanie,” said Kevin.",
-          "ru": "«Мать Уитлера!? Ужасно! Заходи ко мне в комнату, Биане», — сказал К evin."
+          "en": "‘Whistler’s Mother!?",
+          "ru": "«Мать Уистлера!?»"
+        },
+        {
+          "en": "Boring!",
+          "ru": "Скучно!"
+        },
+        {
+          "en": "Come up to my room, Beanie,” said Kevin.",
+          "ru": "Подойди ко мне в комнату, Бини, — сказал Кевин."
         },
         {
           "en": "‘T've got a great poster of Cindy Crawford up there.’",
-          "ru": "«У меня там отличный плакат с Синди Кроуфорд.»"
+          "ru": "«У меня там отличный плакат с Синди Кроуфорд»."
         },
         {
           "en": "She’s better than old Whistlers Mother!",
-          "ru": "Она лучше, чем старая Мать Уитлера!"
+          "ru": "Она лучше старой матери Уистлера!"
         },
         {
           "en": "Then he got a glass of milk and some chocolate cake.",
-          "ru": "Потом он взял стакан молока и кусочек шоколадного торта."
+          "ru": "Затем он взял стакан молока и шоколадный торт."
         },
         {
-          "en": "‘See you in the morning, Beanie!’",
-          "ru": "«До завтра, Бинни!»"
-        },
-        {
-          "en": "Kevin went back to bed, but Mr Bean sat at the kitchen table.",
-          "ru": "Кевин вернулся в постель, но мистер Биан сидел за кухонным столом."
+          "en": "‘See you in the morning, Beanie!’ Kevin went back to bed, but Mr Bean sat at the kitchen table.",
+          "ru": "– Увидимся утром, Бини! Кевин вернулся в постель, а мистер Бин сел за кухонный стол."
         },
         {
           "en": "He started thinking again.",
           "ru": "Он снова начал думать."
         },
         {
-          "en": "A poster of Cindy Crawford? Really!",
-          "ru": "Постер с Синди Кроуфорд? Серьезно!"
+          "en": "A poster of Cindy Crawford?",
+          "ru": "Плакат Синди Кроуфорд?"
+        },
+        {
+          "en": "Really!",
+          "ru": "Действительно!"
         },
         {
           "en": "Young people today!",
-          "ru": "Молодежь сегодня!"
+          "ru": "Молодёжь сегодня!"
         },
         {
           "en": "“Wait a minute!” he thought.",
-          "ru": "«Подожди минутку!» — подумал он."
+          "ru": "\"Подождите минуту!\" подумал он."
         },
         {
           "en": "Mr Bean suddenly had an idea — another wonderful Mr Bean idea!",
-          "ru": "Мистер Биан внезапно получил замечательную идею — еще одну замечательную идею мистера Биана!"
+          "ru": "Мистеру Бину внезапно пришла в голову идея — еще одна замечательная идея мистера Бина!"
         },
         {
           "en": "He stood up quickly and found a large bag in a cupboard.",
-          "ru": "Он быстро встал и нашел большую сумку в шкафу."
+          "ru": "Он быстро встал и нашел в шкафу большую сумку."
         },
         {
           "en": "First, he ran out of the kitchen and into the bathroom with the bag in his hands.",
-          "ru": "Сначала он выбежал из кухни и в ванную с сумкой в руках."
+          "ru": "Сначала он выбежал из кухни в ванную с сумкой в ​​руках."
         },
         {
           "en": "Then he went quietly into Alison’s bedroom, then into the kitchen again.",
-          "ru": "Затем тихо вошел в спальню Алисон, а затем снова в кухню."
+          "ru": "Затем он тихо прошел в спальню Элисон, затем снова на кухню."
         },
         {
           "en": "Mr Bean put on a black shirt, black jeans and a black hat.",
-          "ru": "Мистер Биан надел черную рубашку, черные джинсы и черный шляпу."
+          "ru": "Мистер Бин надел черную рубашку, черные джинсы и черную шляпу."
         },
         {
           "en": "He put the bag on his back, and jumped on to Kevin’s bicycle.",
-          "ru": "Он положил сумку на спину и запрыгнул на велосипед Кевина."
+          "ru": "Он положил сумку на спину и прыгнул на велосипед Кевина."
         },
         {
           "en": "Then he rode quickly out of the garage, into the dark.",
-          "ru": "Затем он быстро поехал из гаража в темноту."
+          "ru": "Затем он быстро выехал из гаража в темноту."
         },
         {
           "en": "Fifteen minutes later, Mr Bean arrived at the Grierson Gallery.",
-          "ru": "Через пятнадцать минут мистер Биан прибыл в галерею Грирсона."
+          "ru": "Пятнадцать минут спустя мистер Бин прибыл в галерею Грирсона."
         },
         {
           "en": "He opened the front door with David’s card and walked quietly into the building.",
@@ -801,11 +1253,11 @@
         },
         {
           "en": "Nobody saw him.",
-          "ru": "Никто его не видел."
+          "ru": "Его никто не видел."
         },
         {
           "en": "‘Now — where’s the gallery shop?” he thought.",
-          "ru": "«Теперь — где магазин галереи?» — подумал он."
+          "ru": "— А где галерея-магазин? подумал он."
         },
         {
           "en": "He found the shop on the second floor.",
@@ -817,87 +1269,383 @@
         },
         {
           "en": "‘Great!” he thought, when he saw a big poster of Whistlers Mother.",
-          "ru": "«Отлично!» — подумал он, увидев большой плакат с Матерью Уитлера."
+          "ru": "«Отлично!» — подумал он, когда увидел большой плакат с изображением матери Уистлера."
         },
         {
           "en": "He put the poster in his bag.",
-          "ru": "Он положил плакат в сумку."
+          "ru": "Плакат он положил в сумку."
         },
         {
           "en": "He then found the room with the famous painting — the painting of Whistlers Mother with the funny face!",
-          "ru": "Затем он нашел комнату с знаменитой картиной — картину Матери Уитлера с забавным лицом!"
+          "ru": "Затем он нашел комнату со знаменитой картиной — картиной Матери Уистлера со смешным лицом!"
         },
         {
-          "en": "He put his bag down on the floor. ‘Right, let’s start work,” he thought. It was dark in the room. Mr Bean took Kevin’s bicycle light out of the bag and turned it on. Then he took out the poster of Whistler’s Mother. He looked at the poster and then at the famous painting on the wall. ‘I’ve got to put a new surface on the poster,” he thought. “Then it’ll be the same as the painting.’ He sat on the floor and slowly started painting a new surface on to the poster. He used the eggs from the Langleys’ kitchen and things from Alison’s bottles. It was a long, difficult job. After two hours, Mr Bean stood up and looked at the poster. ‘Mmm ... that’s better!” he said with a smile on his face. He took out the hairdryer from the bag, and dried the new surface. Then he carefully took the famous painting off the wall. He put the old painting with the funny face out of the room. He put the poster with the new surface on the wall in the same place. Out in the street, Mr Bean jumped on to Kevin's bicycle and rode back to the Langleys’ house. It was five o'clock in the morning. ‘A good night’s work,’ he thought when he got into bed. ‘David will be happy now!’",
-          "ru": "Он положил свой рюкзак на пол. «Ну, пора приступать к работе», — подумал он. В комнате было темно. Мистер Биан достал из рюкзака велосипельную лампу Кевина и включил ее. Затем он достал плакат с изображением Матери Ухистера. Он посмотрел на плакат, а затем на знаменитую картину на стене. «Мне нужно нанести новый слой на плакат», — подумал он. «Тогда он будет таким же, как картина». Он сел на пол и медленно начал наносить новый слой на плакат. Он использовал яйца из кухни Лэнгли и вещи из бутылок Алисон. Это была долгая и трудная работа. Через два часа Мистер Биан поднялся и посмотрел на плакат. «Ммм... лучше!» — сказал он с улыбкой на лице. Он достал из рюкзака фен и высушил новый слой. Затем он аккуратно снял знаменитую картину со стены. Он вынес старую картину с смешным лицом из комнаты. Он повесил плакат с новым слоем на стену на том же месте. На улице Мистер Биан запрыгнул на велосипед Кевина и поехал обратно в дом Лэнгли. Было пять часов утра. «Хорошая ночная работа», — подумал он, когда залез в постель. «Дэвид будет рад!»"
+          "en": "He put his bag down on the floor.",
+          "ru": "Он поставил сумку на пол."
         },
         {
-          "en": "Late again!’ painting behind Mr Grierson. He slowly turned the painting around. ‘Sorry, sir. A problem at home. Please sir, I've got to talk to you. Now! David stood at the back of the room, next to Mr Bean. He whispered. ‘It’s very important!’ The painting looked wonderful! No blue ink! No funny face! ‘Not now, David,” Mr Grierson answered. ‘Everybody’s waiting. We've got to show them the painting!’ “What? What did you do, Bean?’ he said quietly. “You're wonderful! I love you!’ But Mr Grierson didn’t listen. ‘Easy!’ said Mr Bean. ‘It’s a poster!’ Mr Bean looked at David. ‘Um ... David ...’ ‘It’s a what!!'?? But ... but ... but ... ‘Bean, go away!’ David said. ‘Ssh! Somebody will hear!’ Mr Grierson walked to the front of the room. ‘But ... how did you do it?’ Mr Bean Chapter 7 = Clever Dr Bean! I'm Mr ... sorry, Dr Bean and I work at the National Gallery in London. I sit and look at paintings all day.’ Everybody liked that. They all smiled. ‘He’s very intelligent,” they thought. ‘Now, what can I say about this painting?’ said Mr Bean, and he looked at the famous Whistler’s Mother. ‘First ... it’s ... um ... very big. I like big paintings.’ Very clever! This man from London was really good! ‘Next ... and I'm nearly at the end now ... next is the big question.",
-          "ru": "Поздно снова! — крикнул он, указывая на картину за спиной мистера Грирсона. Тот медленно повернул полотно. — Извините, сэр. Проблема дома. Пожалуйста, сэр, мне нужно с вами поговорить. Сейчас же! Дэвид стоял в задней части комнаты, рядом с мистеру Бином. Он прошептал: — Это очень важно! Картина выглядела прекрасно! Никакой синей краски! Никакого смешного лица! — Не сейчас, Дэвид, — ответил мистер Грирсон. — Все ждут. Нам нужно показать им картину! — Что? Что ты сделал, Бин? — тихо спросил он. — Ты замечательный! Я люблю тебя! — Но мистер Грирсон не слушал. — Спокойно! — сказал мистер Бин. — Это плакат! Мистер Бин посмотрел на Дэвида. — Эм... Дэвид... — Это что за...? Но... но... но... — Бин, уходи! — сказал Дэвид. — Тише! Кто-нибудь услышит! Мистер Грирсон подошел к передней части комнаты. — Но... как ты это сделал? Глава 7 = Умный доктор Бин! Меня зовут мистер... нет, доктор Бин, и я работаю в Национальной галерее в Лондоне. Я сижу и смотрю на картины целый день. — Всем это понравилось. Они все улыбнулись. — Он очень умный, — подумали они. — Ну, что же я могу сказать об этой картине? — сказал мистер Бин, и он посмотрел на знаменитую «Мать» У Whistler. — Во-первых... это... эмм... очень большая. Мне нравятся большие картины. Очень умно! Этот человек из Лондона действительно хорош! — Далее... и я почти закончил... далее — самый главный вопрос."
+          "en": "‘Right, let’s start work,” he thought.",
+          "ru": "«Ладно, приступим к работе», — подумал он."
         },
         {
-          "en": "Why did this gallery pay thousands of dollars for this painting? Mr Bean looked at David. But David couldn’t help him now. ‘And ... the answer is ... ahm ... what is the answer? This painting is expensive because ... it’s a picture of Whistler’s mother. And I know ... that families are very important. I know that because I'm staying with ‘I came here in the middle of the night and took a poster from the my best friend, David, and his lovely family. Whistler's mother wasn't a shop,’ said Mr Bean. ‘I painted a new surface on it with eggs and things. Then I dried it with a hairdryer! What's the problem?’ ‘But ... you cant ...’ Everybody stood up. ‘Ssh! Don't tell anybody!” laughed Mr Bean. ‘Nobody will know it’s only a poster!’ ‘Another photo, please!’ ‘Dr Bean, are you ready?’ asked Mr Grierson. ‘Look this way, Dr Bean!’ Mr Bean didnt understand. Mr Bean was famous! And David was very, very happy. ‘Ready for what?’ he asked. But before David and Mr Bean could leave the room, a policeman came in. “What shall I talk about?’ ‘Mr Langley?’ he asked David. ‘Can I talk to you, sir?’ ‘About the painting, of course,” laughed Mr Grierson.",
-          "ru": "Почему эта галерея заплатила тысячи долларов за эту картину? Мистер Биан посмотрел на Дэвида. Но Дэвид не мог ему помочь. ‘И… ответ… эм… какой же ответ? Эта картина дорогая, потому что… это картина матери У Whistler. И я знаю… что семьи очень важны. Я знаю это, потому что живу с моим лучшим другом, Дэвидом, и его прекрасной семьей. Мать У Whistler не была красивой женщиной. Посмотрите на картину — она страшная старуха! Но она была его матерью, и он ее любил. И я думаю, это прекрасно!” ‘Но… ты не можешь…’ Все встали. ‘Тише! Не говори никому!’ рассмеялся Мистер Биан. ‘Никто не узнает, что это всего лишь плакат!’ ‘Еще одна фотография, пожалуйста!’ ‘Доктор Биан, вы готовы?’ спросил мистер Грирсон. ‘Посмотрите сюда, доктор Биан!’ Мистер Биан не понимал. Мистер Биан был знаменит! И Дэвид был очень, очень счастлив. ‘Готов к чему?’ спросил он. Но прежде чем Дэвид и Мистер Биан могли покинуть комнату, в нее вошел полицейский. “О чем я должен говорить?” ‘Мистер Лэнгли?’ спросил он Дэвида. ‘Могу ли я поговорить с вами, сэр?’ ‘О картине, конечно,’ рассмеялся мистер Грирсон."
+          "en": "It was dark in the room.",
+          "ru": "В комнате было темно."
+        },
+        {
+          "en": "Mr Bean took Kevin’s bicycle light out of the bag and turned it on.",
+          "ru": "Мистер Бин достал из сумки велосипедный фонарь Кевина и включил его."
+        },
+        {
+          "en": "Then he took out the poster of Whistler’s Mother.",
+          "ru": "Затем он достал плакат с изображением матери Уистлера."
+        },
+        {
+          "en": "He looked at the poster and then at the famous painting on the wall.",
+          "ru": "Он посмотрел на плакат, а затем на знаменитую картину на стене."
+        },
+        {
+          "en": "‘I’ve got to put a new surface on the poster,” he thought.",
+          "ru": "«Надо покрыть плакат новой поверхностью», — подумал он."
+        },
+        {
+          "en": "“Then it’ll be the same as the painting.’ He sat on the floor and slowly started painting a new surface on to the poster.",
+          "ru": "«Тогда это будет то же самое, что и картина». Он сел на пол и медленно начал рисовать новую поверхность на плакате."
+        },
+        {
+          "en": "He used the eggs from the Langleys’ kitchen and things from Alison’s bottles.",
+          "ru": "Он использовал яйца с кухни Лэнгли и вещи из бутылок Элисон."
+        },
+        {
+          "en": "It was a long, difficult job.",
+          "ru": "Это была долгая и трудная работа."
+        },
+        {
+          "en": "After two hours, Mr Bean stood up and looked at the poster.",
+          "ru": "Через два часа мистер Бин встал и посмотрел на плакат."
+        },
+        {
+          "en": "‘Mmm ... that’s better!” he said with a smile on his face.",
+          "ru": "«Ммм… так лучше!» - сказал он с улыбкой на лице."
+        },
+        {
+          "en": "He took out the hairdryer from the bag, and dried the new surface.",
+          "ru": "Он достал из сумки фен и высушил новую поверхность."
+        },
+        {
+          "en": "Then he carefully took the famous painting off the wall.",
+          "ru": "Затем он осторожно снял со стены знаменитую картину."
+        },
+        {
+          "en": "He put the old painting with the funny face out of the room.",
+          "ru": "Он выставил из комнаты старую картину со смешной рожицей."
+        },
+        {
+          "en": "He put the poster with the new surface on the wall in the same place.",
+          "ru": "Плакат с новой поверхностью он повесил на стену на том же месте."
+        },
+        {
+          "en": "Out in the street, Mr Bean jumped on to Kevin's bicycle and rode back to the Langleys’ house.",
+          "ru": "На улице мистер Бин прыгнул на велосипед Кевина и поехал обратно к дому Лэнгли."
+        },
+        {
+          "en": "It was five o'clock in the morning.",
+          "ru": "Было пять часов утра."
+        },
+        {
+          "en": "‘A good night’s work,’ he thought when he got into bed.",
+          "ru": "«Спокойной ночи, — подумал он, ложась спать."
+        },
+        {
+          "en": "‘David will be happy now!’",
+          "ru": "«Теперь Дэвид будет счастлив!»"
+        },
+        {
+          "en": "Late again!’ painting behind Mr Grierson.",
+          "ru": "Опять поздно!» — рисует позади мистера Грирсона."
+        },
+        {
+          "en": "He slowly turned the painting around.",
+          "ru": "Он медленно перевернул картину."
+        },
+        {
+          "en": "‘Sorry, sir.",
+          "ru": "«Извините, сэр."
+        },
+        {
+          "en": "A problem at home.",
+          "ru": "Проблема дома."
+        },
+        {
+          "en": "Please sir, I've got to talk to you.",
+          "ru": "Пожалуйста, сэр, мне нужно с вами поговорить."
+        },
+        {
+          "en": "Now!",
+          "ru": "Сейчас!"
+        },
+        {
+          "en": "David stood at the back of the room, next to Mr Bean.",
+          "ru": "Дэвид стоял в конце комнаты, рядом с мистером Бином."
+        },
+        {
+          "en": "He whispered.",
+          "ru": "Он прошептал."
+        },
+        {
+          "en": "‘It’s very important!’ The painting looked wonderful!",
+          "ru": "«Это очень важно!» Картина выглядела чудесно!"
+        },
+        {
+          "en": "No blue ink!",
+          "ru": "Никаких синих чернил!"
+        },
+        {
+          "en": "No funny face!",
+          "ru": "Никакого смешного лица!"
+        },
+        {
+          "en": "‘Not now, David,” Mr Grierson answered.",
+          "ru": "«Не сейчас, Дэвид», — ответил мистер Грирсон."
+        },
+        {
+          "en": "‘Everybody’s waiting.",
+          "ru": "«Все ждут."
+        },
+        {
+          "en": "We've got to show them the painting!’ “What?",
+          "ru": "Мы должны показать им картину!» «Что?"
+        },
+        {
+          "en": "What did you do, Bean?’ he said quietly.",
+          "ru": "Что ты сделал, Бин? — тихо спросил он."
+        },
+        {
+          "en": "“You're wonderful!",
+          "ru": "«Ты замечательная!"
+        },
+        {
+          "en": "I love you!’ But Mr Grierson didn’t listen.",
+          "ru": "Я люблю тебя!» Но мистер Грирсон не слушал."
+        },
+        {
+          "en": "‘Easy!’ said Mr Bean.",
+          "ru": "— Легко! — сказал мистер Бин."
+        },
+        {
+          "en": "‘It’s a poster!’ Mr Bean looked at David.",
+          "ru": "— Это плакат! — Мистер Бин посмотрел на Дэвида."
+        },
+        {
+          "en": "‘Um ...",
+          "ru": "'Эм..."
+        },
+        {
+          "en": "David ...’ ‘It’s a what!!'??",
+          "ru": "Дэвид...» «Это что!!»??"
+        },
+        {
+          "en": "But ... but ... but ...",
+          "ru": "Но... но... но..."
+        },
+        {
+          "en": "‘Bean, go away!’ David said.",
+          "ru": "— Бин, уходи! — сказал Дэвид."
+        },
+        {
+          "en": "‘Ssh!",
+          "ru": "«Шш!»"
+        },
+        {
+          "en": "Somebody will hear!’ Mr Grierson walked to the front of the room.",
+          "ru": "Кто-нибудь услышит! Мистер Грирсон подошел к передней части комнаты."
+        },
+        {
+          "en": "‘But ... how did you do it?’ Mr Bean Chapter 7 = Clever Dr Bean!",
+          "ru": "«Но… как ты это сделал?» Мистер Бин Глава 7 = Умный доктор Бин!"
+        },
+        {
+          "en": "I'm Mr ... sorry, Dr Bean and I work at the National Gallery in London.",
+          "ru": "Я мистер... извините, мы с доктором Бином работаем в Национальной галерее в Лондоне."
+        },
+        {
+          "en": "I sit and look at paintings all day.’ Everybody liked that.",
+          "ru": "Я целый день сижу и смотрю на картины». Всем это понравилось."
+        },
+        {
+          "en": "They all smiled.",
+          "ru": "Они все улыбнулись."
+        },
+        {
+          "en": "‘He’s very intelligent,” they thought.",
+          "ru": "«Он очень умный», — подумали они."
+        },
+        {
+          "en": "‘Now, what can I say about this painting?’ said Mr Bean, and he looked at the famous Whistler’s Mother.",
+          "ru": "«Что я могу сказать об этой картине?» — спросил мистер Бин и посмотрел на знаменитую «Мать Уистлера»."
+        },
+        {
+          "en": "‘First ... it’s ... um ... very big.",
+          "ru": "– Во-первых… он… гм… очень большой."
+        },
+        {
+          "en": "I like big paintings.’ Very clever!",
+          "ru": "Мне нравятся большие картины». Очень умно!"
+        },
+        {
+          "en": "This man from London was really good!",
+          "ru": "Этот человек из Лондона был действительно хорош!"
+        },
+        {
+          "en": "‘Next ... and I'm nearly at the end now ... next is the big question.",
+          "ru": "«Далее… и я уже почти подошёл к концу… дальше – большой вопрос."
+        },
+        {
+          "en": "Why did this gallery pay thousands of dollars for this painting?",
+          "ru": "Почему эта галерея заплатила тысячи долларов за эту картину?"
+        },
+        {
+          "en": "Mr Bean looked at David.",
+          "ru": "Мистер Бин посмотрел на Дэвида."
+        },
+        {
+          "en": "But David couldn’t help him now.",
+          "ru": "Но Дэвид не мог ему помочь сейчас."
+        },
+        {
+          "en": "‘And ... the answer is ... ahm ... what is the answer?",
+          "ru": "— И… ответ… хм… какой ответ?"
+        },
+        {
+          "en": "This painting is expensive because ... it’s a picture of Whistler’s mother.",
+          "ru": "Эта картина дорогая, потому что… на ней изображена мать Уистлера."
+        },
+        {
+          "en": "And I know ... that families are very important.",
+          "ru": "И я знаю... что семьи очень важны."
+        },
+        {
+          "en": "I know that because I'm staying with ‘I came here in the middle of the night and took a poster from the my best friend, David, and his lovely family.",
+          "ru": "Я знаю это, потому что остаюсь у меня: «Я пришел сюда посреди ночи и взял плакат у моего лучшего друга Дэвида и его прекрасной семьи»."
+        },
+        {
+          "en": "Whistler's mother wasn't a shop,’ said Mr Bean.",
+          "ru": "Мать Уистлера не была магазином, — сказал мистер Бин."
+        },
+        {
+          "en": "‘I painted a new surface on it with eggs and things.",
+          "ru": "«Я нарисовал на нем новую поверхность яйцами и прочими вещами."
+        },
+        {
+          "en": "Then I dried it with a hairdryer!",
+          "ru": "Потом сушила феном!"
+        },
+        {
+          "en": "What's the problem?’ ‘But ... you cant ...’ Everybody stood up.",
+          "ru": "В чем проблема? — Но... ты не можешь... — Все встали."
+        },
+        {
+          "en": "‘Ssh!",
+          "ru": "«Шш!»"
+        },
+        {
+          "en": "Don't tell anybody!” laughed Mr Bean.",
+          "ru": "Никому не говори!» - рассмеялся мистер Бин."
+        },
+        {
+          "en": "‘Nobody will know it’s only a poster!’ ‘Another photo, please!’ ‘Dr Bean, are you ready?’ asked Mr Grierson.",
+          "ru": "«Никто не узнает, что это всего лишь плакат!» «Еще одно фото, пожалуйста!» «Доктор Бин, вы готовы?» — спросил мистер Грирсон."
+        },
+        {
+          "en": "‘Look this way, Dr Bean!’ Mr Bean didnt understand.",
+          "ru": "«Посмотрите сюда, доктор Бин!» Мистер Бин не понял."
+        },
+        {
+          "en": "Mr Bean was famous!",
+          "ru": "Мистер Бин был знаменит!"
+        },
+        {
+          "en": "And David was very, very happy.",
+          "ru": "И Дэвид был очень, очень счастлив."
+        },
+        {
+          "en": "‘Ready for what?’ he asked.",
+          "ru": "— Готовы к чему? — спросил он."
+        },
+        {
+          "en": "But before David and Mr Bean could leave the room, a policeman came in.",
+          "ru": "Но прежде чем Дэвид и мистер Бин успели выйти из комнаты, вошел полицейский."
+        },
+        {
+          "en": "“What shall I talk about?’ ‘Mr Langley?’ he asked David.",
+          "ru": "— О чем мне говорить? — Мистер Лэнгли? — спросил он Дэвида."
+        },
+        {
+          "en": "‘Can I talk to you, sir?’ ‘About the painting, of course,” laughed Mr Grierson.",
+          "ru": "— Могу я поговорить с вами, сэр? — О картине, конечно, — засмеялся мистер Грирсон."
         },
         {
           "en": "This man was David looked at Mr Bean.",
-          "ru": "Мужчина по имени Дэвид посмотрел на мистера Бина."
+          "ru": "Этим человеком был Дэвид, который посмотрел на мистера Бина."
         },
         {
-          "en": "He was suddenly very afraid.",
-          "ru": "Он внезапно очень испугался."
-        },
-        {
-          "en": "very strange!",
-          "ru": "Очень странно!"
+          "en": "He was suddenly very afraid. very strange!",
+          "ru": "Ему вдруг стало очень страшно. очень странно!"
         },
         {
           "en": "‘I's OK, he said to the policeman quickly.",
-          "ru": "«Всё в порядке», — быстро сказал он полицейскому."
+          "ru": "«Со мной все в порядке, — быстро сказал он полицейскому."
         },
         {
-          "en": "Tl tell you everything ...’",
-          "ru": "«Я всё расскажу…»"
+          "en": "Tl tell you everything ...’ ‘Ah!",
+          "ru": "Я тебе все расскажу… — Ах!"
         },
         {
-          "en": "‘Ah! Yes, of course,” said Mr Bean.",
-          "ru": "«Ах! Да, конечно», — сказал мистер Бин."
+          "en": "Yes, of course,” said Mr Bean.",
+          "ru": "Да, конечно», — сказал г-н Бин."
         },
         {
-          "en": "‘Everything?’",
-          "ru": "«Всё?»"
-        },
-        {
-          "en": "He went to the front of the room and smiled at the people and “Yes, everything about the painting.’ cameras.",
-          "ru": "Он подошёл к передней части комнаты и улыбнулся людям и камерам. «Да, всё о картине»."
+          "en": "‘Everything?’ He went to the front of the room and smiled at the people and “Yes, everything about the painting.’ cameras.",
+          "ru": "«Все?» Он подошел к передней части комнаты и улыбнулся людям и камерам: «Да, все о картине»."
         },
         {
           "en": "What did they want him to say?",
           "ru": "Что они хотели, чтобы он сказал?"
         },
         {
-          "en": "“What painting? I don’t want to talk about a painting,” said the policeman.",
-          "ru": "«Какая картина? Я не хочу говорить о картине», — сказал полицейский."
+          "en": "“What painting?",
+          "ru": "«Какая картина?"
         },
         {
-          "en": "‘I'm sorry, Mr Langley. It’s your daughter.",
-          "ru": "«Извините, мистер Лэнгли. Это ваша дочь."
+          "en": "I don’t want to talk about a painting,” said the policeman.",
+          "ru": "Я не хочу говорить о картине», — сказал полицейский."
         },
         {
-          "en": "She’s in hospital. A road accident, sir.",
-          "ru": "Она в больнице. Дорожно-транспортное происшествие, сэр."
+          "en": "‘I'm sorry, Mr Langley.",
+          "ru": "«Мне очень жаль, мистер Лэнгли."
+        },
+        {
+          "en": "It’s your daughter.",
+          "ru": "Это твоя дочь."
+        },
+        {
+          "en": "She’s in hospital.",
+          "ru": "Она в больнице."
+        },
+        {
+          "en": "A road accident, sir.",
+          "ru": "Дорожно-транспортное происшествие, сэр."
         },
         {
           "en": "He stood up quickly.",
           "ru": "Он быстро встал."
         },
         {
-          "en": "Mr Grierson said, ‘We're ready. You can start now.’",
-          "ru": "Мистер Грирсон сказал: «Мы готовы. Вы можете начинать»."
+          "en": "Mr Grierson said, ‘We're ready.",
+          "ru": "Мистер Грирсон сказал: «Мы готовы."
         },
         {
-          "en": "Mr Bean took Kevin's bicycle light out of the bag and turned it on.",
-          "ru": "Мистер Бин достал фонарик от велосипеда Кевина из сумки и включил его."
+          "en": "You can start now.’ Mr Bean took Kevin's bicycle light out of the bag and turned it on.",
+          "ru": "Можешь начинать прямо сейчас. Мистер Бин достал из сумки велосипедный фонарь Кевина и включил его."
         }
       ]
     },
@@ -905,8 +1653,12 @@
       "title": "Chapter 8 — At the Hospital",
       "sentences": [
         {
-          "en": "At the Hospital ‘OK, listen everybody. This is Dr Bean.",
-          "ru": "В больнице ‘Хорошо, слушайте все. Это доктор Бин."
+          "en": "At the Hospital ‘OK, listen everybody.",
+          "ru": "В больнице: «Хорошо, слушайте всех."
+        },
+        {
+          "en": "This is Dr Bean.",
+          "ru": "Это доктор Бин."
         },
         {
           "en": "Doctor, this man’s got a bullet in his stomach.",
@@ -914,15 +1666,15 @@
         },
         {
           "en": "It’s bad!",
-          "ru": "Плохо!"
+          "ru": "Это плохо!"
         },
         {
           "en": "I've got another operation in Room 4 but He really wanted that sweet!",
-          "ru": "У меня еще операция в палате 4, но он очень хотел этот сладость!"
+          "ru": "У меня еще одна операция в палате 4, но Он очень хотел этой сладости!"
         },
         {
           "en": "Slowly, he put his hand into the man’s stomach.",
-          "ru": "Медленно, он положил руку в живот мужчины."
+          "ru": "Медленно он положил руку на живот мужчины."
         },
         {
           "en": "I'll see you later.",
@@ -930,75 +1682,107 @@
         },
         {
           "en": "He found the sweet — and took it out.",
-          "ru": "Он нашел конфету — и вытащил ее."
+          "ru": "Он нашел конфету — и вынул."
         },
         {
           "en": "Dr Jacobson ran out of the operating room — and everybody looked at ‘Doctor’ Bean!",
-          "ru": "Доктор Джейкобсон выбежал из операционной — и все посмотрели на «доктора» Бена!"
+          "ru": "Доктор Джейкобсон выбежал из операционной — и все посмотрели на «Доктора» Бина!"
         },
         {
           "en": "The hospital was very busy.",
-          "ru": "Больница была очень оживленной."
+          "ru": "Больница была очень загружена."
         },
         {
           "en": "David and Mr Bean ran quickly to the front desk.",
           "ru": "Дэвид и мистер Бин быстро побежали к стойке регистрации."
         },
         {
-          "en": "'Doctor, this man’s dying! Do something! Fast!” another person said.",
-          "ru": "'Доктор, этот человек умирает! Сделайте что-нибудь! Быстро!» — сказал кто-то."
+          "en": "‘Doctor, this man’s dying!",
+          "ru": "«Доктор, этот человек умирает!»"
         },
         {
-          "en": "'Excuse me,” David said, ‘can you tell me my daughter’s room number? Jennifer Langley. She came in at about one o'clock. A road accident.’",
-          "ru": "'Извините», — сказал Дэвид, — «можете ли вы сказать мне номер палаты моей дочери? Дженнифер Лэнгли. Она приехала около часа. Дорожно-транспортное происшествие'."
+          "en": "Do something!",
+          "ru": "Сделайте что-нибудь!"
         },
         {
-          "en": "'Shall I make the first cut, Dr Bean?” asked a very young doctor.",
-          "ru": "'Могу ли я сделать первый разрез, доктор Бин?» — спросил очень молодой доктор."
+          "en": "Fast!” another person said.",
+          "ru": "Быстрый!\" сказал другой человек."
         },
         {
-          "en": "'One minute, sir,’ said the woman at the desk.",
-          "ru": "'Одна минута, сэр», — сказала женщина за стойкой."
+          "en": "‘Excuse me,” David said, ‘can you tell me my daughter’s room number?",
+          "ru": "«Извините, — сказал Дэвид, — вы можете сказать мне номер комнаты моей дочери?»"
         },
         {
-          "en": "'Ah, yes. She’s in Room 106.",
-          "ru": "'Ах, да. Она в палате 106."
+          "en": "Jennifer Langley.",
+          "ru": "Дженнифер Лэнгли."
+        },
+        {
+          "en": "She came in at about one o'clock.",
+          "ru": "Она пришла около часа."
+        },
+        {
+          "en": "A road accident.’ ‘Shall I make the first cut, Dr Bean?” asked a very young doctor.",
+          "ru": "Дорожно-транспортное происшествие. — Могу ли я сделать первый разрез, доктор Бин? — спросил очень молодой врач."
+        },
+        {
+          "en": "‘One minute, sir,’ said the woman at the desk.",
+          "ru": "— Одну минуту, сэр, — сказала женщина за столом."
+        },
+        {
+          "en": "‘Ah, yes.",
+          "ru": "«Ах, да."
+        },
+        {
+          "en": "She’s in Room 106.",
+          "ru": "Она в комнате 106."
         },
         {
           "en": "The young doctor started to cut open the man’s stomach.",
-          "ru": "Молодой доктор начал резать живот мужчины."
+          "ru": "Молодой врач начал вспарывать живот мужчины."
         },
         {
           "en": "Mr Bean watched and felt very sick.",
-          "ru": "Мистер Бин наблюдал и чувствовал себя очень плохо."
+          "ru": "Мистер Бин смотрел, и ему стало очень плохо."
         },
         {
-          "en": "'No, Bean!” shouted David.",
-          "ru": "'Нет, Бин!» — крикнул Дэвид."
+          "en": "‘No, Bean!” shouted David.",
+          "ru": "— Нет, Бин! - крикнул Дэвид."
         },
         {
-          "en": "'You stay there! And do nothing! Nothing — then nothing can go wrong!’",
-          "ru": "'Ты оставайся там! И ничего не делай! Ничего — тогда ничего не пойдет не так!’"
+          "en": "‘You stay there!",
+          "ru": "«Ты оставайся там!»"
         },
         {
-          "en": "Suddenly somebody outside shouted, ‘Quick! Help! We're losing her! Help!’",
-          "ru": "Внезапно кто-то снаружи крикнул: «Поскорее! Помогите! Мы теряем ее! Помогите!»"
+          "en": "And do nothing!",
+          "ru": "И ничего не делай!"
         },
         {
-          "en": "Mr Bean understood.",
-          "ru": "Мистер Бин понял."
+          "en": "Nothing — then nothing can go wrong!’ Suddenly somebody outside shouted, ‘Quick!",
+          "ru": "Ничего — тогда ничего не может пойти не так!» Внезапно кто-то снаружи крикнул: «Быстро!"
+        },
+        {
+          "en": "Help!",
+          "ru": "Помогите!"
+        },
+        {
+          "en": "We're losing her!",
+          "ru": "Мы теряем ее!"
+        },
+        {
+          "en": "Help!’ Mr Bean understood.",
+          "ru": "Помогите! — понял мистер Бин."
         },
         {
           "en": "He watched David leave.",
-          "ru": "Он наблюдал, как Дэвид уходит."
+          "ru": "Он смотрел, как Дэвид уходит."
         },
         {
           "en": "He felt very sad.",
-          "ru": "Он чувствовал себя очень грустно."
+          "ru": "Ему было очень грустно."
         },
         {
           "en": "He Everybody in the operating room ran out ... and Mr Bean was the only person in the room, again!",
-          "ru": "Все в операционной убежали... и мистер Биан был единственным человеком в комнате, снова!"
+          "ru": "Он Все в операционной выбежали... и мистер Бин снова был единственным человеком в комнате!"
         },
         {
           "en": "David found Room 106 and went in.",
@@ -1006,7 +1790,7 @@
         },
         {
           "en": "Jennifer was in bed and Alison was on a chair next to her.",
-          "ru": "Дженнифер лежала в постели, а Алисон сидела на стуле рядом с ней."
+          "ru": "Дженнифер лежала в постели, а Элисон сидела на стуле рядом с ней."
         },
         {
           "en": "After some time, he took out a packet of sweets.",
@@ -1014,67 +1798,83 @@
         },
         {
           "en": "He threw a sweet up into the air and tried to catch it in his mouth.",
-          "ru": "Он бросил конфету вверх и попытался поймать ее в рот."
+          "ru": "Он подбросил конфету в воздух и попытался поймать ее ртом."
         },
         {
           "en": "But the sweet fell into the stomach of the man on the operating table!",
-          "ru": "Но конфета упала в живот мужчины на операционном столе!"
+          "ru": "Но конфетка попала в желудок мужчине на операционном столе!"
         },
         {
           "en": "Mr Bean looked down.",
-          "ru": "Мистер Биан посмотрел вниз."
+          "ru": "Мистер Бин посмотрел вниз."
         },
         {
           "en": "He really wanted that sweet!",
-          "ru": "Он очень хотел эту конфету!"
+          "ru": "Ему очень хотелось этой сладости!"
         },
         {
           "en": "Slowly, he put his hand into the man’s stomach.",
-          "ru": "Медленно он положил руку в живот мужчины."
+          "ru": "Медленно он положил руку на живот мужчины."
         },
         {
           "en": "He found the sweet — and took it out.",
-          "ru": "Он нашел конфету — и достал ее."
+          "ru": "Он нашел конфету — и вынул."
         },
         {
-          "en": "But it wasn’t his sweet! It was the bullet!",
-          "ru": "Но это не была его конфета! Это была пуля!"
+          "en": "But it wasn’t his sweet!",
+          "ru": "Но это была не его сладость!"
+        },
+        {
+          "en": "It was the bullet!",
+          "ru": "Это была пуля!"
         },
         {
           "en": "Mr Bean was hungry but he couldn’t eat a bullet!",
-          "ru": "Мистер Биан был голоден, но он не мог съесть пулю!"
+          "ru": "Мистер Бин был голоден, но не мог съесть ни одной пули!"
         },
         {
           "en": "He quickly put it back into the man’s stomach — and then found his sweet.",
-          "ru": "Он быстро вернул ее в живот мужчины — и нашел свою конфету."
+          "ru": "Он быстро положил ее обратно в желудок мужчины — и тут же нашел свою сладость."
         },
         {
           "en": "He washed it — and put it into his mouth!",
-          "ru": "Он вымыл ее — и положил в рот!"
+          "ru": "Он вымыл его — и положил в рот!"
         },
         {
-          "en": "Mmmm! Lovely!",
-          "ru": "Ммм! Прелестно!"
+          "en": "Mmmm!",
+          "ru": "Мммм!"
+        },
+        {
+          "en": "Lovely!",
+          "ru": "Прекрасно!"
         },
         {
           "en": "A minute later, everybody ran back into the operating room.",
-          "ru": "Через минуту все вернулись в операционную."
+          "ru": "Через минуту все побежали обратно в операционную."
         },
         {
-          "en": "Oh no! Mr Bean wasn't really a doctor!",
-          "ru": "О нет! Мистер Биан на самом деле не был врачом!"
+          "en": "Oh no!",
+          "ru": "О нет!"
+        },
+        {
+          "en": "Mr Bean wasn't really a doctor!",
+          "ru": "Мистер Бин на самом деле не был врачом!"
         },
         {
           "en": "He was only Dr Bean at the Grierson Gallery!",
-          "ru": "Он был только доктором Биан в галерее Грирсона."
+          "ru": "Он был всего лишь доктором Бином в галерее Грирсона!"
         },
         {
           "en": "He looked in the man’s stomach but he couldn’t see it.",
-          "ru": "Он посмотрел в живот мужчины, но не увидел ничего."
+          "ru": "Он заглянул в живот мужчины, но не смог его увидеть."
         },
         {
-          "en": "'Ahm ... um ... I'm really Mr Bean, not Dr ... he said, but Dr Jacobson was too busy.",
-          "ru": "'Эм... эм... я на самом деле мистер Биан, а не доктор...», - сказал он, но доктор Джейкобсон был слишком занят."
+          "en": "‘Ahm ... um ...",
+          "ru": "'Ах... гм..."
+        },
+        {
+          "en": "I'm really Mr Bean, not Dr ... he said, but Dr Jacobson was too busy.",
+          "ru": "На самом деле я мистер Бин, а не доктор... сказал он, но доктор Джейкобсон был слишком занят."
         },
         {
           "en": "He didn’t hear him.",
@@ -1082,155 +1882,199 @@
         },
         {
           "en": "Mr Bean followed Dr Jacobson into an operating room.",
-          "ru": "Мистер Биан последовал за доктором Джейкобсоном в операционную."
+          "ru": "Мистер Бин последовал за доктором Джейкобсоном в операционную."
         },
         {
-          "en": "‘I can’t see anything! Where is that bullet? We’ll have to find it or he’s a dead man!’",
-          "ru": "«Я ничего не вижу! Где этот пуля? Нам придется его найти, или он мертв!»"
+          "en": "‘I can’t see anything!",
+          "ru": "«Я ничего не вижу!»"
         },
         {
-          "en": "‘Yes, it’s me!” he said.",
-          "ru": "«Да, это я!» - сказал он."
+          "en": "Where is that bullet?",
+          "ru": "Где эта пуля?"
         },
         {
-          "en": "And I'd like to stay with you in Los Angeles for another week!” problem. Here, I'll do it.",
-          "ru": "«И я хотел бы остаться с вами в Лос-Анджелесе еще на неделю!» - проблема. Вот, я сделаю это."
+          "en": "We’ll have to find it or he’s a dead man!’ ‘Yes, it’s me!” he said.",
+          "ru": "Нам придется его найти, иначе он мертвец!» «Да, это я!» - сказал он."
         },
         {
-          "en": "He carefully put his hands into the man’s stomach.",
-          "ru": "Он осторожно положил руки в живот мужчины."
+          "en": "And I'd like to stay with you in Los Angeles for another week!” problem.",
+          "ru": "И я хотел бы остаться с тобой в Лос-Анджелесе еще на неделю!» проблема."
         },
         {
-          "en": "Everybody shouted, ‘Stop! You can’t do that! Take your hands out! It’s too dangerous!’",
-          "ru": "Все кричали: «Стоп! Ты не можешь этого сделать! Вытащи руки! Это слишком опасно!»"
+          "en": "Here, I'll do it.’ He carefully put his hands into the man’s stomach.",
+          "ru": "Вот, я это сделаю. Он осторожно положил руки на живот мужчины."
         },
         {
-          "en": "Mr Bean didn’t listen.",
-          "ru": "Мистер Биан не слушал."
+          "en": "Everybody shouted, ‘Stop!",
+          "ru": "Все кричали: «Стой!»"
+        },
+        {
+          "en": "You can’t do that!",
+          "ru": "Вы не можете этого сделать!"
+        },
+        {
+          "en": "Take your hands out!",
+          "ru": "Убери руки!"
+        },
+        {
+          "en": "It’s too dangerous!’ Mr Bean didn’t listen.",
+          "ru": "Это слишком опасно! Мистер Бин не слушал."
         },
         {
           "en": "He took his hands out of the man’s stomach and smiled.",
-          "ru": "Он вытащил руки из живота мужчины и улыбнулся."
+          "ru": "Он убрал руки с живота мужчины и улыбнулся."
         },
         {
           "en": "He showed them the bullet!",
           "ru": "Он показал им пулю!"
         },
         {
-          "en": "\"What? I don’t understand!’ cried the young doctor.",
-          "ru": "\"Что? Я не понимаю!» - закричал молодой доктор."
+          "en": "“What?",
+          "ru": "«Что?"
         },
         {
-          "en": "\"Wonderful! Wonderful!” they all shouted.",
-          "ru": "\"Чудесно! Чудесно!» - закричали все."
+          "en": "I don’t understand!’ cried the young doctor.",
+          "ru": "Я не понимаю! — воскликнул молодой доктор."
         },
         {
-          "en": "‘Doctor Bean’s the cleverest doctor.’",
-          "ru": "«Доктор Биан - самый умный доктор»."
+          "en": "“Wonderful!",
+          "ru": "«Замечательно!"
         },
         {
-          "en": "He put on a blue doctor’s clothes.",
-          "ru": "Он надел синюю медицинскую одежду."
+          "en": "Wonderful!” they all shouted.",
+          "ru": "Замечательный!\" они все кричали."
         },
         {
-          "en": "‘Phew! I'd like a cup of coffee!” he thought.",
-          "ru": "«Уф! Мне бы хотелось чашечку кофе», - подумал он."
+          "en": "‘Doctor Bean’s the cleverest doctor.’ He put on a blue doctor’s clothes.",
+          "ru": "— Доктор Бин — самый умный врач. — Он надел синюю докторскую одежду."
         },
         {
-          "en": "Suddenly somebody behind him shouted, ‘Doctor! Doctor!’",
-          "ru": "Внезапно кто-то сзади него крикнул: «Доктор! Доктор!»"
+          "en": "‘Phew!",
+          "ru": "«Уф!"
         },
         {
-          "en": "‘Oh, no!’ thought Mr Bean.",
-          "ru": "«О нет!» - подумал мистер Биан."
+          "en": "I'd like a cup of coffee!” he thought.",
+          "ru": "Я бы хотел чашечку кофе!» подумал он."
         },
         {
-          "en": "‘Not again!’",
-          "ru": "«Не опять!»"
+          "en": "Suddenly somebody behind him shouted, ‘Doctor!",
+          "ru": "Внезапно кто-то позади него крикнул: «Доктор!»"
         },
         {
-          "en": "He turned round — and there was David!",
-          "ru": "Он обернулся - и там был Дэвид!"
+          "en": "Doctor!’ ‘Oh, no!’ thought Mr Bean.",
+          "ru": "Доктор! — О нет! — подумал мистер Бин."
         },
         {
-          "en": "‘Doctor! Come quickly! It's my daughter! She’s in Room 106. Quick!’",
-          "ru": "«Доктор! Поскорее! Моя дочь! Она в палате 106. Быстро!»"
+          "en": "‘Not again!’ He turned round — and there was David!",
+          "ru": "— Только не снова! Он обернулся — и увидел Дэвида!"
+        },
+        {
+          "en": "‘Doctor!",
+          "ru": "«Доктор!"
+        },
+        {
+          "en": "Come quickly!",
+          "ru": "Приходите скорее!"
+        },
+        {
+          "en": "It's my daughter!",
+          "ru": "Это моя дочь!"
+        },
+        {
+          "en": "She’s in Room 106.",
+          "ru": "Она в комнате 106."
+        },
+        {
+          "en": "Quick!’",
+          "ru": "Быстро!"
         },
         {
           "en": "Mr Bean couldn't say no.",
-          "ru": "Мистер Биан не мог отказать."
+          "ru": "Мистер Бин не мог сказать «нет»."
         },
         {
           "en": "He had to go and see Jennifer.",
-          "ru": "Ему нужно было повидаться с Дженнифер."
+          "ru": "Ему нужно было пойти навестить Дженнифер."
         },
         {
-          "en": "'Oh, doctor!” cried Alison when she saw Mr Bean in his doctor’s clothes.",
-          "ru": "«О, доктор!» - воскликнула Алисон, увидев Мистера Биана в его медицинской одежде."
+          "en": "‘Oh, doctor!” cried Alison when she saw Mr Bean in his doctor’s clothes.",
+          "ru": "«О, доктор!» - воскликнула Элисон, когда увидела мистера Бина в одежде врача."
         },
         {
-          "en": "'Quick! Do something!'",
-          "ru": "«Быстро! Сделай что-нибудь!»"
+          "en": "‘Quick!",
+          "ru": "«Быстро!"
         },
         {
-          "en": "Mr Bean looked at Jennifer on the bed.",
-          "ru": "Мистер Биан посмотрел на Дженнифер в постели."
+          "en": "Do something!’ Mr Bean looked at Jennifer on the bed.",
+          "ru": "Сделайте что-нибудь! Мистер Бин посмотрел на Дженнифер, лежавшую на кровати."
         },
         {
-          "en": "‘Aah ... Mr and Mrs ..., he started to say.",
-          "ru": "«Ах... господин и госпожа...», - начал он говорить."
+          "en": "‘Aah ...",
+          "ru": "«Ааа…"
         },
         {
-          "en": "'Langley,’ said David and Alison.",
-          "ru": "«Лэнгли», - сказали Дэвид и Алисон."
+          "en": "Mr and Mrs ..., he started to say.",
+          "ru": "Мистер и миссис… — начал он говорить."
         },
         {
-          "en": "Yes ... Mr and Mrs Langley ... um ... Your daughter’s going to be fine but ... um ... I'd like to see her without you here.'",
-          "ru": "Да... господин и госпожа Лэнгли... э... Ваша дочь будет в порядке, но... э... мне хотелось бы посмотреть на нее без вас."
+          "en": "‘Langley,’ said David and Alison.",
+          "ru": "— Лэнгли, — сказали Дэвид и Элисон."
         },
         {
-          "en": "'Of course, doctor,’ they said, and left quickly.",
-          "ru": "«Конечно, доктор», - сказали они и быстро ушли."
+          "en": "Yes ...",
+          "ru": "Да..."
+        },
+        {
+          "en": "Mr and Mrs Langley ... um ...",
+          "ru": "Мистер и миссис Лэнгли... гм..."
+        },
+        {
+          "en": "Your daughter’s going to be fine but ... um ...",
+          "ru": "С вашей дочерью все будет в порядке, но... гм..."
+        },
+        {
+          "en": "I'd like to see her without you here.’ ‘Of course, doctor,’ they said, and left quickly.",
+          "ru": "Я хотел бы увидеть ее здесь без вас. — Конечно, доктор, — сказали они и быстро ушли."
         },
         {
           "en": "Mr Bean was the only person in the room — again!",
-          "ru": "Мистер Биан остался один в комнате - снова!"
+          "ru": "Мистер Бин был единственным человеком в комнате — и снова!"
         },
         {
-          "en": "Everything was very quiet. Not a sound.",
-          "ru": "Все было очень тихо. Ни звука."
+          "en": "Everything was very quiet.",
+          "ru": "Все было очень тихо."
+        },
+        {
+          "en": "Not a sound.",
+          "ru": "Ни звука."
         },
         {
           "en": "Mr Bean slowly went to Jennifer’s bed.",
-          "ru": "Мистер Биан медленно подошел к кровати Дженнифер."
+          "ru": "Мистер Бин медленно подошел к кровати Дженнифер."
         },
         {
-          "en": "'Jennifer,” he said, ‘wake up ... wake up ... wake up ...’",
-          "ru": "«Дженнифер», - сказал он, «проснись... проснись... проснись...»"
-        },
-        {
-          "en": "Jennifer didn’t open her eyes.",
-          "ru": "Дженнифер не открыла глаз."
+          "en": "‘Jennifer,” he said, ‘wake up ... wake up ... wake up ...’ Jennifer didn’t open her eyes.",
+          "ru": "«Дженнифер, — сказал он, — просыпайся… просыпайся… просыпайся…» Дженнифер не открывала глаз."
         },
         {
           "en": "Mr Bean sat on the bed and put his face near Jennifer’s.",
-          "ru": "Мистер Биан сел на кровать и приложил свое лицо к лицу Дженнифер."
+          "ru": "Мистер Бин сел на кровать и приблизил свое лицо к лицу Дженнифер."
         },
         {
           "en": "Then he started making funny faces!",
-          "ru": "Затем он начал делать смешные гримасы!"
+          "ru": "Потом он начал корчить рожицы!"
         },
         {
-          "en": "'Bah!” he shouted.",
-          "ru": "«Ха!» - крикнул он."
+          "en": "‘Bah!” he shouted.",
+          "ru": "«Ба!» крикнул он."
         },
         {
-          "en": "'Aaagh!’ Jennifer didn’t move.",
-          "ru": "«Аах!» Дженнифер не дрогнула."
+          "en": "‘Aaagh!’ Jennifer didn’t move.",
+          "ru": "«Аааа!» Дженнифер не двинулась с места."
         },
         {
           "en": "Next Mr Bean hit her.",
-          "ru": "Затем Мистер Биан ударил ее."
+          "ru": "Затем мистер Бин ударил ее."
         },
         {
           "en": "Nothing happened.",
@@ -1242,87 +2086,175 @@
         },
         {
           "en": "Then he jumped on top of her — hard.",
-          "ru": "Затем он прыгнул на нее сверху - сильно."
+          "ru": "Затем он прыгнул на нее сверху — сильно."
         },
         {
-          "en": "'Jennifer!” cried Alison.",
-          "ru": "«Дженнифер!» - закричала Алисон."
+          "en": "‘Jennifer!” cried Alison.",
+          "ru": "«Дженнифер!» - воскликнула Элисон."
         },
         {
-          "en": "“Youre OKY’",
-          "ru": "«Ты в порядке»"
-        },
-        {
-          "en": "'What happened, Mum?’ Jennifer asked.",
-          "ru": "«Что случилось, мама?» - спросила Дженнифер."
+          "en": "“Youre OKY’ “What happened, Mum?’ Jennifer asked.",
+          "ru": "«Ты в порядке». «Что случилось, мама?» — спросила Дженнифер."
         },
         {
           "en": "Her eyes were wide open now.",
           "ru": "Ее глаза теперь были широко открыты."
         },
         {
-          "en": "\"You had an accident, dear. But everything’s going to be OK now.’",
-          "ru": "«У тебя был несчастный случай, дорогая. Но все будет хорошо»"
+          "en": "“You had an accident, dear.",
+          "ru": "«С тобой произошел несчастный случай, дорогая."
         },
         {
-          "en": "Mr Bean watched the happy family, then walked to the door.",
-          "ru": "Мистер Биан наблюдал за счастливой семьей, а затем направился к двери."
+          "en": "But everything’s going to be OK now.’ Mr Bean watched the happy family, then walked to the door.",
+          "ru": "Но теперь все будет хорошо. Мистер Бин посмотрел на счастливую семью, а затем подошел к двери."
         },
         {
           "en": "David looked round.",
-          "ru": "Дэвид обернулся."
+          "ru": "Дэвид оглянулся."
         },
         {
-          "en": "'Doctor, don’t go!” he said to Mr Bean with a smile on his face.",
-          "ru": "«Доктор, не уходи!» - сказал Мистеру Биану с улыбкой на лице."
+          "en": "‘Doctor, don’t go!” he said to Mr Bean with a smile on his face.",
+          "ru": "«Доктор, не уходите!» — сказал он мистеру Бину с улыбкой на лице."
         },
         {
-          "en": "'Our little girl’s OK, and we want to thank you, doctor.’",
-          "ru": "«Наша маленькая девочка в порядке, и мы хотим поблагодарить вас, доктор»"
+          "en": "‘Our little girl’s OK, and we want to thank you, doctor.’ ‘Yes, doctor.",
+          "ru": "«С нашей маленькой девочкой все в порядке, и мы хотим поблагодарить вас, доктор». «Да, доктор."
         },
         {
-          "en": "'Yes, doctor.",
-          "ru": "«Да, доктор.»"
+          "en": "Thank you a thousand times!” said Alison.",
+          "ru": "Спасибо тысячу раз!» - сказала Элисон."
         },
         {
-          "en": "Thank you a thousand times!” said Alison. “What can we do for you now? We want to thank you. We'll do anything, anything ...’ Mr Bean thought for a minute. Then he took off his doctor’s clothes. ‘I's Mr Bean!” they shouted. ‘Yes, it’s me!” he said. ‘And I'd like to stay with you in Los Angeles — for another week!’ Another week? With this strange Englishman? Strange — but wonderful too. Yes, Mr Bean was a friend now. ‘Of course!” they all shouted. “We love you, Mr Bean!’",
-          "ru": "«Тысячу раз спасибо!» — сказала Алисон. — Что мы можем для вас сделать? Мы хотим поблагодарить вас. Мы сделаем все, что угодно, все…». Мистер Биан подумал минуту. Потом снял свою медицинскую одежду. — «Это Мистер Биан!» — закричали они. — «Да, это я!» — сказал он. — «И я хотел бы остаться с вами в Лос-Анджелесе — еще на неделю!» Еще на неделю? С этим странным англичанином? Странно — но и замечательно. Да, Мистер Биан стал другом. — «Конечно!» — закричали они все. — «Мы любим вас, Мистер Биан!»"
+          "en": "“What can we do for you now?",
+          "ru": "«Что мы можем сделать для вас сейчас?"
         },
         {
-          "en": "Mr Bean got into bed. Before he went to sleep, he looked up at the wall opposite his bed and smiled. Mr Bean had a great week in Los Angeles. There were only one or two accidents! The time went quickly, and then it was the end of his holiday in America. On his last day with the Langleys, they had a big party and Mr Bean took more photos of everybody. Then they had to say goodbye. ‘Goodbye, dear Mr Bean,’ said Alison and the children outside the house. ‘Please come and visit us again.’ ‘Goodbye, everybody. Thank you very much for my lovely holiday!’ David drove Mr Bean to the airport. There were no policemen there with guns this time! “Well, goodbye Beanie,” said David, and put his arm round him. ‘Have a good journey back to England.",
-          "ru": "Мистер Биан залез в постель. Перед тем как уснуть, он посмотрел на стену напротив своей кровати и улыбнулся. У Мистера Биана была замечательная неделя в Лос-Анджелесе. Было только одно или два несчастных случая! Время пролетело быстро, и вот настал конец его отпуска в Америке. В свой последний день с Лэнгли они устроили большую вечеринку, и Мистер Биан сделал еще больше фотографий всех. Потом им пришлось прощаться. «Прощай, дорогой Мистер Биан», - сказали Алисон и дети у дома. «Пожалуйста, приезжайте к нам в гости снова». «Прощай, всем. Большое спасибо за мой чудесный отпуск!» Дэвид отвез Мистера Биана в аэропорт. На этот раз там не было полицейских с оружием! «Ну, прощай, Биане», - сказал Дэвид и обнял его. «Хорошего пути обратно в Англию."
+          "en": "We want to thank you.",
+          "ru": "Мы хотим поблагодарить вас."
+        },
+        {
+          "en": "We'll do anything, anything ...’ Mr Bean thought for a minute.",
+          "ru": "Мы сделаем все, что угодно… — Мистер Бин на минуту задумался."
+        },
+        {
+          "en": "Then he took off his doctor’s clothes.",
+          "ru": "Затем он снял одежду врача."
+        },
+        {
+          "en": "‘I's Mr Bean!” they shouted.",
+          "ru": "«Я мистер Бин!» кричали они."
+        },
+        {
+          "en": "‘Yes, it’s me!” he said.",
+          "ru": "«Да, это я!» - сказал он."
+        },
+        {
+          "en": "‘And I'd like to stay with you in Los Angeles — for another week!’ Another week?",
+          "ru": "«И я бы хотел остаться с тобой в Лос-Анджелесе — еще на неделю!» Еще на неделю?"
+        },
+        {
+          "en": "With this strange Englishman?",
+          "ru": "С этим странным англичанином?"
+        },
+        {
+          "en": "Strange — but wonderful too.",
+          "ru": "Странно — но тоже прекрасно."
+        },
+        {
+          "en": "Yes, Mr Bean was a friend now.",
+          "ru": "Да, мистер Бин теперь был другом."
+        },
+        {
+          "en": "‘Of course!” they all shouted.",
+          "ru": "«Конечно!» они все кричали."
+        },
+        {
+          "en": "“We love you, Mr Bean!’",
+          "ru": "«Мы любим вас, мистер Бин!»"
+        },
+        {
+          "en": "Mr Bean got into bed.",
+          "ru": "Мистер Бин лег в постель."
+        },
+        {
+          "en": "Before he went to sleep, he looked up at the wall opposite his bed and smiled.",
+          "ru": "Прежде чем заснуть, он посмотрел на стену напротив своей кровати и улыбнулся."
+        },
+        {
+          "en": "Mr Bean had a great week in Los Angeles.",
+          "ru": "Мистер Бин провел прекрасную неделю в Лос-Анджелесе."
+        },
+        {
+          "en": "There were only one or two accidents!",
+          "ru": "Аварий было всего одна-две!"
+        },
+        {
+          "en": "The time went quickly, and then it was the end of his holiday in America.",
+          "ru": "Время пролетело быстро, и вот настал конец его отпуска в Америке."
+        },
+        {
+          "en": "On his last day with the Langleys, they had a big party and Mr Bean took more photos of everybody.",
+          "ru": "В свой последний день с Лэнгли они устроили большую вечеринку, и мистер Бин сфотографировал всех еще раз."
+        },
+        {
+          "en": "Then they had to say goodbye.",
+          "ru": "Потом им пришлось попрощаться."
+        },
+        {
+          "en": "‘Goodbye, dear Mr Bean,’ said Alison and the children outside the house.",
+          "ru": "«До свидания, дорогой мистер Бин», — сказали Элисон и дети возле дома."
+        },
+        {
+          "en": "‘Please come and visit us again.’ ‘Goodbye, everybody.",
+          "ru": "«Пожалуйста, приходите к нам в гости еще раз». «Всем до свидания."
+        },
+        {
+          "en": "Thank you very much for my lovely holiday!’ David drove Mr Bean to the airport.",
+          "ru": "Большое спасибо за мой прекрасный отпуск!» Дэвид отвез мистера Бина в аэропорт."
+        },
+        {
+          "en": "There were no policemen there with guns this time!",
+          "ru": "На этот раз там не было полицейских с оружием!"
+        },
+        {
+          "en": "“Well, goodbye Beanie,” said David, and put his arm round him.",
+          "ru": "— Ну, прощай, Бини, — сказал Дэвид и обнял его."
+        },
+        {
+          "en": "‘Have a good journey back to England.",
+          "ru": "«Счастливого возвращения в Англию."
         },
         {
           "en": "Mr Bean went to England and got into bed.",
-          "ru": "Мистер Биан отправился в Англию и лёг в постель."
+          "ru": "Мистер Бин поехал в Англию и лег спать."
         },
         {
           "en": "He looked at the famous painting, Whistler's Mother, on the wall and smiled.",
-          "ru": "Он посмотрел на знаменитую картину «Мать» У Whistler на стене и улыбнулся."
+          "ru": "Он посмотрел на знаменитую картину «Мать Уистлера» на стене и улыбнулся."
         },
         {
           "en": "Mr Bean and David went to the Grierson Gallery.",
-          "ru": "Мистер Биан и Дэвид пошли в галерею Грирсона."
+          "ru": "Мистер Бин и Дэвид пошли в галерею Грирсона."
         },
         {
           "en": "A lot of important people were waiting to see the famous painting.",
-          "ru": "Много важных людей ждали, чтобы увидеть знаменитую картину."
+          "ru": "Многие важные люди ждали увидеть знаменитую картину."
         },
         {
           "en": "Mr Grierson slowly turned the painting round.",
-          "ru": "Мистер Грирсон медленно повернул картину."
+          "ru": "Мистер Грирсон медленно перевернул картину."
         },
         {
           "en": "Students discuss funny films and their stories.",
-          "ru": "Студенты обсуждают забавные фильмы и их сюжеты."
+          "ru": "Учащиеся обсуждают смешные фильмы и их истории."
         },
         {
           "en": "They work in pairs to choose a film and describe it to other students without revealing its name.",
-          "ru": "Они работают в парах, чтобы выбрать фильм и описать его другим студентам, не раскрывая его названия."
+          "ru": "Они работают в парах, выбирают фильм и описывают его другим ученикам, не раскрывая его названия."
         },
         {
           "en": "The class then guesses the film based on the description.",
-          "ru": "Затем класс угадывает фильм на основе описания."
+          "ru": "Затем класс угадывает фильм по описанию."
         },
         {
           "en": "They discuss which film is the best and where people can see it.",
@@ -1330,15 +2262,15 @@
         },
         {
           "en": "Rowan Atkinson plays Mr Bean in the film of the same name.",
-          "ru": "Rowan Atkinson играет мистера Бина в фильме с таким же названием."
+          "ru": "Роуэн Аткинсон играет мистера Бина в одноименном фильме."
         },
         {
           "en": "Rowan Atkinson is famous for his work.",
-          "ru": "Rowan Atkinson известен своей работой."
+          "ru": "Роуэн Аткинсон известен своими работами."
         },
         {
           "en": "The film is about a young man.",
-          "ru": "Фильм рассказывает о молодом человеке."
+          "ru": "Фильм о молодом человеке."
         },
         {
           "en": "He has a big problem: he can’t find a girlfriend.",
@@ -1346,11 +2278,11 @@
         },
         {
           "en": "Steve Coogan plays the young man.",
-          "ru": "Steve Coogan играет молодого человека."
+          "ru": "Стив Куган играет молодого человека."
         },
         {
           "en": "He looks very strange and is very funny. + What do you think of the film?",
-          "ru": "Он выглядит очень странно и очень забавно. + Что ты думаешь о фильме?"
+          "ru": "Он выглядит очень странно и очень забавно. + Что вы думаете о фильме?"
         },
         {
           "en": "I like the story very much, but the end of the film isn’t very good.",
@@ -1381,7 +2313,7 @@
       "gram": ""
     },
     "about": {
-      "tr": "около",
+      "tr": "о, около",
       "ipa": "/əˈbaʊt/",
       "gram": ""
     },
@@ -1401,7 +2333,7 @@
       "gram": ""
     },
     "across": {
-      "tr": "насквозь",
+      "tr": "через, поперёк",
       "ipa": "/əˈkrɔs/",
       "gram": ""
     },
@@ -1611,7 +2543,7 @@
       "gram": ""
     },
     "back": {
-      "tr": "зад",
+      "tr": "назад, спина",
       "ipa": "/bæk/",
       "gram": ""
     },
@@ -1836,7 +2768,7 @@
       "gram": ""
     },
     "by": {
-      "tr": "по",
+      "tr": "у, мимо, по",
       "ipa": "/baɪ/",
       "gram": ""
     },
@@ -2036,7 +2968,7 @@
       "gram": ""
     },
     "couldn’t": {
-      "tr": "couldn’t",
+      "tr": "не мог",
       "ipa": "",
       "gram": ""
     },
@@ -2046,7 +2978,7 @@
       "gram": ""
     },
     "crawford": {
-      "tr": "crawford",
+      "tr": "кроуфорд",
       "ipa": "/ˈkrɔfərd/",
       "gram": ""
     },
@@ -2161,12 +3093,12 @@
       "gram": ""
     },
     "didnt": {
-      "tr": "didnt",
+      "tr": "не сделал",
       "ipa": "",
       "gram": ""
     },
     "didn’t": {
-      "tr": "didn’t",
+      "tr": "не сделал",
       "ipa": "",
       "gram": ""
     },
@@ -2221,7 +3153,7 @@
       "gram": ""
     },
     "don’t": {
-      "tr": "don’t",
+      "tr": "не делай",
       "ipa": "",
       "gram": ""
     },
@@ -2426,7 +3358,7 @@
       "gram": ""
     },
     "fast": {
-      "tr": "быстрый",
+      "tr": "быстрый, быстро",
       "ipa": "/fæst/",
       "gram": ""
     },
@@ -2476,7 +3408,7 @@
       "gram": ""
     },
     "fine": {
-      "tr": "хорошо",
+      "tr": "отлично, прекрасный",
       "ipa": "/faɪn/",
       "gram": ""
     },
@@ -2741,7 +3673,7 @@
       "gram": ""
     },
     "hard": {
-      "tr": "твёрдый",
+      "tr": "трудный, твёрдый",
       "ipa": "/hɑrd/",
       "gram": ""
     },
@@ -3086,7 +4018,7 @@
       "gram": ""
     },
     "late": {
-      "tr": "поздний",
+      "tr": "поздний, поздно",
       "ipa": "/leɪt/",
       "gram": ""
     },
@@ -3121,7 +4053,7 @@
       "gram": ""
     },
     "left": {
-      "tr": "ушел",
+      "tr": "левый, ушёл",
       "ipa": "/lɛft/",
       "gram": "от leave"
     },
@@ -3131,7 +4063,7 @@
       "gram": ""
     },
     "light": {
-      "tr": "свет",
+      "tr": "свет, лёгкий",
       "ipa": "/laɪt/",
       "gram": ""
     },
@@ -3516,7 +4448,7 @@
       "gram": ""
     },
     "off": {
-      "tr": "от",
+      "tr": "с, от, прочь",
       "ipa": "/ɔf/",
       "gram": ""
     },
@@ -3601,7 +4533,7 @@
       "gram": ""
     },
     "out": {
-      "tr": "внешний",
+      "tr": "наружу, из",
       "ipa": "/aʊt/",
       "gram": ""
     },
@@ -3611,7 +4543,7 @@
       "gram": ""
     },
     "over": {
-      "tr": "над",
+      "tr": "над, через",
       "ipa": "/ˈoʊvər/",
       "gram": ""
     },
@@ -3661,7 +4593,7 @@
       "gram": ""
     },
     "past": {
-      "tr": "прошлое",
+      "tr": "мимо, прошлый",
       "ipa": "/pæst/",
       "gram": ""
     },
@@ -3851,7 +4783,7 @@
       "gram": "от rid"
     },
     "right": {
-      "tr": "правильный",
+      "tr": "правильный, правый",
       "ipa": "/raɪt/",
       "gram": ""
     },
@@ -3871,12 +4803,12 @@
       "gram": ""
     },
     "round": {
-      "tr": "круглый",
+      "tr": "вокруг, круглый",
       "ipa": "/raʊnd/",
       "gram": ""
     },
     "rowan": {
-      "tr": "rowan",
+      "tr": "рябина",
       "ipa": "/roʊən/",
       "gram": ""
     },
@@ -4076,7 +5008,7 @@
       "gram": ""
     },
     "sorry": {
-      "tr": "извините",
+      "tr": "извините, жаль",
       "ipa": "/ˈsɑri/",
       "gram": ""
     },
@@ -4356,7 +5288,7 @@
       "gram": "от throw"
     },
     "through": {
-      "tr": "через",
+      "tr": "через, сквозь",
       "ipa": "/θru/",
       "gram": ""
     },
@@ -4381,7 +5313,7 @@
       "gram": "от time"
     },
     "tl": {
-      "tr": "tl",
+      "tr": "тл",
       "ipa": "",
       "gram": ""
     },
@@ -4601,7 +5533,7 @@
       "gram": ""
     },
     "watch": {
-      "tr": "смотреть",
+      "tr": "смотреть, часы",
       "ipa": "/wɔʧ/",
       "gram": ""
     },
@@ -4656,7 +5588,7 @@
       "gram": ""
     },
     "well": {
-      "tr": "хорошо",
+      "tr": "хорошо, колодец",
       "ipa": "/wɛl/",
       "gram": ""
     },
@@ -4726,7 +5658,7 @@
       "gram": ""
     },
     "whistler's": {
-      "tr": "whistler's",
+      "tr": "уистлера",
       "ipa": "",
       "gram": ""
     },
