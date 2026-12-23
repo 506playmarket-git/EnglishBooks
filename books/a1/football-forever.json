@@ -9,47 +9,51 @@
       "sentences": [
         {
           "en": "They are playing a big game.",
-          "ru": "Они играют в большой игре."
+          "ru": "Они играют в большую игру."
         },
         {
           "en": "The players are playing well, but the coach thinks they can play better.",
-          "ru": "Игроки играют хорошо, но тренер считает, что они могут играть лучше."
+          "ru": "Игроки играют хорошо, но тренер считает, что они могут сыграть лучше."
         },
         {
-          "en": "‘Bad! Very bad!’ the coach says again.",
-          "ru": "«Плохо! Очень плохо!» — снова говорит тренер."
+          "en": "‘Bad!",
+          "ru": "'Плохой!"
+        },
+        {
+          "en": "Very bad!’ the coach says again.",
+          "ru": "Очень плохо!» — снова говорит тренер."
         },
         {
           "en": "They call him ‘Zangado’ — ‘angry’ in Portuguese.",
-          "ru": "Его зовут «Зангадо» — «сердитый» на португальском языке."
+          "ru": "Они называют его «Зангадо» — «злой» по-португальски."
         },
         {
           "en": "He looks around the changing room.",
-          "ru": "Он оглядывается по раздевалке."
+          "ru": "Он осматривает раздевалку."
         },
         {
           "en": "His hair is white, his face is red.",
-          "ru": "У него белые волосы, красное лицо."
+          "ru": "Волосы у него белые, лицо красное."
         },
         {
-          "en": "‘We must win this game! Do you want to win the Cup or not?’",
-          "ru": "«Мы должны выиграть эту игру! Вы хотите выиграть Кубок или нет?»"
+          "en": "‘We must win this game!",
+          "ru": "«Мы должны выиграть эту игру!»"
         },
         {
-          "en": "We want to win, but nobody answers.",
-          "ru": "Мы хотим выиграть, но никто не отвечает."
+          "en": "Do you want to win the Cup or not?’ We want to win, but nobody answers.",
+          "ru": "Хочешь выиграть Кубок или нет?» Мы хотим выиграть, но никто не отвечает."
         },
         {
           "en": "The players are looking down — all but three of us.",
-          "ru": "Игроки опускают головы — все кроме троих из нас."
+          "ru": "Игроки смотрят вниз — все, кроме нас троих."
         },
         {
           "en": "The first is my friend, Junior.",
-          "ru": "Первый — мой друг, Жуниор."
+          "ru": "Первый — мой друг Джуниор."
         },
         {
           "en": "He's nineteen and comes from my hometown.",
-          "ru": "Ему девятнадцать лет, он из моего родного города."
+          "ru": "Ему девятнадцать, и он родом из моего родного города."
         },
         {
           "en": "He's a good player and my best friend.",
@@ -57,15 +61,15 @@
         },
         {
           "en": "I like him a lot.",
-          "ru": "Я очень его люблю."
+          "ru": "Он мне очень нравится."
         },
         {
           "en": "I remember we played futsal when we were children.",
-          "ru": "Я помню, мы играли в футзал, когда были детьми."
+          "ru": "Помню, в детстве мы играли в мини-футбол."
         },
         {
           "en": "Futsal is football with only five players in the team.",
-          "ru": "Футзал — это футбол с только пятью игроками в команде."
+          "ru": "Футзал – это футбол, в команде всего пять игроков."
         },
         {
           "en": "It's a fast game!",
@@ -73,27 +77,27 @@
         },
         {
           "en": "The second is Lenda.",
-          "ru": "Второй — Ле́нда."
+          "ru": "Вторая – Ленда."
         },
         {
           "en": "He's thirty and he comes from Sao Paulo.",
-          "ru": "Ему тридцать лет, он из Сан-Паулу."
+          "ru": "Ему тридцать, и он родом из Сан-Паулу."
         },
         {
           "en": "He's the captain of Stars and a very good player.",
-          "ru": "Он капитан команды «Звезды» и очень хороший игрок."
+          "ru": "Он капитан «Старз» и очень хороший игрок."
         },
         {
           "en": "He played for the Brazilian team when he was younger.",
-          "ru": "Когда он был моложе, он играл за сборную Бразилии."
+          "ru": "В молодости он играл за сборную Бразилии."
         },
         {
           "en": "I saw him play and I had a picture of him in my bedroom.",
-          "ru": "Я видел его игру и у меня была его фотография в спальне."
+          "ru": "Я видел, как он играет, и у меня в спальне висела его фотография."
         },
         {
           "en": "But he doesn’t like me because I'm new... and very young.",
-          "ru": "Но он не любит меня, потому что я новичок... и очень молод."
+          "ru": "Но я ему не нравлюсь, потому что я новенький... и очень молодой."
         },
         {
           "en": "The third is me, Tino.",
@@ -101,11 +105,11 @@
         },
         {
           "en": "I'm only sixteen, but I live football.",
-          "ru": "Мне всего шестнадцать лет, но я живу футболом."
+          "ru": "Мне всего шестнадцать, но я живу футболом."
         },
         {
           "en": "In the day, I play football; at night, I sleep football.",
-          "ru": "Днём я играю в футбол; ночью я сплю футболом."
+          "ru": "Днем я играю в футбол; ночью я сплю футбол."
         },
         {
           "en": "I eat and drink football!",
@@ -113,11 +117,11 @@
         },
         {
           "en": "The beautiful game!",
-          "ru": "Прекрасный футбол!"
+          "ru": "Красивая игра!"
         },
         {
           "en": "Stars is my first big team and I'm very happy to be here.",
-          "ru": "«Звезды» — моя первая большая команда, и я очень рад быть здесь."
+          "ru": "«Старз» — моя первая большая команда, и я очень рад быть здесь."
         },
         {
           "en": "I know I'm young, but it doesn’t matter.",
@@ -125,7 +129,7 @@
         },
         {
           "en": "I've got two quick feet — I'm not tall, but I'm very fast, and stronger than other boys of sixteen.",
-          "ru": "У меня две быстрые ноги — я невысокий, но очень быстрый, и сильнее других мальчиков шестнадцати лет."
+          "ru": "У меня две быстрые ноги — я невысокий, но очень быстрый и сильный, чем другие шестнадцатилетние мальчики."
         },
         {
           "en": "I can play forever.",
@@ -133,7 +137,7 @@
         },
         {
           "en": "I didn’t play in the first half.",
-          "ru": "Я не играл в первой половине."
+          "ru": "Я не играл в первом тайме."
         },
         {
           "en": "I waited and watched, but I could do nothing, of course.",
@@ -141,143 +145,163 @@
         },
         {
           "en": "We went 1-0 down after ten minutes, then 2—0 down five minutes before half time.",
-          "ru": "Мы проиграли 0:1 через десять минут, а затем 0:2 за пять минут до перерыва."
+          "ru": "Мы проигрывали 1:0 после десяти минут, затем 2:0 за пять минут до перерыва."
         },
         {
           "en": "Ouch!",
-          "ru": "Ouch!"
+          "ru": "Ой!"
         },
         {
-          "en": "'OK,’ the coach says suddenly.",
-          "ru": "«Хорошо», — вдруг говорит тренер."
+          "en": "‘OK,’ the coach says suddenly.",
+          "ru": "«Хорошо», — внезапно говорит тренер."
         },
         {
-          "en": "'I want much more from all of you in the second half.",
-          "ru": "«Я хочу большего от всех вас во второй половине."
+          "en": "‘I want much more from all of you in the second half.",
+          "ru": "«Я хочу от всех вас гораздо большего во втором тайме."
         },
         {
-          "en": "We must play better, so I'm going to make some changes.’",
-          "ru": "Нам нужно играть лучше, поэтому я буду делать некоторые изменения»."
+          "en": "We must play better, so I'm going to make some changes.’ Now all the players look up.",
+          "ru": "Мы должны играть лучше, поэтому я собираюсь внести некоторые изменения». Теперь все игроки поднимают глаза."
         },
         {
-          "en": "Now all the players look up.",
-          "ru": "Теперь все игроки смотрят вверх."
+          "en": "‘You and you,’” the coach says to two players.",
+          "ru": "«Ты и ты», — говорит тренер двум игрокам."
         },
         {
-          "en": "'You and you,’” the coach says to two players.",
-          "ru": "«Вы и вы», — говорит тренер двум игрокам."
+          "en": "‘You worked well, but I'm making two changes.’ ‘Nakano, are you ready?’ he asks a different player.",
+          "ru": "«Ты сработал хорошо, но я вношу две замены». «Накано, ты готов?» — спрашивает он другого игрока."
         },
         {
-          "en": "'You worked well, but I'm making two changes.’",
-          "ru": "«Вы хорошо поработали, но я делаю два изменения»."
+          "en": "‘Yes, coach,’ says Nakano.",
+          "ru": "«Да, тренер», — говорит Накано."
         },
         {
-          "en": "'Nakano, are you ready?’ he asks a different player.",
-          "ru": "«Накано, ты готов?», — спрашивает он у другого игрока."
+          "en": "‘OK.",
+          "ru": "«ОК."
         },
         {
-          "en": "'Yes, coach,’ says Nakano.",
-          "ru": "«Да, тренер», — отвечает Накано."
+          "en": "You're on.",
+          "ru": "Вы в эфире."
         },
         {
-          "en": "'OK. You're on.",
-          "ru": "«Хорошо. Ты на поле."
+          "en": "Then he looks around.",
+          "ru": "Затем он смотрит вокруг."
         },
         {
-          "en": "Then he looks around. Who's the next in a team player?",
-          "ru": "Затем он оглядывается. Кто следующий в команде?"
+          "en": "Who's the next in a team player?",
+          "ru": "Кто следующий в команде?"
         },
         {
           "en": "I feel my hands get hot.",
-          "ru": "Я чувствую, как мои руки горят."
+          "ru": "Я чувствую, как мои руки становятся горячими."
         },
         {
           "en": "Coach Zangado looks past me.",
-          "ru": "Тренер Цангадо смотрит мимо меня."
+          "ru": "Тренер Зангадо смотрит мимо меня."
         },
         {
           "en": "Then he looks back.",
-          "ru": "Он обернулся."
+          "ru": "Затем он оглядывается назад."
         },
         {
-          "en": "'Tino, are you ready?'",
-          "ru": "— Тино, готов?"
+          "en": "‘Tino, are you ready?’ ‘Who — me?’ I ask.",
+          "ru": "— Тино, ты готов? — Кто — я? — спрашиваю я."
         },
         {
-          "en": "'Who — me?' I ask.",
-          "ru": "— Кто? — меня? — спросил я."
+          "en": "‘Yes — you.",
+          "ru": "— Да, ты."
         },
         {
-          "en": "'Yes — you. You’re the only Tino here.'",
-          "ru": "— Да, именно ты. Ты единственный Тино здесь."
+          "en": "You’re the only Tino here.’ ‘Er, yes, coach.",
+          "ru": "Ты здесь единственный Тино. — Э, да, тренер."
         },
         {
-          "en": "'Er, yes, coach. I’m ready.'",
-          "ru": "— Э, да, тренер. Готов."
+          "en": "I’m ready.’ ‘OK.",
+          "ru": "Я готов. — Хорошо."
         },
         {
-          "en": "'OK. You’re up front, with Lenda. We need a goal early in the second half. Understand?'",
-          "ru": "— Хорошо. Ты будешь играть впереди, с Лендой. Нам нужен гол в начале второй половины. Понял?"
+          "en": "You’re up front, with Lenda.",
+          "ru": "Ты впереди, с Лендой."
         },
         {
-          "en": "Junior looks at me and gives a big smile.",
-          "ru": "Джуниор посмотрел на меня и улыбнулся."
+          "en": "We need a goal early in the second half.",
+          "ru": "Нам нужен гол в начале второго тайма."
+        },
+        {
+          "en": "Understand?’ Junior looks at me and gives a big smile.",
+          "ru": "Понял? Джуниор смотрит на меня и широко улыбается."
         },
         {
           "en": "Lenda looks at me, but he doesn’t smile.",
-          "ru": "Ленда посмотрел на меня, но не улыбнулся."
+          "ru": "Ленда смотрит на меня, но он не улыбается."
         },
         {
-          "en": "He’s thinking, ‘Who is this boy? How good is he? Can he help us win?’",
-          "ru": "Он думал: «Кто этот мальчик? Насколько он хорош? Может, он поможет нам выиграть?»"
+          "en": "He’s thinking, ‘Who is this boy?",
+          "ru": "Он думает: «Кто этот мальчик?»"
         },
         {
-          "en": "I can’t answer these questions, but I feel very happy and excited.",
-          "ru": "Я не могу ответить на эти вопросы, но я очень счастлив и возбужден."
+          "en": "How good is he?",
+          "ru": "Насколько он хорош?"
+        },
+        {
+          "en": "Can he help us win?’ I can’t answer these questions, but I feel very happy and excited.",
+          "ru": "Сможет ли он помочь нам победить?» Я не могу ответить на эти вопросы, но чувствую себя очень счастливым и взволнованным."
         },
         {
           "en": "My shirt is white: number 20 with ‘TINO’ in big black letters on the back.",
-          "ru": "Моя футболка белая: номер 20 с «ТИНО» большими черными буквами на спине."
+          "ru": "Моя рубашка белая: номер 20 и большие черные буквы «ТИНО» на спине."
         },
         {
           "en": "On the front is a big star.",
-          "ru": "На передней части — большая звезда."
+          "ru": "Спереди большая звезда."
         },
         {
           "en": "I pull up my right sock, then my left.",
-          "ru": "Я поднял правую носок, а затем левую."
+          "ru": "Я подтягиваю правый носок, затем левый."
         },
         {
           "en": "In my left sock there is something for good luck: a little star.",
-          "ru": "В левом носке у меня есть что-то для удачи: маленькая звезда."
+          "ru": "В моем левом носке есть что-то на удачу: маленькая звездочка."
         },
         {
           "en": "My mother gave the little star to me when I began to play Futsal.",
-          "ru": "Моя мама дала мне эту маленькую звезду, когда я начал играть в футзал."
+          "ru": "Звездочку мне подарила мама, когда я начал заниматься футзалом."
         },
         {
-          "en": "'Here, Tino — take this for luck. You’re little now, but one day you’re going to be a big star, an amazing player. I know it. You’re going to play for a big team.'",
-          "ru": "«Вот, Тино — возьми это на удачу. Ты сейчас маленький, но однажды ты станешь большой звездой, удивительным игроком. Я знаю это. Ты будешь играть за большую команду»."
+          "en": "‘Here, Tino — take this for luck.",
+          "ru": "— Вот, Тино, возьми это на удачу."
         },
         {
-          "en": "I love my mother.",
-          "ru": "Я люблю свою маму."
+          "en": "You’re little now, but one day you’re going to be a big star, an amazing player.",
+          "ru": "Сейчас ты еще маленький, но однажды ты станешь большой звездой, потрясающим игроком."
+        },
+        {
+          "en": "I know it.",
+          "ru": "Я знаю это."
+        },
+        {
+          "en": "You’re going to play for a big team.’ I love my mother.",
+          "ru": "Ты будешь играть за большую команду». Я люблю свою маму."
         },
         {
           "en": "She’s here today, with my younger brother, Alex, and my little sister, Talita.",
-          "ru": "Она здесь сегодня, вместе с моим младшим братом, Алексом, и моей маленькой сестрой, Талита."
+          "ru": "Она сегодня здесь с моим младшим братом Алексом и моей младшей сестрой Талитой."
         },
         {
           "en": "My hometown is watching the game on TV, but my father isn’t here today.",
-          "ru": "Мой родной город смотрит игру по телевизору, но моего отца здесь сегодня нет."
+          "ru": "Мой родной город смотрит игру по телевизору, но моего отца сегодня здесь нет."
         },
         {
           "en": "He doesn’t want to come, he says.",
-          "ru": "Он не хочет приходить, говорит."
+          "ru": "Он не хочет приходить, говорит он."
         },
         {
-          "en": "'Sshh! Now listen to me,” says the coach.",
-          "ru": "— Тише! Теперь слушай меня, — говорит тренер."
+          "en": "‘Sshh!",
+          "ru": "«Шшш!»"
+        },
+        {
+          "en": "Now listen to me,” says the coach.",
+          "ru": "А теперь послушайте меня», — говорит тренер."
         }
       ]
     },
@@ -286,59 +310,59 @@
       "sentences": [
         {
           "en": "My team is playing 3—5-2.",
-          "ru": "Наша команда играет в тактике 3—5-2."
+          "ru": "Моя команда играет по схеме 3–5–2."
         },
         {
           "en": "I'm up front with Lenda, the captain.",
-          "ru": "Я нападаю вместе с Лендой, капитаном команды."
+          "ru": "Я впереди с Лендой, капитаном."
         },
         {
           "en": "He's a forward with an amazing right foot.",
-          "ru": "Он нападающий с невероятным ударом правой ногой."
+          "ru": "Он нападающий с потрясающей правой ногой."
         },
         {
           "en": "Our five midfielders are all good, but the best one is Bruno.",
-          "ru": "Наши пять полузащитников все хорошие, но лучший из них — Бруно."
+          "ru": "Все пять наших полузащитников хороши, но лучший из них – Бруно."
         },
         {
           "en": "He's from Argentina and can pass, tackle, and score with his right or left foot.",
-          "ru": "Он из Аргентины и может пасовать, отбирать мяч и забивать как правой, так и левой ногой."
+          "ru": "Он из Аргентины и может пасовать, отбирать мяч и забивать правой или левой ногой."
         },
         {
           "en": "I usually shoot with my right foot, but my left is getting stronger.",
-          "ru": "Я обычно стреляю правой ногой, но левая становится все сильнее."
+          "ru": "Обычно я стреляю правой ногой, но левая становится сильнее."
         },
         {
           "en": "Our three defenders are tall and strong.",
-          "ru": "Наши три защитника высокие и сильные."
+          "ru": "Трое наших защитников высокие и сильные."
         },
         {
           "en": "My friend Junior is a defender — he can tackle really well.",
-          "ru": "Мой друг Джуниор — защитник, он очень хорошо отбирает мяч."
+          "ru": "Мой друг Джуниор — защитник, он очень хорошо умеет отбирать мяч."
         },
         {
           "en": "He’s good with his head and watches the ball carefully, too.",
-          "ru": "Он хорош головой и внимательно следит за мячом."
+          "ru": "Он хорошо владеет головой и внимательно следит за мячом."
         },
         {
           "en": "Right now, Stripes have got the ball.",
-          "ru": "Сейчас у Стрипов мяч."
+          "ru": "Сейчас мяч у Страйпса."
         },
         {
           "en": "They pass it from player to player and then back to the keeper.",
-          "ru": "Они передают его из игрока в игрока, а затем обратно вратарю."
+          "ru": "Они передают его от игрока к игроку, а затем обратно вратарю."
         },
         {
           "en": "He's their captain and he comes from the USA: ‘Captain America’, the fans call him.",
-          "ru": "Он капитан их команды и родом из США: «Капитан Америка», так его зовут болельщики."
+          "ru": "Он их капитан и родом из США: «Капитан Америка», как его называют фанаты."
         },
         {
           "en": "He’s two metres tall, and his big hands and feet can easily stop a shot.",
-          "ru": "Он два метра ростом, и его большие руки и ноги легко могут остановить удар."
+          "ru": "Его рост составляет два метра, а его большие руки и ноги могут легко остановить выстрел."
         },
         {
           "en": "He changed the colour of his hair for this game —now it's red.",
-          "ru": "Он покрасил волосы на этот матч — теперь они красные."
+          "ru": "Для этой игры он изменил цвет своих волос — теперь они рыжие."
         },
         {
           "en": "Wow!",
@@ -350,15 +374,15 @@
         },
         {
           "en": "He kicks the ball eighty metres down the pitch.",
-          "ru": "Он бьет мяч на восемьдесят метров по полю."
+          "ru": "Он пинает мяч на восемьдесят метров вниз по полю."
         },
         {
           "en": "I run fast, so no Stripes players are near me.",
-          "ru": "Я бегу быстро, поэтому ни один игрок команды «Стрипы» не рядом со мной."
+          "ru": "Я бегаю быстро, поэтому рядом со мной нет игроков Stripes."
         },
         {
           "en": "‘I’m free!’ I shout, but nobody hears me.",
-          "ru": "«Я свободен!» — кричу я, но никто меня не слышит."
+          "ru": "«Я свободен!» — кричу я, но меня никто не слышит."
         },
         {
           "en": "The midfielders pass the ball slowly.",
@@ -366,27 +390,23 @@
         },
         {
           "en": "Bruno sees me, but doesn’t pass it.",
-          "ru": "Бруно видит меня, но не передаёт мяч."
+          "ru": "Бруно видит меня, но не проходит мимо."
         },
         {
           "en": "The ball comes to Lenda, and I make a run through the Stripes defenders.",
-          "ru": "Мяч приходит к Ленде, и я бегу сквозь защитников «Стрипов»."
+          "ru": "Мяч попадает к Ленде, и я прохожу через защитников Страйпса."
         },
         {
-          "en": "‘Lenda — over here!’",
-          "ru": "«Ленда — сюда!»"
-        },
-        {
-          "en": "He doesn’t pass it.",
-          "ru": "Он не передаёт мяч."
+          "en": "‘Lenda — over here!’ He doesn’t pass it.",
+          "ru": "— Ленда — сюда! Он не проходит мимо."
         },
         {
           "en": "He doesn’t want to pass it.",
-          "ru": "Он не хочет передавать мяч."
+          "ru": "Он не хочет его проходить."
         },
         {
           "en": "I need to kick the ball or my butterflies aren’t going to go.",
-          "ru": "Мне нужно ударить по мячу, иначе мои бабочки не полетают."
+          "ru": "Мне нужно ударить по мячу, иначе мои бабочки не улетят."
         },
         {
           "en": "Fifteen minutes into the second half and nothing.",
@@ -394,47 +414,43 @@
         },
         {
           "en": "Right.",
-          "ru": "Ладно."
+          "ru": "Верно."
         },
         {
-          "en": "The ball isn’t going to come to me, so…",
-          "ru": "Мяч не придёт ко мне, так что…"
+          "en": "The ball isn’t going to come to me, so...",
+          "ru": "Мяч ко мне не прилетит, так что..."
         },
         {
           "en": "I run back into our half of the pitch.",
-          "ru": "Я бегу обратно в нашу половину поля."
+          "ru": "Я бегу обратно на нашу половину поля."
         },
         {
           "en": "Now my friend Junior’s got the ball.",
-          "ru": "Теперь у моего друга Джуниора мяч."
+          "ru": "Теперь мяч у моего друга Джуниора."
         },
         {
           "en": "I put my hand up and he plays a nice pass to my feet.",
-          "ru": "Я поднимаю руку, и он делает хороший пас мне под ноги."
+          "ru": "Я поднял руку, и он сделал хороший пас мне на ноги."
         },
         {
           "en": "At last!",
-          "ru": "Наконец-то!"
+          "ru": "Наконец!"
         },
         {
-          "en": "Suddenly somebody shouts, ‘Man on!’",
-          "ru": "Внезапно кто-то кричит: «Человек на!»"
-        },
-        {
-          "en": "Oh no!",
-          "ru": "О нет!"
+          "en": "Suddenly somebody shouts, ‘Man on!’ Oh no!",
+          "ru": "Внезапно кто-то кричит: «Вперед!» О нет!"
         },
         {
           "en": "I lose the ball to a Stripes midfielder.",
-          "ru": "Я теряю мяч защитнику «Стрипов»."
+          "ru": "Я проигрываю мяч полузащитнику Страйпс."
         },
         {
           "en": "I run back and tackle him, but he falls over.",
-          "ru": "Я бегу обратно и сбиваю его с ног."
+          "ru": "Я бегу назад и хватаю его, но он падает."
         },
         {
           "en": "The whistle goes.",
-          "ru": "Звучит свисток."
+          "ru": "Свисток идет."
         },
         {
           "en": "What?",
@@ -442,55 +458,59 @@
         },
         {
           "en": "Free kick to Stripes — oh no!",
-          "ru": "Свободный удар «Стрипам» — о нет!"
+          "ru": "Штрафной удар для Страйпса — о нет!"
         },
         {
           "en": "The first time I get the ball, and I give Stripes a free kick.",
-          "ru": "Первый раз, когда я получаю мяч, и я даю «Стрипам» свободный удар."
+          "ru": "В первый раз я получаю мяч и даю Страйпсу штрафной удар."
         },
         {
           "en": "The fans shout and I feel bad, but it’s going to get worse.",
-          "ru": "Фанаты кричат, и мне плохо, но это только начало."
+          "ru": "Фанаты кричат, и мне плохо, но дальше будет еще хуже."
         },
         {
           "en": "The ref is walking up to me with a yellow card in his hand.",
-          "ru": "Судья идёт ко мне с жёлтой карточкой в руке."
+          "ru": "Ко мне подходит рефери с желтой карточкой в ​​руке."
         },
         {
           "en": "‘Bad tackle from behind,’ he says.",
-          "ru": "«Плохой удар сзади», — говорит он."
+          "ru": "«Плохой подкат сзади», — говорит он."
         },
         {
           "en": "It's my first game for my new team.",
-          "ru": "Это моя первая игра за новую команду."
+          "ru": "Это моя первая игра за мою новую команду."
         },
         {
-          "en": "Lenda looks at me and he’s thinking: ‘This boy’s no good. He can’t help us win. He can only make us lose!’",
-          "ru": "Ленда смотрит на меня и думает: «Этот парень никуда не годится. Он не поможет нам победить. Он только может нас подвести!»"
+          "en": "Lenda looks at me and he’s thinking: ‘This boy’s no good.",
+          "ru": "Ленда смотрит на меня и думает: «Этот мальчик никуда не годится»."
         },
         {
-          "en": "'Come on, Tino!” shouts Junior, ‘Tt doesn’t matter.’",
-          "ru": "'Давай, Тино!» кричит Джуниор, «Это неважно»."
+          "en": "He can’t help us win.",
+          "ru": "Он не может помочь нам победить."
         },
         {
-          "en": "He's right — it's only a free kick.",
-          "ru": "Он прав — это всего лишь штрафной удар."
+          "en": "He can only make us lose!’ ‘Come on, Tino!” shouts Junior, ‘Tt doesn’t matter.’ He's right — it's only a free kick.",
+          "ru": "Он может только заставить нас проиграть! — Давай, Тино! кричит Джуниор: «Это не имеет значения». Он прав — это всего лишь штрафной удар."
         },
         {
-          "en": "I run and stand next to the defenders.",
-          "ru": "Я бегу и ставлюсь рядом с защитниками."
+          "en": "T run and stand next to the defenders.",
+          "ru": "Бегите и встаньте рядом с защитниками."
         },
         {
-          "en": "Our keeper's name is Falcao and he shouts: ‘Four! I want four men in front. Move to the left, more, more!’",
-          "ru": "Наш вратарь по имени Фалькао кричит: «Четыре! Я хочу четырех игроков впереди. Двигайтесь влево, больше, больше!»"
+          "en": "Our keeper’'s name is Falcao and he shouts: ‘Four!",
+          "ru": "Нашего вратаря зовут Фалькао, и он кричит: «Четверо!»"
         },
         {
-          "en": "Then the whistle again.",
-          "ru": "Потом свисток снова."
+          "en": "I want four men in front.",
+          "ru": "Я хочу, чтобы впереди было четверо мужчин."
+        },
+        {
+          "en": "Move to the left, more, more!’ Then the whistle again.",
+          "ru": "Влево, еще, еще!» И снова свисток."
         },
         {
           "en": "A Stripes forward hits the ball with his right foot — a good shot over our heads — but Falcao saves it.",
-          "ru": "Нападающий «Стрипов» бьет по мячу правой ногой — хороший удар над нашими головами — но Фалькао спас мяч."
+          "ru": "Нападающий «Стрипс» отбивает мяч правой ногой — хороший удар над нашими головами, — но Фалькао отбивает мяч."
         },
         {
           "en": "Yes!",
@@ -498,27 +518,19 @@
         },
         {
           "en": "I run up to him.",
-          "ru": "Я бегу к нему."
+          "ru": "Я подбегаю к нему."
         },
         {
-          "en": "'Good save!’",
-          "ru": "'Хороший сейв!'"
+          "en": "‘Good save!’ He smiles with his eyes.",
+          "ru": "«Хороший сейв!» Он улыбается глазами."
         },
         {
-          "en": "He smiles with his eyes.",
-          "ru": "Он улыбается глазами."
-        },
-        {
-          "en": "'You give good luck, Tino!’",
-          "ru": "'Ты приносишь удачу, Тино!'"
-        },
-        {
-          "en": "Five minutes later, I get the ball again, but this time the home fans whistle.",
-          "ru": "Через пять минут я снова получаю мяч, но на этот раз домашние болельщики свистят."
+          "en": "“You give good luck, Tino!’ Five minutes later, I get the ball again, but this time the home fans whistle.",
+          "ru": "«Ты даришь удачу, Тино!» Через пять минут я снова получаю мяч, но на этот раз свистят домашние болельщики."
         },
         {
           "en": "Is it because I'm new... or because I gave away a free kick?",
-          "ru": "Это из-за того, что я новичок... или потому что я пропустил штрафной удар?"
+          "ru": "Это потому, что я новичок... или потому, что я пробил штрафной?"
         },
         {
           "en": "They want me to go off.",
@@ -526,63 +538,67 @@
         },
         {
           "en": "Why did I leave my hometown to play for Stars?",
-          "ru": "Почему я ушел из родного города, чтобы играть за «Звезд»?"
+          "ru": "Почему я уехал из родного города, чтобы играть за «Старз»?"
         },
         {
           "en": "My father was right.",
           "ru": "Мой отец был прав."
         },
         {
-          "en": "'Don’t go,” he said.",
-          "ru": "'Не иди», — сказал он."
+          "en": "‘Don’t go,” he said.",
+          "ru": "«Не уходи», — сказал он."
         },
         {
-          "en": "“You're not ready. Stars is a big team and you're very young.’",
-          "ru": "«Ты не готов. «Звезды» — это большая команда, и ты очень молод»."
+          "en": "“You're not ready.",
+          "ru": "«Ты не готов."
         },
         {
-          "en": "'But Dad,’ I said, ‘T watched Stars play when I was six years old. Now I'm sixteen. It’s time for me to go.’",
-          "ru": "'Но папа», — сказал я, «я смотрел, как «Звезды» играли, когда мне было шесть лет. Теперь мне шестнадцать. Пришло время для меня идти»."
+          "en": "Stars is a big team and you're very young.’ ‘But Dad,’ T said, ‘T watched Stars play when I was six years old.",
+          "ru": "«Старз» — большая команда, а ты очень молод». «Но папа, — сказал Т, — я смотрел игру «Старз», когда мне было шесть лет."
         },
         {
-          "en": "'You think you're a man.’",
-          "ru": "'Ты думаешь, что ты мужчина»."
+          "en": "Now I'm sixteen.",
+          "ru": "Сейчас мне шестнадцать."
         },
         {
-          "en": "'No, that’s not it. I only want to be the best.’",
-          "ru": "'Нет, это не так. Я просто хочу быть лучшим»."
+          "en": "It’s time for me to go.’ ‘You think you're a man.’ ‘No, that’s not it.",
+          "ru": "Мне пора идти. — Ты думаешь, что ты мужчина. — Нет, дело не в этом."
         },
         {
-          "en": "'OK,’ he said at last. “You can go, Tino, but I don’t want to watch you play.’",
-          "ru": "'Хорошо», — сказал он наконец. «Ты можешь идти, Тино, но я не хочу смотреть, как ты играешь»."
+          "en": "I only want to be the best.’ ‘OK,’ he said at last.",
+          "ru": "Я хочу быть только лучшим. — Хорошо, — сказал он наконец."
         },
         {
-          "en": "That's why my father isn’t here today with my family.",
-          "ru": "Вот почему мой отец сегодня не здесь с семьей."
+          "en": "“You can go, Tino, but I don’t want to watch you play.’ That's why my father isn’t here today with my family.",
+          "ru": "«Ты можешь идти, Тино, но я не хочу смотреть, как ты играешь». Вот почему моего отца сегодня нет здесь с моей семьей."
         },
         {
-          "en": "Argh! Just then, a Stripes defender tackles me — a really mean tackle.",
-          "ru": "Ааа! В этот момент защитник «Стрипов» сфокусировался на мне — очень грубый фол."
+          "en": "Argh!",
+          "ru": "Ааа!"
+        },
+        {
+          "en": "Just then, a Stripes defender tackles me — a really mean tackle.",
+          "ru": "В этот момент меня атакует защитник «Страйпс» — действительно жестокий подкат."
         },
         {
           "en": "He kicked my leg.",
-          "ru": "Он ударил меня ногой."
+          "ru": "Он пнул меня ногой."
         },
         {
           "en": "Now he’s got the ball and I'm sitting on the pitch.",
-          "ru": "Теперь мяч у него, а я сижу на поле."
+          "ru": "Теперь у него мяч, а я сижу на поле."
         },
         {
           "en": "‘Foul!’ I shout.",
-          "ru": "«Фоль!» — кричу я."
+          "ru": "«Фол!» — кричу я."
         },
         {
           "en": "‘No,’ says the ref.",
-          "ru": "«Нет», — говорит судья."
+          "ru": "«Нет», — говорит рефери."
         },
         {
           "en": "No whistle, no foul, and no free kick.",
-          "ru": "Нет свистка, нет фола и нет штрафного."
+          "ru": "Ни свистка, ни фола, ни штрафного удара."
         },
         {
           "en": "And we're 2-0 down.",
@@ -590,7 +606,7 @@
         },
         {
           "en": "What a game!",
-          "ru": "Какая игра!"
+          "ru": "Вот это игра!"
         },
         {
           "en": "But I'm not going to stop playing.",
@@ -598,7 +614,7 @@
         },
         {
           "en": "It's time for me to start.",
-          "ru": "Пришло время для меня начать."
+          "ru": "Мне пора начинать."
         },
         {
           "en": "‘Come on, Tino,” I think.",
@@ -606,71 +622,75 @@
         },
         {
           "en": "I get up and run after the defender.",
-          "ru": "Я поднимаюсь и бегу за защитником."
+          "ru": "Я встаю и бегу за защитником."
         },
         {
           "en": "He passes it to another player, but it's not a strong pass.",
-          "ru": "Он пасует другому игроку, но это не сильный пас."
+          "ru": "Он передает пас другому игроку, но это не сильный пас."
         },
         {
           "en": "Can I get there before him?",
-          "ru": "Могу ли я до него добежать?"
+          "ru": "Могу ли я добраться туда раньше него?"
         },
         {
-          "en": "Yes! I've got the ball.",
-          "ru": "Да! У меня мяч."
+          "en": "Yes!",
+          "ru": "Да!"
+        },
+        {
+          "en": "I've got the ball.",
+          "ru": "У меня есть мяч."
         },
         {
           "en": "I put my foot on it and look up.",
-          "ru": "Я ставлю ногу на него и смотрю вверх."
+          "ru": "Я ставлю на него ногу и смотрю вверх."
         },
         {
           "en": "There are two defenders in front of me, and the keeper.",
-          "ru": "Впереди меня два защитника и вратарь."
+          "ru": "Передо мной два защитника и вратарь."
         },
         {
           "en": "I dribble past one defender and then kick the ball between the legs of the other.",
-          "ru": "Я обхожу одного защитника, а затем бью по мячу между ног другого."
+          "ru": "Я обхожу одного защитника и затем пью мяч между ног другого."
         },
         {
           "en": "Now the keeper comes out to meet me — Captain America, with his mean red hair.",
-          "ru": "Теперь вратарь выходит навстречу мне — капитан Америка с его злобными рыжими волосами."
+          "ru": "Тут навстречу мне выходит хранитель — Капитан Америка, с его злыми рыжими волосами."
         },
         {
           "en": "How can I get past him?",
-          "ru": "Как мне его обойти?"
+          "ru": "Как мне пройти мимо него?"
         },
         {
           "en": "His arms and legs are long, and his hands are very big, too.",
-          "ru": "У него длинные руки и ноги, и руки очень большие."
+          "ru": "Его руки и ноги длинные, а руки тоже очень большие."
         },
         {
           "en": "‘Tino!’, Lenda suddenly shouts.",
-          "ru": "«Тино!», — внезапно кричит Ленда."
+          "ru": "«Тино!» — вдруг кричит Ленда."
         },
         {
           "en": "He's running into the box on my left.",
-          "ru": "Он бежит в штрафную на моей левой стороне."
+          "ru": "Он врезается в коробку слева от меня."
         },
         {
           "en": "I look right, but kick the ball left: a ‘no-look pass’.",
-          "ru": "Я смотрю вправо, но бью по мячу влево: «пас без взгляда»."
+          "ru": "Я смотрю направо, но пью мяч влево: «пас без взгляда»."
         },
         {
           "en": "Captain America is big, but he can’t move that fast.",
-          "ru": "Капитан Америка большой, но он не может так быстро двигаться."
+          "ru": "Капитан Америка большой, но он не может двигаться так быстро."
         },
         {
           "en": "Lenda hits the ball — a strong shot... he scores!",
-          "ru": "Ленда бьет по мячу — сильный удар... он забивает!"
+          "ru": "Ленда бьет по мячу — сильный удар… он забивает!"
         },
         {
           "en": "Goal!",
-          "ru": "Гол!"
+          "ru": "Цель!"
         },
         {
           "en": "Now we're only 2—1 down.",
-          "ru": "Теперь мы отстаем всего на 2:1."
+          "ru": "Теперь мы проигрываем всего 2:1."
         },
         {
           "en": "The fans shout.",
@@ -678,19 +698,19 @@
         },
         {
           "en": "All the players in my team run up to Lenda.",
-          "ru": "Все игроки моей команды бегут к Ленде."
+          "ru": "Все игроки моей команды подбегают к Ленде."
         },
         {
-          "en": "‘Well done! Good goal!’",
-          "ru": "«Хорошо сделано! Отличный гол!»"
+          "en": "‘Well done!",
+          "ru": "'Отличная работа!"
         },
         {
-          "en": "Then Lenda comes up to me and gives me a high five.",
-          "ru": "Затем Ленда подходит ко мне и дает мне пять."
+          "en": "Good goal!’ Then Lenda comes up to me and gives me a high five.",
+          "ru": "Хороший гол!» Затем ко мне подходит Ленда и дает пять."
         },
         {
           "en": "‘Nice pass, Tino.",
-          "ru": "«Хороший пас, Тино»."
+          "ru": "— Отличный пас, Тино."
         },
         {
           "en": "He smiles and I smile back.",
@@ -706,172 +726,172 @@
       "title": "Chapter Three",
       "sentences": [
         {
-          "en": "Three minutes left",
-          "ru": "Три минуты осталось."
-        },
-        {
-          "en": "Three minutes... there are only three minutes left.",
-          "ru": "Три минуты... осталось всего три минуты."
+          "en": "Three minutes left Three minutes... there are only three minutes left.",
+          "ru": "Осталось три минуты. Три минуты... осталось всего три минуты."
         },
         {
           "en": "Where did all the time go?",
-          "ru": "Куда же все время делось?"
+          "ru": "Куда ушло все время?"
         },
         {
           "en": "My team, Stars, are losing 2—1 to Stripes.",
-          "ru": "Моя команда, Звезды, проигрывает 2:1 Стрипам."
+          "ru": "Моя команда Stars проигрывает Stripes со счетом 2:1."
         },
         {
           "en": "The winner of this game gets the Cup.",
-          "ru": "Победитель этой игры получит Кубок."
+          "ru": "Победитель этой игры получает Кубок."
         },
         {
           "en": "Usually the strongest and best teams win the Cup.",
-          "ru": "Обычно Кубок выигрывают самые сильные и лучшие команды."
+          "ru": "Обычно Кубок выигрывают сильнейшие и лучшие команды."
         },
         {
           "en": "I passed to our captain, Lenda, and he scored.",
-          "ru": "Я передал мяч нашему капитану, Ленде, и он забил."
+          "ru": "Я отдал пас нашему капитану Ленде, и он забил."
         },
         {
           "en": "But we need one more goal — an equalizer — to make the game 2—2.",
-          "ru": "Но нам нужен еще один гол — гол, который сравнит счет — чтобы сделать счет 2:2."
+          "ru": "Но нужен еще один гол — сравняющий счет, чтобы счет стал 2:2."
         },
         {
           "en": "Most of us are tired, but I didn't play in the first half, so I feel OK.",
-          "ru": "Большинство из нас устали, но я не играл в первой половине, так что мне нормально."
+          "ru": "Большинство из нас устали, но я не играл в первом тайме, поэтому чувствую себя нормально."
         },
         {
           "en": "I'm running after the Stripes defenders to get the ball.",
-          "ru": "Я бегу за защитниками Стрипов, чтобы получить мяч."
+          "ru": "Я бегу за защитниками Страйпс, чтобы забрать мяч."
         },
         {
           "en": "They take it to the corner of the pitch, and watch the clock go down.",
-          "ru": "Они берут его в угол поля и смотрят, как время идет."
+          "ru": "Они относят его к углу поля и смотрят, как опускаются часы."
         },
         {
           "en": "But I run after them and I don’t stop moving.",
-          "ru": "Но я бегу за ними и не останавливаюсь."
+          "ru": "Но я бегу за ними и не перестаю двигаться."
         },
         {
           "en": "I learned to do this when I played futsal as a boy.",
-          "ru": "Я научился этому, когда играл в футзале в детстве."
+          "ru": "Я научился этому, когда в детстве играл в мини-футбол."
         },
         {
           "en": "There are only five players in a futsal team, so you run and tackle a lot — all the time.",
-          "ru": "В футзальной команде всего пять игроков, поэтому ты много бегаешь и играешь в борьбу — всё время."
+          "ru": "В команде по футзалу всего пять игроков, поэтому приходится много бегать и отбивать мячи — постоянно."
         },
         {
           "en": "Two minutes to go.",
-          "ru": "Осталось две минуты."
+          "ru": "Две минуты осталось."
         },
         {
           "en": "Now I'm running fast and the pitch under my feet is green — a beautiful green.",
-          "ru": "Теперь я бегу быстро, и поле под моими ногами зелёное — красивое зелёное."
+          "ru": "Теперь я бегу быстро, и поле под моими ногами зеленое — красивое зеленое."
         },
         {
           "en": "This was different when I was younger, of course.",
-          "ru": "Это было по-другому, когда мне было меньше лет, конечно."
+          "ru": "Конечно, когда я был моложе, все было по-другому."
         },
         {
           "en": "Before we moved to my hometown, I lived in a village.",
-          "ru": "Прежде чем мы переехали в мой родной город, я жил в деревне."
+          "ru": "До того, как мы переехали в мой родной город, я жил в деревне."
         },
         {
           "en": "There were no green pitches.",
-          "ru": "Там не было зелёных полей."
+          "ru": "Зеленых полей не было."
         },
         {
           "en": "Only a dirty, orange pitch under a hot, hot sun.",
-          "ru": "Только грязное, оранжевое поле под палящим, жарким солнцем."
+          "ru": "Только грязная оранжевая смола под жарким-жарким солнцем."
         },
         {
           "en": "We played football for hours: me and my friends; me and my little brother, Alex.",
-          "ru": "Мы играли в футбол часами: я и мои друзья; я и мой младший брат, Алекс."
+          "ru": "Мы часами играли в футбол: я и мои друзья; я и мой младший брат Алекс."
         },
         {
           "en": "We were all the best players at once.",
           "ru": "Мы все были лучшими игроками одновременно."
         },
         {
-          "en": "And Kaké passes to Robinho, Robinho to Ronaldinho, the score 1-1, 2-2, etc.",
-          "ru": "И Каке пасует Робиньо, Робиньо — Роналдиньо, счёт 1:1, 2:2 и так далее."
-        },
-        {
-          "en": "Ronaldinho shoots... he scores!",
-          "ru": "Роналдиньо бьёт... он забивает!"
-        },
-        {
-          "en": "corner where I scored a lot of goals on that orange pitch, but today I only need to score one.",
-          "ru": "угол, где я забивал много голов на этом оранжевом поле, но сегодня мне нужно забить только один."
+          "en": "And Kaké passes to Robinho, Robinho to Ronaldinho, the score 1-1, 2-2, etc. Ronaldinho shoots... he scores! corner where I scored a lot of goals on that orange pitch, but today I only need to score one.",
+          "ru": "И Каке отдает пас на Робиньо, Робиньо на Роналдиньо, счет 1-1, 2-2 и т. д. Роналдиньо бьет... он забивает! угловой, где я забил много голов на том оранжевом поле, но сегодня мне нужно забить только один."
         },
         {
           "en": "And I need to score it now.",
-          "ru": "Мне нужно забить сейчас."
+          "ru": "И мне нужно забить его сейчас."
         },
         {
           "en": "There's when you kick the ball from here to one minute left to save the game.",
-          "ru": "Вот когда ты бьешь мяч отсюда до конца игры."
+          "ru": "Вот когда вы бьете по мячу отсюда до одной минуты, чтобы сохранить игру."
         },
         {
           "en": "Sixty seconds.",
           "ru": "Шестьдесят секунд."
         },
         {
-          "en": "The fans are shouting ‘Stars! Stars! Our fans are in white; the Stripes fans are in red.",
-          "ru": "Фанаты кричат: «Звезды! Звезды! Наши фанаты в белых; фанаты «Стрипов» в красных."
+          "en": "The fans are shouting ‘Stars!",
+          "ru": "Фанаты кричат: «Звезды!»"
+        },
+        {
+          "en": "Stars!",
+          "ru": "Звезды!"
+        },
+        {
+          "en": "Our fans are in white; the Stripes fans are in red.",
+          "ru": "Наши болельщики в белом; Фанаты Stripes одеты в красное."
         },
         {
           "en": "Then one of the Stripes forward goes past a Stars midfielder... and then a defender.",
-          "ru": "Затем один из игроков «Стрипов» форвард проходит мимо полузащитника «Звезд»... и затем защитника."
+          "ru": "Затем один из нападающих «Стрипс» проходит мимо полузащитника «Старз»... а затем и защитника."
         },
         {
           "en": "Oh no!",
-          "ru": "О нет!"
+          "ru": "О, нет!"
         },
         {
           "en": "This Stripes player is good — he gets near the goal and he’s going to shoot.",
-          "ru": "Этот игрок «Стрипов» хорош — он подходит к воротам и собирается бить."
+          "ru": "Этот игрок Stripes хорош — он приближается к воротам и собирается пробить."
         },
         {
           "en": "I must stop him.",
-          "ru": "Мне нужно остановить его."
+          "ru": "Я должен остановить его."
         },
         {
           "en": "I can tackle him, but it's going to be tough.",
-          "ru": "Я могу схватить его, но это будет трудно."
+          "ru": "Я могу с ним справиться, но это будет сложно."
         },
         {
           "en": "Earlier, I gave Stripes a free kick and I got a yellow card!",
-          "ru": "Раньше я дал «Стрипам» штрафной удар, и получил желтую карточку!"
+          "ru": "Раньше я дал Страйпсу штрафной и получил желтую карточку!"
         },
         {
           "en": "This time, the forward is in the box, so I don’t want to give away a penalty.",
-          "ru": "В этот раз форвард находится в штрафной площадке, поэтому я не хочу отдавать пенальти."
+          "ru": "На этот раз форвард в штрафной, поэтому не хочу отдавать пенальти."
         },
         {
           "en": "Not with only one minute to go and my team 2—1 down!",
-          "ru": "Не с таким небольшим отставанием в счете 2:1 и только одна минута до конца!"
+          "ru": "Не за одну минуту до конца, а моя команда проигрывает 2:1!"
         },
         {
           "en": "I run fast and — yes! — I tackle him.",
-          "ru": "Я быстро бегу и — да! — я схватываю его."
+          "ru": "Я быстро бегаю и — да! — Я сражаюсь с ним."
         },
         {
           "en": "No whistle.",
-          "ru": "Нет свистка."
+          "ru": "Никакого свистка."
         },
         {
           "en": "I've got the ball.",
-          "ru": "У меня мяч."
+          "ru": "У меня есть мяч."
         },
         {
           "en": "Our keeper, Falcao, wants it.",
-          "ru": "Наш вратарь, Фалькао, хочет его."
+          "ru": "Наш вратарь Фалькао хочет этого."
         },
         {
-          "en": "'Tino, pass it to me. I'm going to kick it into their box.",
-          "ru": "«Тино, передай мне. Я собираюсь забить в их штрафную."
+          "en": "‘Tino, pass it to me.",
+          "ru": "— Тино, передай это мне."
+        },
+        {
+          "en": "I'm going to kick it into their box.",
+          "ru": "Я собираюсь забросить его в их коробку."
         },
         {
           "en": "But I don't listen.",
@@ -879,47 +899,39 @@
         },
         {
           "en": "Something tells me to go, go, go!",
-          "ru": "Что-то говорит мне идти, идти, идти!"
+          "ru": "Что-то подсказывает мне идти, идти, идти!"
         },
         {
           "en": "I dribble past a Stripes tough player and then do a one-two with Junior.",
-          "ru": "Я прохожу мимо жесткого игрока «Стрипов» и делаю один-два с Жуниором."
+          "ru": "Я обхожу сильного игрока Страйпса, а затем делаю счет один-два с Джуниором."
         },
         {
           "en": "I go past another player and then pass to Bruno.",
-          "ru": "Я прохожу мимо еще одного игрока и затем передаю мяч Бруну."
+          "ru": "Я прохожу мимо другого игрока и затем отдаю Бруно."
         },
         {
           "en": "All the time I'm running fast.",
-          "ru": "Все время я бегу быстро."
+          "ru": "Все время бегаю быстро."
         },
         {
           "en": "Bruno dribbles it and then passes it back to me.",
-          "ru": "Бруно проталкивает мяч и затем передает его мне."
+          "ru": "Бруно ведет его, а затем возвращает мне."
         },
         {
           "en": "I can see Lenda is running thirty metres away, across the pitch.",
-          "ru": "Я вижу, что Ленда бежит в тридцати метрах, через поле."
+          "ru": "Я вижу, что Ленда бежит в тридцати метрах через поле."
         },
         {
-          "en": "It's a tough pass, but I hit it first time and the ball that player passes it back to you goes to his feet.",
-          "ru": "Это сложный пас, но я попал с первого раза, и мяч, который игрок возвращает тебе, попадает ему в ноги."
-        },
-        {
-          "en": "halfway line the I run across the halfway line.",
-          "ru": "на середине поля я бегу по середине поля."
+          "en": "It's a tough pass, but I hit it first time and the ball that player passes it back to you goes to his feet. halfway line the I run across the halfway line.",
+          "ru": "Это трудный пас, но я ударил его с первого раза, и мяч, который игрок передал вам обратно, упал ему в ноги. средняя линия, я перебегаю среднюю линию."
         },
         {
           "en": "Lenda has two defenders long white mark between each half in front of him.",
-          "ru": "У Ленды два защитника, длинная белая линия между каждой половиной перед ним."
+          "ru": "Перед Лендой стоят два защитника с длинной белой меткой между каждой половиной поля."
         },
         {
-          "en": "He goes past one and then looks up.",
-          "ru": "Он обходит одного, а затем смотрит вверх."
-        },
-        {
-          "en": "of the pitch Nobody from Stars is there to help him.",
-          "ru": "Никто из звезд не приходит ему на помощь."
+          "en": "He goes past one and then looks up. of the pitch Nobody from Stars is there to help him.",
+          "ru": "Он проходит мимо одного и затем поднимает глаза. поля. Никто из Stars не может ему помочь."
         },
         {
           "en": "Only me.",
@@ -927,55 +939,55 @@
         },
         {
           "en": "How cross to kick the ball from the side of the pitch into Lenda takes the ball into the corner.",
-          "ru": "Сколько секунд осталось на часах? Ленда берет мяч в угол."
+          "ru": "Как прострелить мяч с края поля, чтобы Ленда отправила мяч в угол."
         },
         {
-          "en": "Why? OK, T know!",
-          "ru": "Почему? О, я знаю!"
+          "en": "Why?",
+          "ru": "Почему?"
         },
         {
-          "en": "the box of the other team The two defenders go after him.",
-          "ru": "Два защитника идут за ним."
+          "en": "OK, T know! the box of the other team The two defenders go after him.",
+          "ru": "ОК, я знаю! коробка другой команды. Двое защитников идут за ним."
         },
         {
           "en": "This leaves me free — jump to move there’s nobody near me.",
-          "ru": "Это освобождает меня — прыгнуть быстро в воздух промахнуться, чтобы добраться до мяча, но не добраться."
+          "ru": "Это оставляет меня свободным — прыгайте, чтобы двигаться, рядом со мной никого нет."
         },
         {
           "en": "Lenda dribbles around one of the quickly into the air miss to go to get defenders, he crosses the ball, and I run quickly into the box.",
-          "ru": "Ленда обводит одного из защитников, он навешивает мяч, и я быстро бегу в штрафную."
+          "ru": "Ленда обходит один из быстрых промахов в воздух, чтобы добраться до защитников, он делает навес, и я быстро бегу в штрафную."
         },
         {
           "en": "Their keeper, Captain America, jumps but misses it!",
-          "ru": "Их вратарь, Капитан Америка, прыгает, но промахивается!"
+          "ru": "Их хранитель, Капитан Америка, прыгает, но промахивается!"
         },
         {
           "en": "Oh no—T'mnot going to get there!",
-          "ru": "О нет — я не дотянусь!"
+          "ru": "О нет, я туда не доберусь!"
         },
         {
           "en": "I dive and head the ball.",
-          "ru": "Я ныряю и головой бью по мячу."
+          "ru": "Я ныряю и ударяю головой."
         },
         {
-          "en": "My eyes are open and then they close as I fall on the pitch.",
-          "ru": "Мои глаза открыты, а затем закрываются, когда я падаю на поле."
+          "en": "My eyes are open and then they close as I fall on the pitch. net this stops the ball when there is a goal where.",
+          "ru": "Мои глаза открыты, а затем закрываются, когда я падаю на поле. чистая это останавливает мяч, когда есть цель."
         },
         {
-          "en": "net this stops the ball when there is a goal where.",
-          "ru": "сетка останавливает мяч, когда забивается гол, где."
+          "en": "In the back of the net!",
+          "ru": "В задней части сети!"
         },
         {
-          "en": "In the back of the net! Gooaall!",
-          "ru": "В сетку! Гол!"
+          "en": "Gooaall!",
+          "ru": "Гоаалл!"
         },
         {
           "en": "The equalizer.",
-          "ru": "Выравнивание."
+          "ru": "Эквалайзер."
         },
         {
           "en": "I did believe to think it!",
-          "ru": "Я не мог поверить!"
+          "ru": "Я верил, что думал об этом!"
         },
         {
           "en": "We did it!",
@@ -983,59 +995,59 @@
         },
         {
           "en": "I can’t believe it.",
-          "ru": "Я не могу поверить."
+          "ru": "Я не могу в это поверить."
         },
         {
-          "en": "To score in my first game is that something is true",
-          "ru": "Забить в своей первой игре — это что-то невероятное."
+          "en": "To score in my first game is that something is true I hear the whistle and the Stars players run up to me.",
+          "ru": "Забить в моей первой игре — значит что-то правда. Я слышу свисток, и ко мне подбегают игроки «Старз»."
         },
         {
-          "en": "I hear the whistle and the Stars players run up to me.",
-          "ru": "Я слышу свисток, и игроки «Звезд» бегут ко мне."
+          "en": "‘Tino — you did it!",
+          "ru": "— Тино, ты сделал это!"
         },
         {
-          "en": "'Tino — you did it! What a goal! Wow!",
-          "ru": "'Тино — ты сделал это! Какой гол! Вау!"
+          "en": "What a goal!",
+          "ru": "Какая цель!"
         },
         {
-          "en": "Everybody jumps on me.",
-          "ru": "Все прыгают на меня."
+          "en": "Wow!",
+          "ru": "Ух ты!"
         },
         {
-          "en": "extra time more time (usually thirty minutes) so one team can win.",
-          "ru": "дополнительное время, ещё время (обычно тридцать минут), чтобы одна команда могла выиграть."
+          "en": "Everybody jumps on me. extra time more time (usually thirty minutes) so one team can win.",
+          "ru": "Все прыгают на меня. дополнительное время — больше времени (обычно тридцать минут), чтобы одна команда могла победить."
         },
         {
           "en": "I can't believe it.",
-          "ru": "Я не могу поверить."
+          "ru": "Я не могу в это поверить."
         },
         {
           "en": "We've got a chance to win.",
-          "ru": "У нас есть шанс выиграть."
+          "ru": "У нас есть шанс победить."
         },
         {
           "en": "The game’s going to go to extra time.",
-          "ru": "Игра пойдёт в дополнительное время."
+          "ru": "Игра перейдет в дополнительное время."
         },
         {
-          "en": "Now the fans are singing: ‘Tino! Tino! Tino!’",
-          "ru": "Теперь фанаты поют: «Тино! Тино! Тино!»"
+          "en": "Now the fans are singing: ‘Tino!",
+          "ru": "Теперь фанаты поют: «Тино!"
         },
         {
-          "en": "I get up as Lenda arrives.",
-          "ru": "Я поднимаюсь, когда появляется Ленда."
+          "en": "Tino!",
+          "ru": "Тино!"
+        },
+        {
+          "en": "Tino!’ I get up as Lenda arrives.",
+          "ru": "Тино! Я встаю, когда появляется Ленда."
         },
         {
           "en": "He's smiling and he puts his hand on my head.",
-          "ru": "Он улыбается и кладёт руку мне на голову."
+          "ru": "Он улыбается и кладет руку мне на голову."
         },
         {
-          "en": "‘Tino, the fans know your name now, I think.’",
-          "ru": "«Тино, фанаты теперь знают твоё имя, я думаю»."
-        },
-        {
-          "en": "Then he claps his hands and the fans clap with him.",
-          "ru": "Потом он хлопает в ладоши, и фанаты хлопают вместе с ним."
+          "en": "‘Tino, the fans know your name now, I think.’ Then he claps his hands and the fans clap with him.",
+          "ru": "«Тино, я думаю, фанаты теперь знают твое имя». Затем он хлопает в ладоши, и фанаты аплодируют вместе с ним."
         }
       ]
     },
@@ -1043,88 +1055,196 @@
       "title": "Chapter Four",
       "sentences": [
         {
-          "en": "Coach Zangado comes onto the pitch and says to everybody, ‘Well played! You got the two goals, but now the real game starts. It's going to be tough, but you can do it. I believe in you. The fans believe in you.’",
-          "ru": "Тренер Зангадо выходит на поле и говорит всем: «Хорошо сыграли! Вы забили два гола, но теперь начинается настоящая игра. Будет тяжело, но вы можете это сделать. Я верю в вас. В вас верят болельщики.»"
+          "en": "Coach Zangado comes onto the pitch and says to everybody, ‘Well played!",
+          "ru": "Тренер Зангадо выходит на поле и говорит всем: «Хорошо сыграно!»"
         },
         {
-          "en": "He gives every player a high five.",
-          "ru": "Он дает каждому игроку пять."
+          "en": "You got the two goals, but now the real game starts.",
+          "ru": "Вы забили два гола, но теперь начинается настоящая игра."
+        },
+        {
+          "en": "It's going to be tough, but you can do it.",
+          "ru": "Это будет тяжело, но ты справишься."
+        },
+        {
+          "en": "I believe in you.",
+          "ru": "Я верю в тебя."
+        },
+        {
+          "en": "The fans believe in you.’ He gives every player a high five.",
+          "ru": "Болельщики верят в тебя». Он дает каждому игроку пять."
         },
         {
           "en": "We're all drinking water and some of us are sitting down on the pitch.",
-          "ru": "Мы все пьем воду, и некоторые из нас сидят на поле."
+          "ru": "Мы все пьем воду, а некоторые из нас сидят на поле."
         },
         {
-          "en": "‘Get up! Zangado shouts.",
-          "ru": "«Встаньте! — кричит Зангадо."
+          "en": "‘Get up!",
+          "ru": "'Вставать!"
         },
         {
-          "en": "‘You're tired, I know. But you're very lucky too. You're playing football — the game you love. When you were young boys, you wanted to be here in front of thousands of fans. It was your dream, wasn't it? Well, today the dream is true, so be strong and do your best. That's all I have to say. Now listen to Lenda.’",
-          "ru": "— Вы устали, я знаю. Но вы очень счастливы. Вы играете в футбол — в игру, которую любите. Когда вы были маленькими мальчиками, вы мечтали быть здесь перед тысячами болельщиков. Это был ваш сон, не так ли? Ну, сегодня мечта сбывается, так что будьте сильны и делайте все возможное. Вот и все, что я хотел сказать. Теперь слушайте Ленду."
+          "en": "Zangado shouts.",
+          "ru": "— кричит Зангадо."
         },
         {
-          "en": "We stand around Lenda for the team talk.",
-          "ru": "Мы собираемся вокруг Ленды для совещания команды."
+          "en": "‘You're tired, I know.",
+          "ru": "— Ты устал, я знаю."
+        },
+        {
+          "en": "But you're very lucky too.",
+          "ru": "Но тебе тоже очень повезло."
+        },
+        {
+          "en": "You're playing football — the game you love.",
+          "ru": "Вы играете в футбол — игру, которую любите."
+        },
+        {
+          "en": "When you were young boys, you wanted to be here in front of thousands of fans.",
+          "ru": "Когда вы были маленькими мальчиками, вы хотели быть здесь перед тысячами фанатов."
+        },
+        {
+          "en": "It was your dream, wasn't it?",
+          "ru": "Это была твоя мечта, не так ли?"
+        },
+        {
+          "en": "Well, today the dream is true, so be strong and do your best.",
+          "ru": "Что ж, сегодня мечта сбылась, так что будьте сильными и делайте все, что в ваших силах."
+        },
+        {
+          "en": "That's all I have to say.",
+          "ru": "Это все, что я могу сказать."
+        },
+        {
+          "en": "Now listen to Lenda.’ We stand around Lenda for the team talk.",
+          "ru": "Теперь послушайте Ленду. Мы стоим вокруг Ленды и обсуждаем командный разговор."
         },
         {
           "en": "We put our arms on the shoulders of the players next to us.",
-          "ru": "Мы кладем руки на плечи игроков рядом с нами."
+          "ru": "Кладем руки на плечи игроков рядом с нами."
         },
         {
-          "en": "At first, Lenda is quiet. He looks down and then he looks up — into our faces. His eyes meet our eyes.",
-          "ru": "Сначала Ленда молчит. Он смотрит вниз, а потом поднимает глаза — в наши лица. Его глаза встречаются с нашими глазами."
+          "en": "At first, Lenda is quiet.",
+          "ru": "Сначала Ленда молчит."
         },
         {
-          "en": "‘Brothers,” he says, ‘when I played for the Brazilian team, we won lots of games. It was easy. We had amazing players and they could do everything. They played for the team. Brazil is football; football is Brazil. Here at Stars, it's no lucky when something different. Look at Tino. This is his first game for us. He's happens that is good for you new, but he runs and runs.",
-          "ru": "«Братья,» — говорит он, «когда я играл за бразильскую сборную, мы выиграли много игр. Это было легко. У нас были потрясающие игроки, и они могли все. Они играли за команду. Бразилия — это футбол; футбол — это Бразилия. Здесь, в «Звездах», это не повезло, когда что-то другое. Посмотрите на Тино. Это его первая игра за нас. Ему повезло, что он новый, но он бегает и бегает."
+          "en": "He looks down and then he looks up — into our faces.",
+          "ru": "Он смотрит вниз, а затем вверх — прямо нам в лица."
+        },
+        {
+          "en": "His eyes meet our eyes.",
+          "ru": "Его глаза встречаются с нашими глазами."
+        },
+        {
+          "en": "‘Brothers,” he says, ‘when I played for the Brazilian team, we won lots of games.",
+          "ru": "«Братья, — говорит он, — когда я играл за сборную Бразилии, мы выиграли много игр."
+        },
+        {
+          "en": "It was easy.",
+          "ru": "Это было легко."
+        },
+        {
+          "en": "We had amazing players and they could do everything.",
+          "ru": "У нас были потрясающие игроки, и они могли все."
+        },
+        {
+          "en": "They played for the team.",
+          "ru": "Они играли за команду."
+        },
+        {
+          "en": "Brazil is football; football is Brazil.",
+          "ru": "Бразилия — это футбол; футбол – это Бразилия."
+        },
+        {
+          "en": "Here at Stars, it's no lucky when something different.",
+          "ru": "Здесь, в Старс, не повезло, когда что-то по-другому."
+        },
+        {
+          "en": "Look at Tino.",
+          "ru": "Посмотрите на Тино."
+        },
+        {
+          "en": "This is his first game for us.",
+          "ru": "Для нас это его первая игра."
+        },
+        {
+          "en": "He's happens that is good for you new, but he runs and runs.",
+          "ru": "Бывает, что он хорош для тебя нового, но он бежит и бежит."
         },
         {
           "en": "He gave away a free kick and Dream got a yellow card, but he also made the pass for the first goal and scored the second.",
-          "ru": "Он подарил сопернику штрафной, и Дрим получил желтую карточку, но он также сделал передачу на первый гол и забил второй."
+          "ru": "Он реализовал штрафной, а Дрим получил желтую карточку, но также отдал пас на первый гол и забил второй."
         },
         {
           "en": "Junior's hand is on my shoulder.",
-          "ru": "Рука Джуниора на моей плече."
+          "ru": "Рука Джуниора лежит на моем плече."
         },
         {
           "en": "He's between my neck and my arm smiling at me.",
-          "ru": "Он между моей шеей и рукой, улыбаясь мне."
+          "ru": "Он между моей шеей и моей рукой и улыбается мне."
         },
         {
-          "en": "Then Lenda is talking again, ‘Think of this as your first game for Stars, too. Work, work, work! Play your best football, but be happy. You're doing this for the team, for your friends and family, for the fans. Remember, we do everything with love — with our hearts. Now let’s get out there and play! Stars! Stars!’",
-          "ru": "Потом Ленда снова говорит: «Подумай об этом как о своей первой игре за «Звезды». Работай, работай, работай! Играй в свой лучший футбол, но будь счастлив. Ты делаешь это для команды, для друзей и семьи, для болельщиков. Помни, мы делаем все с любовью — с нашими сердцами. Теперь давай выйдем туда и сыграем! Звезды! Звезды!»"
+          "en": "Then Lenda is talking again, ‘Think of this as your first game for Stars, too.",
+          "ru": "Затем Ленда снова говорит: «Думайте об этом как о своей первой игре за Stars»."
         },
         {
-          "en": "We jump up and down and sing: ‘Stars! Stars!’",
-          "ru": "Мы прыгаем вверх-вниз и поем: «Звезды! Звезды!»"
+          "en": "Work, work, work!",
+          "ru": "Работайте, работайте, работайте!"
+        },
+        {
+          "en": "Play your best football, but be happy.",
+          "ru": "Играйте в свой лучший футбол, но будьте счастливы."
+        },
+        {
+          "en": "You're doing this for the team, for your friends and family, for the fans.",
+          "ru": "Вы делаете это для команды, для своих друзей и семьи, для болельщиков."
+        },
+        {
+          "en": "Remember, we do everything with love — with our hearts.",
+          "ru": "Помните, мы все делаем с любовью — от всего сердца."
+        },
+        {
+          "en": "Now let’s get out there and play!",
+          "ru": "А теперь давайте выйдем и поиграем!"
+        },
+        {
+          "en": "Stars!",
+          "ru": "Звезды!"
+        },
+        {
+          "en": "Stars!’ We jump up and down and sing: ‘Stars!",
+          "ru": "Звезды!» Мы прыгаем вверх-вниз и поем: «Звезды!"
+        },
+        {
+          "en": "Stars!",
+          "ru": "Звезды!"
         },
         {
           "en": "Then we stand on the pitch and wait for the whistle.",
-          "ru": "Потом мы становимся на поле и ждем свистка."
+          "ru": "Потом стоим на поле и ждем свистка."
         },
         {
           "en": "I look up at all the people.",
-          "ru": "Я смотрю на всех."
+          "ru": "Я смотрю на всех людей."
         },
         {
           "en": "My family is sitting with the Stars fans.",
-          "ru": "Моя семья сидит с болельщиками «Звезд»."
+          "ru": "Моя семья сидит с фанатами «Старз»."
         },
         {
           "en": "In the first half, I couldn’t look at them because I wasn't playing.",
-          "ru": "В первой половине я не мог смотреть на них, потому что не играл."
+          "ru": "В первом тайме я не мог на них смотреть, потому что не играл."
         },
         {
           "en": "In the second half, I didn’t look at them because I was on the pitch and I was working.",
-          "ru": "Во второй половине я не смотрел на них, потому что был на поле и работал."
+          "ru": "Во втором тайме я на них не смотрел, потому что был на поле и работал."
         },
         {
           "en": "I can see my mother — she’s waving.",
-          "ru": "Я вижу свою мать — она машет."
+          "ru": "Я вижу маму — она машет мне рукой."
         },
         {
           "en": "My younger brother, Alex, and my little sister, Talita, are jumping and shouting and singing.",
-          "ru": "Мой младший брат Алекс и моя маленькая сестра Талита прыгают, кричат и поют."
+          "ru": "Мой младший брат Алекс и моя младшая сестра Талита прыгают, кричат и поют."
         },
         {
           "en": "But who’s that next to Talita?",
@@ -1136,23 +1256,31 @@
         },
         {
           "en": "My father is here — he came to see me.",
-          "ru": "Мой отец здесь — он пришел посмотреть на меня."
+          "ru": "Мой отец здесь — он пришёл ко мне."
         },
         {
           "en": "He smiles the biggest smile and waves at me.",
-          "ru": "Он улыбается самой большой улыбкой и машет мне."
+          "ru": "Он улыбается самой широкой улыбкой и машет мне рукой."
         },
         {
-          "en": "I see his mouth move, ‘I love you, son. I'm here. I'm here to watch you. I'm sorry.’",
-          "ru": "Я вижу, как его губы двигаются: «Я люблю тебя, сын. Я здесь. Я здесь, чтобы посмотреть на тебя. Прости»."
+          "en": "I see his mouth move, ‘I love you, son.",
+          "ru": "Я вижу, как его рот шевелится: «Я люблю тебя, сынок»."
         },
         {
-          "en": "'I love you, too,” I shout.",
-          "ru": "'Я люблю тебя тоже», — кричу я."
+          "en": "I'm here.",
+          "ru": "Я здесь."
+        },
+        {
+          "en": "I'm here to watch you.",
+          "ru": "Я здесь, чтобы наблюдать за тобой."
+        },
+        {
+          "en": "I'm sorry.’ ‘I love you, too,” I shout.",
+          "ru": "Мне очень жаль. — Я тоже тебя люблю, — кричу я."
         },
         {
           "en": "Then I point to the star on the front of my shirt.",
-          "ru": "Потом я указываю на звезду на передней части моей футболки."
+          "ru": "Затем я указываю на звезду на груди моей рубашки."
         },
         {
           "en": "He smiles again and claps his hands.",
@@ -1165,27 +1293,27 @@
       "sentences": [
         {
           "en": "The first half of extra time finishes.",
-          "ru": "Первый тайм дополнительного времени заканчивается."
+          "ru": "Закончилась первая половина дополнительного времени."
         },
         {
           "en": "The score is 2-2!",
-          "ru": "Счет 2:2!"
+          "ru": "Счет 2-2!"
         },
         {
           "en": "No goals and not many chances, but now it's the second half and we've got a corner.",
-          "ru": "Не было голов и не так много моментов, но теперь второй тайм, и у нас есть угловой."
+          "ru": "Ни голов, ни шансов, но сейчас второй тайм, и у нас есть угловой."
         },
         {
           "en": "Most of the Stars team are in the Stripes box.",
-          "ru": "Большинство игроков команды Звезд находятся в штрафной площади Стрипов."
+          "ru": "Большая часть команды Stars находится в коробке Stripes."
         },
         {
           "en": "Only Falcao —our keeper — and one defender aren’t there for the corner.",
-          "ru": "Только Фалькао — наш вратарь — и один защитник не там."
+          "ru": "На угловой нет только Фалькао — нашего вратаря — и одного защитника."
         },
         {
           "en": "I go to take it.",
-          "ru": "Я иду брать угловой."
+          "ru": "Я иду взять его."
         },
         {
           "en": "All our players start to move — they want to get free.",
@@ -1193,71 +1321,231 @@
         },
         {
           "en": "I put up my hand and then hit the ball with my right foot — a beautiful cross.",
-          "ru": "Я поднимаю руку и затем бью по мячу правой ногой — красивый навес."
+          "ru": "Я поднял руку и затем ударил по мячу правой ногой — красивый прострел."
         },
         {
           "en": "That’s when I see the Stars keeper, Captain America, kick our best player, Lenda.",
-          "ru": "Именно тогда я вижу вратаря Звезд, Капитана Америку, который бьет нашего лучшего игрока, Ленду."
+          "ru": "Именно тогда я вижу, как вратарь «Старз», Капитан Америка, пинает нашего лучшего игрока, Ленду."
         },
         {
           "en": "Lenda falls over and Captain America gets the ball easily.",
-          "ru": "Ленда падает, а Капитан Америка легко получает мяч."
+          "ru": "Ленда падает, и Капитан Америка легко получает мяч."
         },
         {
-          "en": "'Penalty!' I shout to the ref.",
-          "ru": "« Penalty!» — кричу я судье."
+          "en": "‘Penalty!’ I shout to the ref.",
+          "ru": "«Пенальти!» — кричу я рефери."
         },
         {
-          "en": "Lenda gets up and shouts at Captain America: 'Animal!'",
-          "ru": "Ленда поднимается и кричит на Капитана Америку: «Животное!»"
-        },
-        {
-          "en": "But Captain America is two metres tall.",
-          "ru": "Но Капитан Америка — два метра ростом."
+          "en": "Lenda gets up and shouts at Captain America: ‘Animal!’ But Captain America is two metres tall.",
+          "ru": "Ленда встает и кричит Капитану Америке: «Животное!» Но рост Капитана Америки составляет два метра."
         },
         {
           "en": "He doesn’t like it when players shout at him, so he moves his face near to Lenda and looks mean.",
-          "ru": "Ему не нравится, когда игроки кричат на него, поэтому он приближает свое лицо к Ленде и смотрит угрожающе."
+          "ru": "Ему не нравится, когда игроки кричат на него, поэтому он приближает лицо к Ленде и выглядит злым."
         },
         {
-          "en": "'Come on then, old man,' he says.",
-          "ru": "«Ну что, старый?» — говорит он."
+          "en": "‘Come on then, old man,’ he says.",
+          "ru": "«Тогда давай, старик», — говорит он."
         },
         {
           "en": "Lenda isn’t afraid of the keeper or his red hair, but then he makes a big mistake.",
-          "ru": "Ленда не боится вратаря или его рыжих волос, но потом он совершает большую ошибку."
+          "ru": "Ленда не боится ни вратаря, ни его рыжих волос, но тут он совершает большую ошибку."
         },
         {
-          "en": "In football, you can play tough. You can give 110% and your heart can be hot, but your head must be cold.",
-          "ru": "В футболе можно играть жестко. Ты можешь отдать 110% и твое сердце может быть горячим, но твоя голова должна быть холодной."
+          "en": "In football, you can play tough.",
+          "ru": "В футболе можно играть жестко."
+        },
+        {
+          "en": "You can give 110% and your heart can be hot, but your head must be cold.",
+          "ru": "Вы можете выкладываться на 110%, и ваше сердце может быть горячим, но голова должна быть холодной."
         },
         {
           "en": "Lenda kicks Captain America’s leg, and the keeper falls over.",
-          "ru": "Ленда бьет ногу Капитана Америки, и вратарь падает."
+          "ru": "Ленда бьет Капитана Америку по ноге, и вратарь падает."
         },
         {
           "en": "His hands go to his face.",
-          "ru": "Его руки поднимаются к лицу."
+          "ru": "Его руки касаются лица."
         },
         {
           "en": "The fans shout noisily and the Stripes players all run to the ref.",
-          "ru": "Фанаты шумно кричат, а игроки Стрипов все бегут к судье."
+          "ru": "Болельщики громко кричат, и игроки Stripes бегут к судье."
         },
         {
-          "en": "It looks bad. Very bad.",
-          "ru": "Это выглядит плохо. Очень плохо."
+          "en": "It looks bad.",
+          "ru": "Это выглядит плохо."
+        },
+        {
+          "en": "Very bad.",
+          "ru": "Очень плохо."
         },
         {
           "en": "The ref speaks to his assistant, but we can’t hear them.",
-          "ru": "Судья разговаривает со своим помощником, но мы не можем его слышать."
+          "ru": "Судья разговаривает со своим помощником, но мы их не слышим."
         },
         {
-          "en": "Then the ref walks up to Lenda. He's got a card in his hand. What colour? Yellow? Oh no! It’s red.",
-          "ru": "Затем судья подходит к Ленде. У него в руке есть карточка. Какого цвета? Желтый? О нет! Это красный."
+          "en": "Then the ref walks up to Lenda.",
+          "ru": "Затем рефери подходит к Ленде."
         },
         {
-          "en": "We did it before; we can do it again.’ ‘Why me?’ says Junior. ‘It’s bad luck,’ I say, ‘and luck can change.’ ‘With four minutes to go? I don’t think so.’ ‘Let’s see.’ The game starts again, but we lose the ball. The Stripes defenders are passing it around slowly. Their fans are clapping. Three minutes left. It’s going to take something wonderful. Then we win a throw-in. One of our midfielders, Nakano, is going to take it. He can throw the ball twenty-five metres, so I put my hand up. I'm on the throw-in to start halfway line and the ball comes to me. It bounces once, the game again by passing the ball to a player with your hands bounce to come down and then go up again. It’s an impossible shot and it's not going to go in... is it? It bounces and Captain America jumps. His mouth is open in a big ‘O’. No! Yes! It goes into the corner of the net. Gooooaaaalll! My second goal. I can’t believe it. 3—3! The score is 3—3 with only two minutes to go. The fans go crazy; Junior and the players go crazy; Zangado goes crazy. Impossible! I run round the pitch and shout and jump. This is the most amazing game. But it's not finished. Stripes start the game again quickly. Every Stars player is back in our half. We make tackle after tackle, but can't get the ball. We're very, very tired. One minute left. Then thirty seconds. We need to get to penalties for a fifty-fifty chance.",
-          "ru": "Мы делали это раньше; мы можем сделать это снова. — Почему я? — говорит Джуниор. — Это плохая удача, — говорю я, — и удача может измениться. — За четыре минуты до конца? Я не думаю, что так. — Давай посмотрим. Игра начинается снова, но мы теряем мяч. Защитники «Стрипов» медленно передают его друг другу. Их болельщики аплодируют. Осталось три минуты. Нужно что-то невероятное. Затем мы выигрываем вбрасывание. Один из наших полузащитников, Накано, будет его выполнять. Он может бросить мяч на двадцать пять метров, поэтому я поднимаю руку. Я стою на вбрасывании, чтобы начать на середине поля, и мяч приходит ко мне. Он отскакивает один раз, игра снова начинается, передавая мяч игроку руками, чтобы он отскочил вниз и снова поднялся. Это невозможный удар, и он не забьёт... правда? Он отскакивает, и Капитан Америка прыгает. Его рот открыт в большой «О». Нет! Да! Он попадает в угол ворот. Гоооооол! Моя вторая гол. Я не могу поверить. 3—3! Счёт 3—3 при оставшихся двух минутах. Болельщики сходят с ума; Джуниор и игроки сходят с ума; Цангадо сходит с ума. Невозможно! Я бегу по полю и кричу, прыгаю. Это самая удивительная игра. Но она ещё не закончена. «Стрипы» быстро начинают игру снова. Каждый игрок «Звёзд» вернулся в нашу половину поля. Мы делаем один за другим захваты, но не можем получить мяч. Мы очень, очень устали. Осталась одна минута. Затем тридцать секунд. Нам нужно попасть в пенальти, чтобы получить шанс 50 на 50."
+          "en": "He's got a card in his hand.",
+          "ru": "У него в руке карточка."
+        },
+        {
+          "en": "What colour?",
+          "ru": "Какой цвет?"
+        },
+        {
+          "en": "Yellow?",
+          "ru": "Желтый?"
+        },
+        {
+          "en": "Oh no!",
+          "ru": "О, нет!"
+        },
+        {
+          "en": "It’s red.",
+          "ru": "Это красный."
+        },
+        {
+          "en": "We did it before; we can do it again.’ ‘Why me?’ says Junior.",
+          "ru": "Мы делали это раньше; мы можем сделать это снова». «Почему я?» — говорит Младший."
+        },
+        {
+          "en": "‘It’s bad luck,’ I say, ‘and luck can change.’ ‘With four minutes to go?",
+          "ru": "«Это невезение, — говорю я, — а удача может измениться». — До конца четырех минут?"
+        },
+        {
+          "en": "I don’t think so.’ ‘Let’s see.’ The game starts again, but we lose the ball.",
+          "ru": "Я так не думаю». «Посмотрим». Игра начинается снова, но мы теряем мяч."
+        },
+        {
+          "en": "The Stripes defenders are passing it around slowly.",
+          "ru": "Защитники Stripes медленно раздают его."
+        },
+        {
+          "en": "Their fans are clapping.",
+          "ru": "Их фанаты аплодируют."
+        },
+        {
+          "en": "Three minutes left.",
+          "ru": "Осталось три минуты."
+        },
+        {
+          "en": "It’s going to take something wonderful.",
+          "ru": "Потребуется что-то чудесное."
+        },
+        {
+          "en": "Then we win a throw-in.",
+          "ru": "Тогда мы выиграем вбрасывание."
+        },
+        {
+          "en": "One of our midfielders, Nakano, is going to take it.",
+          "ru": "Его возьмет на себя один из наших полузащитников, Накано."
+        },
+        {
+          "en": "He can throw the ball twenty-five metres, so I put my hand up.",
+          "ru": "Он может бросить мяч на двадцать пять метров, поэтому я поднял руку."
+        },
+        {
+          "en": "I'm on the throw-in to start halfway line and the ball comes to me.",
+          "ru": "Я собираюсь вбрасывать мяч на средней линии, и мяч попадает ко мне."
+        },
+        {
+          "en": "It bounces once, the game again by passing the ball to a player with your hands bounce to come down and then go up again.",
+          "ru": "Он отскакивает один раз, игра повторяется, когда мяч передается игроку, а руки отскакивают, чтобы опуститься, а затем снова подняться."
+        },
+        {
+          "en": "It’s an impossible shot and it's not going to go in... is it?",
+          "ru": "Это невозможный выстрел, и он не попадет в цель... не так ли?"
+        },
+        {
+          "en": "It bounces and Captain America jumps.",
+          "ru": "Он подпрыгивает, и Капитан Америка прыгает."
+        },
+        {
+          "en": "His mouth is open in a big ‘O’.",
+          "ru": "Его рот открыт в большой букве «О»."
+        },
+        {
+          "en": "No!",
+          "ru": "Нет!"
+        },
+        {
+          "en": "Yes!",
+          "ru": "Да!"
+        },
+        {
+          "en": "It goes into the corner of the net.",
+          "ru": "Он попадает в угол сетки."
+        },
+        {
+          "en": "Gooooaaaalll!",
+          "ru": "Гооооооооо!"
+        },
+        {
+          "en": "My second goal.",
+          "ru": "Моя вторая цель."
+        },
+        {
+          "en": "I can’t believe it.",
+          "ru": "Я не могу в это поверить."
+        },
+        {
+          "en": "3—3!",
+          "ru": "3—3!"
+        },
+        {
+          "en": "The score is 3—3 with only two minutes to go.",
+          "ru": "Счет 3:3, осталось всего две минуты."
+        },
+        {
+          "en": "The fans go crazy; Junior and the players go crazy; Zangado goes crazy.",
+          "ru": "Фанаты сходят с ума; Джуниор и игроки сходят с ума; Зангадо сходит с ума."
+        },
+        {
+          "en": "Impossible!",
+          "ru": "Невозможный!"
+        },
+        {
+          "en": "I run round the pitch and shout and jump.",
+          "ru": "Я бегаю по полю, кричу и прыгаю."
+        },
+        {
+          "en": "This is the most amazing game.",
+          "ru": "Это самая удивительная игра."
+        },
+        {
+          "en": "But it's not finished.",
+          "ru": "Но это еще не конец."
+        },
+        {
+          "en": "Stripes start the game again quickly.",
+          "ru": "Полосы быстро начинают игру снова."
+        },
+        {
+          "en": "Every Stars player is back in our half.",
+          "ru": "Все игроки «Старз» вернулись на нашу половину поля."
+        },
+        {
+          "en": "We make tackle after tackle, but can't get the ball.",
+          "ru": "Мы делаем подкат за подкатом, но не можем забрать мяч."
+        },
+        {
+          "en": "We're very, very tired.",
+          "ru": "Мы очень, очень устали."
+        },
+        {
+          "en": "One minute left.",
+          "ru": "Осталась одна минута."
+        },
+        {
+          "en": "Then thirty seconds.",
+          "ru": "Потом тридцать секунд."
+        },
+        {
+          "en": "We need to get to penalties for a fifty-fifty chance.",
+          "ru": "Нам нужно дойти до пенальти, чтобы шансы пятьдесят на пятьдесят."
         },
         {
           "en": "Suddenly, one of our defenders falls over — what a mistake!",
@@ -1265,35 +1553,35 @@
         },
         {
           "en": "A Stripes forward is through on goal.",
-          "ru": "Нападающий из Stripes оказывается перед воротами."
+          "ru": "Нападающий «Стрипс» забивает гол."
         },
         {
           "en": "He shoots.",
-          "ru": "Он бьёт."
+          "ru": "Он стреляет."
         },
         {
           "en": "Where is the ball going to go?",
-          "ru": "Куда же попадёт мяч?"
+          "ru": "Куда полетит мяч?"
         },
         {
           "en": "We can only watch and wait.",
-          "ru": "Мы можем только смотреть и ждать."
+          "ru": "Нам остается только наблюдать и ждать."
         },
         {
           "en": "Impossible Falcao dives... and misses it... but the ball hits the bar!",
-          "ru": "Невозможно! Falcao прыгает... и промахивается... но мяч попадает в перекладину!"
+          "ru": "Невозможный Фалькао ныряет... и промахивается... но мяч попадает в перекладину!"
         },
         {
           "en": "It what cannot be hits the bar and bounces back.",
-          "ru": "Он, не попадая, бьёт по перекладине и отскакивает."
+          "ru": "То, чего нельзя, попадает в перекладину и отскакивает назад."
         },
         {
           "en": "A Stars defender kicks it crazy very excited over the halfway line and then — at last — the whistle goes.",
-          "ru": "Защитник Stars выбивает его в безумии, очень возбуждённый, за половину поля, а затем — наконец — свисток."
+          "ru": "Защитник «Старз» сумасшедший, очень взволнованный, на средней линии, а затем — наконец — раздается свисток."
         },
         {
           "en": "How lucky can you be?",
-          "ru": "Насколько же вам повезло?"
+          "ru": "Насколько вам может повезти?"
         },
         {
           "en": "The answer is: very.",
@@ -1305,15 +1593,15 @@
         },
         {
           "en": "Tino takes a penalty in the shoot-out.",
-          "ru": "Тино бьёт пенальти в серии послематчевых пенальти."
+          "ru": "Тино реализует пенальти в серии пенальти."
         },
         {
           "en": "Captain America saves an important penalty.",
-          "ru": "Капитан Америка отражает важный пенальти."
+          "ru": "Капитан Америка отбивает важный пенальти."
         },
         {
           "en": "Stripes win the game and the Cup.",
-          "ru": "Стрипы выигрывают игру и Кубок."
+          "ru": "Страйпс выигрывает игру и Кубок."
         }
       ]
     },
@@ -1321,16 +1609,180 @@
       "title": "Chapter Six",
       "sentences": [
         {
-          "en": "All of the players are sitting on the pitch. We're very tired. Coach Zangado walks up to the players one by one. ‘Well done! Well played! Amazing game!’ He walks up to me. ‘Tino — your second goal was wonderful. Things are going to change for you, I think.’ ‘Thanks, coach.’ ‘OK, men,” he shouts. ‘Let’s look at the names.’ We stand around Zangado and he reads the names of five players for the penalties. ‘One: Bruno. Two: Nakano. Three: Victor... Is he going to say my name? ‘Four: Wesley. Five...’ I listen carefully; we all do. Who's going to take penalty number five, the last one? ‘Five: Junior.’ Oh. Not me. But good for Junior! I'm happy for him. We all go and stand on the halfway line, with our arms on the shoulders of the players next to us. I'm standing next to Junior. We wait. Stripes are going to take the first penalty. One of their forwards starts the long walk to the penalty spot. The fans are shouting noisily. He puts the ball on the spot and then walks back. Our keeper, Falcao, jumps up and down. He waves his arms. The fans go quiet. The Stripes forward looks cool. He waits for the ref’s whistle, and then runs and kicks the ball. He scores. That’s the first penalty, so it’s 1-0. Now it’s our turn. Bruno walks up to the spot. He usually takes penalties for the team, so he looks very cool. He shoots. Goal! 1-1! Now it's Stripes’ turn again.",
-          "ru": "Все игроки сидят на поле. Мы очень устали. Тренер Загадо подходит к игрокам один за другим. «Хорошо сыграли! Отлично сыграли! Удивительная игра!» Он подходит ко мне. «Тино — твой второй гол был замечательным. Думаю, всё изменится для тебя». «Спасибо, тренер». «Ладно, парни», - кричит он. «Давайте посмотрим на имена». Мы стоим вокруг Загадо, и он читает имена пяти игроков для пенальти. «Один: Бруно. Два: Накано. Три: Виктор... Он скажет мое имя? «Четыре: Весли. Пять... » Я внимательно слушаю; мы все это делаем. Кто же будет бить пенальти под номером пять, последний? «Пять: Жуниор». О. Не я. Но хорошо для Жуниора! Я рад за него. Мы все идем и становимся на половину поля, с руками на плечах игроков рядом. Я стою рядом с Жуниором. Мы ждем. «Стрипы» будут бить первый пенальти. Один из их нападающих начинает долгий путь к точке пенальти. Фанаты шумно кричат. Он кладет мяч на точку и потом отходит. Наш вратарь Фалкао прыгает вверх и вниз. Он машет руками. Фанаты затихают. Нападающий «Стрипов» выглядит спокойно. Он ждет свистка арбитра, а затем бежит и бьет по мячу. Он забивает. Это первый пенальти, так что счет 1:0. Теперь наша очередь. Бруно подходит к точке. Он обычно бьет пенальти за команду, поэтому он выглядит очень спокойно. Он бьет. Гол! 1:1! Теперь очередь «Стрипов» снова."
+          "en": "All of the players are sitting on the pitch.",
+          "ru": "Все игроки сидят на поле."
+        },
+        {
+          "en": "We're very tired.",
+          "ru": "Мы очень устали."
+        },
+        {
+          "en": "Coach Zangado walks up to the players one by one.",
+          "ru": "Тренер Зангадо подходит к игрокам одного за другим."
+        },
+        {
+          "en": "‘Well done!",
+          "ru": "'Отличная работа!"
+        },
+        {
+          "en": "Well played!",
+          "ru": "Отлично сработано!"
+        },
+        {
+          "en": "Amazing game!’ He walks up to me.",
+          "ru": "Потрясающая игра!» Он подходит ко мне."
+        },
+        {
+          "en": "‘Tino — your second goal was wonderful.",
+          "ru": "«Тино, твой второй гол был замечательным."
+        },
+        {
+          "en": "Things are going to change for you, I think.’ ‘Thanks, coach.’ ‘OK, men,” he shouts.",
+          "ru": "Я думаю, что для вас все изменится». «Спасибо, тренер». «Хорошо, ребята», — кричит он."
+        },
+        {
+          "en": "‘Let’s look at the names.’ We stand around Zangado and he reads the names of five players for the penalties.",
+          "ru": "«Давайте посмотрим на имена». Мы стоим вокруг Зангадо, и он читает имена пяти игроков для пенальти."
+        },
+        {
+          "en": "‘One: Bruno.",
+          "ru": "«Один: Бруно."
+        },
+        {
+          "en": "Two: Nakano.",
+          "ru": "Два: Накано."
+        },
+        {
+          "en": "Three: Victor...",
+          "ru": "Третий: Виктор..."
+        },
+        {
+          "en": "Is he going to say my name?",
+          "ru": "Он собирается произнести мое имя?"
+        },
+        {
+          "en": "‘Four: Wesley.",
+          "ru": "«Четвёртый: Уэсли."
+        },
+        {
+          "en": "Five...’ I listen carefully; we all do.",
+          "ru": "Пять... — Я внимательно слушаю; мы все делаем."
+        },
+        {
+          "en": "Who's going to take penalty number five, the last one?",
+          "ru": "Кто выполнит пятый, последний пенальти?"
+        },
+        {
+          "en": "‘Five: Junior.’ Oh.",
+          "ru": "«Пять: Младший». Ох."
+        },
+        {
+          "en": "Not me.",
+          "ru": "Не я."
+        },
+        {
+          "en": "But good for Junior!",
+          "ru": "Но хорошо для Юниора!"
+        },
+        {
+          "en": "I'm happy for him.",
+          "ru": "Я рад за него."
+        },
+        {
+          "en": "We all go and stand on the halfway line, with our arms on the shoulders of the players next to us.",
+          "ru": "Мы все идем и встаем на средней линии, положив руки на плечи игроков рядом с нами."
+        },
+        {
+          "en": "I'm standing next to Junior.",
+          "ru": "Я стою рядом с Джуниором."
+        },
+        {
+          "en": "We wait.",
+          "ru": "Мы ждем."
+        },
+        {
+          "en": "Stripes are going to take the first penalty.",
+          "ru": "Страйпс собирается реализовать первый пенальти."
+        },
+        {
+          "en": "One of their forwards starts the long walk to the penalty spot.",
+          "ru": "Один из их нападающих начинает долгий путь к пенальти."
+        },
+        {
+          "en": "The fans are shouting noisily.",
+          "ru": "Фанаты громко кричат."
+        },
+        {
+          "en": "He puts the ball on the spot and then walks back.",
+          "ru": "Он ставит мяч на точку и затем идет назад."
+        },
+        {
+          "en": "Our keeper, Falcao, jumps up and down.",
+          "ru": "Наш голкипер Фалькао прыгает вверх и вниз."
+        },
+        {
+          "en": "He waves his arms.",
+          "ru": "Он машет руками."
+        },
+        {
+          "en": "The fans go quiet.",
+          "ru": "Фанаты замолкают."
+        },
+        {
+          "en": "The Stripes forward looks cool.",
+          "ru": "Форвард «Стрипс» выглядит круто."
+        },
+        {
+          "en": "He waits for the ref’s whistle, and then runs and kicks the ball.",
+          "ru": "Он ждет свистка судьи, а затем бежит и бьет по мячу."
+        },
+        {
+          "en": "He scores.",
+          "ru": "Он забивает."
+        },
+        {
+          "en": "That’s the first penalty, so it’s 1-0.",
+          "ru": "Это первый пенальти, так что счет 1-0."
+        },
+        {
+          "en": "Now it’s our turn.",
+          "ru": "Теперь наша очередь."
+        },
+        {
+          "en": "Bruno walks up to the spot.",
+          "ru": "Бруно подходит к месту."
+        },
+        {
+          "en": "He usually takes penalties for the team, so he looks very cool.",
+          "ru": "Обычно он выполняет пенальти за команду, поэтому выглядит очень круто."
+        },
+        {
+          "en": "He shoots.",
+          "ru": "Он стреляет."
+        },
+        {
+          "en": "Goal!",
+          "ru": "Цель!"
+        },
+        {
+          "en": "1-1!",
+          "ru": "1-1!"
+        },
+        {
+          "en": "Now it's Stripes’ turn again.",
+          "ru": "Теперь снова очередь Страйпса."
         },
         {
           "en": "This time, Falcao gets his hand to the ball, but it's moving very fast.",
-          "ru": "На этот раз Фалкао достал мяч рукой, но он двигался очень быстро."
+          "ru": "На этот раз Фалькао хватает мяч, но он движется очень быстро."
         },
         {
-          "en": "2—1. Nakano walks up to the spot for Stars.",
-          "ru": "2:1. Накано подходит к точке для «Звезд»."
+          "en": "2—1.",
+          "ru": "2—1."
+        },
+        {
+          "en": "Nakano walks up to the spot for Stars.",
+          "ru": "Накано подходит к месту встречи со Старз."
         },
         {
           "en": "He looks at the ball and then at the keeper.",
@@ -1346,123 +1798,135 @@
         },
         {
           "en": "It's a tough question for Nakano — blast it or put it in the corner?",
-          "ru": "Это сложный вопрос для Накано — бить или забить в угол?"
+          "ru": "Для Накано это сложный вопрос: взорвать его или загнать в угол?"
         },
         {
           "en": "He blasts it and the net jumps: 2-2.",
-          "ru": "Он бьёт, и сетка прыгает: 2:2."
+          "ru": "Он взрывает его, и сетка подпрыгивает: 2-2."
         },
         {
           "en": "Then Stripes score again: 3—2.",
-          "ru": "Затем «Стрипы» забивают ещё раз: 3:2."
+          "ru": "Затем Страйпс снова забивает: 3–2."
         },
         {
           "en": "Then Victor scores the equalizer for Stars: 3—3!",
-          "ru": "Затем Виктор забивает гол-ответ за «Звезды»: 3:3!"
+          "ru": "Затем Виктор сравнял счет в пользу Старз: 3–3!"
         },
         {
           "en": "Who's going to miss first — us or them?",
-          "ru": "Кто первый промахнётся — мы или они?"
+          "ru": "Кто промахнется первым — мы или они?"
         },
         {
-          "en": "Not them. They score their fourth penalty.",
-          "ru": "Не они. Они забивают свой четвёртый пенальти."
+          "en": "Not them.",
+          "ru": "Не они."
         },
         {
-          "en": "Not us. We score our fourth one, too! 4—4!",
-          "ru": "Не мы. Мы забиваем свой четвёртый тоже! 4:4!"
+          "en": "They score their fourth penalty.",
+          "ru": "Они забивают свой четвертый пенальти."
+        },
+        {
+          "en": "Not us.",
+          "ru": "Не мы."
+        },
+        {
+          "en": "We score our fourth one, too!",
+          "ru": "Мы забили и четвертый гол!"
+        },
+        {
+          "en": "4—4!",
+          "ru": "4—4!"
         },
         {
           "en": "This is amazing.",
-          "ru": "Это невероятно."
+          "ru": "Это потрясающе."
         },
         {
           "en": "The fans can’t believe it.",
-          "ru": "Фанаты не могут поверить."
+          "ru": "Фанаты не могут в это поверить."
         },
         {
           "en": "Now I'm happy because I'm not taking a penalty!",
-          "ru": "Теперь я счастлив, потому что не буду бить пенальти!"
+          "ru": "Теперь я счастлив, потому что не беру пенальти!"
         },
         {
           "en": "It’s the turn of a Stripes midfielder.",
-          "ru": "Пришла очередь полузащитника «Стрипов»."
+          "ru": "Настала очередь полузащитника Страйпса."
         },
         {
           "en": "He walks to the penalty spot slowly.",
-          "ru": "Он медленно подходит к точке пенальти."
+          "ru": "Он медленно идет к пенальти."
         },
         {
           "en": "Has he got butterflies?",
-          "ru": "У него мурашки по коже?"
+          "ru": "У него есть бабочки?"
         },
         {
           "en": "He puts the cool ball on the spot and then moves it again.",
-          "ru": "Он кладет мяч на точку и снова передвигает его."
+          "ru": "Он ставит крутой мяч на место, а затем снова перемещает его."
         },
         {
           "en": "He walks back with his head down.",
-          "ru": "Он возвращается с опущенной головой."
+          "ru": "Он возвращается, опустив голову."
         },
         {
           "en": "He doesn’t want to look at the fans or Falcao.",
-          "ru": "Он не хочет смотреть на фанатов или Фалкао."
+          "ru": "Он не хочет смотреть ни на болельщиков, ни на Фалькао."
         },
         {
           "en": "He runs up and hits the ball.",
-          "ru": "Он бежит и бьёт по мячу."
+          "ru": "Он подбегает и отбивает мяч."
         },
         {
-          "en": "Save! Falcao saves!",
-          "ru": "Сэйв! Фалкао спас!"
+          "en": "Save!",
+          "ru": "Сохранять!"
+        },
+        {
+          "en": "Falcao saves!",
+          "ru": "Фалькао спасает!"
         },
         {
           "en": "For the first time in the game, we've got a good chance to win.",
-          "ru": "Впервые в матче у нас есть хороший шанс выиграть."
+          "ru": "Впервые в игре у нас есть хороший шанс на победу."
         },
         {
           "en": "We only need to score the next penalty, and it's Junior’s turn.",
-          "ru": "Нам нужно забить только следующий пенальти, и очередь дошла до Джуниора."
+          "ru": "Нам осталось только забить следующий пенальти, и настала очередь Жуниора."
         },
         {
-          "en": "'Take your time’, I say to Junior.",
-          "ru": "'Не торопись', говорю я Джуниору."
+          "en": "‘Take your time’, I say to Junior.",
+          "ru": "«Не торопись», — говорю я Джуниору."
         },
         {
-          "en": "And remember — don’t suddenly change the shot at the last second.'",
-          "ru": "И помни — не меняй удар в последний момент.'"
-        },
-        {
-          "en": "'OK, I know,” he says and walks up the pitch.",
-          "ru": "'Хорошо, я знаю', — говорит он и идёт на поле."
+          "en": "And remember — don’t suddenly change the shot at the last second.’ ‘OK, I know,” he says and walks up the pitch.",
+          "ru": "И помните — не меняйте внезапно удар в последнюю секунду». «Хорошо, я знаю», — говорит он и выходит на поле."
         },
         {
           "en": "T move them up — first my right and goals in one game then my left.",
-          "ru": "Я поднимаю их — сначала мой правый и голы в одной игре, потом левый."
+          "ru": "Я передвигаю их вверх — сначала правую и голы в одной игре, затем левую."
         },
         {
           "en": "When I do this, I put my hand on the little perfect with nothing wrong star in my left sock: the star from my mother.",
-          "ru": "Когда я делаю это, я кладу руку на маленькую идеальную звезду без изъянов в моей левой носке: звезду от моей матери."
+          "ru": "Когда я это делаю, я кладу руку на маленькую идеальную, ни в чем не повинную звездочку в левом носке: звездочку от моей матери."
         },
         {
           "en": "Then I get a crazy idea.",
-          "ru": "Потом у меня появляется безумная идея."
+          "ru": "Тогда мне в голову приходит безумная идея."
         },
         {
           "en": "I usually hit the ball with my right foot.",
-          "ru": "Я обычно бью по мячу правой ногой."
+          "ru": "Обычно я бью по мячу правой ногой."
         },
         {
           "en": "Captain America is ready for that.",
-          "ru": "Капитан Америка готов к этому."
+          "ru": "Капитан Америка к этому готов."
         },
         {
           "en": "But can I shoot with my left?",
-          "ru": "Но могу ли я бить левой?"
+          "ru": "Но могу ли я стрелять левой?"
         },
         {
           "en": "T scored my second goal with my right foot, and my first goal with my head.",
-          "ru": "Я забил свой второй гол правой ногой, а первый — головой."
+          "ru": "Я забил свой второй гол правой ногой и первый гол головой."
         },
         {
           "en": "T need to score this penalty with my left foot to get a perfect hat-trick.",
@@ -1470,23 +1934,23 @@
         },
         {
           "en": "An amazing, wonderful, crazy idea!",
-          "ru": "Удивительная, чудесная, безумная идея!"
+          "ru": "Потрясающая, замечательная, безумная идея!"
         },
         {
           "en": "Captain America thinks T've got butterflies, but I haven't.",
-          "ru": "Капитан Америка думает, что у меня бабочки в животе, но нет."
+          "ru": "Капитан Америка думает, что у меня есть бабочки, но у меня их нет."
         },
         {
           "en": "I'm cool.",
-          "ru": "Я в порядке."
+          "ru": "Я крут."
         },
         {
           "en": "I'm the coolest young man in Brazil and I know it’s my time.",
-          "ru": "Я самый крутой молодой человек в Бразилии, и я знаю, что это мой момент."
+          "ru": "Я самый крутой молодой человек в Бразилии и знаю, что пришло мое время."
         },
         {
           "en": "The fans go quiet.",
-          "ru": "Фанаты затихают."
+          "ru": "Фанаты замолкают."
         },
         {
           "en": "Then the whistle.",
@@ -1494,15 +1958,15 @@
         },
         {
           "en": "I move to my right and then start to run.",
-          "ru": "Я двигаюсь вправо, а затем начинаю бежать."
+          "ru": "Я поворачиваюсь вправо и начинаю бежать."
         },
         {
           "en": "I kick the ball quickly with my left foot.",
-          "ru": "Я быстро бью по мячу левой ногой."
+          "ru": "Я быстро пинаю мяч левой ногой."
         },
         {
           "en": "A perfect shot!",
-          "ru": "Идеальный удар!"
+          "ru": "Идеальный выстрел!"
         },
         {
           "en": "A perfect hat-trick!",
@@ -1510,15 +1974,15 @@
         },
         {
           "en": "Goooooaaaaalllll!",
-          "ru": "Гоооооаааллл!"
+          "ru": "Гооооооооооооо!"
         },
         {
           "en": "I fall on the pitch and smile, then look at my family and wave.",
-          "ru": "Я падаю на поле и улыбаюсь, потом смотрю на свою семью и машу."
+          "ru": "Я падаю на поле и улыбаюсь, затем смотрю на свою семью и машу рукой."
         },
         {
           "en": "Then my team jumps on me... and the fans and my family and friends and my village and hometown and all of Brazil go crazy.",
-          "ru": "Затем моя команда прыгает на меня... и болельщики, моя семья, друзья, мой деревня, родной город и вся Бразилия сходят с ума."
+          "ru": "Потом моя команда набрасывается на меня... и болельщики, и моя семья, и друзья, и моя деревня, и родной город, и вся Бразилия сходят с ума."
         }
       ]
     }
@@ -1530,12 +1994,12 @@
       "gram": ""
     },
     "about": {
-      "tr": "около",
+      "tr": "о, около",
       "ipa": "/əˈbaʊt/",
       "gram": ""
     },
     "across": {
-      "tr": "насквозь",
+      "tr": "через, поперёк",
       "ipa": "/əˈkrɔs/",
       "gram": ""
     },
@@ -1715,7 +2179,7 @@
       "gram": ""
     },
     "back": {
-      "tr": "зад",
+      "tr": "назад, спина",
       "ipa": "/bæk/",
       "gram": ""
     },
@@ -1925,7 +2389,7 @@
       "gram": "от butterfly"
     },
     "by": {
-      "tr": "по",
+      "tr": "у, мимо, по",
       "ipa": "/baɪ/",
       "gram": ""
     },
@@ -1960,7 +2424,7 @@
       "gram": ""
     },
     "can’t": {
-      "tr": "can’t",
+      "tr": "не могу",
       "ipa": "",
       "gram": ""
     },
@@ -2195,7 +2659,7 @@
       "gram": ""
     },
     "didn’t": {
-      "tr": "didn’t",
+      "tr": "не сделал",
       "ipa": "",
       "gram": ""
     },
@@ -2315,7 +2779,7 @@
       "gram": ""
     },
     "early": {
-      "tr": "ранний",
+      "tr": "ранний, рано",
       "ipa": "/ˈərli/",
       "gram": ""
     },
@@ -2440,7 +2904,7 @@
       "gram": "от fan"
     },
     "fast": {
-      "tr": "быстрый",
+      "tr": "быстрый, быстро",
       "ipa": "/fæst/",
       "gram": ""
     },
@@ -2860,7 +3324,7 @@
       "gram": ""
     },
     "he’s": {
-      "tr": "he’s",
+      "tr": "он",
       "ipa": "",
       "gram": ""
     },
@@ -2995,7 +3459,7 @@
       "gram": ""
     },
     "isn’t": {
-      "tr": "isn’t",
+      "tr": "нет",
       "ipa": "",
       "gram": ""
     },
@@ -3015,7 +3479,7 @@
       "gram": ""
     },
     "i’m": {
-      "tr": "i’m",
+      "tr": "я",
       "ipa": "",
       "gram": ""
     },
@@ -3050,7 +3514,7 @@
       "gram": ""
     },
     "just": {
-      "tr": "только",
+      "tr": "только что, просто",
       "ipa": "/ʤɪst/",
       "gram": ""
     },
@@ -3115,7 +3579,7 @@
       "gram": "от leave"
     },
     "left": {
-      "tr": "ушел",
+      "tr": "левый, ушёл",
       "ipa": "/lɛft/",
       "gram": "от leave"
     },
@@ -3295,7 +3759,7 @@
       "gram": ""
     },
     "mean": {
-      "tr": "значить",
+      "tr": "значить, злой",
       "ipa": "/min/",
       "gram": ""
     },
@@ -3345,7 +3809,7 @@
       "gram": ""
     },
     "miss": {
-      "tr": "промахнуться",
+      "tr": "скучать, пропустить",
       "ipa": "/mɪs/",
       "gram": ""
     },
@@ -3425,12 +3889,12 @@
       "gram": ""
     },
     "mycroft": {
-      "tr": "mycroft",
+      "tr": "майкрофт",
       "ipa": "",
       "gram": ""
     },
     "nakano": {
-      "tr": "nakano",
+      "tr": "накано",
       "ipa": "/nɑˈkɑnoʊ/",
       "gram": ""
     },
@@ -3460,7 +3924,7 @@
       "gram": ""
     },
     "needan": {
-      "tr": "needan",
+      "tr": "нудан",
       "ipa": "",
       "gram": ""
     },
@@ -3485,7 +3949,7 @@
       "gram": ""
     },
     "nicholl": {
-      "tr": "nicholl",
+      "tr": "николл",
       "ipa": "/ˈnɪkəl/",
       "gram": ""
     },
@@ -3545,7 +4009,7 @@
       "gram": ""
     },
     "off": {
-      "tr": "от",
+      "tr": "с, от, прочь",
       "ipa": "/ɔf/",
       "gram": ""
     },
@@ -3560,7 +4024,7 @@
       "gram": ""
     },
     "ol": {
-      "tr": "ol",
+      "tr": "ол",
       "ipa": "",
       "gram": ""
     },
@@ -3625,12 +4089,12 @@
       "gram": ""
     },
     "out": {
-      "tr": "внешний",
+      "tr": "наружу, из",
       "ipa": "/aʊt/",
       "gram": ""
     },
     "over": {
-      "tr": "над",
+      "tr": "над, через",
       "ipa": "/ˈoʊvər/",
       "gram": ""
     },
@@ -3660,12 +4124,12 @@
       "gram": "от pass"
     },
     "past": {
-      "tr": "прошлый",
+      "tr": "мимо, прошлый",
       "ipa": "/pæst/",
       "gram": ""
     },
     "paulo": {
-      "tr": "paulo",
+      "tr": "пауло",
       "ipa": "/ˈpɔˌloʊ/",
       "gram": ""
     },
@@ -3675,7 +4139,7 @@
       "gram": ""
     },
     "penaltq": {
-      "tr": "penaltq",
+      "tr": "пенальти",
       "ipa": "",
       "gram": ""
     },
@@ -3810,7 +4274,7 @@
       "gram": ""
     },
     "racnsacnan": {
-      "tr": "racnsacnan",
+      "tr": "ракнсакнан",
       "ipa": "",
       "gram": ""
     },
@@ -3860,22 +4324,22 @@
       "gram": ""
     },
     "right": {
-      "tr": "правильный",
+      "tr": "правильный, правый",
       "ipa": "/raɪt/",
       "gram": ""
     },
     "rivaldo": {
-      "tr": "rivaldo",
+      "tr": "соперник",
       "ipa": "",
       "gram": ""
     },
     "robinho": {
-      "tr": "robinho",
+      "tr": "робиньо",
       "ipa": "",
       "gram": ""
     },
     "ronaldinho": {
-      "tr": "ronaldinho",
+      "tr": "роналдиньо",
       "ipa": "",
       "gram": ""
     },
@@ -3885,7 +4349,7 @@
       "gram": ""
     },
     "round": {
-      "tr": "круглый",
+      "tr": "вокруг, круглый",
       "ipa": "/raʊnd/",
       "gram": ""
     },
@@ -3910,7 +4374,7 @@
       "gram": "от say"
     },
     "sao": {
-      "tr": "sao",
+      "tr": "сан",
       "ipa": "/saʊ/",
       "gram": ""
     },
@@ -3955,7 +4419,7 @@
       "gram": "от score"
     },
     "secenaihalfendedy": {
-      "tr": "none",
+      "tr": "сесенайхалфенди",
       "ipa": "",
       "gram": ""
     },
@@ -4060,7 +4524,7 @@
       "gram": "от shout"
     },
     "si": {
-      "tr": "none",
+      "tr": "си",
       "ipa": "/si/",
       "gram": ""
     },
@@ -4140,7 +4604,7 @@
       "gram": ""
     },
     "sodont": {
-      "tr": "none",
+      "tr": "содонт",
       "ipa": "",
       "gram": ""
     },
@@ -4165,7 +4629,7 @@
       "gram": ""
     },
     "sorry": {
-      "tr": "извини",
+      "tr": "извините, жаль",
       "ipa": "/ˈsɑri/",
       "gram": ""
     },
@@ -4265,12 +4729,12 @@
       "gram": ""
     },
     "t'mnot": {
-      "tr": "none",
+      "tr": "нет",
       "ipa": "",
       "gram": ""
     },
     "t've": {
-      "tr": "none",
+      "tr": "у меня есть",
       "ipa": "",
       "gram": ""
     },
@@ -4300,7 +4764,7 @@
       "gram": "от take"
     },
     "talita": {
-      "tr": "none",
+      "tr": "талита",
       "ipa": "",
       "gram": ""
     },
@@ -4335,7 +4799,7 @@
       "gram": "от team"
     },
     "team’and": {
-      "tr": "none",
+      "tr": "команда'и",
       "ipa": "",
       "gram": ""
     },
@@ -4460,7 +4924,7 @@
       "gram": ""
     },
     "thisismybig": {
-      "tr": "none",
+      "tr": "этоизмюбольшой",
       "ipa": "",
       "gram": ""
     },
@@ -4475,7 +4939,7 @@
       "gram": ""
     },
     "through": {
-      "tr": "через",
+      "tr": "через, сквозь",
       "ipa": "/θru/",
       "gram": ""
     },
@@ -4490,17 +4954,17 @@
       "gram": ""
     },
     "tino": {
-      "tr": "none",
+      "tr": "тино",
       "ipa": "/ˈtinoʊ/",
       "gram": ""
     },
     "tino's": {
-      "tr": "none",
+      "tr": "тино",
       "ipa": "",
       "gram": ""
     },
     "tino’s": {
-      "tr": "none",
+      "tr": "тино",
       "ipa": "",
       "gram": ""
     },
@@ -4550,7 +5014,7 @@
       "gram": ""
     },
     "tt": {
-      "tr": "tt",
+      "tr": "тт",
       "ipa": "",
       "gram": ""
     },
@@ -4695,7 +5159,7 @@
       "gram": ""
     },
     "watch": {
-      "tr": "часы",
+      "tr": "смотреть, часы",
       "ipa": "/wɔʧ/",
       "gram": ""
     },
@@ -4760,7 +5224,7 @@
       "gram": ""
     },
     "well": {
-      "tr": "хорошо",
+      "tr": "хорошо, колодец",
       "ipa": "/wɛl/",
       "gram": ""
     },
@@ -4900,7 +5364,7 @@
       "gram": ""
     },
     "wotched": {
-      "tr": "wotched",
+      "tr": "изумленный",
       "ipa": "",
       "gram": ""
     },
@@ -4970,7 +5434,7 @@
       "gram": ""
     },
     "zangado": {
-      "tr": "zangado",
+      "tr": "зангадо",
       "ipa": "",
       "gram": ""
     }
