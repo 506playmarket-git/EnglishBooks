@@ -9,63 +9,67 @@
       "sentences": [
         {
           "en": "Mr Ross showed the students a big picture of a wave.",
-          "ru": "Мистер Росс показал ученикам большую фотографию волны."
+          "ru": "Г-н Росс показал студентам большую картину волны."
         },
         {
-          "en": "‘This is a wave. A wave is something that’s always moving. We’ll call our team the Wave.’",
-          "ru": "«Это волна. Волны всегда движутся. Назовем нашу команду «Волной»."
+          "en": "‘This is a wave.",
+          "ru": "«Это волна."
         },
         {
-          "en": "The Wave started in Mr Ross’s history lesson.",
-          "ru": "«Волна» началась на уроке истории мистера Росса."
+          "en": "A wave is something that’s always moving.",
+          "ru": "Волна – это то, что всегда движется."
+        },
+        {
+          "en": "We’ll call our team the Wave.’ The Wave started in Mr Ross’s history lesson.",
+          "ru": "Мы назовем нашу команду «Волна». «Волна» началась на уроке истории мистера Росса."
         },
         {
           "en": "Now everybody in the school knows about it.",
-          "ru": "Теперь о ней знает вся школа."
+          "ru": "Теперь все в школе об этом знают."
         },
         {
           "en": "Most students love the Wave.",
-          "ru": "Большинство учеников любят «Волну»."
+          "ru": "Большинство студентов любят Волну."
         },
         {
           "en": "Ben Ross loves it too.",
-          "ru": "Бен Росс тоже ее любит."
+          "ru": "Бену Россу это тоже нравится."
         },
         {
           "en": "But Ben’s wife, Christy, does not like it.",
-          "ru": "Но жена Бена, Кристи, не нравится «Волна»."
+          "ru": "Но жене Бена Кристи это не нравится."
         },
         {
           "en": "She thinks it is dangerous.",
-          "ru": "Она считает ее опасной."
+          "ru": "Она считает, что это опасно."
         },
         {
           "en": "Laurie Saunders is one of Mr Ross’s students.",
-          "ru": "Лори Сондерс — одна из учениц мистера Росса."
+          "ru": "Лори Сондерс — одна из учениц Росса."
         },
         {
           "en": "She liked the Wave when it started.",
-          "ru": "Ей нравилась «Волна», когда она начиналась."
+          "ru": "Ей нравилась Волна, когда она началась."
         },
         {
           "en": "But now she sees things she does not like.",
-          "ru": "Но теперь она видит вещи, которые ей не нравятся."
+          "ru": "Но теперь она видит то, что ей не нравится."
         },
         {
           "en": "And some students do not want to be in the Wave - what about them?",
-          "ru": "И некоторые ученики не хотят быть в «Волне» — что же делать с ними?"
+          "ru": "А некоторые студенты не хотят быть в Волне – а что с ними?"
         },
         {
           "en": "Can Laurie make the other students see what is happening?",
-          "ru": "Может ли Лори заставить других учеников увидеть, что происходит?"
+          "ru": "Сможет ли Лори показать другим ученикам, что происходит?"
         },
         {
           "en": "The Wave is always moving — can anybody stop it?",
-          "ru": "«Волна» всегда движется — сможет ли кто-нибудь ее остановить?"
+          "ru": "Волна всегда движется — сможет ли кто-нибудь ее остановить?"
         },
         {
           "en": "He wanted to teach his students about the Nazis in World War II.",
-          "ru": "Он хотел научить своих учеников о нацистах во Второй мировой войне."
+          "ru": "Он хотел рассказать своим ученикам о нацистах во Второй мировой войне."
         },
         {
           "en": "He wanted them to understand what happened to people in Germany at that time.",
@@ -73,27 +77,23 @@
         },
         {
           "en": "But something strange happened to his students!",
-          "ru": "Но с его учениками произошло что-то странное!"
+          "ru": "Но с его учениками случилось что-то странное!"
         },
         {
           "en": "Later he said: ‘The Wave was the most frightening thing I ever saw in a school.",
-          "ru": "Позже он сказал: «Волна была самой пугающей вещью, которую я когда-либо видел в школе."
+          "ru": "Позже он сказал: «Волна была самой пугающей вещью, которую я когда-либо видел в школе»."
         },
         {
-          "en": "For three years after it, no one talked about it.’",
-          "ru": "В течение трех лет после этого никто о ней не говорил»."
-        },
-        {
-          "en": "Ron Jones later wrote a short story about the Wave.",
-          "ru": "Рон Джонс позже написал короткую историю о Волне."
+          "en": "For three years after it, no one talked about it.’ Ron Jones later wrote a short story about the Wave.",
+          "ru": "В течение трех лет после этого никто об этом не говорил». Позже Рон Джонс написал небольшой рассказ о «Волне»."
         },
         {
           "en": "There was also a one-hour television film.",
-          "ru": "Также был снят одночасовой телевизионный фильм."
+          "ru": "Был также часовой телевизионный фильм."
         },
         {
           "en": "Morton Rhue wrote his book called The Wave in 1981.",
-          "ru": "Мортон Рю написал свою книгу под названием «Волна» в 1981 году."
+          "ru": "Мортон Рю написал свою книгу «Волна» в 1981 году."
         }
       ]
     },
@@ -102,47 +102,39 @@
       "sentences": [
         {
           "en": "Ben Ross taught history at Gordon High School.",
-          "ru": "Бен Росс преподавал историю в школе Гордона."
+          "ru": "Бен Росс преподавал историю в средней школе Гордона."
         },
         {
           "en": "One afternoon he showed a film about Hitler and the Nazis.",
-          "ru": "Однажды днем он показал фильм о Гитлере и нацистах."
+          "ru": "Однажды днем ​​он показал фильм о Гитлере и нацистах."
         },
         {
-          "en": "At the end of the film, he told his students: ‘The Nazis killed more than ten million men, women and children.’",
-          "ru": "В конце фильма он сказал своим ученикам: «Нацисты убили более десяти миллионов мужчин, женщин и детей»."
-        },
-        {
-          "en": "A student near the door turned the lights on.",
-          "ru": "Ученик у двери включил свет."
+          "en": "At the end of the film, he told his students: ‘The Nazis killed more than ten million men, women and children.’ A student near the door turned the lights on.",
+          "ru": "В конце фильма он сказал своим студентам: «Нацисты убили более десяти миллионов мужчин, женщин и детей». Студент возле двери включил свет."
         },
         {
           "en": "Ben looked round.",
-          "ru": "Бен огляделся."
+          "ru": "Бен оглянулся."
         },
         {
           "en": "He saw sad faces all round the room.",
-          "ru": "Он увидел грустные лица по всему классу."
+          "ru": "Он видел грустные лица по всей комнате."
         },
         {
-          "en": "‘I know many of you are very sad,’ Ben told the students, ‘But I want you to think about what you saw. Does anybody have any questions?’",
-          "ru": "«Я знаю, что многие из вас очень опечалены», - сказал Бен ученикам, «Но я хочу, чтобы вы подумали о том, что вы видели. У кого-нибудь есть вопросы?»"
+          "en": "‘I know many of you are very sad,’ Ben told the students, ‘But I want you to think about what you saw.",
+          "ru": "«Я знаю, что многим из вас очень грустно, — сказал Бен студентам, — но я хочу, чтобы вы подумали о том, что вы видели."
         },
         {
-          "en": "Amy Smith put her hand up.",
-          "ru": "Эми Смит подняла руку."
+          "en": "Does anybody have any questions?’ Amy Smith put her hand up.",
+          "ru": "У кого-нибудь есть вопросы? Эми Смит подняла руку."
         },
         {
-          "en": "‘What was the place in the film called?’",
-          "ru": "«Как называлось место в фильме?»"
+          "en": "‘What was the place in the film called?’ ‘It was called Auschwitz.",
+          "ru": "«Как называлось место в фильме?» «Оно называлось Освенцим."
         },
         {
-          "en": "‘It was called Auschwitz. The Nazis built Auschwitz to kill people quickly.’",
-          "ru": "«Его звали Освенцим. Нацисты построили Освенцим, чтобы быстро убивать людей»."
-        },
-        {
-          "en": "The room was very quiet.",
-          "ru": "В классе воцарилась тишина."
+          "en": "The Nazis built Auschwitz to kill people quickly.’ The room was very quiet.",
+          "ru": "Нацисты построили Освенцим, чтобы быстро убивать людей». В комнате было очень тихо."
         },
         {
           "en": "Amy put her hand up again.",
@@ -150,51 +142,39 @@
         },
         {
           "en": "‘Were all the Germans Nazis?’ she asked.",
-          "ru": "«Все немцы были нацистами?» - спросила она."
+          "ru": "«Все ли немцы были нацистами?» — спросила она."
         },
         {
-          "en": "‘No, most Germans were not Nazis.’",
-          "ru": "«Нет, большинство немцев не были нацистами»."
-        },
-        {
-          "en": "‘Did the German people try to stop them?’ Amy asked.",
-          "ru": "«Не пытались ли немецкие люди остановить их?» - спросила Эми."
+          "en": "‘No, most Germans were not Nazis.’ ‘Did the German people try to stop them?’ Amy asked.",
+          "ru": "— Нет, большинство немцев не были нацистами. — Немецкий народ пытался их остановить? — спросила Эми."
         },
         {
           "en": "‘No, most Germans didn’t try to stop the Nazis,’ Ben told her.",
-          "ru": "«Нет, большинство немцев не пытались остановить нацистов», - сказал ей Бен."
+          "ru": "«Нет, большинство немцев не пытались остановить нацистов», — сказал ей Бен."
         },
         {
-          "en": "‘Perhaps they were afraid of them.’",
-          "ru": "«Возможно, они боялись их»."
+          "en": "‘Perhaps they were afraid of them.’ ‘But why were they afraid?’ ‘You must remember that life was very hard in Germany at that time,’ said Ben.",
+          "ru": "«Возможно, они их боялись». «Но почему они боялись?» «Вы должны помнить, что жизнь в Германии в то время была очень тяжелой», — сказал Бен."
         },
         {
-          "en": "‘But why were they afraid?’",
-          "ru": "«Но почему они боялись?»"
+          "en": "‘There weren’t very many Nazis but they had guns.",
+          "ru": "«Нацистов было не так много, но у них было оружие."
         },
         {
-          "en": "‘You must remember that life was very hard in Germany at that time,’ said Ben.",
-          "ru": "«Вы должны помнить, что жизнь в Германии в то время была очень трудной», - сказал Бен."
+          "en": "And after 1945 most Germans said, “We didn’t know that they killed all those people.",
+          "ru": "А после 1945 года большинство немцев говорили: «Мы не знали, что они убили всех этих людей."
         },
         {
-          "en": "‘There weren’t very many Nazis but they had guns. And after 1945 most Germans said, “We didn’t know that they killed all those people. We didn’t know about Auschwitz.”’",
-          "ru": "«Нацистов было не так много, но у них были ружья. И после 1945 года большинство немцев говорили: «Мы не знали, что они убили всех этих людей. Мы не знали об Освенциме».’"
-        },
-        {
-          "en": "Now Laurie Saunders put her hand up.",
-          "ru": "Теперь Лори Сондерс подняла руку."
+          "en": "We didn’t know about Auschwitz.”’ Now Laurie Saunders put her hand up.",
+          "ru": "Мы не знали об Освенциме». Теперь Лори Сондерс подняла руку."
         },
         {
           "en": "‘I can’t believe that,’ she said.",
-          "ru": "«Я не могу поверить в это», - сказала она."
+          "ru": "«Я не могу в это поверить», — сказала она."
         },
         {
-          "en": "‘I think they knew what happened.’",
-          "ru": "«Я думаю, они знали, что произошло»."
-        },
-        {
-          "en": "Ben was happy that his students were interested.",
-          "ru": "Бен был рад, что его ученики заинтересовались."
+          "en": "‘I think they knew what happened.’ Ben was happy that his students were interested.",
+          "ru": "«Я думаю, они знали, что произошло». Бен был рад, что его ученики проявили интерес."
         },
         {
           "en": "They were not usually interested in history.",
@@ -202,15 +182,11 @@
         },
         {
           "en": "‘Only they know what they knew,’ Ben told Laurie.",
-          "ru": "«Только они знают, что они знали», - сказал Лорри Бен."
+          "ru": "«Только они знают то, что знали», — сказал Бен Лори."
         },
         {
-          "en": "‘And we don’t know why most German people did not try to stop the Nazis.’",
-          "ru": "«И мы не знаем, почему большинство немцев не пытались остановить нацистов»."
-        },
-        {
-          "en": "It was time for lunch.",
-          "ru": "Пришло время обеда."
+          "en": "‘And we don’t know why most German people did not try to stop the Nazis.’ It was time for lunch.",
+          "ru": "«И мы не знаем, почему большинство немцев не пытались остановить нацистов». Настало время обеда."
         },
         {
           "en": "The students left the room quickly.",
@@ -218,163 +194,143 @@
         },
         {
           "en": "David Collins looked over at Laurie.",
-          "ru": "Дэвид Коллинз посмотрел на Лорри."
+          "ru": "Дэвид Коллинз посмотрел на Лори."
         },
         {
           "en": "‘Come on, Laurie,’ he said.",
-          "ru": "«Давай, Лорри», - сказал он."
+          "ru": "— Пойдем, Лори, — сказал он."
         },
         {
-          "en": "‘Let’s go to lunch. I’m hungry.’",
-          "ru": "«Пойдем обедать. Я голоден»."
+          "en": "‘Let’s go to lunch.",
+          "ru": "«Пойдем на обед."
         },
         {
-          "en": "‘I’ll be down in a few minutes, David,’ said Laurie.",
-          "ru": "«Я спущусь через несколько минут, Дэвид», - сказала Лорри."
+          "en": "I’m hungry.’ ‘I’ll be down in a few minutes, David,’ said Laurie.",
+          "ru": "Я голоден. — Я спущусь через несколько минут, Дэвид, — сказал Лори."
         },
         {
           "en": "David went off to lunch.",
-          "ru": "Дэвид пошел обедать."
+          "ru": "Дэвид ушел на обед."
         },
         {
           "en": "There were only a few students left in the room now.",
-          "ru": "В комнате осталось только несколько учеников."
+          "ru": "В комнате осталось всего несколько студентов."
         },
         {
           "en": "Laurie looked up at Mr Ross.",
-          "ru": "Лорри посмотрела на мистера Росса."
+          "ru": "Лори посмотрела на мистера Росса."
         },
         {
           "en": "‘How many people did the Nazis kill?’ Laurie asked her teacher.",
-          "ru": "«Сколько людей убили нацисты?» - спросила Лорри у своего учителя."
+          "ru": "«Сколько людей убили нацисты?» — спросила Лори своего учителя."
         },
         {
-          "en": "‘They killed more than six million Jews. And about four million others.’",
-          "ru": "«Они убили более шести миллионов евреев. И около четырех миллионов других»."
+          "en": "‘They killed more than six million Jews.",
+          "ru": "«Они убили более шести миллионов евреев."
         },
         {
-          "en": "‘But why did they kill them? Were all the Nazis bad people?’",
-          "ru": "«Но почему они их убили? Все ли нацисты были плохими людьми?»"
+          "en": "And about four million others.’ ‘But why did they kill them?",
+          "ru": "И еще около четырех миллионов человек. — Но почему они их убили?"
         },
         {
-          "en": "Mr Ross put his books in his bag.",
-          "ru": "Мистер Росс положил свои книги в сумку."
+          "en": "Were all the Nazis bad people?’ Mr Ross put his books in his bag.",
+          "ru": "Неужели все нацисты были плохими людьми?» Господин Росс положил свои книги в сумку."
         },
         {
           "en": "For about a minute he was quiet.",
-          "ru": "На минуту он молчал."
+          "ru": "Около минуты он молчал."
         },
         {
           "en": "Then he turned to Laurie.",
-          "ru": "Затем он повернулся к Лорри."
+          "ru": "Затем он повернулся к Лори."
         },
         {
           "en": "‘I don’t know, Laurie,’ said Mr Ross.",
-          "ru": "«Я не знаю, Лорри», - сказал мистер Росс."
+          "ru": "«Я не знаю, Лори», — сказал мистер Росс."
         },
         {
-          "en": "‘I can’t answer that question.’",
-          "ru": "«Я не могу ответить на этот вопрос»."
-        },
-        {
-          "en": "A few minutes later, Laurie sat next to David in the school restaurant.",
-          "ru": "Через несколько минут Лорри села рядом с Дэвидом в школьной столовой."
+          "en": "‘I can’t answer that question.’ A few minutes later, Laurie sat next to David in the school restaurant.",
+          "ru": "— Я не могу ответить на этот вопрос. Несколько минут спустя Лори села рядом с Дэвидом в школьном ресторане."
         },
         {
           "en": "‘Look at Robert Billings,’ said David.",
-          "ru": "«Посмотри на Роберта Биллинса», - сказал Дэвид."
+          "ru": "«Посмотрите на Роберта Биллингса», — сказал Дэвид."
         },
         {
-          "en": "‘Nobody wants to sit with him.’",
-          "ru": "«Никто не хочет сидеть с ним»."
-        },
-        {
-          "en": "Robert tried to sit next to two students from Mr Ross’s history lesson.",
-          "ru": "Роберт попытался сесть рядом с двумя учениками из урока истории мистера Росса."
+          "en": "‘Nobody wants to sit with him.’ Robert tried to sit next to two students from Mr Ross’s history lesson.",
+          "ru": "«Никто не хочет сидеть с ним». Роберт попытался сесть рядом с двумя учениками с урока истории мистера Росса."
         },
         {
           "en": "The students stood up and went to another table.",
-          "ru": "Ученики встали и пошли к другому столу."
+          "ru": "Студенты встали и пошли к другому столу."
         },
         {
           "en": "‘Do you think there’s something wrong with him?’ Laurie asked.",
-          "ru": "«Думаешь, с ним что-то не так?» - спросила Лорри."
+          "ru": "– Думаешь, с ним что-то не так? – спросила Лори."
         },
         {
           "en": "‘I don’t know,’ said David.",
-          "ru": "«Не знаю», - сказал Дэвид."
+          "ru": "«Я не знаю», — сказал Дэвид."
         },
         {
-          "en": "‘He’s very strange. But perhaps that’s because he doesn’t have any friends.’",
-          "ru": "«Он очень странный. Но, возможно, это потому что у него нет друзей»."
+          "en": "‘He’s very strange.",
+          "ru": "«Он очень странный."
         },
         {
-          "en": "David began eating again.",
-          "ru": "Дэвид снова начал есть."
+          "en": "But perhaps that’s because he doesn’t have any friends.’ David began eating again.",
+          "ru": "Но, возможно, это потому, что у него нет друзей. Дэвид снова начал есть."
         },
         {
           "en": "Laurie did not eat any of her lunch.",
-          "ru": "Лори не ела ничего из своего обеда."
+          "ru": "Лори не съела ни одного обеда."
         },
         {
           "en": "Her face was very sad.",
-          "ru": "Ее лицо было очень грустным."
+          "ru": "Лицо ее было очень грустным."
         },
         {
           "en": "‘What’s wrong?’ David asked.",
-          "ru": "«Что случилось?» - спросил Дэвид."
+          "ru": "— Что случилось? — спросил Дэвид."
         },
         {
           "en": "‘That film, David,’ Laurie answered.",
-          "ru": "«Этот фильм, Дэвид», - ответила Лори."
+          "ru": "«Этот фильм, Дэвид», — ответила Лори."
         },
         {
-          "en": "‘I thought it was very sad. Did you think it was sad?’",
-          "ru": "«Я думала, что он очень грустный. Ты думаешь, что он грустный?»"
+          "en": "‘I thought it was very sad.",
+          "ru": "«Я подумал, что это очень грустно."
         },
         {
-          "en": "‘Yes, but those things happened a long time ago,’ said David.",
-          "ru": "«Да, но эти вещи произошли очень давно», - сказал Дэвид."
+          "en": "Did you think it was sad?’ ‘Yes, but those things happened a long time ago,’ said David.",
+          "ru": "Ты думаешь, это было грустно? — Да, но все это произошло давным-давно, — сказал Дэвид."
         },
         {
-          "en": "‘You can’t change what happened then.’",
-          "ru": "«Ты не можешь изменить то, что произошло тогда»."
+          "en": "‘You can’t change what happened then.’ ‘But we mustn’t forget that it did happen,’ Laurie said.",
+          "ru": "— Вы не можете изменить то, что произошло тогда. — Но мы не должны забывать, что это действительно произошло, — сказала Лори."
         },
         {
-          "en": "‘But we mustn’t forget that it did happen,’ Laurie said.",
-          "ru": "«Но мы не должны забывать, что это произошло», - сказала Лори."
+          "en": "‘Look at Robert Billings.",
+          "ru": "«Посмотрите на Роберта Биллингса."
         },
         {
-          "en": "‘Look at Robert Billings. Nobody wants to sit with him.’",
-          "ru": "«Посмотри на Роберта Биллинса. Никто не хочет сидеть с ним»."
-        },
-        {
-          "en": "Amy Smith and Brian Amman came over to their table.",
-          "ru": "Ами Смит и Брайан Аман пришли к их столу."
+          "en": "Nobody wants to sit with him.’ Amy Smith and Brian Amman came over to their table.",
+          "ru": "Никто не хочет сидеть с ним. Эми Смит и Брайан Амман подошли к их столу."
         },
         {
           "en": "‘I want to sit here,’ said Amy.",
-          "ru": "«Я хочу сидеть здесь», - сказала Ами."
+          "ru": "«Я хочу посидеть здесь», — сказала Эми."
         },
         {
-          "en": "‘I was here first!’",
-          "ru": "«Я была здесь первой!»"
+          "en": "‘I was here first!’ ‘No, I want to sit here,’ said Brian.",
+          "ru": "— Я был здесь первым! — Нет, я хочу посидеть здесь, — сказал Брайан."
         },
         {
-          "en": "‘No, I want to sit here,’ said Brian.",
-          "ru": "«Нет, я хочу сидеть здесь», - сказал Брайан."
+          "en": "‘I want to talk to David about our football team.",
+          "ru": "«Я хочу поговорить с Дэвидом о нашей футбольной команде."
         },
         {
-          "en": "‘I want to talk to David about our football team. We’re playing Clarkstown on Saturday.’",
-          "ru": "«Я хочу поговорить с Дэвидом о нашей футбольной команде. Мы играем против Кларкстауна в субботу»."
-        },
-        {
-          "en": "‘And I want to talk to Laurie about The Grapevine.’",
-          "ru": "«И я хочу поговорить с Лори о «Виноградной лозе»."
-        },
-        {
-          "en": "David played football for the Gordon High team.",
-          "ru": "Дэвид играл в футбол за команду средней школы Гордона."
+          "en": "We’re playing Clarkstown on Saturday.’ ‘And I want to talk to Laurie about The Grapevine.’ David played football for the Gordon High team.",
+          "ru": "В субботу мы играем в Кларкстауне. — И я хочу поговорить с Лори о «Виноградной лозе». Дэвид играл в футбол за команду школы Гордон."
         },
         {
           "en": "Laurie wrote for the school newspaper.",
@@ -382,7 +338,7 @@
         },
         {
           "en": "It was called The Grapevine.",
-          "ru": "Ее называли «Виноградная лоза»."
+          "ru": "Он назывался «Виноградная лоза»."
         },
         {
           "en": "Laurie laughed.",
@@ -390,7 +346,7 @@
         },
         {
           "en": "‘It’s OK, there are two places,’ she said.",
-          "ru": "«Ладно, здесь два места», - сказала она."
+          "ru": "«Все в порядке, есть два места», — сказала она."
         },
         {
           "en": "Brian and Amy sat down.",
@@ -398,59 +354,51 @@
         },
         {
           "en": "‘Will you win on Saturday?’ Laurie asked.",
-          "ru": "— Ты выиграешь в субботу? — спросила Лори."
+          "ru": "«Выиграете ли вы в субботу?» – спросил Лори."
         },
         {
-          "en": "‘I’m going to write about the game for next week’s Grapevine.’",
-          "ru": "— Я собираюсь написать о матче для следующей недели «Grapevine»."
+          "en": "‘I’m going to write about the game for next week’s Grapevine.’ ‘I don’t know,’ said David.",
+          "ru": "«Я собираюсь написать об игре в Grapevine на следующей неделе». «Я не знаю», — сказал Дэвид."
         },
         {
-          "en": "‘I don’t know,’ said David.",
-          "ru": "— Не знаю, — сказал Дэвид."
+          "en": "‘Our players don’t have much discipline.’ ‘That’s right,’ said Brian.",
+          "ru": "«У наших игроков нет особой дисциплины». «Правильно», — сказал Брайан."
         },
         {
-          "en": "‘Our players don’t have much discipline.’",
-          "ru": "— Наши игроки не очень дисциплинированы."
-        },
-        {
-          "en": "‘That’s right,’ said Brian.",
-          "ru": "— Верно, — сказал Брайан."
-        },
-        {
-          "en": "‘And we don’t have any good new players.’",
-          "ru": "— И у нас нет хороших новых игроков."
-        },
-        {
-          "en": "Later, Amy Smith and Laurie Saunders sat in the office of The Grapevine.",
-          "ru": "Позже, Эми Смит и Лори Сондерс сидели в офисе «Grapevine»."
+          "en": "‘And we don’t have any good new players.’ Later, Amy Smith and Laurie Saunders sat in the office of The Grapevine.",
+          "ru": "«И у нас нет новых хороших игроков». Позже Эми Смит и Лори Сондерс сидели в офисе The Grapevine."
         },
         {
           "en": "‘That was a very sad film,’ Amy said.",
-          "ru": "— Это был очень грустный фильм, — сказала Эми."
+          "ru": "«Это был очень грустный фильм», — сказала Эми."
         },
         {
-          "en": "‘What did David think of it?’",
-          "ru": "— Что думает о нем Дэвид?"
+          "en": "‘What did David think of it?’ ‘David doesn’t think about sad things,’ said Laurie.",
+          "ru": "– Что об этом подумал Дэвид? – Дэвид не думает о грустных вещах, – сказала Лори."
         },
         {
-          "en": "‘David doesn’t think about sad things,’ said Laurie.",
-          "ru": "— Дэвид не думает о грустных вещах, — сказала Лори."
-        },
-        {
-          "en": "‘All he thinks about is football.’",
-          "ru": "— Он думает только о футболе."
-        },
-        {
-          "en": "‘What are you and David going to do next year?’ Amy asked.",
-          "ru": "— Что вы и Дэвид будете делать в следующем году? — спросила Эми."
+          "en": "‘All he thinks about is football.’ ‘What are you and David going to do next year?’ Amy asked.",
+          "ru": "«Все, о чем он думает, это футбол». «Что вы с Дэвидом собираетесь делать в следующем году?» — спросила Эми."
         },
         {
           "en": "‘I don’t know,’ said Laurie.",
-          "ru": "— Не знаю, — сказала Лори."
+          "ru": "— Я не знаю, — сказал Лори."
         },
         {
-          "en": "‘I don’t know what we’ll do when we finish school. Perhaps we’ll go away together. I love David, but I don’t know what is going to happen to us. We’re very young.’",
-          "ru": "— Не знаю, что мы будем делать после окончания школы. Возможно, мы уедем вместе. Я люблю Дэвида, но не знаю, что будет с нами. Мы очень молоды."
+          "en": "‘I don’t know what we’ll do when we finish school.",
+          "ru": "«Я не знаю, что мы будем делать, когда закончим школу."
+        },
+        {
+          "en": "Perhaps we’ll go away together.",
+          "ru": "Возможно, мы уйдем вместе."
+        },
+        {
+          "en": "I love David, but I don’t know what is going to happen to us.",
+          "ru": "Я люблю Дэвида, но не знаю, что с нами будет."
+        },
+        {
+          "en": "We’re very young.’",
+          "ru": "Мы очень молоды»."
         }
       ]
     },
@@ -459,107 +407,287 @@
       "sentences": [
         {
           "en": "That afternoon Ben Ross bought some books about the Nazis.",
-          "ru": "Тем вечером Бен Росс купил несколько книг о нацистах."
+          "ru": "В тот день Бен Росс купил несколько книг о нацистах."
         },
         {
           "en": "They were for his history class.",
-          "ru": "Они были для его истории класса."
+          "ru": "Они были для его урока истории."
         },
         {
           "en": "He wanted his students to understand about life in Germany at the time of the Nazis.",
-          "ru": "Он хотел, чтобы его ученики поняли, как жилось в Германии во времена нацистов."
+          "ru": "Он хотел, чтобы его ученики поняли жизнь в Германии во времена нацистов."
         },
         {
           "en": "When Christy Ross came home she found her husband at the kitchen table.",
-          "ru": "Когда Кристи Росс вернулась домой, она нашла мужа за кухонным столом."
+          "ru": "Когда Кристи Росс вернулась домой, она обнаружила своего мужа за кухонным столом."
         },
         {
-          "en": "'Why are you reading all these books about the Nazis?' Christy asked.",
-          "ru": "«Почему ты читаешь все эти книги о нацистах?» - спросила Кристи."
+          "en": "‘Why are you reading all these books about the Nazis?’ Christy asked.",
+          "ru": "«Почему вы читаете все эти книги о нацистах?» — спросила Кристи."
         },
         {
-          "en": "'One of my students asked me a question about them,' said Ben.",
-          "ru": "«Один из моих учеников задал мне вопрос об этом», - сказал Бен."
+          "en": "‘One of my students asked me a question about them,’ said Ben.",
+          "ru": "«Один из моих студентов задал мне вопрос о них», — сказал Бен."
         },
         {
-          "en": "'And I don’t think they can learn the answer from a book. But I have a plan.'",
-          "ru": "«И я не думаю, что они могут найти ответ в книге. Но у меня есть план»."
+          "en": "‘And I don’t think they can learn the answer from a book.",
+          "ru": "«И я не думаю, что они смогут узнать ответ из книги."
         },
         {
-          "en": "The next morning Ben went to class early.",
-          "ru": "На следующее утро Бен пришел в класс раньше."
+          "en": "But I have a plan.’ The next morning Ben went to class early.",
+          "ru": "Но у меня есть план». На следующее утро Бен рано пошел на занятия."
         },
         {
           "en": "When the students arrived they saw some words at the front of the room.",
-          "ru": "Когда ученики вошли, они увидели несколько слов в передней части комнаты."
+          "ru": "Когда студенты пришли, они увидели в передней части комнаты какие-то слова."
         },
         {
-          "en": "'WINNERS NEED DISCIPLINE,’ somebody read.",
-          "ru": "«Победителям нужна дисциплина», - прочитал кто-то."
+          "en": "‘WINNERS NEED DISCIPLINE,’ somebody read.",
+          "ru": "«ПОБЕДИТЕЛЯМ НУЖНА ДИСЦИПЛИНА», — прочитал кто-то."
         },
         {
-          "en": "'What does that mean?'",
-          "ru": "«Что это значит?»"
+          "en": "‘What does that mean?’ Ben walked over and stood next to David and Brian.",
+          "ru": "«Что это значит?» Бен подошел и встал рядом с Дэвидом и Брайаном."
         },
         {
-          "en": "Ben walked over and stood next to David and Brian.",
-          "ru": "Бен подошел и встал рядом с Дэвидом и Брайаном."
+          "en": "‘You two both play football.",
+          "ru": "«Вы оба играете в футбол."
         },
         {
-          "en": "'You two both play football. You know you need discipline to win.'",
-          "ru": "«Вы оба играете в футбол. Вы знаете, что для победы нужна дисциплина»."
+          "en": "You know you need discipline to win.’ ‘We never win,’ Eric said, and the class laughed.",
+          "ru": "Ты знаешь, что для победы нужна дисциплина». «Мы никогда не побеждаем», — сказал Эрик, и класс засмеялся."
         },
         {
-          "en": "'We never win,’ Eric said, and the class laughed.",
-          "ru": "«Мы никогда не выигрываем», - сказал Эрик, и класс рассмеялся."
-        },
-        {
-          "en": "'Perhaps that’s because you don’t have any discipline,’ Ben said.",
-          "ru": "«Возможно, потому что у вас нет дисциплины», - сказал Бен."
+          "en": "‘Perhaps that’s because you don’t have any discipline,’ Ben said.",
+          "ru": "«Возможно, это потому, что у тебя нет никакой дисциплины», — сказал Бен."
         },
         {
           "en": "The students were all quiet now.",
-          "ru": "Ученики теперь все молчали."
+          "ru": "Студенты теперь все молчали."
         },
         {
           "en": "Ben was surprised to see that they were interested.",
-          "ru": "Бен был удивлен, увидев, что они заинтересованы."
+          "ru": "Бен был удивлен, увидев их интерес."
         },
         {
           "en": "He took his chair and put it at the front of the room.",
-          "ru": "Он взял свое кресло и поставил его в передней части комнаты."
+          "ru": "Он взял свой стул и поставил его в передней части комнаты."
         },
         {
-          "en": "'Discipline starts with how you sit. I don’t want you to sit back in your chairs. You must sit up. Amy, come up here.'",
-          "ru": "«Дисциплина начинается с того, как вы сидите. Я не хочу, чтобы вы сидели глубоко в своих креслах. Вы должны сидеть прямо. Эми, подойди сюда»."
+          "en": "‘Discipline starts with how you sit.",
+          "ru": "«Дисциплина начинается с того, как ты сидишь."
         },
         {
-          "en": "Mr Ross showed Amy how to sit up.",
-          "ru": "Мистер Росс показал Эми, как сидеть прямо."
+          "en": "I don’t want you to sit back in your chairs.",
+          "ru": "Я не хочу, чтобы вы сидели на своих стульях."
+        },
+        {
+          "en": "You must sit up.",
+          "ru": "Вы должны сесть."
+        },
+        {
+          "en": "Amy, come up here.’ Mr Ross showed Amy how to sit up.",
+          "ru": "Эми, подойди сюда. Мистер Росс показал Эми, как сидеть."
         },
         {
           "en": "Other students began to do the same.",
-          "ru": "Другие ученики начали делать то же самое."
+          "ru": "Другие студенты начали делать то же самое."
         },
         {
           "en": "Ben walked round the room.",
-          "ru": "Бен обошел комнату."
+          "ru": "Бен ходил по комнате."
         },
         {
-          "en": "'Look at Robert, everybody,’ said Ben.",
-          "ru": "«Посмотрите на Роберта, все», - сказал Бен."
+          "en": "‘Look at Robert, everybody,’ said Ben.",
+          "ru": "«Все посмотрите на Роберта», — сказал Бен."
         },
         {
-          "en": "'He’s sitting up.'",
-          "ru": "«Он сидит прямо»."
+          "en": "‘He’s sitting up.’",
+          "ru": "«Он сидит»."
         },
         {
-          "en": "That’s very good, Robert.’ Robert looked up at his teacher and smiled. Ben returned to the front of the room. ‘Now I want you all to get up and walk round the room. When I tell you, you must go back to your desks.’ The students stood up and began walking round the room. Ben watched them. Then he said, ‘Go back to your places!’ Everybody ran back to their places. ‘That wasn’t very good!’ said Ben. ‘Next time I want much more discipline.’ The class got up and went back to their places many times. Each time they did it faster. ‘Now there are two more rules,’ Ben told the students. ‘They’re for when you ask or answer a question. The first rule is that you must stand up next to your chairs when you ask or answer a question. The second rule is that you must say ‘Mr Ross’ before you give your answer.’ Mr Ross walked round the room. He stopped at Brad’s desk. ‘Brad, who was the leader of the Nazis?’ Brad did not stand up. ‘I think it was . . .’ ‘Wrong, Brad!’ said Mr Ross. ‘You’re forgetting the rules.’ Ben looked across the room at Robert. ‘Robert, what do we do when we answer a question?’ Robert stood up next to his desk. ‘Mr Ross.’ ‘That’s right,’ Mr Ross said. ‘Thank you, Robert.’ ‘I don’t like this,’ said Brad. ‘That’s because you can’t do it,’ somebody said.",
-          "ru": "«Это очень хорошо, Роберт», — сказал учитель. Роберт посмотрел на учителя и улыбнулся. Бен вернулся к доске. «Теперь я хочу, чтобы все вы встали и обошли класс. Когда я скажу, вы должны вернуться к своим столам». Студенты встали и начали ходить по классу. Бен наблюдал за ними. Затем он сказал: «Вернитесь на свои места!» Все побежали на свои места. «Это было не очень хорошо!» — сказал Бен. «В следующий раз я хочу гораздо больше дисциплины». Класс встал и много раз возвращался на свои места. Каждый раз они делали это быстрее. «Теперь у нас есть еще два правила», — сказал Бен ученикам. «Они действуют, когда вы задаете или отвечаете на вопрос. Первое правило гласит, что вы должны встать рядом со своими стульями, когда задаете или отвечаете на вопрос. Второе правило гласит, что вы должны сказать «Мистер Росс», прежде чем дать свой ответ». Мистер Росс обошел класс. Он остановился у стола Брэда. «Брэд, кто был лидером нацистов?» Брэд не встал. «Я думаю, что это было…». «Неправильно, Брэд!» — сказал Мистер Росс. «Ты забываешь правила». Бен посмотрел через класс на Роберта. «Роберт, что мы делаем, когда отвечаем на вопрос?» Роберт встал рядом со своим столом. «Мистер Росс». «Верно», — сказал Мистер Росс. «Спасибо, Роберт». «Мне это не нравится», — сказал Брэд. «Это потому, что ты не можешь этого сделать», — сказал кто-то."
+          "en": "That’s very good, Robert.’ Robert looked up at his teacher and smiled.",
+          "ru": "Это очень хорошо, Роберт. Роберт посмотрел на своего учителя и улыбнулся."
         },
         {
-          "en": "The others laughed. ‘Brad,’ Mr Ross said, ‘who was the leader of the Nazis?’ Brad stood up slowly and stood next to his desk. ‘Mr Ross, I think it was Adolf Hitler.’ ‘You’re too slow, Brad,’ Mr Ross said. ‘I want everybody to give me their answers quickly. Now, Brad, try again.’ Brad jumped up next to his place. ‘Mr Ross, it was Hitler.’ Mr Ross smiled. ‘That’s better,’ he said. After the lesson the students talked together about it. ‘That was strange!’ said Brian. ‘But I thought it was great!’ ‘I did too,’ said Eric. Amy laughed. ‘Anything is better than history,’ she said. ‘No, don’t laugh,’ said David. ‘This is important. It felt different when we did those things together.’ ‘Why was it important?’ said Brad. ‘Ross asked us questions and we answered them.’ ‘But we were a team!’ said David. ‘Do you remember what Mr Ross said about discipline? I think he was right. We need that discipline for our football team.’ Late that night Ben talked to his wife about his students. ‘Usually they don’t do anything I tell them,’ he said. ‘But they loved the new discipline. I was very surprised.’ ‘Perhaps they thought it was a game,’ said Christy. ‘And they all wanted to be the best in the class.’ ‘I think that’s true,’ Ben told his wife. ‘But the strangest thing was that they wanted me to discipline them. At the end of the lesson they stayed in their places.",
-          "ru": "Другие засмеялись. «Брэд», — сказал мистер Росс, — «кто был лидером нацистов?» Брэд медленно поднялся и встал рядом со своим столом. «Мистер Росс, я думаю, это был Адольф Гитлер». «Ты слишком медленный, Брэд», — сказал мистер Росс. «Я хочу, чтобы все быстро отвечали мне. Теперь, Брэд, попробуй еще раз». Брэд вскочил рядом со своим местом. «Мистер Росс, это был Гитлер». Мистер Росс улыбнулся. «Это лучше», — сказал он. После урока ученики говорили друг с другом об этом. «Это было странно!» — сказал Брайан. «Но я думал, это было здорово!» «Я тоже», — сказал Эрик. Эми рассмеялась. «Любое занятие лучше истории», — сказала она. «Нет, не смейся», — сказал Дэвид. «Это важно. Было по-другому, когда мы делали это вместе». «Почему это было важно?» — спросил Брэд. «Росс задавал нам вопросы, и мы на них отвечали». «Но мы были командой!» — сказал Дэвид. «Вы помните, что говорил мистер Росс о дисциплине? Я думаю, он прав. Нам нужна эта дисциплина для нашей футбольной команды». Позже вечером Бен говорил с женой о своих учениках. «Обычно они ничего не делают, что я им говорю», — сказал он. «Но они любили новую дисциплину. Я был очень удивлен». «Может быть, они думали, что это игра», — сказала Кристи. «И все они хотели быть лучшими в классе». «Я думаю, это правда», — сказал Бен своей жене. «Но самое странное было то, что они хотели, чтобы я дисциплинировал их. В конце урока они остались на своих местах."
+          "en": "Ben returned to the front of the room.",
+          "ru": "Бен вернулся в переднюю часть комнаты."
+        },
+        {
+          "en": "‘Now I want you all to get up and walk round the room.",
+          "ru": "«А теперь я хочу, чтобы вы все встали и прошлись по комнате."
+        },
+        {
+          "en": "When I tell you, you must go back to your desks.’ The students stood up and began walking round the room.",
+          "ru": "Когда я вам скажу, вы должны вернуться к своим партам». Студенты встали и начали ходить по комнате."
+        },
+        {
+          "en": "Ben watched them.",
+          "ru": "Бен наблюдал за ними."
+        },
+        {
+          "en": "Then he said, ‘Go back to your places!’ Everybody ran back to their places.",
+          "ru": "Потом он сказал: «Возвращайтесь на свои места!» Все побежали обратно на свои места."
+        },
+        {
+          "en": "‘That wasn’t very good!’ said Ben.",
+          "ru": "«Это было не очень хорошо!» — сказал Бен."
+        },
+        {
+          "en": "‘Next time I want much more discipline.’ The class got up and went back to their places many times.",
+          "ru": "«В следующий раз я хочу гораздо большей дисциплины». Класс много раз вставал и возвращался на свои места."
+        },
+        {
+          "en": "Each time they did it faster.",
+          "ru": "С каждым разом они делали это быстрее."
+        },
+        {
+          "en": "‘Now there are two more rules,’ Ben told the students.",
+          "ru": "«Теперь есть еще два правила», — сказал Бен студентам."
+        },
+        {
+          "en": "‘They’re for when you ask or answer a question.",
+          "ru": "«Они нужны, когда вы задаете вопрос или отвечаете на него."
+        },
+        {
+          "en": "The first rule is that you must stand up next to your chairs when you ask or answer a question.",
+          "ru": "Первое правило заключается в том, что вы должны вставать рядом со стульями, когда задаете вопрос или отвечаете на него."
+        },
+        {
+          "en": "The second rule is that you must say ‘Mr Ross’ before you give your answer.’ Mr Ross walked round the room.",
+          "ru": "Второе правило заключается в том, что вы должны сказать «мистер Росс», прежде чем дать ответ». Мистер Росс обошел комнату."
+        },
+        {
+          "en": "He stopped at Brad’s desk.",
+          "ru": "Он остановился у стола Брэда."
+        },
+        {
+          "en": "‘Brad, who was the leader of the Nazis?’ Brad did not stand up.",
+          "ru": "«Брэд, кто был лидером нацистов?» Брэд не встал."
+        },
+        {
+          "en": "‘I think it was . . .’ ‘Wrong, Brad!’ said Mr Ross.",
+          "ru": "«Я думаю, что это было… . — Неправильно, Брэд! — сказал мистер Росс."
+        },
+        {
+          "en": "‘You’re forgetting the rules.’ Ben looked across the room at Robert.",
+          "ru": "— Ты забываешь правила, — Бен посмотрел через комнату на Роберта."
+        },
+        {
+          "en": "‘Robert, what do we do when we answer a question?’ Robert stood up next to his desk.",
+          "ru": "«Роберт, что мы делаем, когда отвечаем на вопрос?» Роберт встал рядом со своим столом."
+        },
+        {
+          "en": "‘Mr Ross.’ ‘That’s right,’ Mr Ross said.",
+          "ru": "— Мистер Росс. — Верно, — сказал мистер Росс."
+        },
+        {
+          "en": "‘Thank you, Robert.’ ‘I don’t like this,’ said Brad.",
+          "ru": "— Спасибо, Роберт. — Мне это не нравится, — сказал Брэд."
+        },
+        {
+          "en": "‘That’s because you can’t do it,’ somebody said.",
+          "ru": "«Это потому, что ты не можешь этого сделать», — сказал кто-то."
+        },
+        {
+          "en": "The others laughed.",
+          "ru": "Остальные засмеялись."
+        },
+        {
+          "en": "‘Brad,’ Mr Ross said, ‘who was the leader of the Nazis?’ Brad stood up slowly and stood next to his desk.",
+          "ru": "«Брэд, — спросил мистер Росс, — кто был лидером нацистов?» Брэд медленно встал и встал рядом со своим столом."
+        },
+        {
+          "en": "‘Mr Ross, I think it was Adolf Hitler.’ ‘You’re too slow, Brad,’ Mr Ross said.",
+          "ru": "«Мистер Росс, я думаю, это был Адольф Гитлер». «Вы слишком медлительны, Брэд», — сказал мистер Росс."
+        },
+        {
+          "en": "‘I want everybody to give me their answers quickly.",
+          "ru": "«Я хочу, чтобы все быстро дали мне ответы."
+        },
+        {
+          "en": "Now, Brad, try again.’ Brad jumped up next to his place.",
+          "ru": "А теперь, Брэд, попробуй еще раз. Брэд вскочил рядом со своим местом."
+        },
+        {
+          "en": "‘Mr Ross, it was Hitler.’ Mr Ross smiled.",
+          "ru": "«Г-н Росс, это был Гитлер», — улыбнулся г-н Росс."
+        },
+        {
+          "en": "‘That’s better,’ he said.",
+          "ru": "«Так лучше», — сказал он."
+        },
+        {
+          "en": "After the lesson the students talked together about it.",
+          "ru": "После урока студенты вместе обсудили это."
+        },
+        {
+          "en": "‘That was strange!’ said Brian.",
+          "ru": "«Это было странно!» — сказал Брайан."
+        },
+        {
+          "en": "‘But I thought it was great!’ ‘I did too,’ said Eric.",
+          "ru": "«Но я думал, что это здорово!» «Я тоже», сказал Эрик."
+        },
+        {
+          "en": "Amy laughed.",
+          "ru": "Эми рассмеялась."
+        },
+        {
+          "en": "‘Anything is better than history,’ she said.",
+          "ru": "«Все лучше, чем история», — сказала она."
+        },
+        {
+          "en": "‘No, don’t laugh,’ said David.",
+          "ru": "«Нет, не смейтесь», — сказал Дэвид."
+        },
+        {
+          "en": "‘This is important.",
+          "ru": "«Это важно."
+        },
+        {
+          "en": "It felt different when we did those things together.’ ‘Why was it important?’ said Brad.",
+          "ru": "Когда мы делали это вместе, ощущения были другими. — Почему это было важно? — спросил Брэд."
+        },
+        {
+          "en": "‘Ross asked us questions and we answered them.’ ‘But we were a team!’ said David.",
+          "ru": "«Росс задавал нам вопросы, и мы отвечали на них». «Но мы были командой!» — сказал Дэвид."
+        },
+        {
+          "en": "‘Do you remember what Mr Ross said about discipline?",
+          "ru": "— Помните, что сказал мистер Росс о дисциплине?"
+        },
+        {
+          "en": "I think he was right.",
+          "ru": "Я думаю, он был прав."
+        },
+        {
+          "en": "We need that discipline for our football team.’ Late that night Ben talked to his wife about his students.",
+          "ru": "Нам нужна такая дисциплина для нашей футбольной команды». Поздно вечером Бен разговаривал со своей женой о своих учениках."
+        },
+        {
+          "en": "‘Usually they don’t do anything I tell them,’ he said.",
+          "ru": "«Обычно они не делают ничего, что я им говорю», — сказал он."
+        },
+        {
+          "en": "‘But they loved the new discipline.",
+          "ru": "«Но им понравилась новая дисциплина."
+        },
+        {
+          "en": "I was very surprised.’ ‘Perhaps they thought it was a game,’ said Christy.",
+          "ru": "Я был очень удивлен. — Возможно, они подумали, что это игра, — сказала Кристи."
+        },
+        {
+          "en": "‘And they all wanted to be the best in the class.’ ‘I think that’s true,’ Ben told his wife.",
+          "ru": "«И все они хотели быть лучшими в классе». «Я думаю, это правда», — сказал Бен жене."
+        },
+        {
+          "en": "‘But the strangest thing was that they wanted me to discipline them.",
+          "ru": "«Но самое странное было то, что они хотели, чтобы я их дисциплинировал."
+        },
+        {
+          "en": "At the end of the lesson they stayed in their places.",
+          "ru": "В конце урока они остались на своих местах."
         }
       ]
     },
@@ -572,115 +700,119 @@
         },
         {
           "en": "When he came into the room his students stood up.",
-          "ru": "Когда он вошел в класс, его ученики встали."
+          "ru": "Когда он вошел в комнату, его ученики встали."
         },
         {
           "en": "Ben was surprised- He looked round the room.",
-          "ru": "Бен был удивлен. Он огляделся по сторонам."
+          "ru": "Бен был удивлен. Он оглядел комнату."
         },
         {
           "en": "'What are you doing?' he asked.",
-          "ru": "'Что вы делаете?' - спросил он."
+          "ru": "'Что ты делаешь?' — спросил он."
         },
         {
           "en": "The students looked at him but nobody spoke.",
-          "ru": "Ученики посмотрели на него, но никто не spoke."
+          "ru": "Студенты посмотрели на него, но никто не произнес ни слова."
         },
         {
           "en": "Ben walked to the back of the room.",
-          "ru": "Бен подошел к задней части класса."
+          "ru": "Бен отошел в конец комнаты."
         },
         {
           "en": "'Robert, can you tell me what's happening here?",
-          "ru": "'Роберт, можешь объяснить, что происходит?'"
+          "ru": "— Роберт, ты можешь сказать мне, что здесь происходит?"
         },
         {
           "en": "Robert jumped up next to his desk.",
           "ru": "Роберт вскочил рядом со своим столом."
         },
         {
-          "en": "'Mr Ross, discipline.'",
-          "ru": "'Мистер Росс, дисциплина'."
+          "en": "'Mr Ross, discipline.",
+          "ru": "— Мистер Росс, дисциплинируйте."
         },
         {
           "en": "'Yes, discipline,' said Mr Ross.",
-          "ru": "'Да, дисциплина,' - сказал мистер Росс."
+          "ru": "«Да, дисциплина», — сказал мистер Росс."
         },
         {
           "en": "'But there's something more.",
-          "ru": "'Но здесь есть что-то большее'."
+          "ru": "— Но есть нечто большее."
         },
         {
           "en": "He went back to the front and wrote, 'WE ARE ALL IN THE SAME TEAM' next to 'WINNERS NEED DISCIPLINE'.",
-          "ru": "Он вернулся к доске и написал: 'МЫ ВСЕ В ОДНОЙ КОМАНДЕ' рядом с 'ПОДВИЖНИКИ ТРЕБУЮТ ДИСЦИПЛИНЫ'."
+          "ru": "Он вернулся вперед и написал: «МЫ ВСЕ В ОДНОЙ КОМАНДЕ» рядом с «ПОБЕДИТЕЛЯМ НУЖНА ДИСЦИПЛИНА»."
         },
         {
           "en": "Mr Ross turned back to the class.",
-          "ru": "Мистер Росс обратился к классу."
+          "ru": "Мистер Росс вернулся в класс."
         },
         {
           "en": "'Everybody must believe in those words,' he said.",
-          "ru": "'Каждый должен верить в эти слова,' - сказал он."
+          "ru": "«Все должны верить в эти слова», — сказал он."
         },
         {
           "en": "'Now I want us to say them together.",
-          "ru": "'Теперь я хочу, чтобы мы произнесли их вместе."
+          "ru": "«Теперь я хочу, чтобы мы произнесли их вместе."
         },
         {
-          "en": "Round the room students jumped up and said, 'We're all in the same team. Winners need discipline.'",
-          "ru": "Вокруг класса ученики вскочили и сказали: 'Мы все в одной команде. Победители нуждаются в дисциплине'."
+          "en": "Round the room students jumped up and said, 'We're all in the same team.",
+          "ru": "Студенты по комнате вскочили и сказали: «Мы все в одной команде»."
+        },
+        {
+          "en": "Winners need discipline.",
+          "ru": "Победителям нужна дисциплина."
         },
         {
           "en": "Laurie was the last person to stand up.",
-          "ru": "Лори был последним, кто встал."
+          "ru": "Лори была последней, кто встал."
         },
         {
           "en": "Now all the students stood next to their desks.",
-          "ru": "Теперь все ученики стояли рядом со своими столами."
+          "ru": "Теперь все студенты стояли рядом со своими партами."
         },
         {
           "en": "Mr Ross showed the students a big picture of a wave.",
-          "ru": "Мистер Росс показал ученикам большую картинку волны."
+          "ru": "Г-н Росс показал студентам большую картину волны."
         },
         {
-          "en": "'This is a wave. A wave is something that's always moving.",
-          "ru": "'Это волна. Волны - это то, что всегда движется."
+          "en": "'This is a wave.",
+          "ru": "«Это волна."
+        },
+        {
+          "en": "A wave is something that's always moving.",
+          "ru": "Волна – это то, что всегда движется."
         },
         {
           "en": "We'll call our team the Wave'.",
-          "ru": "Назовем нашу команду Волной'."
+          "ru": "Мы назовем нашу команду «Волна»."
         },
         {
           "en": "Mr Ross looked round the class.",
           "ru": "Мистер Росс оглядел класс."
         },
         {
-          "en": "He saw that his students wanted to hear more about the Wave",
-          "ru": "Он увидел, что его ученики хотят узнать больше о Волне."
-        },
-        {
-          "en": "'This will be our salute,' he said.",
-          "ru": "'Это будет наш привет,' - сказал он."
+          "en": "He saw that his students wanted to hear more about the Wave 'This will be our salute,' he said.",
+          "ru": "Он видел, что его ученики хотят больше узнать о Волне. «Это будет наше приветствие», — сказал он."
         },
         {
           "en": "Ben put his right hand up and moved it up and down.",
-          "ru": "Бен поднял правую руку и двигал ею вверх и вниз."
+          "ru": "Бен поднял правую руку и подвигал ею вверх и вниз."
         },
         {
           "en": "'Look, my hand is a wave in the sea,' he said.",
-          "ru": "'Посмотрите, моя рука - это волна в море,' - сказал он."
+          "ru": "«Смотри, моя рука — волна в море», — сказал он."
         },
         {
           "en": "Then he put his hand on his left arm.",
-          "ru": "Затем он положил руку на левое плечо."
+          "ru": "Затем он положил руку на левую руку."
         },
         {
           "en": "'Class, give our salute,' he said.",
-          "ru": "'Класс, сделайте наш привет,' - сказал он."
+          "ru": "— Класс, отдайте честь, — сказал он."
         },
         {
           "en": "The students gave the salute.",
-          "ru": "Ученики сделали привет."
+          "ru": "Студенты отдали честь."
         },
         {
           "en": "Many did it wrong.",
@@ -688,15 +820,95 @@
         },
         {
           "en": "'Do it again,' said Mr Ross.",
-          "ru": "'Снова,' - сказал мистер Росс."
+          "ru": "«Сделайте это еще раз», — сказал мистер Росс."
         },
         {
           "en": "He showed them the salute again.",
-          "ru": "Он снова показал им привет."
+          "ru": "Он еще раз показал им приветствие."
         },
         {
-          "en": "They all did it again and again. 'Good,' said Mr. Ross. 'Now everybody can do the Wave salute. This is our salute and our salute only. When you see a Wave member, you must salute.’ member, you must salute. Robert, give our salute and say our words.’ Robert jumped up and gave the Wave salute. ‘Mr Ross, we’re all in the same team. Winners need discipline.’ ‘Now everybody together,’ said Mr Ross.  After school that afternoon David spoke to the other members of the football team. ‘We must be more disciplined,’ he said. ‘What are you talking about?’ one player asked. ‘We lose games because we don’t play together,’ said David. ‘We’re not a team.’ ‘I don’t want to lose any more games,’ said another player. ‘Yes, everybody in the school laughs at us,’ said another. ‘We can win,’ said David. ‘We’re playing Clarkstown on Saturday. And we can win.’ ‘But what must we do?’ Eric looked at David. The Wave was something from their history lesson. ‘Tell them,’ said Eric. ‘Tell them about the Wave.’ ‘All I know is that you start with some words,’ said David. ‘And this is the salute",
-          "ru": "Они все снова и снова это делали. «Хорошо», - сказал мистер Росс. «Теперь все могут сделать приветствие Волна. Это наш приветствие, и только наше. Когда вы видите члена Волны, вы должны приветствовать его». член, вы должны приветствовать его. Роберт вскочил и сделал приветствие Волны. «Мистер Росс, мы все в одной команде. Победители нуждаются в дисциплине». «Теперь все вместе», - сказал мистер Росс. После школы того дня Дэвид поговорил с другими членами футбольной команды. «Нам нужно быть более дисциплинированными», - сказал он. «О чем ты говоришь?» - спросил один игрок. «Мы проигрываем игры, потому что не играем вместе», - сказал Дэвид. «Мы не команда». «Я больше не хочу проигрывать игры», - сказал другой игрок. «Да, все в школе над нами смеются», - сказал еще один. «Мы можем выиграть», - сказал Дэвид. «Мы играем против Кларкстауна в субботу. И мы можем выиграть». «Но что нам нужно сделать?» Эрик посмотрел на Дэвида. Волна была чем-то из их урока истории. «Расскажи им», - сказал Эрик. «Расскажи им о Волне». «Все, что я знаю, это то, что вы начинаете с некоторых слов», - сказал Дэвид. «И вот приветствие"
+          "en": "They all did it again and again.",
+          "ru": "Все они делали это снова и снова."
+        },
+        {
+          "en": "'Good,' said Mr. Ross.",
+          "ru": "— Хорошо, — сказал мистер Росс."
+        },
+        {
+          "en": "'Now everybody can do the Wave salute.",
+          "ru": "«Теперь каждый может отдать честь «Волне»."
+        },
+        {
+          "en": "This is our salute and our salute only.",
+          "ru": "Это наше приветствие и только наше приветствие."
+        },
+        {
+          "en": "When you see a Wave member, you must salute.’ member, you must salute.",
+          "ru": "Когда вы видите участника Волны, вы должны отдать ему честь. Участник, вы должны отдать честь."
+        },
+        {
+          "en": "Robert, give our salute and say our words.’ Robert jumped up and gave the Wave salute.",
+          "ru": "Роберт, отдайте честь и произнесите наши слова. Роберт вскочил и отдал честь Волне."
+        },
+        {
+          "en": "‘Mr Ross, we’re all in the same team.",
+          "ru": "«Мистер Росс, мы все в одной команде."
+        },
+        {
+          "en": "Winners need discipline.’ ‘Now everybody together,’ said Mr Ross.",
+          "ru": "Победителям нужна дисциплина. — А теперь все вместе, — сказал мистер Росс."
+        },
+        {
+          "en": "After school that afternoon David spoke to the other members of the football team.",
+          "ru": "В тот же день после школы Дэвид поговорил с другими членами футбольной команды."
+        },
+        {
+          "en": "‘We must be more disciplined,’ he said.",
+          "ru": "«Мы должны быть более дисциплинированными», — сказал он."
+        },
+        {
+          "en": "‘What are you talking about?’ one player asked.",
+          "ru": "«О чем вы говорите?» — спросил один из игроков."
+        },
+        {
+          "en": "‘We lose games because we don’t play together,’ said David.",
+          "ru": "«Мы проигрываем игры, потому что не играем вместе», — сказал Дэвид."
+        },
+        {
+          "en": "‘We’re not a team.’ ‘I don’t want to lose any more games,’ said another player.",
+          "ru": "«Мы не команда». «Я не хочу больше проигрывать», — сказал другой игрок."
+        },
+        {
+          "en": "‘Yes, everybody in the school laughs at us,’ said another.",
+          "ru": "«Да, все в школе над нами смеются», — сказал другой."
+        },
+        {
+          "en": "‘We can win,’ said David.",
+          "ru": "«Мы можем победить», — сказал Дэвид."
+        },
+        {
+          "en": "‘We’re playing Clarkstown on Saturday.",
+          "ru": "«В субботу мы играем с Кларкстауном."
+        },
+        {
+          "en": "And we can win.’ ‘But what must we do?’ Eric looked at David.",
+          "ru": "И мы можем победить. — Но что нам делать? — Эрик посмотрел на Дэвида."
+        },
+        {
+          "en": "The Wave was something from their history lesson.",
+          "ru": "«Волна» была чем-то из их урока истории."
+        },
+        {
+          "en": "‘Tell them,’ said Eric.",
+          "ru": "— Скажи им, — сказал Эрик."
+        },
+        {
+          "en": "‘Tell them about the Wave.’ ‘All I know is that you start with some words,’ said David.",
+          "ru": "— Расскажи им о Волне. — Я знаю только, что ты начинаешь с нескольких слов, — сказал Дэвид."
+        },
+        {
+          "en": "‘And this is the salute",
+          "ru": "«И это приветствие"
         }
       ]
     },
@@ -704,96 +916,160 @@
       "title": "Chapter 4    Members of the Wave",
       "sentences": [
         {
-          "en": "That evening Laurie told her mother and father about her history lesson. Mrs Saunders looked at her daughter. ‘I don’t think I like it, Laurie.’ ‘But we’re learning discipline, Mum. And how to work together. We’re learning to be a team,’ said Laurie. ‘I want you to learn history,’ said Mrs Saunders. ‘You don’t understand, Mum,’ said Laurie. ‘Mr Ross is showing us something important.’ us something important. And we’re not forgetting about history. We’re doing more homework now.’ ‘I think Laurie’s history teacher knows what he’s doing,’ said Mr Saunders. ‘I think it’s good for the students to think about discipline.’ Mrs Saunders said, ‘Too much discipline is dangerous.’  Christy Ross also taught at Gordon High. That night Christy stayed late at the school. When she came home she found her husband with books all round him. ‘How is your experiment going, Dr Frankenstein?’ she asked. ‘Very well,’ said Ben. ‘The students are much more interested in class. And they’re doing their homework.’ Christy laughed. ‘They can’t be the same students I teach!’ ‘I’m very interested in this experiment,’ said Ben. ‘I want to see what will happen next.’ Christy was not happy.",
-          "ru": "Вечером Лори рассказала своей матери и отцу о своей истории уроке. Миссис Сондерс посмотрела на свою дочь. «Я не думаю, что мне это нравится, Лори». «Но мы учимся дисциплине, мама. И как работать вместе. Мы учимся быть командой», - сказала Лори. «Я хочу, чтобы ты училась истории», - сказала миссис Сондерс. «Мама, ты не понимаешь», - сказала Лори. «Мистер Росс показывает нам что-то важное». «Мама, ты не понимаешь», - сказала Лори. «Мистер Росс показывает нам что-то важное». «И мы не забываем о истории. Мы делаем больше домашнего задания». «Я думаю, учитель истории Лори знает, что делает», - сказал мистер Сондерс. «Я думаю, что хорошо для учеников думать о дисциплине». Миссис Сондерс сказала: «Слишком много дисциплины опасно». Кристи Росс также преподавала в школе Гордона. Той ночью Кристи задержалась в школе. Когда она вернулась домой, она нашла своего мужа окруженного книгами. «Как идет твой эксперимент, доктор Франкенштейн?» - спросила она. «Очень хорошо», - сказал Бен. «Ученики гораздо больше заинтересованы в классе. И они делают домашнее задание». Кристи рассмеялась. «Они не могут быть теми же учениками, что и я преподаю!» «Я очень заинтересован в этом эксперименте», - сказал Бен. «Я хочу посмотреть, что будет дальше». Кристи была не счастлива."
+          "en": "That evening Laurie told her mother and father about her history lesson.",
+          "ru": "В тот вечер Лори рассказала матери и отцу об уроке истории."
+        },
+        {
+          "en": "Mrs Saunders looked at her daughter.",
+          "ru": "Миссис Сондерс посмотрела на дочь."
+        },
+        {
+          "en": "‘I don’t think I like it, Laurie.’ ‘But we’re learning discipline, Mum.",
+          "ru": "– Не думаю, что мне это нравится, Лори. – Но мы учимся дисциплине, мама."
+        },
+        {
+          "en": "And how to work together.",
+          "ru": "И как работать вместе."
+        },
+        {
+          "en": "We’re learning to be a team,’ said Laurie.",
+          "ru": "Мы учимся быть командой», — сказала Лори."
+        },
+        {
+          "en": "‘I want you to learn history,’ said Mrs Saunders.",
+          "ru": "«Я хочу, чтобы вы изучали историю», — сказала миссис Сондерс."
+        },
+        {
+          "en": "‘You don’t understand, Mum,’ said Laurie.",
+          "ru": "— Ты не понимаешь, мама, — сказала Лори."
+        },
+        {
+          "en": "‘Mr Ross is showing us something important.’ us something important.",
+          "ru": "«Мистер Росс показывает нам что-то важное». Нам что-то важное."
+        },
+        {
+          "en": "And we’re not forgetting about history.",
+          "ru": "И мы не забываем об истории."
+        },
+        {
+          "en": "We’re doing more homework now.’ ‘I think Laurie’s history teacher knows what he’s doing,’ said Mr Saunders.",
+          "ru": "Сейчас мы делаем больше домашних заданий. — Думаю, учитель истории Лори знает, что делает, — сказал мистер Сондерс."
+        },
+        {
+          "en": "‘I think it’s good for the students to think about discipline.’ Mrs Saunders said, ‘Too much discipline is dangerous.’ Christy Ross also taught at Gordon High.",
+          "ru": "«Я думаю, что ученикам полезно думать о дисциплине». Г-жа Сондерс сказала: «Слишком сильная дисциплина опасна». Кристи Росс также преподавала в школе Гордона."
+        },
+        {
+          "en": "That night Christy stayed late at the school.",
+          "ru": "Той ночью Кристи допоздна задержалась в школе."
+        },
+        {
+          "en": "When she came home she found her husband with books all round him.",
+          "ru": "Вернувшись домой, она обнаружила мужа, окруженного книгами."
+        },
+        {
+          "en": "‘How is your experiment going, Dr Frankenstein?’ she asked.",
+          "ru": "«Как проходит ваш эксперимент, доктор Франкенштейн?» — спросила она."
+        },
+        {
+          "en": "‘Very well,’ said Ben.",
+          "ru": "— Очень хорошо, — сказал Бен."
+        },
+        {
+          "en": "‘The students are much more interested in class.",
+          "ru": "«Учащиеся гораздо больше интересуются занятиями."
+        },
+        {
+          "en": "And they’re doing their homework.’ Christy laughed.",
+          "ru": "И они делают домашнее задание. Кристи засмеялась."
+        },
+        {
+          "en": "‘They can’t be the same students I teach!’ ‘I’m very interested in this experiment,’ said Ben.",
+          "ru": "«Они не могут быть теми же учениками, которых я учу!» «Меня очень интересует этот эксперимент», — сказал Бен."
+        },
+        {
+          "en": "‘I want to see what will happen next.’ Christy was not happy.",
+          "ru": "«Я хочу посмотреть, что будет дальше». Кристи была недовольна."
         },
         {
           "en": "You must always work together.",
-          "ru": "Ты всегда должен работать вместе."
+          "ru": "Вы всегда должны работать вместе."
         },
         {
           "en": "You must never work against any other Wave member.",
-          "ru": "Ты никогда не должен работать против любого другого члена Волны."
+          "ru": "Вы никогда не должны действовать против любого другого участника Волны."
         },
         {
-          "en": "Do you understand?’",
-          "ru": "Понимаешь?"
+          "en": "Do you understand?’ ‘Mr Ross, yes!’ said the class.",
+          "ru": "Вы понимаете? — Мистер Росс, да! — ответил класс."
         },
         {
-          "en": "'Mr Ross, yes!' said the class.",
-          "ru": "— Да, мистер Росс! — сказал класс."
+          "en": "‘Now you go and look for new members,’ said Mr Ross, ‘But every new member must understand our rules.’ Suddenly Robert stood up.",
+          "ru": "«Теперь вы идете и ищете новых членов, — сказал мистер Росс, — но каждый новый член должен понимать наши правила». Внезапно Роберт встал."
         },
         {
-          "en": "‘Now you go and look for new members,’ said Mr Ross, ‘But every new member must understand our rules.’",
-          "ru": "— Теперь идите и ищите новых членов, — сказал мистер Росс, — но каждый новый член должен понимать наши правила."
+          "en": "‘Mr Ross,’ he said.",
+          "ru": "— Мистер Росс, — сказал он."
         },
         {
-          "en": "Suddenly Robert stood up.",
-          "ru": "Внезапно Роберт встал."
+          "en": "‘I think the Wave is great.’ Then Amy stood up.",
+          "ru": "«Я думаю, что Волна великолепна». Затем Эми встала."
         },
         {
-          "en": "'Mr Ross,’ he said. ‘I think the Wave is great.’",
-          "ru": "— Мистер Росс, — сказал он. — Я думаю, что Волна велика."
+          "en": "‘Mr Ross, Robert is right.",
+          "ru": "«Мистер Росс, Роберт прав."
         },
         {
-          "en": "Then Amy stood up.",
-          "ru": "Затем Ами встала."
+          "en": "I feel the same.’ David was pleased.",
+          "ru": "Я чувствую то же самое». Дэвид был доволен."
         },
         {
-          "en": "'Mr Ross, Robert is right. I feel the same.’",
-          "ru": "— Мистер Росс, Роберт прав. Я чувствую то же самое."
+          "en": "He stood up.",
+          "ru": "Он встал."
         },
         {
-          "en": "David was pleased. He stood up.",
-          "ru": "Дэвид был доволен. Он встал."
-        },
-        {
-          "en": "'Mr Ross, we’re now a team.’",
-          "ru": "— Мистер Росс, мы теперь команда."
-        },
-        {
-          "en": "Mr Ross was surprised.",
-          "ru": "Мистер Росс был удивлен."
+          "en": "‘Mr Ross, we’re now a team.’ Mr Ross was surprised.",
+          "ru": "«Мистер Росс, теперь мы команда». Мистер Росс был удивлен."
         },
         {
           "en": "He wanted to stop talking about the Wave.",
-          "ru": "Он хотел прекратить говорить о Волне."
+          "ru": "Он хотел перестать говорить о Волне."
         },
         {
           "en": "He wanted to teach his usual lesson.",
-          "ru": "Он хотел преподавать свой обычный урок."
+          "ru": "Он хотел преподать свой обычный урок."
         },
         {
           "en": "But the students wanted more of the Wave.",
-          "ru": "Но ученики хотели больше Волны."
+          "ru": "Но студенты хотели большего от Волны."
         },
         {
           "en": "‘We’ll give our salute,’ he told the class.",
-          "ru": "— Мы дадим наш салют, — сказал он классу."
+          "ru": "«Мы отдадим честь», — сказал он классу."
         },
         {
-          "en": "‘Then we’ll say our words.’",
-          "ru": "— Затем мы скажем наши слова."
+          "en": "‘Then we’ll say our words.’ ‘We’re all in the same team.",
+          "ru": "— Тогда мы скажем свои слова. — Мы все в одной команде."
         },
         {
-          "en": "'We’re all in the same team. Winners need discipline,’ said the students all together.",
-          "ru": "— Мы все в одной команде. Победители нуждаются в дисциплине, — сказали ученики все вместе."
+          "en": "Winners need discipline,’ said the students all together.",
+          "ru": "Победителям нужна дисциплина», — сказали все вместе студенты."
         },
         {
           "en": "Ben Ross looked at his students in surprise.",
-          "ru": "Бен Росс посмотрел на своих учеников с удивлением."
+          "ru": "Бен Росс удивленно посмотрел на своих учеников."
         },
         {
           "en": "He saw that the Wave was not a game to them.",
-          "ru": "Он увидел, что Волна не была игрой для них."
+          "ru": "Он увидел, что Волна для них не игра."
         },
         {
           "en": "They were the Wave now.",
-          "ru": "Они были Волной."
+          "ru": "Теперь они были Волной."
         },
         {
           "en": "Mr Ross walked round the class and gave each student a yellow card.",
-          "ru": "Мистер Росс обошел класс и дал каждому ученику желтую карточку."
+          "ru": "Мистер Росс обошел класс и вручил каждому ученику желтую карточку."
         }
       ]
     },
@@ -802,111 +1078,203 @@
       "sentences": [
         {
           "en": "At lunch that day all the Wave members sat at the same table.",
-          "ru": "В тот день во время обеда все члены волны сидели за одним столом."
+          "ru": "За обедом в тот день все участники Wave сидели за одним столом."
         },
         {
           "en": "Brian, Brad, Amy, Laurie and David were there.",
-          "ru": "Там были Брайан, Брэд, Эми, Лори и Дэвид."
+          "ru": "Брайан, Брэд, Эми, Лори и Дэвид были там."
         },
         {
           "en": "Robert Billings walked in.",
-          "ru": "Вошел Роберт Биллинс."
+          "ru": "Вошел Роберт Биллингс."
         },
         {
-          "en": "'Robert, come and sit with us,' said David.",
-          "ru": "'Роберт, садись с нами', - сказал Дэвид."
+          "en": "‘Robert, come and sit with us,’ said David.",
+          "ru": "«Роберт, подойди и сядь с нами», — сказал Дэвид."
         },
         {
-          "en": "'We’re all members of the Wave.'",
-          "ru": "«Мы все члены волны»."
+          "en": "‘We’re all members of the Wave.’ Robert gave the Wave salute and came to the table.",
+          "ru": "— Мы все члены «Волны», — Роберт отсалютовал «Волне» и подошел к столу."
         },
         {
-          "en": "Robert gave the Wave salute and came to the table.",
-          "ru": "Роберт сделал приветствие волны и подошел к столу."
+          "en": "Suddenly Laurie said, ‘I think this is all very strange.’ David turned to her.",
+          "ru": "Внезапно Лори сказала: «Я думаю, что все это очень странно». Дэвид повернулся к ней."
         },
         {
-          "en": "Suddenly Laurie said, 'I think this is all very strange.'",
-          "ru": "Внезапно Лори сказала: «Я думаю, что все это очень странно»."
+          "en": "‘What’s strange?’ he asked.",
+          "ru": "«Что странного?» — спросил он."
         },
         {
-          "en": "David turned to her.",
-          "ru": "Дэвид повернулся к ней."
+          "en": "‘All the things we do for the Wave,’ said Laurie.",
+          "ru": "«Все, что мы делаем для Волны», — сказала Лори."
         },
         {
-          "en": "'What’s strange?' he asked.",
-          "ru": "«Что странного?» - спросил он."
+          "en": "‘It’s different,’ Amy told her.",
+          "ru": "«Это другое», — сказала ей Эми."
         },
         {
-          "en": "'All the things we do for the Wave,' said Laurie.",
-          "ru": "«Все, что мы делаем для волны», - сказала Лори."
+          "en": "‘That’s why it feels strange.’ ‘Yes,’ said Brad, ‘we’re all together now.",
+          "ru": "— Вот почему это кажется странным. — Да, — сказал Брэд, — теперь мы все вместе."
         },
         {
-          "en": "'It’s different,' Amy told her.",
-          "ru": "«Это отличается», - сказала ей Эми."
+          "en": "That’s what is great about the Wave.",
+          "ru": "Вот что хорошего в Волне."
         },
         {
-          "en": "'That’s why it feels strange.'",
-          "ru": "«Вот почему это кажется странным»."
+          "en": "We’re all members of the same team.’ ‘Do you think that everybody likes that?’ Laurie asked.",
+          "ru": "Мы все члены одной команды. — Думаешь, всем это нравится? — спросила Лори."
         },
         {
-          "en": "'Yes,' said Brad, 'we’re all together now. That’s what is great about the Wave. We’re all members of the same team.'",
-          "ru": "«Да», - сказал Брэд, - «мы все вместе теперь. Вот что замечательно в волне. Мы все члены одной команды»."
-        },
-        {
-          "en": "'Do you think that everybody likes that?' Laurie asked.",
-          "ru": "«Ты думаешь, что всем это нравится?» - спросила Лори."
-        },
-        {
-          "en": "'Who doesn’t like it?' David asked.",
-          "ru": "«Кто не нравится?» - спросил Дэвид."
+          "en": "‘Who doesn’t like it?’ David asked.",
+          "ru": "«Кому это не нравится?» — спросил Дэвид."
         },
         {
           "en": "Laurie felt her face go red.",
-          "ru": "Лори почувствовала, как ее лицо краснеет."
+          "ru": "Лори почувствовала, как ее лицо покраснело."
         },
         {
-          "en": "'I don’t think I like it,' she said.",
-          "ru": "«Я не думаю, что мне это нравится», - сказала она."
+          "en": "‘I don’t think I like it,’ she said.",
+          "ru": "«Не думаю, что мне это нравится», — сказала она."
         },
         {
-          "en": "Suddenly Brian pulled out his 'Member of the Wave' card.",
-          "ru": "Внезапно Брайан достал свою карточку «Член волны»."
+          "en": "Suddenly Brian pulled out his ‘Member of the Wave’ card.",
+          "ru": "Внезапно Брайан вытащил свою карточку «Член волны»."
         },
         {
-          "en": "'Don’t forget that you are a Wave member, Laurie. You mustn’t break Wave rules.'",
-          "ru": "«Не забывай, что ты член волны, Лори. Ты не должна нарушать правила волны»."
+          "en": "‘Don’t forget that you are a Wave member, Laurie.",
+          "ru": "– Не забывай, что ты участница «Волны», Лори."
         },
         {
-          "en": "'Laurie isn’t breaking any rule,' said David.",
-          "ru": "«Лори не нарушает никаких правил», - сказал Дэвид."
+          "en": "You mustn’t break Wave rules.’ ‘Laurie isn’t breaking any rule,’ said David.",
+          "ru": "Ты не должен нарушать правила Волны. — Лори не нарушает никаких правил, — сказал Дэвид."
         },
         {
-          "en": "'But she mustn’t say bad things about the Wave,' said Robert quickly.",
-          "ru": "«Но она не должна говорить плохо о волне», - быстро сказал Роберт."
+          "en": "‘But she mustn’t say bad things about the Wave,’ said Robert quickly.",
+          "ru": "— Но она не должна говорить плохие вещи о «Волне», — быстро сказал Роберт."
         },
         {
           "en": "The others looked at Robert.",
-          "ru": "Другие посмотрели на Роберта."
+          "ru": "Остальные посмотрели на Роберта."
         },
         {
           "en": "Robert did not usually say anything.",
-          "ru": "Роберт обычно не говорил."
+          "ru": "Роберт обычно ничего не говорил."
         },
         {
           "en": "Laurie smiled.",
           "ru": "Лори улыбнулась."
         },
         {
-          "en": "'I’m happy that you’re sitting with us, Robert,' she said.",
-          "ru": "«Я рада, что ты сидишь с нами, Роберт», - сказала она."
+          "en": "‘I’m happy that you’re sitting with us, Robert,’ she said.",
+          "ru": "«Я рада, что ты сидишь с нами, Роберт», — сказала она."
         },
         {
-          "en": "'That’s one good thing about the Wave. Now we’re all in the same team.'",
-          "ru": "«Это одна хорошая вещь в волне. Теперь мы все в одной команде»."
+          "en": "‘That’s one good thing about the Wave.",
+          "ru": "«Это одна хорошая вещь о Волне."
         },
         {
-          "en": "Ben Ross was very surprised. ‘And my history students are working very well,’ he told Christy. ‘They want to say the Wave words and give the Wave salute in every lesson. But they do more homework than they did before.’ ‘I hear that the football team are all members now,’ said Christy. ‘But do you think that the Wave is good for the students? Are they learning anything?’ ‘Christy, the Wave is an experiment,’ said Ben. ‘There was no discipline in this school before I started it. Now I tell the students to do something and they do it. I think this new discipline is good for them.’ Laurie sat on a desk in The Grapevine office. Other students sat on desks near her. ‘It’s always the same with this newspaper,’ said Laurie. ‘Everybody wants to see their names in The Grapevine. But nobody wants to do the work. Alex, where’s your story about music?’ ‘Don’t forget that you are a Wave member, Laurie. You mustn’t break Wave rules.’ ‘What story?’ said Alex. ‘Oh yes, I remember. I’ll do it next week.’ ‘Alex, you need discipline to write for a newspaper!’ said Laurie. ‘We must work as a team. I want your story tomorrow.’ Alex laughed. ‘Are you a member of the Wave?’ he asked. ‘I’m in Mr Ross’s class,’ said Laurie. ‘Everybody in our class is a member.’ ‘Everybody in the school is talking about the Wave,’ said Alex. ‘Write a story about it.’ Laurie looked at the others. ‘Yes. Perhaps I will.’",
-          "ru": "Бен Росс был очень удивлен. «И мои ученики по истории работают очень хорошо», - сказал он Кристи. «Они хотят произносить слова «Волна» и делать приветствие «Волны» на каждом уроке. Но они делают больше домашнего задания, чем раньше». «Я слышал, что в команду футболистов входят все члены», - сказала Кристи. «Но вы думаете, что «Волна» полезна для учеников? Учат ли они что-нибудь?» «Кристи, «Волна» - это эксперимент», - сказал Бен. «В этой школе раньше не было дисциплины, пока я не начал ее. Теперь я говорю ученикам делать что-то, и они это делают. Я думаю, что эта новая дисциплина полезна для них». Лори сидела на столе в редакции «Виноградной лозы». Рядом с ней сидели другие ученики. «Всегда так бывает с этой газетой», - сказала Лори. «Все хотят видеть свои имена в «Виноградной лозе». Но никто не хочет работать. Алекс, где твоя статья о музыке?» «Не забывай, что ты член «Волны», Лори. Ты не должна нарушать правила «Волны». «Какая статья?» - сказал Алекс. «Ах да, я помню. Я сделаю это на следующей неделе». «Алекс, тебе нужна дисциплина, чтобы писать для газеты!» - сказала Лори. «Мы должны работать в команде. Я хочу твою статью завтра». Алекс рассмеялся. «Ты член «Волны»?» - спросил он. «Я у мистера Росса на уроке», - сказала Лори. «Все в нашем классе - члены». «Все в школе говорят о «Волне», - сказал Алекс. «Напиши статью об этом». Лори посмотрела на других. «Да. Возможно, я напишу»."
+          "en": "Now we’re all in the same team.’",
+          "ru": "Теперь мы все в одной команде»."
+        },
+        {
+          "en": "Ben Ross was very surprised.",
+          "ru": "Бен Росс был очень удивлен."
+        },
+        {
+          "en": "‘And my history students are working very well,’ he told Christy.",
+          "ru": "«И мои студенты-историки работают очень хорошо», — сказал он Кристи."
+        },
+        {
+          "en": "‘They want to say the Wave words and give the Wave salute in every lesson.",
+          "ru": "«Они хотят произносить слова Волны и отдавать честь Волне на каждом уроке."
+        },
+        {
+          "en": "But they do more homework than they did before.’ ‘I hear that the football team are all members now,’ said Christy.",
+          "ru": "Но они делают больше домашней работы, чем раньше. — Я слышал, что вся футбольная команда теперь состоит из членов, — сказала Кристи."
+        },
+        {
+          "en": "‘But do you think that the Wave is good for the students?",
+          "ru": "— Но ты думаешь, что Волна полезна для студентов?"
+        },
+        {
+          "en": "Are they learning anything?’ ‘Christy, the Wave is an experiment,’ said Ben.",
+          "ru": "Они чему-нибудь учатся? — Кристи, «Волна» — это эксперимент, — сказал Бен."
+        },
+        {
+          "en": "‘There was no discipline in this school before I started it.",
+          "ru": "«До того, как я открыл ее, в этой школе не было никакой дисциплины."
+        },
+        {
+          "en": "Now I tell the students to do something and they do it.",
+          "ru": "Теперь я говорю ученикам что-то сделать, и они это делают."
+        },
+        {
+          "en": "I think this new discipline is good for them.’ Laurie sat on a desk in The Grapevine office.",
+          "ru": "Думаю, эта новая дисциплина им пойдет на пользу. Лори сидела за столом в офисе «Грейпвайн»."
+        },
+        {
+          "en": "Other students sat on desks near her.",
+          "ru": "Другие студенты сидели за партами рядом с ней."
+        },
+        {
+          "en": "‘It’s always the same with this newspaper,’ said Laurie.",
+          "ru": "«С этой газетой всегда то же самое», — сказал Лори."
+        },
+        {
+          "en": "‘Everybody wants to see their names in The Grapevine.",
+          "ru": "«Все хотят видеть свои имена в The Grapevine."
+        },
+        {
+          "en": "But nobody wants to do the work.",
+          "ru": "Но никто не хочет работать."
+        },
+        {
+          "en": "Alex, where’s your story about music?’ ‘Don’t forget that you are a Wave member, Laurie.",
+          "ru": "Алекс, а где твой рассказ о музыке? — Не забывай, что ты участница «Волны», Лори."
+        },
+        {
+          "en": "You mustn’t break Wave rules.’ ‘What story?’ said Alex.",
+          "ru": "Ты не должен нарушать правила Волны. — Что за история? — спросил Алекс."
+        },
+        {
+          "en": "‘Oh yes, I remember.",
+          "ru": "«О да, я помню."
+        },
+        {
+          "en": "I’ll do it next week.’ ‘Alex, you need discipline to write for a newspaper!’ said Laurie.",
+          "ru": "Я сделаю это на следующей неделе. — Алекс, чтобы писать для газеты, нужна дисциплина! — сказала Лори."
+        },
+        {
+          "en": "‘We must work as a team.",
+          "ru": "«Мы должны работать как команда."
+        },
+        {
+          "en": "I want your story tomorrow.’ Alex laughed.",
+          "ru": "Мне нужна твоя история завтра. Алекс рассмеялся."
+        },
+        {
+          "en": "‘Are you a member of the Wave?’ he asked.",
+          "ru": "— Вы член Волны? — спросил он."
+        },
+        {
+          "en": "‘I’m in Mr Ross’s class,’ said Laurie.",
+          "ru": "«Я учусь в классе мистера Росса», — сказала Лори."
+        },
+        {
+          "en": "‘Everybody in our class is a member.’ ‘Everybody in the school is talking about the Wave,’ said Alex.",
+          "ru": "«Все в нашем классе — члены». «Все в школе говорят о Волне», — сказал Алекс."
+        },
+        {
+          "en": "‘Write a story about it.’ Laurie looked at the others.",
+          "ru": "— Напишите об этом рассказ. Лори посмотрела на остальных."
+        },
+        {
+          "en": "‘Yes.",
+          "ru": "'Да."
+        },
+        {
+          "en": "Perhaps I will.’",
+          "ru": "Возможно, так и сделаю."
         }
       ]
     },
@@ -915,7 +1283,7 @@
       "sentences": [
         {
           "en": "The next morning Laurie Saunders went to The Grapevine office.",
-          "ru": "На следующее утро Лори Сондерс отправилась в редакцию газеты «Виноградная Лоза»."
+          "ru": "На следующее утро Лори Сондерс отправилась в офис «Грейпвайн»."
         },
         {
           "en": "When she opened the door, she found a letter on the floor.",
@@ -923,7 +1291,7 @@
         },
         {
           "en": "The letter had her name on the front.",
-          "ru": "На конверте было написано её имя."
+          "ru": "На лицевой стороне письма было ее имя."
         },
         {
           "en": "Laurie closed the door and read the letter.",
@@ -931,31 +1299,31 @@
         },
         {
           "en": "Dear Laurie I am a student here at Gordon High.",
-          "ru": "«Дорогая Лори, я ученик школы Гордона."
+          "ru": "Дорогая Лори, я учусь в школе Гордон Хай."
         },
         {
           "en": "Three days ago my friends and I heard about this thing called the Wave.",
-          "ru": "Три дня назад мои друзья и я услышали о такой вещи, как «Волна»."
+          "ru": "Три дня назад мы с друзьями услышали об этой штуке под названием Волна."
         },
         {
           "en": "We went to Mr Ross’s lesson to see what it was.",
-          "ru": "Мы пошли на урок к мистеру Россу, чтобы узнать, что это такое."
+          "ru": "Мы пошли на урок мистера Росса, чтобы посмотреть, что это такое."
         },
         {
           "en": "Mr Ross told us about the Wave rules and the Wave words.",
-          "ru": "Мистер Росс рассказал нам о правилах «Волны» и словах «Волны»."
+          "ru": "Господин Росс рассказал нам о правилах Волны и словах Волны."
         },
         {
           "en": "Some of my friends thought the Wave was great.",
-          "ru": "Некоторые мои друзья считали «Волну» замечательной."
+          "ru": "Некоторые из моих друзей считали «Волну» великолепной."
         },
         {
           "en": "But I did not want to be a member.",
-          "ru": "Но я не хотела быть её членом."
+          "ru": "Но я не хотел быть членом."
         },
         {
           "en": "The letter had her name on the front.",
-          "ru": "На конверте было написано её имя."
+          "ru": "На лицевой стороне письма было ее имя."
         },
         {
           "en": "Laurie closed the door and read the letter.",
@@ -963,43 +1331,43 @@
         },
         {
           "en": "When the class ended we started to leave.",
-          "ru": "Когда закончился урок, мы начали уходить."
+          "ru": "Когда урок закончился, мы начали расходиться."
         },
         {
           "en": "But a boy from Mr Ross’s class stopped me.",
-          "ru": "Но мальчик из класса мистера Росса остановил меня."
+          "ru": "Но меня остановил мальчик из класса мистера Росса."
         },
         {
-          "en": "'Do you want to be members of the Wave?' he asked.",
-          "ru": "«Хочешь быть членом «Волны»?», - спросил он."
+          "en": "‘Do you want to be members of the Wave?’ he asked.",
+          "ru": "«Вы хотите стать членами Волны?» — спросил он."
         },
         {
-          "en": "'No, I don’t want to be a member,' I said.",
-          "ru": "«Нет, я не хочу быть членом», - ответила я."
+          "en": "‘No, I don’t want to be a member,’ I said.",
+          "ru": "«Нет, я не хочу быть членом», — сказал я."
         },
         {
-          "en": "'But the Wave is great,' the boy said to me.",
-          "ru": "«Но «Волна» замечательна», - сказал мне мальчик."
+          "en": "‘But the Wave is great,’ the boy said to me.",
+          "ru": "«Но Волна великолепна», — сказал мне мальчик."
         },
         {
-          "en": "'Everybody wants to be a member! Do you want to lose all your friends?'",
-          "ru": "«Все хотят быть её членами! Не хочешь ли ты потерять всех своих друзей?»"
+          "en": "‘Everybody wants to be a member!",
+          "ru": "«Все хотят быть членами!»"
         },
         {
-          "en": "'I’m sorry,' I said again, 'but I don’t want to be a member.'",
-          "ru": "«Извини», - снова сказала я, «но я не хочу быть членом»."
+          "en": "Do you want to lose all your friends?’ ‘I’m sorry,’ I said again, ‘but I don’t want to be a member.’ The boy was very angry.",
+          "ru": "Ты хочешь потерять всех своих друзей?» «Мне очень жаль, — повторил я, — но я не хочу быть членом». Мальчик был очень зол."
         },
         {
-          "en": "The boy was very angry.",
-          "ru": "Мальчик был очень рассержен."
+          "en": "‘Soon it will be too late,’ he said.",
+          "ru": "«Скоро будет слишком поздно», — сказал он."
         },
         {
-          "en": "'Soon it will be too late,' he said.",
-          "ru": "«Скоро будет слишком поздно», - сказал он."
+          "en": "Too late for what?",
+          "ru": "Слишком поздно для чего?"
         },
         {
-          "en": "Too late for what? That’s what I want to know.",
-          "ru": "Слишком поздно для чего? Вот что я хочу знать."
+          "en": "That’s what I want to know.",
+          "ru": "Вот что я хочу знать."
         },
         {
           "en": "There was no name at the bottom of the letter.",
@@ -1014,192 +1382,180 @@
           "ru": "Лори показала ему письмо."
         },
         {
-          "en": "'Look at this! Look what the Wave is doing to this school,' she said",
-          "ru": "«Посмотри на это! Посмотри, что «Волна» делает с этой школой», - сказала она."
+          "en": "‘Look at this!",
+          "ru": "«Посмотрите на это!"
         },
         {
-          "en": "This student is afraid of the Wave.",
-          "ru": "Этот ученик боится «Волны»."
+          "en": "Look what the Wave is doing to this school,’ she said This student is afraid of the Wave.",
+          "ru": "Посмотрите, что Волна делает с этой школой», — сказала она. Этот ученик боится Волны."
         },
         {
           "en": "He didn’t want to write his name on the letter.",
-          "ru": "Он не хотел писать своё имя в письме."
+          "ru": "Он не хотел писать свое имя в письме."
         },
         {
-          "en": "We must do something.”",
-          "ru": "«Нам нужно что-то сделать», — сказал Алекс."
+          "en": "We must do something.’ There is a big Wave rally this afternoon,’ said Alex.",
+          "ru": "Мы должны что-то сделать». Сегодня днем ​​состоится большой митинг «Волны», — сказал Алекс."
         },
         {
-          "en": "There is a big Wave rally this afternoon,” said Alex.",
-          "ru": "«Сегодня вечером большой митинг «Волны», — сказал Алекс."
-        },
-        {
-          "en": "All the Wave members are going.”",
-          "ru": "«Все члены «Волны» пойдут»."
-        },
-        {
-          "en": "Suddenly Laurie heard a noise.",
-          "ru": "Внезапно Лори услышала шум."
+          "en": "‘All the Wave members are going.’ Suddenly Laurie heard a noise.",
+          "ru": "— Все участники Волны уходят. Внезапно Лори услышала шум."
         },
         {
           "en": "It came from outside the door.",
-          "ru": "Он доносился из-за двери."
+          "ru": "Оно пришло из-за двери."
         },
         {
           "en": "She ran out and saw that there was a fight between two boys.",
-          "ru": "Она выбежала и увидела, что происходит драка между двумя мальчиками."
+          "ru": "Она выбежала и увидела, что между двумя мальчиками произошла драка."
         },
         {
           "en": "One of the fighters was Brian Amman!",
-          "ru": "Одним из драчунов был Брайан Амман!"
+          "ru": "Одним из бойцов был Брайан Амман!"
         },
         {
           "en": "A teacher ran and stopped the fight.",
-          "ru": "Учитель бросился и остановил драку."
+          "ru": "Учитель подбежал и остановил драку."
         },
         {
-          "en": "'I’m taking you two to Principal Owens,’ he said.",
-          "ru": "«Я отведу вас двоих к директору Оуэнсу», — сказал он."
+          "en": "‘I’m taking you two to Principal Owens,’ he said.",
+          "ru": "– Я отвезу вас двоих к директору Оуэнсу, – сказал он."
         },
         {
           "en": "Brian turned to the other students, and gave them the Wave salute.",
-          "ru": "Брайан повернулся к другим ученикам и сделал им приветствие «Волны»."
+          "ru": "Брайан повернулся к другим студентам и отдал им честь «Волна»."
         },
         {
-          "en": "'We’re all in the same team. Winners need discipline!’ he said.",
-          "ru": "«Мы все в одной команде. Победители нуждаются в дисциплине!» — сказал он."
+          "en": "‘We’re all in the same team.",
+          "ru": "«Мы все в одной команде."
         },
         {
-          "en": "'Did you see that?’ Laurie turned to find David next to her.",
-          "ru": "«Ты видел это?» Лори повернулась и увидела рядом с собой Дэвида."
+          "en": "Winners need discipline!’ he said.",
+          "ru": "Победителям нужна дисциплина!» — сказал он."
         },
         {
-          "en": "'Was that fight about the Wave?’ she asked.",
-          "ru": "«Это было из-за «Волны»?» — спросила она."
+          "en": "‘Did you see that?’ Laurie turned to find David next to her.",
+          "ru": "– Ты это видел? Лори повернулась и обнаружила рядом с собой Дэвида."
         },
         {
-          "en": "'No, it was more than that,’ said David.",
-          "ru": "«Нет, это было больше, чем просто это», — сказал Дэвид."
+          "en": "‘Was that fight about the Wave?’ she asked.",
+          "ru": "— Это была драка из-за Волны? — спросила она."
+        },
+        {
+          "en": "‘No, it was more than that,’ said David.",
+          "ru": "«Нет, дело было не только в этом», — сказал Дэвид."
         },
         {
           "en": "The other boy is called Deutsch.",
-          "ru": "Другой мальчик по имени Деуш."
+          "ru": "Другого мальчика зовут Дойч."
         },
         {
-          "en": "We don’t like him because he doesn’t help the others in the team.’",
-          "ru": "Нам он не нравится, потому что он не помогает другим в команде»."
+          "en": "We don’t like him because he doesn’t help the others in the team.’ ‘But why did Brian say the Wave words?’ ‘Because he believes in those words.",
+          "ru": "Нам он не нравится, потому что он не помогает другим членам команды. — Но почему Брайан произнес слова Волны? — Потому что он верит в эти слова."
         },
         {
-          "en": "'But why did Brian say the Wave words?’",
-          "ru": "«Но почему Брайан произнес слова «Волны»?»"
+          "en": "We all do.’ said David.",
+          "ru": "Мы все так делаем, — сказал Дэвид."
         },
         {
-          "en": "'Because he believes in those words. We all do.’ said David.",
-          "ru": "«Потому что он верит в эти слова. Мы все верим», — сказал Дэвид."
+          "en": "‘What about the other boy?’ asked Laurie.",
+          "ru": "– А как насчет другого мальчика? – спросил Лори."
         },
         {
-          "en": "'What about the other boy?’ asked Laurie.",
-          "ru": "«А что с другим мальчиком?» — спросила Лори."
-        },
-        {
-          "en": "'Is he in the Wave?’",
-          "ru": "«Он в «Волне»?"
-        },
-        {
-          "en": "Laurie ran out and saw that there was a fight between two boys.",
-          "ru": "Лори выбежала и увидела, что происходит драка между двумя мальчиками."
+          "en": "‘Is he in the Wave?’ Laurie ran out and saw that there was a fight between two boys.",
+          "ru": "— Он в Волне? Лори выбежала и увидела, что между двумя мальчиками произошла драка."
         },
         {
           "en": "One of the fighters was Brian Amman!",
-          "ru": "Одним из драчунов был Брайан Амман!"
+          "ru": "Одним из бойцов был Брайан Амман!"
         },
         {
-          "en": "'No,’ said David.",
-          "ru": "«Нет», — сказал Дэвид."
+          "en": "‘No,’ said David.",
+          "ru": "— Нет, — сказал Дэвид."
         },
         {
-          "en": "'Deutsch doesn’t believe in the team or the Wave. He only believes in Deutsch.’",
-          "ru": "«Деуш не верит в команду или «Волну». Он верит только в себя»."
+          "en": "‘Deutsch doesn’t believe in the team or the Wave.",
+          "ru": "«Дойч не верит ни в команду, ни в Волну."
         },
         {
-          "en": "Laurie did not say anything.",
-          "ru": "Лори ничего не сказала."
+          "en": "He only believes in Deutsch.’ Laurie did not say anything.",
+          "ru": "Он верит только в немецкий язык. Лори ничего не ответил."
         },
         {
           "en": "David looked at his watch.",
           "ru": "Дэвид посмотрел на часы."
         },
         {
-          "en": "'It’s time for the Wave rally.”",
-          "ru": "«Время для митинга «Волны»."
+          "en": "‘It’s time for the Wave rally.",
+          "ru": "«Пришло время митинга «Волна»."
         },
         {
-          "en": "Come on!’",
-          "ru": "«Давай!»"
-        },
-        {
-          "en": "Laurie looked away.",
-          "ru": "— сказал Лори, отвернувшись."
+          "en": "Come on!’ Laurie looked away.",
+          "ru": "Давай! Лори отвела взгляд."
         },
         {
           "en": "‘I’m not going, David,’ she said.",
-          "ru": "— «Я не пойду, Дэвид», — ответила она."
+          "ru": "«Я не пойду, Дэвид», — сказала она."
         },
         {
-          "en": "‘What?’",
-          "ru": "— «Что?»"
+          "en": "‘What?’ David was surprised and angry.",
+          "ru": "– Что? – Дэвид был удивлен и рассержен."
         },
         {
-          "en": "David was surprised and angry.",
-          "ru": "— Дэвид был удивлен и рассержен."
+          "en": "‘Why not?’ ‘Because I don’t want to.’ ‘Laurie, this is a very important rally,’ David said.",
+          "ru": "— Почему бы и нет? — Потому что я не хочу. — Лори, это очень важный розыгрыш, — сказал Дэвид."
         },
         {
-          "en": "‘Why not?’",
-          "ru": "— «Почему?»"
+          "en": "‘All the new members of the Wave are going to be there.’ ‘David, I don’t like what’s happening with the Wave.",
+          "ru": "«Там будут все новые члены Волны». «Дэвид, мне не нравится то, что происходит с Волной."
         },
         {
-          "en": "‘Because I don’t want to.’",
-          "ru": "— «Потому что не хочу»"
-        },
-        {
-          "en": "‘Laurie, this is a very important rally,’ David said.",
-          "ru": "— «Лори, это очень важный митинг, — сказал Дэвид."
-        },
-        {
-          "en": "‘All the new members of the Wave are going to be there.’",
-          "ru": "— Все новые члены Волны будут там»"
-        },
-        {
-          "en": "‘David, I don’t like what’s happening with the Wave. I don’t like what it’s doing to this school.’",
-          "ru": "— «Дэвид, мне не нравится, что происходит с Волной. Мне не нравится, что она делает с нашей школой»"
-        },
-        {
-          "en": "Now David was very angry.",
-          "ru": "Теперь Дэвид был очень зол."
+          "en": "I don’t like what it’s doing to this school.’ Now David was very angry.",
+          "ru": "Мне не нравится то, что они делают с этой школой». Теперь Дэвид был очень зол."
         },
         {
           "en": "‘The Wave is doing great things for Gordon High,’ he said.",
-          "ru": "— «Волна делает замечательные вещи для Гордон Хай», — сказал он."
+          "ru": "«Волна делает великие дела для школы Гордон», — сказал он."
         },
         {
-          "en": "‘Now everybody is on the same team. Perhaps that’s why you don’t like it. Before, you were the best student in the class. You always knew the answers. Now we all work for the team. And you don’t like it!’",
-          "ru": "— «Теперь все мы в одной команде. Возможно, именно поэтому тебе это не нравится. Раньше ты была лучшей ученицей в классе. Ты всегда знала ответы. Теперь мы все работаем на команду. И тебе это не нравится!»"
+          "en": "‘Now everybody is on the same team.",
+          "ru": "«Теперь все в одной команде."
         },
         {
-          "en": "‘David! That’s not true and you know it!’ said Laurie angrily.",
-          "ru": "— «Дэвид! Это неправда, и ты это знаешь!» — гневно сказала Лори."
+          "en": "Perhaps that’s why you don’t like it.",
+          "ru": "Возможно, именно поэтому вам это не нравится."
         },
         {
-          "en": "‘You’re wrong about the Wave. And you’re wrong about me!’",
-          "ru": "— «Ты ошибаешься насчет Волны. И ты ошибаешься обо мне!»"
+          "en": "Before, you were the best student in the class.",
+          "ru": "Раньше ты был лучшим учеником в классе."
         },
         {
-          "en": "David turned and walked away.",
-          "ru": "Дэвид повернулся и ушел."
+          "en": "You always knew the answers.",
+          "ru": "Ты всегда знал ответы."
+        },
+        {
+          "en": "Now we all work for the team.",
+          "ru": "Теперь мы все работаем на команду."
+        },
+        {
+          "en": "And you don’t like it!’ ‘David!",
+          "ru": "И тебе это не нравится! — Дэвид!"
+        },
+        {
+          "en": "That’s not true and you know it!’ said Laurie angrily.",
+          "ru": "Это неправда, и ты это знаешь! — сердито сказала Лори."
+        },
+        {
+          "en": "‘You’re wrong about the Wave.",
+          "ru": "— Ты ошибаешься насчет Волны."
+        },
+        {
+          "en": "And you’re wrong about me!’ David turned and walked away.",
+          "ru": "И ты ошибаешься насчет меня! Дэвид повернулся и пошел прочь."
         },
         {
           "en": "Laurie watched him and felt very sad.",
-          "ru": "Лори смотрела ему вслед и чувствовала себя очень грустно."
+          "ru": "Лори смотрела на него, и ей было очень грустно."
         },
         {
           "en": "She loved David very much.",
@@ -1207,7 +1563,7 @@
         },
         {
           "en": "Was this the end between them?",
-          "ru": "Это конец между ними?"
+          "ru": "Был ли это конец между ними?"
         }
       ]
     },
@@ -1216,15 +1572,15 @@
       "sentences": [
         {
           "en": "The next week Laurie did not have lunch with David or go out with him.",
-          "ru": "На следующей неделе Лори не обедала с Дэвидом и не выходила с ним."
+          "ru": "На следующей неделе Лори не обедала с Дэвидом и не гуляла с ним."
         },
         {
           "en": "She worked on The Grapevine all week.",
-          "ru": "Она всю неделю работала над «Виноградной лозой»."
+          "ru": "Всю неделю она работала над «Виноградной лозой»."
         },
         {
           "en": "She was surprised that Amy did not come to the office.",
-          "ru": "Она удивилась, что Эми не пришла в офис."
+          "ru": "Она была удивлена, что Эми не пришла в офис."
         },
         {
           "en": "But Laurie knew that her friend believed in the Wave.",
@@ -1232,15 +1588,11 @@
         },
         {
           "en": "‘Amy doesn’t know what we know,’ Laurie told Alex.",
-          "ru": "«Эми не знает, что мы знаем», — сказала Лори Алексу."
+          "ru": "«Эми не знает того, что знаем мы», — сказала Лори Алексу."
         },
         {
-          "en": "‘We must tell her all the bad things about the Wave.’",
-          "ru": "«Мы должны рассказать ей обо всех плохих вещах о Волне»."
-        },
-        {
-          "en": "On Saturday Laurie went to the football game between Gordon High and Clarkstown school.",
-          "ru": "В субботу Лори пошла на футбольный матч между школами Гордон Хай и Кларкстаун."
+          "en": "‘We must tell her all the bad things about the Wave.’ On Saturday Laurie went to the football game between Gordon High and Clarkstown school.",
+          "ru": "«Мы должны рассказать ей все плохое о «Волне». В субботу Лори пошла на футбольный матч между школой Гордон Хай и школой Кларкстаун."
         },
         {
           "en": "She looked for Amy.",
@@ -1252,35 +1604,35 @@
         },
         {
           "en": "‘Stop!’ Laurie stopped and turned round.",
-          "ru": "«Стоять!» Лори остановилась и повернулась."
+          "ru": "— Стоп! — Лори остановилась и обернулась."
         },
         {
           "en": "It was Brad.",
           "ru": "Это был Брэд."
         },
         {
-          "en": "‘Hello, Laurie. I didn’t see it was you,’ he said.",
-          "ru": "«Привет, Лори. Я не видел, что это ты», — сказал он."
+          "en": "‘Hello, Laurie.",
+          "ru": "«Привет, Лори."
+        },
+        {
+          "en": "I didn’t see it was you,’ he said.",
+          "ru": "Я не видел, чтобы это был ты, — сказал он."
         },
         {
           "en": "Then he did the Wave salute.",
-          "ru": "Затем он сделал приветствие Волны."
+          "ru": "Затем он отдал честь «Волне»."
         },
         {
           "en": "Laurie did not move.",
-          "ru": "Лори не пошевелилась."
+          "ru": "Лори не двинулась с места."
         },
         {
           "en": "‘Come on, Laurie,’ said Brad.",
-          "ru": "«Ну же, Лори», — сказал Брэд."
+          "ru": "«Давай, Лори», — сказал Брэд."
         },
         {
-          "en": "‘Salute me.’",
-          "ru": "«Поприветствуй меня»."
-        },
-        {
-          "en": "‘Why?’ asked Laurie.",
-          "ru": "«Почему?» — спросила Лори."
+          "en": "‘Salute me.’ ‘Why?’ asked Laurie.",
+          "ru": "– Поприветствуйте меня. – Почему? – спросил Лори."
         },
         {
           "en": "‘Because it’s part of the Wave,’ said Brad.",
@@ -1288,83 +1640,71 @@
         },
         {
           "en": "‘Did everybody here give you the Wave salute?’ asked Laurie.",
-          "ru": "«Все здесь делали тебе приветствие Волны?» — спросила Лори."
+          "ru": "– Все здесь отдали вам честь «Волна»? – спросил Лори."
         },
         {
           "en": "‘All the members did,’ said Brad.",
-          "ru": "«Все члены сделали», — сказал Брэд."
+          "ru": "«Все участники так сделали», — сказал Брэд."
         },
         {
           "en": "Laurie was very angry.",
-          "ru": "Лори была очень рассержена."
+          "ru": "Лори была очень зла."
         },
         {
           "en": "‘I want to go in,’ she said.",
           "ru": "«Я хочу войти», — сказала она."
         },
         {
-          "en": "‘But I don’t want to give the Wave salute.’",
-          "ru": "«Но я не хочу делать приветствие Волны»."
+          "en": "‘But I don’t want to give the Wave salute.’ Brad’s face went red.",
+          "ru": "— Но я не хочу отдавать честь «Волне». Лицо Брэда покраснело."
         },
         {
-          "en": "Brad’s face went red.",
-          "ru": "Лицо Брэда покраснело."
+          "en": "‘Laurie, please do the salute now.",
+          "ru": "– Лори, пожалуйста, отдайте честь сейчас."
         },
         {
-          "en": "‘Laurie, please do the salute now. Then you can go in.’",
-          "ru": "«Лори, пожалуйста, сделай приветствие сейчас. Тогда ты можешь войти»."
+          "en": "Then you can go in.’ ‘No,’ said Laurie.",
+          "ru": "Тогда вы сможете войти. — Нет, — сказала Лори."
         },
         {
-          "en": "‘No,’ said Laurie.",
-          "ru": "«Нет», — сказала Лори."
+          "en": "‘This is wrong!",
+          "ru": "«Это неправильно!"
         },
         {
-          "en": "‘This is wrong! You know it’s wrong.’",
-          "ru": "«Это неправильно! Ты знаешь, что это неправильно»."
+          "en": "You know it’s wrong.’ Brad looked round and said.",
+          "ru": "Ты же знаешь, что это неправильно. Брэд оглянулся и сказал."
         },
         {
-          "en": "Brad looked round and said.",
-          "ru": "Брэд оглянулся и сказал:"
+          "en": "‘OK, you win.",
+          "ru": "«Хорошо, ты выиграл."
         },
         {
-          "en": "‘OK, you win. You can go in without the salute. I don’t think anybody is looking.’",
-          "ru": "«Ладно, ты выиграла. Ты можешь войти без приветствия. Я не думаю, что кто-нибудь смотрит»."
+          "en": "You can go in without the salute.",
+          "ru": "Вы можете войти без приветствия."
         },
         {
-          "en": "But now Laurie did not want to go in.",
-          "ru": "Но теперь Лори не хотела заходить."
+          "en": "I don’t think anybody is looking.’ But now Laurie did not want to go in.",
+          "ru": "Не думаю, что кто-то смотрит». Но теперь Лори не хотела входить."
         },
         {
           "en": "‘Why are you doing this, Brad?’ Laurie asked.",
-          "ru": "«Почему ты так поступаешь, Брэд?» — спросила Лори."
+          "ru": "«Зачем ты это делаешь, Брэд?» — спросила Лори."
         },
         {
           "en": "‘You know it’s wrong.’",
-          "ru": "«Ты знаешь, что это неправильно»."
+          "ru": "— Ты знаешь, что это неправильно."
         },
         {
-          "en": "Are you afraid of the other Wave members?’",
-          "ru": "— Боишься ли ты других членов «Волны»? —"
+          "en": "Are you afraid of the other Wave members?’ ‘I’m not afraid of anyone, Laurie,’ he said.",
+          "ru": "Ты боишься других членов Волны? — Я никого не боюсь, Лори, — сказал он."
         },
         {
-          "en": "'I’m not afraid of anyone, Laurie,’ he said.",
-          "ru": "Я никого не боюсь, Лори, — сказал он."
+          "en": "‘And I don’t like what you’re saying.",
+          "ru": "— И мне не нравится то, что ты говоришь."
         },
         {
-          "en": "'And I don’t like what you’re saying. A lot of people saw that you were not at the Wave rally yesterday.'",
-          "ru": "— И мне не нравится, что ты говоришь. Многие видели, что ты вчера не был на митинге «Волны»."
-        },
-        {
-          "en": "'And?'",
-          "ru": "— И что?"
-        },
-        {
-          "en": "'I don’t want to say any more.’",
-          "ru": "— Не хочу больше говорить об этом,"
-        },
-        {
-          "en": "Brad said.",
-          "ru": "— сказал Брэд."
+          "en": "A lot of people saw that you were not at the Wave rally yesterday.’ ‘And?’ ‘I don’t want to say any more.’ Brad said.",
+          "ru": "Многие видели, что тебя вчера не было на митинге «Волна». — И? — Я не хочу больше ничего говорить, — сказал Брэд."
         },
         {
           "en": "Brad turned and walked away.",
@@ -1376,7 +1716,7 @@
         },
         {
           "en": "She did not see Gordon High lose the game with Clarkstown.",
-          "ru": "Она не видела, как команда «Гордон Хай» проиграла «Кларкстауну»."
+          "ru": "Она не видела, чтобы Гордон Хай проиграл игру Кларкстауну."
         }
       ]
     },
@@ -1385,71 +1725,67 @@
       "sentences": [
         {
           "en": "Laurie went to see Amy.",
-          "ru": "Лори отправилась к Эми."
+          "ru": "Лори пошла навестить Эми."
         },
         {
           "en": "She showed her the story about the Wave in the new Grapevine.",
-          "ru": "Она показала ей статью о Волне в новом выпуске «Лозы»."
+          "ru": "Она показала ей историю о Волне в новой «Грейпвайн»."
         },
         {
           "en": "Amy began to read the story.",
-          "ru": "Эми начала читать статью."
+          "ru": "Эми начала читать рассказ."
         },
         {
           "en": "When she finished she turned to Laurie.",
-          "ru": "Когда она закончила, она повернулась к Лори."
+          "ru": "Закончив, она повернулась к Лори."
         },
         {
           "en": "She was not happy.",
-          "ru": "Она была не счастлива."
+          "ru": "Она не была счастлива."
         },
         {
-          "en": "'You can’t say these things about the Wave, Laurie,' she said.",
-          "ru": "'Ты не можешь так говорить о Волне, Лори', - сказала она."
+          "en": "‘You can’t say these things about the Wave, Laurie,’ she said.",
+          "ru": "«Ты не можешь говорить такие вещи о Волне, Лори», — сказала она."
         },
         {
-          "en": "'They’re true, Amy,' said Laurie.",
-          "ru": "'Это правда, Эми', - сказала Лори."
+          "en": "‘They’re true, Amy,’ said Laurie.",
+          "ru": "– Это правда, Эми, – сказала Лори."
         },
         {
-          "en": "'No, Laurie,' said Amy.",
-          "ru": "'Нет, Лори', - сказала Эми."
+          "en": "‘No, Laurie,’ said Amy.",
+          "ru": "— Нет, Лори, — сказала Эми."
         },
         {
-          "en": "'I don’t believe that. I think you don’t like the Wave because of your fight with David.'",
-          "ru": "'Я не верю этому. Я думаю, что ты не любишь Волну из-за ссоры с Дэвидом'."
+          "en": "‘I don’t believe that.",
+          "ru": "«Я этому не верю."
         },
         {
-          "en": "'That’s not true!' said Laurie.",
-          "ru": "'Это неправда!' - сказала Лори."
+          "en": "I think you don’t like the Wave because of your fight with David.’ ‘That’s not true!’ said Laurie.",
+          "ru": "Я думаю, тебе не нравится «Волна» из-за твоей ссоры с Дэвидом. — Это неправда! — сказала Лори."
         },
         {
-          "en": "'The Wave is doing very bad things to this school. Read what it says in our story.'",
-          "ru": "'Волна делает очень плохие вещи в нашей школе. Прочитай, что написано в нашей статье'."
+          "en": "‘The Wave is doing very bad things to this school.",
+          "ru": "«Волна делает с этой школой очень плохие вещи."
         },
         {
-          "en": "'I believe in the Wave,' said Amy.",
-          "ru": "'Я верю в Волну', - сказала Эми."
+          "en": "Read what it says in our story.’ ‘I believe in the Wave,’ said Amy.",
+          "ru": "Прочитайте, что там написано в нашей истории. — Я верю в Волну, — сказала Эми."
         },
         {
-          "en": "'I believe that we’re all a team. I want us to work together. You don’t like it because you think you’re better than us.'",
-          "ru": "'Я верю, что мы все команда. Я хочу, чтобы мы работали вместе. Ты не любишь это, потому что думаешь, что ты лучше нас'."
+          "en": "‘I believe that we’re all a team.",
+          "ru": "«Я верю, что мы все — команда."
         },
         {
-          "en": "'But Amy —'",
-          "ru": "'Но Эми —'"
+          "en": "I want us to work together.",
+          "ru": "Я хочу, чтобы мы работали вместе."
         },
         {
-          "en": "'I must go,' said Amy.",
-          "ru": "'Мне пора', - сказала Эми."
+          "en": "You don’t like it because you think you’re better than us.’ ‘But Amy —‘ ‘I must go,’ said Amy.",
+          "ru": "Тебе это не нравится, потому что ты думаешь, что ты лучше нас. — Но Эми… — Мне пора идти, — сказала Эми."
         },
         {
-          "en": "'My lesson starts soon.'",
-          "ru": "Мой урок скоро начинается'."
-        },
-        {
-          "en": "Laurie felt very sad and very angry.",
-          "ru": "Лори почувствовала себя очень грустной и очень злой."
+          "en": "‘My lesson starts soon.’ Laurie felt very sad and very angry.",
+          "ru": "– Мой урок скоро начнется. Лори почувствовала себя очень грустной и очень злой."
         },
         {
           "en": "Amy was her best friend.",
@@ -1457,11 +1793,11 @@
         },
         {
           "en": "But now Amy walked away from Laurie, too.",
-          "ru": "Но теперь Эми ушла от Лори."
+          "ru": "Но теперь Эми ушла и от Лори."
         },
         {
           "en": "Hen Ross read Laurie’s story about the Wave in The Grapevine.",
-          "ru": "Хен Росс прочитал статью Лори о Волне в «Лозе»."
+          "ru": "Хен Росс прочитала рассказ Лори о Волне в Виноградной лозе."
         },
         {
           "en": "He was very surprised.",
@@ -1469,51 +1805,47 @@
         },
         {
           "en": "When school finished Christy came to Ben’s room.",
-          "ru": "Когда закончилась школа, Кристи пришла в комнату Бена."
+          "ru": "Когда школа закончилась, Кристи пришла в комнату Бена."
         },
         {
-          "en": "'Are you OK, Ben?’ she asked.",
-          "ru": "'Ты в порядке, Бен?’ - спросила она."
+          "en": "‘Are you OK, Ben?’ she asked.",
+          "ru": "– С тобой все в порядке, Бен? – спросила она."
         },
         {
           "en": "Ben looked up from The Grapevine.",
-          "ru": "Бен поднял глаза от «Лозы»."
+          "ru": "Бен оторвал взгляд от «Грейпвайна»."
         },
         {
-          "en": "'I don’t like this,’ he said.",
-          "ru": "'Мне это не нравится’, - сказал он."
+          "en": "‘I don’t like this,’ he said.",
+          "ru": "«Мне это не нравится», — сказал он."
         },
         {
-          "en": "'Something is going wrong. I never wanted the students to fight about the Wave.’",
-          "ru": "'Что-то идет не так. Я никогда не хотел, чтобы ученики дрались из-за Волны'."
+          "en": "‘Something is going wrong.",
+          "ru": "«Что-то идет не так."
         },
         {
-          "en": "'I’m hearing bad things too, Ben’ said Christy.",
-          "ru": "'Я тоже слышу плохие вещи, Бен', - сказала Кристи."
+          "en": "I never wanted the students to fight about the Wave.’ ‘I’m hearing bad things too, Ben’ said Christy.",
+          "ru": "Я никогда не хотел, чтобы студенты ссорились из-за Волны. — Я тоже слышу плохие вещи, Бен, — сказала Кристи."
         },
         {
-          "en": "'Many of the other teachers don’t like your experiment.’",
-          "ru": "Многие другие учителя не любят твой эксперимент'."
-        },
-        {
-          "en": "Ben walked to the window and looked out.",
-          "ru": "Бен подошел к окну и посмотрел наружу."
+          "en": "‘Many of the other teachers don’t like your experiment.’ Ben walked to the window and looked out.",
+          "ru": "– Многим другим учителям не нравится ваш эксперимент. Бен подошел к окну и выглянул."
         },
         {
           "en": "Some students saw him.",
-          "ru": "Некоторые ученики увидели его."
+          "ru": "Некоторые студенты видели его."
         },
         {
           "en": "They gave Wave salutes.",
-          "ru": "Они сделали приветствия Волне."
+          "ru": "Они отдали честь Волне."
         },
         {
           "en": "Ben turned to Christy, ‘Most of the students believe in the Wave,’ he said.",
-          "ru": "Бен повернулся к Кристи, «Большинство учеников верят в Волну», — сказал он."
+          "ru": "Бен повернулся к Кристи: «Большинство студентов верят в Волну», — сказал он."
         },
         {
           "en": "Christy did not think that was a good thing.",
-          "ru": "Кристи не считала это хорошей вещью."
+          "ru": "Кристи не думала, что это хорошо."
         },
         {
           "en": "But she stayed quiet.",
@@ -1525,103 +1857,87 @@
         },
         {
           "en": "His face was sad.",
-          "ru": "Его лицо было печальным."
+          "ru": "Лицо его было печальным."
         },
         {
-          "en": "'I don’t understand Laurie. Why does she write these things about the Wave?’ he asked.",
-          "ru": "«Я не понимаю Лори. Почему она пишет эти вещи о Волне?» — спросил он."
+          "en": "‘I don’t understand Laurie.",
+          "ru": "«Я не понимаю Лори."
         },
         {
-          "en": "'I’m hearing bad things too, Ben,’ said Christy.",
+          "en": "Why does she write these things about the Wave?’ he asked.",
+          "ru": "Почему она пишет такие вещи о Волне? — спросил он."
+        },
+        {
+          "en": "‘I’m hearing bad things too, Ben,’ said Christy.",
           "ru": "«Я тоже слышу плохие вещи, Бен», — сказала Кристи."
         },
         {
-          "en": "‘Many of the other teachers don’t like your experiment.’",
-          "ru": "«Многие другие учителя не любят ваш эксперимент»."
-        },
-        {
-          "en": "Robert stood next to David.",
-          "ru": "Роберт стоял рядом с Дэвидом."
+          "en": "‘Many of the other teachers don’t like your experiment.’ Robert stood next to David.",
+          "ru": "— Многим другим учителям не нравится ваш эксперимент. Роберт стоял рядом с Дэвидом."
         },
         {
           "en": "He was very angry.",
           "ru": "Он был очень зол."
         },
         {
-          "en": "'They aren’t true!’ he said.",
-          "ru": "«Это неправда!» — сказал он."
+          "en": "‘They aren’t true!’ he said.",
+          "ru": "«Они неправда!» — сказал он."
         },
         {
-          "en": "'Somebody must stop her writing about us.’",
-          "ru": "«Кто-то должен остановить ее, чтобы она не писала о нас»."
+          "en": "‘Somebody must stop her writing about us.’ ‘It’s not important,’ David told him.",
+          "ru": "– Кто-то должен запретить ей писать о нас. – Это не важно, – сказал ему Дэвид."
         },
         {
-          "en": "'It’s not important,’ David told him.",
-          "ru": "«Это не так важно», — сказал ему Дэвид."
+          "en": "‘Yes, it is important,’ Robert said.",
+          "ru": "«Да, это важно», — сказал Роберт."
         },
         {
-          "en": "'Yes, it is important,’ Robert said.",
-          "ru": "«Нет, это важно», — сказал Роберт."
+          "en": "‘People will believe what they read.’ I tried to talk to her,’ Amy said.",
+          "ru": "«Люди поверят тому, что читают». Я пыталась с ней поговорить, — сказала Эми."
         },
         {
-          "en": "'People will believe what they read.’",
-          "ru": "«Люди будут верить тому, что они читают»."
+          "en": "‘But she doesn’t want to listen to us.’ ‘We can’t stop Laurie writing about us,’ David said.",
+          "ru": "«Но она не хочет нас слушать». «Мы не можем запретить Лори писать о нас», — сказал Дэвид."
         },
         {
-          "en": "I tried to talk to her,’ Amy said.",
-          "ru": "«Я пытался поговорить с ней», — сказала Эми."
+          "en": "‘But we can show everybody that she’s wrong!",
+          "ru": "«Но мы можем показать всем, что она не права!»"
         },
         {
-          "en": "'But she doesn’t want to listen to us.’",
-          "ru": "«Но она не хочет слушать нас»."
+          "en": "We can show people all the good things about the Wave.’ ‘But people are going to see Principal Owens in his office, too,’ said Brian.",
+          "ru": "Мы можем показать людям все хорошее, что есть в «Волне». «Но люди тоже увидят директора Оуэнса в его кабинете», — сказал Брайан."
         },
         {
-          "en": "'We can’t stop Laurie writing about us,’ David said.",
-          "ru": "«Мы не можем остановить Лори, чтобы она писала о нас», — сказал Дэвид."
+          "en": "‘They want to stop the Wave.",
+          "ru": "— Они хотят остановить Волну."
         },
         {
-          "en": "'But we can show everybody that she’s wrong! We can show people all the good things about the Wave.’",
-          "ru": "«Но мы можем показать всем, что она не права! Мы можем показать людям все хорошее в Волне»."
+          "en": "Can you believe that?’ ‘We must stop Laurie Saunders,’ said Robert.",
+          "ru": "Вы можете в это поверить? — Мы должны остановить Лори Сондерс, — сказал Роберт."
         },
         {
-          "en": "'But people are going to see Principal Owens in his office, too,’ said Brian.",
-          "ru": "«Но люди будут видеть директора Оуэнса в его кабинете», — сказал Брайан."
-        },
-        {
-          "en": "'They want to stop the Wave. Can you believe that?’",
-          "ru": "«Они хотят остановить Волну. Не верите ли вы этому?»"
-        },
-        {
-          "en": "'We must stop Laurie Saunders,’ said Robert.",
-          "ru": "«Мы должны остановить Лори Сондерс», — сказал Роберт."
-        },
-        {
-          "en": "'Don’t worry, Robert,’ said Brian.",
+          "en": "‘Don’t worry, Robert,’ said Brian.",
           "ru": "«Не волнуйся, Роберт», — сказал Брайан."
         },
         {
-          "en": "'David and I will go and see Laurie.’",
-          "ru": "«Дэвид и я пойдем и поговорим с Лори»."
+          "en": "‘David and I will go and see Laurie.’ ‘But I don’t think -‘ David felt Brian’s hand on his arm.",
+          "ru": "– Мы с Дэвидом пойдем навестить Лори. – Но я не думаю… – Дэвид почувствовал руку Брайана на своей руке."
         },
         {
-          "en": "'But I don’t think -‘ David felt Brian’s hand on his arm.",
-          "ru": "«Но я не думаю —» Дэвид почувствовал руку Брайана на своей руке."
+          "en": "‘You’re the best person to talk to her, David,’ he said.",
+          "ru": "«Ты лучший человек, с которым можно поговорить с ней, Дэвид», — сказал он."
         },
         {
-          "en": "'You’re the best person to talk to her, David,’ he said.",
-          "ru": "«Ты лучший человек, чтобы поговорить с ней, Дэвид», — сказал он."
+          "en": "‘Yes, but why does Robert say those things about Laurie?",
+          "ru": "— Да, но почему Роберт говорит такие вещи о Лори?"
         },
         {
-          "en": "'Yes, but why does Robert say those things about Laurie? I don’t like it!’",
-          "ru": "«Да, но почему Роберт говорит такие вещи о Лори? Мне это не нравится!»"
+          "en": "I don’t like it!’ ‘Dave, Laurie is trying to stop the Wave,’ said Brian.",
+          "ru": "Мне это не нравится! — Дэйв, Лори пытается остановить Волну, — сказал Брайан."
         },
         {
-          "en": "'Dave, Laurie is trying to stop the Wave,’ said Brian.",
-          "ru": "«Дэйв, Лори пытается остановить Волну», — сказал Брайан."
-        },
-        {
-          "en": "'You must talk to her.’",
-          "ru": "«Ты должен поговорить с ней»."
+          "en": "‘You must talk to her.’",
+          "ru": "– Ты должен поговорить с ней."
         }
       ]
     },
@@ -1629,164 +1945,260 @@
       "title": "Chapter 9    A Sad Day for David",
       "sentences": [
         {
-          "en": "Ben Ross left school early. Christy thought she knew why. When she arrived home Ben was in the kitchen. In his hand was another book about the Nazis. ‘What happened to you today?’ Christy asked. ‘I didn’t feel well’ said Ben. ‘Ben, we must talk about this Wave thing’ said Christy. ‘I don’t like what’s happening at the school. Some of the teachers are going to see Principal Owens about it.’ ‘I know, I know! They don’t understand the Wave,’ Ben answered. ‘Do you understand it, Ben?’ his wife asked. ‘Do you know what you’re doing? Because nobody in the school thinks you do.’ ‘I know that,’ Ben answered. ‘They think I want to be a little Hider.’ ‘Perhaps they’re right!’ said Christy. ‘This experiment is doing something to you. And I don’t like it!’ Ben put his head in his hands. He knew his wife was right. There was something wrong. But he did not know what to do. ‘I thought you believed in me,’ he said. ‘I do believe in you,’ said Christy. ‘But I don’t believe in this experiment. You must end the Wave, Ben!’ Ben jumped up. ‘No, I won’t do that. I can’t do that!’ he told his wife. ‘I’m their teacher. These students are learning the most important lesson in their lives.’ ‘I hope that Principal Owens thinks the same,’ said Christy. ‘He wants to see you tomorrow morning.’  Laurie left The Grapevine office late that evening. The road outside the school was dark and very quiet.",
-          "ru": "Бен Росс рано покинул школу. Кристи понимала, почему. Когда она вернулась домой, Бен был на кухне. В его руке была еще одна книга о нацистах. «Что с тобой сегодня случилось?» — спросила Кристи. «Я не чувствовал себя хорошо», — сказал Бен. «Бен, нам нужно поговорить об этой волне», — сказала Кристи. «Мне не нравится, что происходит в школе. Некоторые учителя собираются поговорить с директором Оуэнсом об этом». «Я знаю, я знаю! Они не понимают волну», — ответил Бен. «Ты понимаешь это, Бен?» — спросила его жена. «Ты знаешь, что делаешь? Потому что никто в школе не думает, что ты знаешь». «Я знаю», — ответил Бен. «Они думают, что я хочу быть маленьким Гитлером». «Может быть, они правы!» — сказала Кристи. «Этот эксперимент делает что-то с тобой. И мне это не нравится!» Бен положил голову на руки. Он знал, что его жена права. Что-то было не так. Но он не знал, что делать. «Я думал, ты веришь в меня», — сказал он. «Я верю в тебя», — сказала Кристи. «Но я не верю в этот эксперимент. Ты должен закончить волну, Бен!» Бен вскочил. «Нет, я этого не сделаю. Я не могу этого сделать!» — сказал он своей жене. «Я их учитель. Эти ученики учат самый важный урок в своей жизни». «Надеюсь, директор Оуэнс думает так же», — сказала Кристи. «Он хочет тебя увидеть завтра утром». Лори покинула офис «Grapevine» поздним вечером. Дорога снаружи школы была темной и очень тихой."
+          "en": "Ben Ross left school early.",
+          "ru": "Бен Росс рано ушел из школы."
+        },
+        {
+          "en": "Christy thought she knew why.",
+          "ru": "Кристи думала, что знает почему."
+        },
+        {
+          "en": "When she arrived home Ben was in the kitchen.",
+          "ru": "Когда она пришла домой, Бен был на кухне."
+        },
+        {
+          "en": "In his hand was another book about the Nazis.",
+          "ru": "В его руке была еще одна книга о нацистах."
+        },
+        {
+          "en": "‘What happened to you today?’ Christy asked.",
+          "ru": "– Что с тобой сегодня случилось? – спросила Кристи."
+        },
+        {
+          "en": "‘I didn’t feel well’ said Ben.",
+          "ru": "«Я плохо себя чувствовал», — сказал Бен."
+        },
+        {
+          "en": "‘Ben, we must talk about this Wave thing’ said Christy.",
+          "ru": "«Бен, нам нужно поговорить об этой штуке с Волной», — сказала Кристи."
+        },
+        {
+          "en": "‘I don’t like what’s happening at the school.",
+          "ru": "«Мне не нравится то, что происходит в школе."
+        },
+        {
+          "en": "Some of the teachers are going to see Principal Owens about it.’ ‘I know, I know!",
+          "ru": "Некоторые учителя собираются поговорить об этом с директором Оуэнсом. — Знаю, знаю!"
+        },
+        {
+          "en": "They don’t understand the Wave,’ Ben answered.",
+          "ru": "Они не понимают Волну, — ответил Бен."
+        },
+        {
+          "en": "‘Do you understand it, Ben?’ his wife asked.",
+          "ru": "«Ты понимаешь это, Бен?» — спросила его жена."
+        },
+        {
+          "en": "‘Do you know what you’re doing?",
+          "ru": "«Ты знаешь, что делаешь?"
+        },
+        {
+          "en": "Because nobody in the school thinks you do.’ ‘I know that,’ Ben answered.",
+          "ru": "Потому что никто в школе так не думает. — Я знаю это, — ответил Бен."
+        },
+        {
+          "en": "‘They think I want to be a little Hider.’ ‘Perhaps they’re right!’ said Christy.",
+          "ru": "«Они думают, что я хочу быть маленьким Гитлером». «Возможно, они правы!» — сказала Кристи."
+        },
+        {
+          "en": "‘This experiment is doing something to you.",
+          "ru": "«Этот эксперимент что-то с вами делает."
+        },
+        {
+          "en": "And I don’t like it!’ Ben put his head in his hands.",
+          "ru": "И мне это не нравится! Бен закрыл голову руками."
+        },
+        {
+          "en": "He knew his wife was right.",
+          "ru": "Он знал, что его жена права."
+        },
+        {
+          "en": "There was something wrong.",
+          "ru": "Что-то было не так."
+        },
+        {
+          "en": "But he did not know what to do.",
+          "ru": "Но он не знал, что делать."
+        },
+        {
+          "en": "‘I thought you believed in me,’ he said.",
+          "ru": "«Я думал, ты веришь в меня», — сказал он."
+        },
+        {
+          "en": "‘I do believe in you,’ said Christy.",
+          "ru": "«Я верю в тебя», — сказала Кристи."
+        },
+        {
+          "en": "‘But I don’t believe in this experiment.",
+          "ru": "«Но я не верю в этот эксперимент."
+        },
+        {
+          "en": "You must end the Wave, Ben!’ Ben jumped up.",
+          "ru": "Ты должен положить конец Волне, Бен! Бен вскочил."
+        },
+        {
+          "en": "‘No, I won’t do that.",
+          "ru": "«Нет, я не буду этого делать."
+        },
+        {
+          "en": "I can’t do that!’ he told his wife.",
+          "ru": "Я не могу этого сделать!» — сказал он жене."
+        },
+        {
+          "en": "‘I’m their teacher.",
+          "ru": "«Я их учитель."
+        },
+        {
+          "en": "These students are learning the most important lesson in their lives.’ ‘I hope that Principal Owens thinks the same,’ said Christy.",
+          "ru": "Эти ученики усваивают самый важный урок в своей жизни. — Надеюсь, директор Оуэнс думает так же, — сказала Кристи."
+        },
+        {
+          "en": "‘He wants to see you tomorrow morning.’ Laurie left The Grapevine office late that evening.",
+          "ru": "– Он хочет увидеть вас завтра утром. Поздно вечером Лори покинула офис «Грейпвайн»."
+        },
+        {
+          "en": "The road outside the school was dark and very quiet.",
+          "ru": "Дорога возле школы была темной и очень тихой."
         },
         {
           "en": "Laurie felt a little afraid.",
-          "ru": "Лори немного испугалась."
+          "ru": "Лори стало немного страшно."
         },
         {
           "en": "The Wave was strong in Gordon High, and a lot of the Wave members were angry with Laurie.",
-          "ru": "В Гёрдон Хай была сильна волна, и многие члены волны были недовольны Лори."
+          "ru": "«Волна» была сильна в школе Гордон Хай, и многие участники «Волны» злились на Лори."
         },
         {
           "en": "Suddenly Laurie heard somebody behind her.",
-          "ru": "Внезапно Лори услышала, как кто-то идет за ней."
+          "ru": "Внезапно Лори услышала кого-то позади себя."
         },
         {
           "en": "She felt very afraid now.",
-          "ru": "Она очень испугалась."
+          "ru": "Теперь ей было очень страшно."
         },
         {
           "en": "She began to run.",
           "ru": "Она начала бежать."
         },
         {
-          "en": "'Laurie!'",
-          "ru": "«Лори!»"
+          "en": "‘Laurie!’ Laurie turned her head and saw David behind her.",
+          "ru": "— Лори! Лори повернула голову и увидела позади себя Дэвида."
         },
         {
-          "en": "Laurie turned her head and saw David behind her.",
-          "ru": "Лори повернула голову и увидела Давида сзади."
+          "en": "‘Wait for me, Laurie,’ said David.",
+          "ru": "— Подожди меня, Лори, — сказал Дэвид."
         },
         {
-          "en": "'Wait for me, Laurie,' said David.",
-          "ru": "«Подожди меня, Лори», - сказал Давид."
+          "en": "‘I want to talk to you.",
+          "ru": "«Я хочу поговорить с тобой."
         },
         {
-          "en": "'I want to talk to you. It’s very important.'",
-          "ru": "«Я хочу с тобой поговорить. Это очень важно»."
+          "en": "It’s very important.’ Laurie stopped.",
+          "ru": "Это очень важно. Лори остановилась."
         },
         {
-          "en": "Laurie stopped.",
-          "ru": "Лори остановилась."
+          "en": "‘Where are the others, David?’ she asked.",
+          "ru": "– Где остальные, Дэвид? – спросила она."
         },
         {
-          "en": "'Where are the others, David?' she asked.",
-          "ru": "«Где остальные, Давид?», - спросила она."
+          "en": "‘You Wave members always do everything together.’ David was angry.",
+          "ru": "«Вы, участники Wave, всегда все делаете вместе», — рассердился Дэвид."
         },
         {
-          "en": "'You Wave members always do everything together.'",
-          "ru": "«Вы, члены волны, всегда делаете все вместе»."
+          "en": "‘Laurie, you must stop writing bad things about the Wave.’ ‘The Wave is the bad thing, David,’ said Laurie.",
+          "ru": "– Лори, ты должен перестать писать плохие вещи о «Волне». «Волна – это плохая вещь, Дэвид», – сказала Лори."
         },
         {
-          "en": "David was angry.",
-          "ru": "Давид был зол."
+          "en": "‘It is not,’ said David.",
+          "ru": "— Это не так, — сказал Дэвид."
         },
         {
-          "en": "'Laurie, you must stop writing bad things about the Wave.'",
-          "ru": "«Лори, тебе нужно перестать писать плохие вещи о волне»."
+          "en": "‘Laurie, we want you to be with us.’ ‘No,’ said Laurie.",
+          "ru": "– Лори, мы хотим, чтобы ты была с нами. – Нет, – сказала Лори."
         },
         {
-          "en": "'The Wave is the bad thing, David,' said Laurie.",
-          "ru": "«Волна - это плохо, Давид», - сказала Лори."
+          "en": "‘I told you, I don’t want to be a member.",
+          "ru": "«Я же говорил вам, что не хочу быть членом."
         },
         {
-          "en": "'It is not,' said David.",
-          "ru": "«Это не так», - сказал Давид."
+          "en": "This is not a game.’ She started to walk away, but David walked after her.",
+          "ru": "Это не игра. Она хотела было уйти, но Дэвид пошел за ней."
         },
         {
-          "en": "'Laurie, we want you to be with us.'",
-          "ru": "«Лори, мы хотим, чтобы ты была с нами»."
+          "en": "‘The Wave is good for everybody,’ he said.",
+          "ru": "«Волна хороша для всех», — сказал он."
         },
         {
-          "en": "'No,' said Laurie.",
-          "ru": "«Нет», - сказала Лори."
+          "en": "‘You must see that, Laurie!",
+          "ru": "— Ты должна это увидеть, Лори!"
         },
         {
-          "en": "'I told you, I don’t want to be a member. This is not a game.'",
-          "ru": "«Я уже говорила, я не хочу быть членом. Это не игра»."
-        },
-        {
-          "en": "She started to walk away, but David walked after her.",
-          "ru": "Она начала уходить, но Давид пошел за ней."
-        },
-        {
-          "en": "'The Wave is good for everybody,' he said.",
-          "ru": "«Волна полезна для всех», - сказал он."
-        },
-        {
-          "en": "'You must see that, Laurie! The Wave can work.'",
-          "ru": "«Ты должна это понять, Лори! Волна может работать»."
-        },
-        {
-          "en": "'I don’t want it to work.'",
-          "ru": "«Я не хочу, чтобы она работала»."
-        },
-        {
-          "en": "David was very angry now.",
-          "ru": "Давид был очень зол."
+          "en": "The Wave can work.’ ‘I don’t want it to work.’ David was very angry now.",
+          "ru": "«Волна» может работать. — Я не хочу, чтобы она работала. Дэвид теперь был очень зол."
         },
         {
           "en": "He put his hand on Laurie’s arm.",
           "ru": "Он положил руку на плечо Лори."
         },
         {
-          "en": "'I want you to stop writing about the Wave, Laurie!' he said.",
-          "ru": "«Я хочу, чтобы ты перестала писать о волне, Лори!» - сказал он."
+          "en": "‘I want you to stop writing about the Wave, Laurie!’ he said.",
+          "ru": "«Я хочу, чтобы ты перестала писать о Волне, Лори!» — сказал он."
         },
         {
-          "en": "'No, I will write about the Wave,' Laurie said.",
-          "ru": "«Нет, я буду писать о волне», - сказала Лори."
+          "en": "‘No, I will write about the Wave,’ Laurie said.",
+          "ru": "«Нет, я напишу о Волне», — сказала Лори."
         },
         {
-          "en": "'The school needs to know! And you can’t stop me!'",
-          "ru": "«Школе нужно это знать! И ты не можешь остановить меня!»"
+          "en": "‘The school needs to know!",
+          "ru": "«Школа должна знать!»"
         },
         {
-          "en": "'We can stop you! And we will!'",
-          "ru": "«Мы можем остановить тебя! И мы это сделаем!»"
+          "en": "And you can’t stop me!’ ‘We can stop you!",
+          "ru": "И ты не сможешь меня остановить! — Мы можем остановить тебя!"
         },
         {
-          "en": "Laurie turned to leave.",
-          "ru": "Лори повернулась, чтобы уйти."
+          "en": "And we will!’ Laurie turned to leave.",
+          "ru": "И мы это сделаем! Лори повернулась, чтобы уйти."
         },
         {
           "en": "David put his hand on her arm.",
-          "ru": "Давид положил руку на ее плечо."
+          "ru": "Дэвид положил руку ей на плечо."
         },
         {
-          "en": "'Get your hands off me, David! I don’t like the Wave! And I don’t like you!'",
-          "ru": "«Отпусти меня, Давид! Я не люблю волну! И я не люблю тебя!»"
+          "en": "‘Get your hands off me, David!",
+          "ru": "— Убери от меня руки, Дэвид!"
         },
         {
-          "en": "Laurie tried to push David away.",
-          "ru": "Лори попыталась оттолкнуть Давида."
+          "en": "I don’t like the Wave!",
+          "ru": "Мне не нравится Волна!"
+        },
+        {
+          "en": "And I don’t like you!’ Laurie tried to push David away.",
+          "ru": "А ты мне не нравишься! Лори попыталась оттолкнуть Дэвида."
         },
         {
           "en": "But David was very angry and pushed Laurie over.",
-          "ru": "Но Дэвид был очень рассержен и толкнул Лори."
+          "ru": "Но Дэвид очень рассердился и толкнул Лори."
         },
         {
-          "en": "Then he put his hand to his mouth,",
-          "ru": "Потом он положил руку к рту,"
+          "en": "Then he put his hand to his mouth, ‘Oh no!",
+          "ru": "Затем он поднес руку ко рту: «О нет!»"
         },
         {
-          "en": "'Oh no! Laurie, are you OK?",
-          "ru": "'О нет! Лори, ты в порядке?"
+          "en": "Laurie, are you OK?",
+          "ru": "Лори, ты в порядке?"
         },
         {
           "en": "Laurie, I’m sorry!",
-          "ru": "Лори, мне жаль!"
+          "ru": "Лори, прости!"
         },
         {
           "en": "Why did I do that?",
-          "ru": "Почему я так поступил?"
+          "ru": "Почему я это сделал?"
         },
         {
-          "en": "Laurie, I’m sorry!'",
-          "ru": "Лори, мне жаль!'"
+          "en": "Laurie, I’m sorry!’",
+          "ru": "Лори, мне очень жаль!"
         }
       ]
     },
@@ -1794,15 +2206,131 @@
       "title": "Chapter 11    The Last Rally",
       "sentences": [
         {
-          "en": "They left together. ‘I don’t know why I believed in it,’ said David. ‘And I don’t understand why the others believe in it now. Perhaps we’re wrong about the Wave.’ ‘No, David, we’re right,’ said Laurie. ‘Then why do the others not see it?’ ‘I don’t know,’ said Laurie. ‘They don’t want to listen. Perhaps they’re afraid.’ For a minute they did not speak. Then Laurie said, ‘Do you remember that film about the Nazis, David? The Wave is dangerous! We can’t walk away from this. That’s what the people in Germany did. We must go back to school. We must go to that rally.’  There were more than two hundred students in the room. At the front there were two televisions. Above the televisions there were the Wave pictures. Mr Ross walked to the front. The Wave members all stood up and gave the Wave salute. ‘We’re all in the same team. Winners need discipline,’ they all said together. Mr Ross put his hand up. The students were quiet. ‘In a minute our leader will speak,’ said Mr Ross. ‘Robert, turn on the televisions’ ‘Mr Ross, yes.’ Robert turned on the two televisions. Two hundred Wave members waited to see their leader. But nothing happened. The televisions showed no pictures. David and Laurie came into the room. ‘What’s happening?’ asked David quietly. ‘I don’t know,’ said Laurie. The Wave members waited and waited.",
-          "ru": "Они ушли вместе. «Я не знаю, почему я в это верил», — сказал Дэвид. «И я не понимаю, почему другие верят в это сейчас. Возможно, мы не правы насчет Волны». «Нет, Дэвид, мы правы», — сказал Лори. «Тогда почему другие этого не видят?» «Я не знаю», — сказал Лори. «Они не хотят слушать. Возможно, они боятся». На минуту они молчали. Потом Лори сказал: «Ты помнишь тот фильм о нацистах, Дэвид? Волна опасна! Мы не можем от этого уйти. Так поступили люди в Германии. Мы должны вернуться в школу. Мы должны пойти на этот митинг». В комнате было более двухсот учеников. Спереди стояли два телевизора.  Над телевизорами были изображения Волны. Мистер Росс подошел к передней части. Члены Волны все встали и сделали приветствие Волны. «Мы все в одной команде. Победителям нужна дисциплина», — сказали они все вместе. Мистер Росс поднял руку. Ученики замолчали. «Через минуту наш лидер выступит», — сказал Мистер Росс. «Роберт, включи телевизоры» «Мистер Росс, да». Роберт включил два телевизора. Двухсот членов Волны ждали, чтобы увидеть своего лидера. Но ничего не произошло. На телевизорах не было изображений. Дэвид и Лори вошли в комнату. «Что происходит?», — тихо спросил Дэвид. «Я не знаю», — сказал Лори. Члены Волны ждали и ждали."
+          "en": "They left together.",
+          "ru": "Они ушли вместе."
+        },
+        {
+          "en": "‘I don’t know why I believed in it,’ said David.",
+          "ru": "«Я не знаю, почему я в это поверил», — сказал Дэвид."
+        },
+        {
+          "en": "‘And I don’t understand why the others believe in it now.",
+          "ru": "— И я не понимаю, почему остальные верят в это сейчас."
+        },
+        {
+          "en": "Perhaps we’re wrong about the Wave.’ ‘No, David, we’re right,’ said Laurie.",
+          "ru": "Возможно, мы ошибаемся насчет Волны. — Нет, Дэвид, мы правы, — сказала Лори."
+        },
+        {
+          "en": "‘Then why do the others not see it?’ ‘I don’t know,’ said Laurie.",
+          "ru": "— Тогда почему остальные этого не видят? — Не знаю, — сказал Лори."
+        },
+        {
+          "en": "‘They don’t want to listen.",
+          "ru": "«Они не хотят слушать."
+        },
+        {
+          "en": "Perhaps they’re afraid.’ For a minute they did not speak.",
+          "ru": "Возможно, они боятся. Некоторую минуту они молчали."
+        },
+        {
+          "en": "Then Laurie said, ‘Do you remember that film about the Nazis, David?",
+          "ru": "Потом Лори спросил: «Ты помнишь тот фильм о нацистах, Дэвид?»"
+        },
+        {
+          "en": "The Wave is dangerous!",
+          "ru": "Волна опасна!"
+        },
+        {
+          "en": "We can’t walk away from this.",
+          "ru": "Мы не можем уйти от этого."
+        },
+        {
+          "en": "That’s what the people in Germany did.",
+          "ru": "Это то, что сделали люди в Германии."
+        },
+        {
+          "en": "We must go back to school.",
+          "ru": "Мы должны вернуться в школу."
+        },
+        {
+          "en": "We must go to that rally.’ There were more than two hundred students in the room.",
+          "ru": "Мы должны пойти на этот митинг». В комнате было более двухсот студентов."
+        },
+        {
+          "en": "At the front there were two televisions.",
+          "ru": "В передней части стояло два телевизора."
+        },
+        {
+          "en": "Above the televisions there were the Wave pictures.",
+          "ru": "Над телевизорами висели изображения «Волны»."
+        },
+        {
+          "en": "Mr Ross walked to the front.",
+          "ru": "Мистер Росс вышел вперед."
+        },
+        {
+          "en": "The Wave members all stood up and gave the Wave salute.",
+          "ru": "Все участники Волны встали и отдали честь Волне."
+        },
+        {
+          "en": "‘We’re all in the same team.",
+          "ru": "«Мы все в одной команде."
+        },
+        {
+          "en": "Winners need discipline,’ they all said together.",
+          "ru": "Победителям нужна дисциплина», — сказали они все вместе."
+        },
+        {
+          "en": "Mr Ross put his hand up.",
+          "ru": "Мистер Росс поднял руку."
+        },
+        {
+          "en": "The students were quiet.",
+          "ru": "Студенты молчали."
+        },
+        {
+          "en": "‘In a minute our leader will speak,’ said Mr Ross.",
+          "ru": "«Через минуту выступит наш лидер», — сказал г-н Росс."
+        },
+        {
+          "en": "‘Robert, turn on the televisions’ ‘Mr Ross, yes.’ Robert turned on the two televisions.",
+          "ru": "«Роберт, включи телевизоры». «Мистер Росс, да». Роберт включил оба телевизора."
+        },
+        {
+          "en": "Two hundred Wave members waited to see their leader.",
+          "ru": "Двести членов Волны ждали встречи со своим лидером."
+        },
+        {
+          "en": "But nothing happened.",
+          "ru": "Но ничего не произошло."
+        },
+        {
+          "en": "The televisions showed no pictures.",
+          "ru": "Телевизоры не показывали изображения."
+        },
+        {
+          "en": "David and Laurie came into the room.",
+          "ru": "Дэвид и Лори вошли в комнату."
+        },
+        {
+          "en": "‘What’s happening?’ asked David quietly.",
+          "ru": "– Что происходит? – тихо спросил Дэвид."
+        },
+        {
+          "en": "‘I don’t know,’ said Laurie.",
+          "ru": "— Я не знаю, — сказал Лори."
+        },
+        {
+          "en": "The Wave members waited and waited.",
+          "ru": "Участники Wave ждали и ждали."
         },
         {
           "en": "Then one student jumped up.",
-          "ru": "Один из учеников вскочил."
+          "ru": "Затем один студент вскочил."
         },
         {
-          "en": "'There is no leader!' he said.",
+          "en": "‘There is no leader!’ he said.",
           "ru": "«Нет лидера!» — сказал он."
         },
         {
@@ -1810,28 +2338,20 @@
           "ru": "Бен подошел к одному из телевизоров."
         },
         {
-          "en": "'Yes, you have a leader!' he said.",
+          "en": "‘Yes, you have a leader!’ he said.",
           "ru": "«Да, у вас есть лидер!» — сказал он."
         },
         {
           "en": "Suddenly there was the same picture on the two televisions.",
-          "ru": "Вдруг на двух телевизорах появилась та же картинка."
+          "ru": "Внезапно на обоих телевизорах появилась одна и та же картинка."
         },
         {
-          "en": "'There is your leader!'",
-          "ru": "«Вот ваш лидер!»"
+          "en": "‘There is your leader!’ ‘But it’s Adolf Hitler!’ said one of the students.",
+          "ru": "«Вот ваш лидер!» «Но это Адольф Гитлер!» — сказал один из студентов."
         },
         {
-          "en": "'But it’s Adolf Hitler!' said one of the students.",
-          "ru": "«Но это Адольф Гитлер!» — сказал один из учеников."
-        },
-        {
-          "en": "‘How can Hitler be the leader of the Wave?’",
-          "ru": "«Как Гитлер может быть лидером «Волны»?"
-        },
-        {
-          "en": "That photo is from the film we saw in Mr Ross’s history lesson.",
-          "ru": "Эта фотография из фильма, который мы смотрели на уроке истории у мистера Росса."
+          "en": "‘How can Hitler be the leader of the Wave?’ That photo is from the film we saw in Mr Ross’s history lesson.",
+          "ru": "«Как Гитлер может быть лидером Волны?» Эта фотография из фильма, который мы видели на уроке истории мистера Росса."
         },
         {
           "en": "The film about the Nazis!’ said Laurie.",
@@ -1839,11 +2359,11 @@
         },
         {
           "en": "The room was now very quiet.",
-          "ru": "В комнате стало очень тихо."
+          "ru": "Теперь в комнате стало очень тихо."
         },
         {
           "en": "The Wave members did not understand.",
-          "ru": "Члены «Волны» не понимали."
+          "ru": "Участники Волны не поняли."
         },
         {
           "en": "Was Hitler their leader?",
@@ -1851,43 +2371,35 @@
         },
         {
           "en": "But Hitler was the worst man in history!",
-          "ru": "Но Гитлер был самым худшим человеком в истории!"
+          "ru": "Но Гитлер был худшим человеком в истории!"
         },
         {
-          "en": "'Now listen carefully,’ said Ben.",
-          "ru": "«Теперь слушайте внимательно», — сказал Бен."
+          "en": "‘Now listen carefully,’ said Ben.",
+          "ru": "— Теперь слушай внимательно, — сказал Бен."
         },
         {
           "en": "There is no Wave outside this school.",
-          "ru": "Нет «Волны» за пределами этой школы."
+          "ru": "За пределами этой школы нет Волны."
         },
         {
-          "en": "There is no great leader.’",
-          "ru": "Нет великого лидера’."
-        },
-        {
-          "en": "Ben pointed to the picture of Hitler.",
-          "ru": "Бен указал на фотографию Гитлера."
+          "en": "There is no great leader.’ Ben pointed to the picture of Hitler.",
+          "ru": "Не существует великого лидера, — Бен указал на фотографию Гитлера."
         },
         {
           "en": "‘Men like Hitler lead things like the Wave.",
-          "ru": "«Люди, подобные Гитлеру, ведут такие вещи, как «Волна'."
+          "ru": "«Люди вроде Гитлера возглавляют такие организации, как «Волна»."
         },
         {
           "en": "You all thought you were better than the other students.",
-          "ru": "Вы все думали, что лучше других учеников."
+          "ru": "Вы все думали, что вы лучше других учеников."
         },
         {
-          "en": "The Nazis thought they were better than the Jews.’",
-          "ru": "Нацисты считали себя лучше евреев’."
+          "en": "The Nazis thought they were better than the Jews.’ Ben stopped and looked down at the students.",
+          "ru": "Нацисты думали, что они лучше евреев. Бен остановился и посмотрел на студентов."
         },
         {
-          "en": "Ben stopped and looked down at the students.",
-          "ru": "Бен остановился и посмотрел на учеников."
-        },
-        {
-          "en": "'I’m sorry that I started this.",
-          "ru": "«Мне жаль, что я начал это,"
+          "en": "‘I’m sorry that I started this.",
+          "ru": "«Мне жаль, что я это начал."
         },
         {
           "en": "I didn’t want to be your “Hitler”.",
@@ -1895,15 +2407,11 @@
         },
         {
           "en": "But that’s what happened and I’m very sorry.",
-          "ru": "Но так и случилось, и я очень сожалею,"
+          "ru": "Но так случилось, и мне очень жаль."
         },
         {
-          "en": "Perhaps we all learned something from the Wave.’",
-          "ru": "Возможно, мы все чему-то научились из «Волны’."
-        },
-        {
-          "en": "David and Laurie walked slowly out of the room with all the others.",
-          "ru": "Дэвид и Лори медленно вышли из комнаты со всеми остальными."
+          "en": "Perhaps we all learned something from the Wave.’ David and Laurie walked slowly out of the room with all the others.",
+          "ru": "Возможно, мы все чему-то научились у Волны. Дэвид и Лори медленно вышли из комнаты вместе со всеми остальными."
         },
         {
           "en": "Nobody spoke.",
@@ -1911,19 +2419,19 @@
         },
         {
           "en": "Amy looked up and saw Laurie.",
-          "ru": "Эми посмотрела вверх и увидела Лори."
+          "ru": "Эми подняла глаза и увидела Лори."
         },
         {
           "en": "She began to cry.",
-          "ru": "Она заплакала."
+          "ru": "Она начала плакать."
         },
         {
-          "en": "'I’m sorry, Laurie,’ she said.",
-          "ru": "«Прости, Лори», — сказала она."
+          "en": "‘I’m sorry, Laurie,’ she said.",
+          "ru": "«Мне очень жаль, Лори», — сказала она."
         },
         {
           "en": "Behind her, David saw Eric and Brian.",
-          "ru": "За ней Дэвид увидел Эрика и Брайана."
+          "ru": "Позади нее Дэвид увидел Эрика и Брайана."
         },
         {
           "en": "The three footballers stood together without a word.",
@@ -1931,23 +2439,23 @@
         },
         {
           "en": "David felt bad for his friends.",
-          "ru": "Дэвид чувствовал себя плохо из-за друзей."
+          "ru": "Дэвиду было жаль своих друзей."
         },
         {
           "en": "‘We must try and forget the Wave,’ he told them.",
-          "ru": "«Мы должны попытаться забыть о Волне», - сказал он им."
+          "ru": "«Мы должны попытаться забыть Волну», — сказал он им."
         },
         {
-          "en": "‘But we must not forget what it did to us. Do you understand?’",
-          "ru": "«Но мы не должны забыть, что она с нами сделала. Понимаете?»"
+          "en": "‘But we must not forget what it did to us.",
+          "ru": "— Но мы не должны забывать, что оно с нами сделало."
         },
         {
-          "en": "Eric smiled.",
-          "ru": "Эрик улыбнулся."
+          "en": "Do you understand?’ Eric smiled.",
+          "ru": "Ты понимаешь? Эрик улыбнулся."
         },
         {
           "en": "‘I knew that it didn’t work when we lost to Clarkstown,’ he said.",
-          "ru": "«Я знал, что это не сработает, когда мы проиграли Кларкстауну», - сказал он."
+          "ru": "«Я знал, что это не сработает, когда мы проиграли Кларкстауну», — сказал он."
         }
       ]
     },
@@ -1956,55 +2464,39 @@
       "sentences": [
         {
           "en": "David and Laurie went back to see Mr Ross.",
-          "ru": "Давид и Лори вернулись к мистеру Россу."
+          "ru": "Дэвид и Лори вернулись к мистеру Россу."
         },
         {
           "en": "The room was now very quiet.",
-          "ru": "В комнате теперь было очень тихо."
+          "ru": "Теперь в комнате стало очень тихо."
         },
         {
           "en": "‘I’m sorry I didn’t believe you, Mr Ross,’ David said.",
-          "ru": "«Прошу прощения, что не поверил вам, мистер Росс», — сказал Давид."
+          "ru": "«Мне жаль, что я вам не поверил, мистер Росс», — сказал Дэвид."
         },
         {
           "en": "‘No, it was good that you didn’t,’ Ben told him.",
-          "ru": "«Нет, хорошо, что вы не поверили», — сказал Бен."
+          "ru": "«Нет, хорошо, что ты этого не сделал», — сказал ему Бен."
         },
         {
           "en": "‘Mr Ross, what’s going to happen now?’ asked Laurie.",
-          "ru": "«Мистер Росс, что будет дальше?» — спросил Лори."
+          "ru": "«Мистер Росс, что теперь произойдет?» — спросил Лори."
         },
         {
           "en": "‘I don’t know, Laurie,’ said Ben.",
-          "ru": "«Не знаю, Лори», — сказал Бен."
+          "ru": "– Я не знаю, Лори, – сказал Бен."
         },
         {
-          "en": "‘Perhaps we’ll have a class to talk about what happened today.’",
-          "ru": "«Возможно, мы проведем урок, чтобы поговорить о том, что произошло сегодня»."
+          "en": "‘Perhaps we’ll have a class to talk about what happened today.’ ‘I think it’s good that this happened, Mr Ross,’ said Laurie.",
+          "ru": "«Возможно, у нас будет класс, чтобы поговорить о том, что произошло сегодня». «Я думаю, хорошо, что это произошло, мистер Росс», — сказал Лори."
         },
         {
-          "en": "‘I think it’s good that this happened, Mr Ross,’ said Laurie.",
-          "ru": "«Я думаю, что это хорошо, что это произошло, мистер Росс», — сказал Лори."
+          "en": "‘We all learned a lot.’ ‘That’s nice of you,’ said Ben.",
+          "ru": "– Мы все многому научились. – Очень мило с твоей стороны, – сказал Бен."
         },
         {
-          "en": "‘We all learned a lot.’",
-          "ru": "«Мы все многому научились»."
-        },
-        {
-          "en": "‘That’s nice of you,’ said Ben.",
-          "ru": "«Приятно слышать», — сказал Бен."
-        },
-        {
-          "en": "‘But I’m not going to teach the Wave again next year!’",
-          "ru": "«Но я больше не буду преподавать Волну в следующем году!»"
-        },
-        {
-          "en": "David and Laurie smiled.",
-          "ru": "Давид и Лори улыбнулись."
-        },
-        {
-          "en": "♦ Ben watched the last students leave.",
-          "ru": "♦ Бен наблюдал, как последние ученики уходят."
+          "en": "‘But I’m not going to teach the Wave again next year!’ David and Laurie smiled. ♦ Ben watched the last students leave.",
+          "ru": "«Но я не собираюсь снова преподавать Волну в следующем году!» Дэвид и Лори улыбнулись. ♦ Бен смотрел, как уходят последние ученики."
         },
         {
           "en": "He turned and saw Robert next to the television.",
@@ -2012,23 +2504,23 @@
         },
         {
           "en": "The boy looked up.",
-          "ru": "Мальчик посмотрел на него."
+          "ru": "Мальчик посмотрел вверх."
         },
         {
           "en": "He began to cry.",
-          "ru": "Он заплакал."
+          "ru": "Он начал плакать."
         },
         {
           "en": "It is very sad for Robert, Ben thought.",
-          "ru": "Бен подумал: «Это очень грустно для Роберта»."
+          "ru": "«Это очень печально для Роберта», — подумал Бен."
         },
         {
           "en": "He put his hand on his arm.",
-          "ru": "Он положил руку на его плечо."
+          "ru": "Он положил руку ему на плечо."
         },
         {
           "en": "‘Let’s go for something to eat, Robert,’ said Ben.",
-          "ru": "«Давай пойдем поесть, Роберт», — сказал Бен."
+          "ru": "«Пойдем перекусим, Роберт», — сказал Бен."
         },
         {
           "en": "‘There are some things I want to talk about.’",
@@ -2044,7 +2536,7 @@
       "gram": ""
     },
     "about": {
-      "tr": "около",
+      "tr": "о, около",
       "ipa": "/əˈbaʊt/",
       "gram": ""
     },
@@ -2054,7 +2546,7 @@
       "gram": ""
     },
     "across": {
-      "tr": "насквозь",
+      "tr": "через, поперёк",
       "ipa": "/əˈkrɔs/",
       "gram": ""
     },
@@ -2239,7 +2731,7 @@
       "gram": ""
     },
     "back": {
-      "tr": "назад",
+      "tr": "назад, спина",
       "ipa": "/bæk/",
       "gram": ""
     },
@@ -2619,7 +3111,7 @@
       "gram": ""
     },
     "early": {
-      "tr": "ранний",
+      "tr": "ранний, рано",
       "ipa": "/ˈərli/",
       "gram": ""
     },
@@ -2939,7 +3431,7 @@
       "gram": ""
     },
     "hard": {
-      "tr": "твёрдый",
+      "tr": "трудный, твёрдый",
       "ipa": "/hɑrd/",
       "gram": ""
     },
@@ -3184,7 +3676,7 @@
       "gram": ""
     },
     "late": {
-      "tr": "поздний",
+      "tr": "поздний, поздно",
       "ipa": "/leɪt/",
       "gram": ""
     },
@@ -3249,7 +3741,7 @@
       "gram": ""
     },
     "left": {
-      "tr": "ушёл",
+      "tr": "левый, ушёл",
       "ipa": "/lɛft/",
       "gram": "от leave"
     },
@@ -3384,7 +3876,7 @@
       "gram": ""
     },
     "mean": {
-      "tr": "значить",
+      "tr": "значить, злой",
       "ipa": "/min/",
       "gram": ""
     },
@@ -3599,7 +4091,7 @@
       "gram": ""
     },
     "off": {
-      "tr": "выключить",
+      "tr": "с, от, прочь",
       "ipa": "/ɔf/",
       "gram": ""
     },
@@ -3659,7 +4151,7 @@
       "gram": ""
     },
     "out": {
-      "tr": "внешний",
+      "tr": "наружу, из",
       "ipa": "/aʊt/",
       "gram": ""
     },
@@ -3669,7 +4161,7 @@
       "gram": ""
     },
     "over": {
-      "tr": "над",
+      "tr": "над, через",
       "ipa": "/ˈoʊvər/",
       "gram": ""
     },
@@ -3864,7 +4356,7 @@
       "gram": ""
     },
     "right": {
-      "tr": "правильный",
+      "tr": "правильный, правый",
       "ipa": "/raɪt/",
       "gram": ""
     },
@@ -3899,7 +4391,7 @@
       "gram": ""
     },
     "round": {
-      "tr": "круглый",
+      "tr": "вокруг, круглый",
       "ipa": "/raʊnd/",
       "gram": ""
     },
@@ -4089,7 +4581,7 @@
       "gram": ""
     },
     "sorry": {
-      "tr": "извини",
+      "tr": "извините, жаль",
       "ipa": "/ˈsɑri/",
       "gram": ""
     },
@@ -4279,7 +4771,7 @@
       "gram": ""
     },
     "that’s": {
-      "tr": "that’s",
+      "tr": "это",
       "ipa": "",
       "gram": ""
     },
@@ -4314,7 +4806,7 @@
       "gram": ""
     },
     "there’s": {
-      "tr": "there’s",
+      "tr": "есть",
       "ipa": "",
       "gram": ""
     },
@@ -4539,7 +5031,7 @@
       "gram": ""
     },
     "watch": {
-      "tr": "часы",
+      "tr": "смотреть, часы",
       "ipa": "/wɔʧ/",
       "gram": ""
     },
@@ -4579,7 +5071,7 @@
       "gram": ""
     },
     "well": {
-      "tr": "хорошо",
+      "tr": "хорошо, колодец",
       "ipa": "/wɛl/",
       "gram": ""
     },
