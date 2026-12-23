@@ -9,71 +9,183 @@
       "sentences": [
         {
           "en": "Soon, the puppies were bigger, and they needed to leave their mother and go to their new homes.",
-          "ru": "Вскоре щенки подросли, и им пора было уйти от матери и отправиться в свои новые дома."
+          "ru": "Вскоре щенки подросли, и им нужно было покинуть мать и отправиться в новый дом."
         },
         {
           "en": "So one day, the farmer went to the train station with the professor’s puppy in a box, and spoke to the driver of the Tokyo train.",
-          "ru": "Так однажды фермер отправился на вокзал с щенком профессора в коробке и поговорил с машинистом поезда в Токио."
+          "ru": "Итак, однажды фермер пошел на вокзал с щенком профессора в коробке и поговорил с машинистом токийского поезда."
         },
         {
-          "en": "\"My friend Professor Ueno lives in Tokyo,\" he said, \"and this puppy is for him. The professor is going to meet the train at Shibuya Station.\"",
-          "ru": "«Мой друг профессор Уэно живет в Токио, — сказал он, — и этот щенок для него. Профессор будет встречать поезд на станции Сибуя»."
+          "en": "“My friend Professor Ueno lives in Tokyo,” he said, “and this puppy is for him.",
+          "ru": "«Мой друг профессор Уэно живет в Токио, — сказал он, — и этот щенок для него."
+        },
+        {
+          "en": "The professor is going to meet the train at Shibuya Station.",
+          "ru": "Профессор собирается встретить поезд на станции Сибуя."
         },
         {
           "en": "The driver carefully took the box and put it in the train.",
-          "ru": "Машинист аккуратно взял коробку и положил ее в поезд."
+          "ru": "Машинист осторожно взял коробку и положил ее в поезд."
         },
         {
-          "en": "At first, the little puppy cried, but the driver opened the box, put his hand on the dog’s head and said, “Don’t chew things — only my old shoes.”",
-          "ru": "Сначала маленький щенок заплакал, но машинист открыл коробку, положил руку на голову собаки и сказал: «Не грызи вещи — только мои старые ботинки»."
+          "en": "At first, the little puppy cried, but the driver opened the box, put his hand on the dog’s head and said, “Don’t chew things — only my old shoes.",
+          "ru": "Щенок сначала заплакал, но водитель открыл коробку, положил собаке руку на голову и сказал: «Не жуй ничего, только мою старую обувь."
         },
         {
           "en": "And the professor put the two old shoes next to the puppy’s bed.",
-          "ru": "А профессор положил два старых ботинка рядом с кроватью щенка."
+          "ru": "И профессор положил два старых ботинка рядом с кроваткой щенка."
         },
         {
-          "en": "\"Now I must go to work.\"",
-          "ru": "«Теперь мне пора на работу»."
+          "en": "“Now I must go to work.",
+          "ru": "«Теперь мне пора на работу."
         },
         {
           "en": "Later that morning, Mrs. Ueno put some clothes on the washing line in the yard.",
-          "ru": "Позже утром миссис Уэно повесила одежду на веревку во дворе."
+          "ru": "Позже тем же утром госпожа Уэно положила одежду на бельевую веревку во дворе."
         },
         {
           "en": "The puppy was tired, and he went to sleep in the sun.",
-          "ru": "Щенок был уставшим, и он уснул на солнце."
+          "ru": "Щенок устал и пошел спать на солнышке."
         },
         {
-          "en": "\"I’m sorry, Hachiko,\" Mrs. Ueno said. \"I was angry with you yesterday, but you’re a good puppy.\"",
-          "ru": "«Прости меня, Хачико, — сказала миссис Уэно. — Я вчера была злой на тебя, но ты хороший щенок»."
+          "en": "“I’m sorry, Hachiko,” Mrs. Ueno said.",
+          "ru": "«Мне очень жаль, Хатико», — сказала госпожа Уэно."
+        },
+        {
+          "en": "“I was angry with you yesterday, but you’re a good puppy.",
+          "ru": "«Я вчера на тебя злился, но ты хороший щенок."
         },
         {
           "en": "She went shopping, and left Hachiko in the yard.",
-          "ru": "Она пошла по магазинам и оставила Хачико во дворе."
+          "ru": "Она пошла за покупками, а Хатико оставила во дворе."
         },
         {
           "en": "After Mrs. Ueno left, Hachiko opened his eyes and looked at the washing line.",
-          "ru": "После того, как миссис Уэно ушла, Хачико открыл глаза и посмотрел на веревку."
+          "ru": "После того как госпожа Уэно ушла, Хатико открыл глаза и посмотрел на бельевую веревку."
         },
         {
           "en": "The clothes on the line moved in the wind, and he watched them.",
-          "ru": "Одежду на веревке раскачивало ветер, и он смотрел на нее."
+          "ru": "Одежда на веревке развевалась на ветру, и он наблюдал за ней."
         },
         {
-          "en": "They moved again. How exciting!",
-          "ru": "Она снова зашевелилась. Как интересно!"
+          "en": "They moved again.",
+          "ru": "Они снова переехали."
+        },
+        {
+          "en": "How exciting!",
+          "ru": "Как интересно!"
         },
         {
           "en": "Hachiko wanted to see better so he went nearer.",
-          "ru": "Хачико захотел лучше разглядеть, поэтому подошел ближе."
+          "ru": "Хатико хотел видеть лучше, поэтому подошел ближе."
         },
         {
           "en": "There was a chair under the line, and he jumped onto it, and took a white shirt in his teeth.",
-          "ru": "Под веревкой стоял стул, и он запрыгнул на него и схватил белую рубашку зубами."
+          "ru": "Под линией стоял стул, и он вскочил на него и взял в зубы белую рубашку."
         },
         {
-          "en": "He took a second shirt, and then a third, and soon the clothes were all over the yard! Hachiko ran and played with them. “Oh, no! Mrs. Ueno said angrily when she came. The professor told us all about this when he came to our stall in the evenings. I loved to hear his stories about his mother. But when my father came home, I heard him. He told my mother, “I saw Hachiko this evening. He went to the station at five past six, and waited there for his master for hours and hours. When a train came in, he stood up and wagged his tail. “Oh, poor Hachiko,” my mother said. “I went and saw him before I left,” my father told her. “I said, ‘Go home, Hachiko. He isn’t coming. I’m sorry.’ But he didn’t go home. Every evening after that, when we were at our stall, we saw Hachiko. He arrived at the station at five past six. When a train came out of the station, he stood and watched. Hachiko’s new master put the dog in the yard. but he could not find the dog. Then the old man went to the station and saw Hachiko. He was sitting near the ticket office. “Come on, Hachiko,” Mrs. Ueno’s uncle said. “The professor isn’t coming. We need to go home. He took Hachiko back to his house, but every evening for two or three weeks, Hachiko jumped over the high wall and went to the station. He wanted to go and wait there for",
-          "ru": "Он взял вторую рубашку, а потом и третью, и скоро одежда разлетелась по двору! Хатико бегал и играл с ними. «О нет! — гневно сказала миссис Уэно, когда пришла. Профессор рассказал нам обо всём этом, когда приходил к нашему киоску по вечерам. Мне нравилось слушать его истории о его матери. Но когда мой отец вернулся домой, я его услышал. Он сказал матери: «Я видел Хатико сегодня вечером. Он пошёл на станцию в половине шестого и ждал там своего хозяина часами и часами. Когда прибыл поезд, он поднялся и затряс хвостом. «О, бедный Хатико, — сказала моя мать. — Я зашла к нему, прежде чем ушла, — сказал отец. — Я сказал: «Иди домой, Хатико. Он не придёт. Мне жаль». Но он не пошёл домой. Каждый вечер после этого, когда мы были у своего киоска, мы видели Хатико. Он приезжал на станцию в половине шестого. Когда поезд выходил из станции, он стоял и наблюдал. Нового хозяина Хатико посадил собаку во двор, но не смог найти её. Тогда старый мужчина пошёл на станцию и увидел Хатико. Он сидел около кассы. «Давай, Хатико, — сказал дядя миссис Уэно. — Профессор не придёт. Нам нужно идти домой». Он взял Хатико обратно в свой дом, но каждый вечер в течение двух или трёх недель Хатико перепрыгивал через высокий забор и ходил на станцию. Он хотел пойти и подождать там."
+          "en": "He took a second shirt, and then a third, and soon the clothes were all over the yard!",
+          "ru": "Он взял вторую рубашку, потом третью, и вскоре одежда разлетелась по всему двору!"
+        },
+        {
+          "en": "Hachiko ran and played with them.",
+          "ru": "Хатико бегал и играл с ними."
+        },
+        {
+          "en": "“Oh, no!",
+          "ru": "\"О, нет!"
+        },
+        {
+          "en": "Mrs. Ueno said angrily when she came.",
+          "ru": "— сердито сказала госпожа Уэно, когда пришла."
+        },
+        {
+          "en": "The professor told us all about this when he came to our stall in the evenings.",
+          "ru": "Обо всем этом нам профессор рассказал, когда приходил по вечерам к нам в ларек."
+        },
+        {
+          "en": "I loved to hear his stories about his mother.",
+          "ru": "Мне нравилось слушать его истории о его матери."
+        },
+        {
+          "en": "But when my father came home, I heard him.",
+          "ru": "Но когда мой отец пришел домой, я услышал его."
+        },
+        {
+          "en": "He told my mother, “I saw Hachiko this evening.",
+          "ru": "Он сказал моей матери: «Сегодня вечером я видел Хатико."
+        },
+        {
+          "en": "He went to the station at five past six, and waited there for his master for hours and hours.",
+          "ru": "Он отправился на станцию в пять шестого и часами ждал там своего хозяина."
+        },
+        {
+          "en": "When a train came in, he stood up and wagged his tail.",
+          "ru": "Когда подошел поезд, он встал и вилял хвостом."
+        },
+        {
+          "en": "“Oh, poor Hachiko,” my mother said.",
+          "ru": "«О, бедный Хатико», — сказала моя мать."
+        },
+        {
+          "en": "“I went and saw him before I left,” my father told her.",
+          "ru": "«Я пошел и увидел его перед отъездом», — сказал ей отец."
+        },
+        {
+          "en": "“I said, ‘Go home, Hachiko.",
+          "ru": "«Я сказал: «Иди домой, Хатико»."
+        },
+        {
+          "en": "He isn’t coming.",
+          "ru": "Он не придет."
+        },
+        {
+          "en": "I’m sorry.’ But he didn’t go home.",
+          "ru": "Мне очень жаль». Но он не пошел домой."
+        },
+        {
+          "en": "Every evening after that, when we were at our stall, we saw Hachiko.",
+          "ru": "После этого каждый вечер, когда мы были у нашего ларька, мы видели Хатико."
+        },
+        {
+          "en": "He arrived at the station at five past six.",
+          "ru": "Он прибыл на вокзал в пять шестого."
+        },
+        {
+          "en": "When a train came out of the station, he stood and watched.",
+          "ru": "Когда поезд вышел со станции, он стоял и смотрел."
+        },
+        {
+          "en": "Hachiko’s new master put the dog in the yard. but he could not find the dog.",
+          "ru": "Новый хозяин Хатико выставил собаку во дворе. но он не смог найти собаку."
+        },
+        {
+          "en": "Then the old man went to the station and saw Hachiko.",
+          "ru": "Потом старик пошел на станцию ​​и увидел Хатико."
+        },
+        {
+          "en": "He was sitting near the ticket office.",
+          "ru": "Он сидел возле кассы."
+        },
+        {
+          "en": "“Come on, Hachiko,” Mrs. Ueno’s uncle said.",
+          "ru": "— Пойдем, Хатико, — сказал дядя госпожи Уэно."
+        },
+        {
+          "en": "“The professor isn’t coming.",
+          "ru": "«Профессор не придет."
+        },
+        {
+          "en": "We need to go home.",
+          "ru": "Нам нужно идти домой."
+        },
+        {
+          "en": "He took Hachiko back to his house, but every evening for two or three weeks, Hachiko jumped over the high wall and went to the station.",
+          "ru": "Он забрал Хатико к себе домой, но каждый вечер в течение двух или трех недель Хатико перепрыгивал через высокую стену и шел на станцию."
+        },
+        {
+          "en": "He wanted to go and wait there for",
+          "ru": "Он хотел пойти и подождать там"
         }
       ]
     },
@@ -81,80 +193,144 @@
       "title": "CHAPTER SEVEN",
       "sentences": [
         {
-          "en": "One day, about two years after the Asahi Shimbun story, my mother said to me and my sister, “Come to the stall after school today, Nobu and Keiko. There’s going to be a party for Hachiko at Shibuya Station. “A party?” we said. “Why is Hachiko having a party? But my mother smiled and said, “Wait and see. When we went with our mother to the station that day, there were many people there for Hachiko’s party. There were men with cameras from the newspapers, workers from the station, and many people from the Shibuya stalls. Some of Hachiko’s friends from the evening trains came, and some of Professor Ueno’s family were there, too. We could not see Hachiko at first. But when we found him, we understood the party. Hachiko was sitting next to a new statue. It was a statue of a dog — a statue of Hachiko — and it was in front of the ticket office. “Look!” said Keiko. “Now, when Hachiko comes to the station every day, he can sit and wait for his master next to the statue! After that wonderful party and all the different newspaper stories about him, Hachiko became more famous. Hachiko was an old dog now. When Keiko and I went and visited him at the station in the evenings, he was often asleep. Sometimes we brought nice food for him. He opened his eyes then, and stood up slowly, wagged his tail, and ate the food.",
-          "ru": "Однажды, примерно через два года после публикации истории в Asahi Shimbun, мама сказала мне и сестре: «Приходите к ларьку после школы сегодня, Нобу и Кейко. В Shibuya Station будет вечеринка для Хатико». «Вечеринка?» — спросили мы. «Почему у Хатико вечеринка?» Но мама улыбнулась и сказала: «Подождите и увидите». Когда мы пошли с мамой на станцию в тот день, там было много людей на вечеринке Хатико. Там были мужчины с фотоаппаратами из газет, работники станции и много людей из ларьков Shibuya. Пришли некоторые друзья Хатико из вечерних поездов, и были там и члены семьи профессора Уэно. Сначала мы не могли найти Хатико. Но когда мы его нашли, мы поняли, почему была вечеринка. Хатико сидел рядом с новой статуей. Это была статуя собаки — статуя Хатико — и она стояла перед кассой. «Посмотрите!» — сказала Кейко. «Теперь, когда Хатико каждый день приходит на станцию, он может сидеть и ждать своего хозяина рядом со статуей!» После этой замечательной вечеринки и всех разных новостных историй о нем Хатико стал еще более знаменитым. Хатико был уже старой собакой. Когда Кейко и я ходили его навещать на станции по вечерам, он часто спал. Иногда мы приносили ему вкусную еду. Он открывал глаза, вставал медленно, вилял хвостом и ел еду."
+          "en": "One day, about two years after the Asahi Shimbun story, my mother said to me and my sister, “Come to the stall after school today, Nobu and Keiko.",
+          "ru": "Однажды, примерно через два года после истории Асахи Симбун, моя мать сказала мне и моей сестре: «Приходите сегодня в киоск после школы, Нобу и Кейко."
+        },
+        {
+          "en": "There’s going to be a party for Hachiko at Shibuya Station.",
+          "ru": "На станции Сибуя будет вечеринка в честь Хатико."
+        },
+        {
+          "en": "“A party?” we said.",
+          "ru": "«Вечеринка?» мы сказали."
+        },
+        {
+          "en": "“Why is Hachiko having a party?",
+          "ru": "«Почему Хатико устраивает вечеринку?"
+        },
+        {
+          "en": "But my mother smiled and said, “Wait and see.",
+          "ru": "Но моя мать улыбнулась и сказала: «Подожди и увидишь."
+        },
+        {
+          "en": "When we went with our mother to the station that day, there were many people there for Hachiko’s party.",
+          "ru": "Когда в тот день мы с мамой пошли на вокзал, на вечеринке Хатико там было много людей."
+        },
+        {
+          "en": "There were men with cameras from the newspapers, workers from the station, and many people from the Shibuya stalls.",
+          "ru": "Там были мужчины с фотоаппаратами из газет, работники станции и много людей из ларьков Сибуи."
+        },
+        {
+          "en": "Some of Hachiko’s friends from the evening trains came, and some of Professor Ueno’s family were there, too.",
+          "ru": "Пришли несколько друзей Хатико из вечерних поездов, а также некоторые члены семьи профессора Уэно."
+        },
+        {
+          "en": "We could not see Hachiko at first.",
+          "ru": "Сначала мы не смогли увидеть Хатико."
+        },
+        {
+          "en": "But when we found him, we understood the party.",
+          "ru": "Но когда мы его нашли, мы поняли суть вечеринки."
+        },
+        {
+          "en": "Hachiko was sitting next to a new statue.",
+          "ru": "Хатико сидел рядом с новой статуей."
+        },
+        {
+          "en": "It was a statue of a dog — a statue of Hachiko — and it was in front of the ticket office.",
+          "ru": "Это была статуя собаки — статуя Хатико — и она находилась перед кассой."
+        },
+        {
+          "en": "“Look!” said Keiko.",
+          "ru": "\"Смотреть!\" — сказала Кейко."
+        },
+        {
+          "en": "“Now, when Hachiko comes to the station every day, he can sit and wait for his master next to the statue!",
+          "ru": "«Теперь, когда Хатико приходит на станцию каждый день, он может сидеть и ждать своего хозяина рядом со статуей!"
+        },
+        {
+          "en": "After that wonderful party and all the different newspaper stories about him, Hachiko became more famous.",
+          "ru": "После этой чудесной вечеринки и множества газетных статей о нем Хатико стал еще более знаменитым."
+        },
+        {
+          "en": "Hachiko was an old dog now.",
+          "ru": "Хатико теперь был старой собакой."
+        },
+        {
+          "en": "When Keiko and I went and visited him at the station in the evenings, he was often asleep.",
+          "ru": "Когда мы с Кейко по вечерам навещали его на вокзале, он часто спал."
+        },
+        {
+          "en": "Sometimes we brought nice food for him.",
+          "ru": "Иногда мы приносили ему вкусную еду."
+        },
+        {
+          "en": "He opened his eyes then, and stood up slowly, wagged his tail, and ate the food.",
+          "ru": "Затем он открыл глаза, медленно встал, вилял хвостом и съел еду."
         },
         {
           "en": "But he was very old, and very tired.",
-          "ru": "Но он был очень старый и очень уставший."
+          "ru": "Но он был очень стар и очень устал."
         },
         {
-          "en": "One evening in 1935, our father came home early, and quietly said to my mother, Keiko, and me:",
-          "ru": "Однажды вечером в 1935 году наш отец вернулся домой рано и тихо сказал маме, Кэико, и мне:"
+          "en": "One evening in 1935, our father came home early, and quietly said to my mother, Keiko, and me: “Come and sit with me.",
+          "ru": "Однажды вечером в 1935 году наш отец рано пришел домой и тихо сказал моей матери Кейко и мне: «Пойдем, посидим со мной."
         },
         {
-          "en": "“Come and sit with me. I must tell you something.",
-          "ru": "«Присаживайтесь со мной. Мне нужно вам кое-что сказать."
+          "en": "I must tell you something.",
+          "ru": "Я должен тебе кое-что сказать."
         },
         {
           "en": "I’m sorry, but I lachikeo died today.",
-          "ru": "Мне жаль, но я нашел лачикао сегодня."
+          "ru": "Мне очень жаль, но я Лачикео умер сегодня."
         },
         {
           "en": "I found him in a little street near the afation.",
-          "ru": "Я нашел его на маленькой улице недалеко от афationen."
+          "ru": "Я нашел его на маленькой улочке недалеко от здания."
         },
         {
           "en": "It’s very sad.",
           "ru": "Это очень грустно."
         },
         {
-          "en": "My little sister Keiko cried then, and my mother took her hand,",
-          "ru": "Моя маленькая сестра Кэико заплакала, и мама взяла ее за руку,"
+          "en": "My little sister Keiko cried then, and my mother took her hand, “He lived a long time,” she told Keiko, “and he had some happy times...",
+          "ru": "Моя младшая сестра Кейко тогда плакала, и мама взяла ее за руку. «Он жил долго, — сказала она Кейко, — и у него были счастливые времена…"
         },
         {
-          "en": "“He lived a long time,” she told Keiko,",
-          "ru": "«Он прожил долгую жизнь», - сказала Кэико,"
+          "en": "“And he was free, Keiko,” I said.",
+          "ru": "— И он был свободен, Кейко, — сказал я."
         },
         {
-          "en": "“and he had some happy times... “",
-          "ru": "и у него были счастливые времена... «"
+          "en": "My father looked at me, and he said, “You’re right, Nobu.",
+          "ru": "Мой отец посмотрел на меня и сказал: «Ты прав, Нобу."
         },
         {
-          "en": "And he was free, Keiko,” I said.",
-          "ru": "И он был свободным, Кэико», - сказал я."
-        },
-        {
-          "en": "My father looked at me, and he said,",
-          "ru": "Отец посмотрел на меня и сказал,"
-        },
-        {
-          "en": "“You’re right, Nobu. He was free.",
-          "ru": "«Ты прав, Нобу. Он был свободным."
+          "en": "He was free.",
+          "ru": "Он был свободен."
         },
         {
           "en": "He wanted to wait for his master.”",
-          "ru": "Он хотел ждать своего хозяина.»"
+          "ru": "Он хотел дождаться своего хозяина."
         },
         {
           "en": "This statue is of Hachiko with Professor Ueno: the dog with his master again, after all those years.",
-          "ru": "Эта статуя изображает Хатико с профессором Уэно: собака снова вместе со своим хозяином, спустя все эти годы."
+          "ru": "Эта статуя изображает Хатико с профессором Уэно: собака снова со своим хозяином, после всех этих лет."
         },
         {
           "en": "Greyfriars Bobby was the dog of a man in Edinburgh, Scotland, called John Gray.",
-          "ru": "Грейфрейрз Бобби был собакой человека из Эдинбурга, Шотландия, по имени Джон Грей."
+          "ru": "Грейфрайарс Бобби был собакой человека из Эдинбурга, Шотландия, по имени Джон Грей."
         },
         {
           "en": "John Gray was in the Edinburgh police in the 1850s.",
-          "ru": "Джон Грей работал в полиции Эдинбурга в 1850-х годах."
+          "ru": "Джон Грей служил в полиции Эдинбурга в 1850-х годах."
         },
         {
           "en": "Every night, John went and worked in the cold, dark streets.",
-          "ru": "Каждый вечер Джон ходил и работал на холодных, темных улицах."
+          "ru": "Каждую ночь Джон уходил и работал на холодных темных улицах."
         },
         {
           "en": "Bobby lived with John for two years, and went with John when he worked.",
-          "ru": "Бобби жил с Джоном два года и ходил с ним на работу."
+          "ru": "Бобби жил с Джоном два года и ездил с Джоном, когда он работал."
         },
         {
           "en": "But in 1858, John died.",
@@ -162,39 +338,43 @@
         },
         {
           "en": "John’s grave was at a place called Greyfriars, and after his master died, Bobby went to John’s grave and stayed there.",
-          "ru": "Могила Джона находилась в месте, называемом Грейфрейрз, и после смерти своего хозяина Бобби пошел к могиле Джона и остался там."
+          "ru": "Могила Джона находилась в месте под названием Грейфрайарс, и после смерти его хозяина Бобби пошел на могилу Джона и остался там."
         },
         {
           "en": "He stayed there for fourteen years.",
-          "ru": "Он провел там четырнадцать лет."
+          "ru": "Он пробыл там четырнадцать лет."
         },
         {
           "en": "People came to the grave because they wanted to see the little dog, and he was always there, at Greyfriars.",
-          "ru": "Люди приходили к могиле, чтобы увидеть маленькую собаку, и он всегда был там, в Грейфрейрз."
+          "ru": "Люди приходили на могилу, потому что хотели увидеть собачку, а он всегда был там, в Грейфрайарсе."
         },
         {
           "en": "The people at a coffee shop there gave him food every day, and many people were nice to him.",
-          "ru": "Люди из кафе там кормили его каждый день, и многие были добры к нему."
+          "ru": "Люди в кофейне каждый день кормили его, и многие люди относились к нему хорошо."
         },
         {
           "en": "This faithful little dog was about sixteen years old when he died in 1872.",
-          "ru": "Эта верная маленькая собака умерла в 1872 году в возрасте около шестнадцати лет."
+          "ru": "Этому верному маленькому псу было около шестнадцати лет, когда он умер в 1872 году."
         },
         {
           "en": "Professor Ueno said, “I’m going to teach him.”",
-          "ru": "Профессор Уэно сказал: «Я его научу»."
+          "ru": "Профессор Уэно сказал: «Я собираюсь его научить»."
         },
         {
           "en": "Every Sunday, the professor took the train to work.",
-          "ru": "Каждый воскресенье профессор ездил на работу на поезде."
+          "ru": "Каждое воскресенье профессор ездил на работу поездом."
         },
         {
           "en": "Professor Ueno always played with Hachiko in the yard before he left for work.",
-          "ru": "Перед тем как уйти на работу, профессор Уэно всегда играл с Хатико во дворе."
+          "ru": "Профессор Уэно всегда играл с Хатико во дворе перед тем, как уйти на работу."
         },
         {
-          "en": "Now’s father said to his son: “The professor is a good man = he’s very kind to people and very kind to animals. He always",
-          "ru": "Отец Ноу сказал сыну: «Профессор — хороший человек, он очень добр к людям и очень добр к животным. Он всегда"
+          "en": "Now’s father said to his son: “The professor is a good man = he’s very kind to people and very kind to animals.",
+          "ru": "Отец теперь сказал сыну: «Профессор хороший человек = он очень добр к людям и очень добр к животным."
+        },
+        {
+          "en": "He always",
+          "ru": "Он всегда"
         }
       ]
     }
@@ -206,7 +386,7 @@
       "gram": ""
     },
     "about": {
-      "tr": "около",
+      "tr": "о, около",
       "ipa": "/əˈbaʊt/",
       "gram": ""
     },
@@ -286,7 +466,7 @@
       "gram": "от eat"
     },
     "back": {
-      "tr": "зад",
+      "tr": "назад, спина",
       "ipa": "/bæk/",
       "gram": ""
     },
@@ -466,7 +646,7 @@
       "gram": ""
     },
     "early": {
-      "tr": "ранний",
+      "tr": "ранний, рано",
       "ipa": "/ˈərli/",
       "gram": ""
     },
@@ -776,7 +956,7 @@
       "gram": ""
     },
     "kind": {
-      "tr": "добрый",
+      "tr": "добрый, вид",
       "ipa": "/kaɪnd/",
       "gram": ""
     },
@@ -796,7 +976,7 @@
       "gram": ""
     },
     "left": {
-      "tr": "ушел",
+      "tr": "левый, ушёл",
       "ipa": "/lɛft/",
       "gram": "от leave"
     },
@@ -1041,12 +1221,12 @@
       "gram": ""
     },
     "out": {
-      "tr": "внешний",
+      "tr": "наружу, из",
       "ipa": "/aʊt/",
       "gram": ""
     },
     "over": {
-      "tr": "над",
+      "tr": "над, через",
       "ipa": "/ˈoʊvər/",
       "gram": ""
     },
@@ -1056,7 +1236,7 @@
       "gram": ""
     },
     "past": {
-      "tr": "прошлый",
+      "tr": "мимо, прошлый",
       "ipa": "/pæst/",
       "gram": ""
     },
@@ -1126,7 +1306,7 @@
       "gram": "от run"
     },
     "right": {
-      "tr": "правильный",
+      "tr": "правильный, правый",
       "ipa": "/raɪt/",
       "gram": ""
     },
@@ -1271,7 +1451,7 @@
       "gram": ""
     },
     "sorry": {
-      "tr": "извините",
+      "tr": "извините, жаль",
       "ipa": "/ˈsɑri/",
       "gram": ""
     },
