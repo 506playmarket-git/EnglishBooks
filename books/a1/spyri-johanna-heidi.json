@@ -9,7 +9,7 @@
       "sentences": [
         {
           "en": "The story happens in the 1800s in Dorfli, a village in Switzerland, and Frankfurt, a big town in Germany.",
-          "ru": "История происходит в 1800-х годах в Дорфли, деревне в Швейцарии, и Франкфурте, большом городе в Германии."
+          "ru": "Эта история происходит в 1800-х годах в Дорфли, деревне в Швейцарии, и Франкфурте, большом городе в Германии."
         }
       ]
     },
@@ -18,135 +18,143 @@
       "sentences": [
         {
           "en": "One June morning, a young woman and a little girl are walking up a mountain in Switzerland.",
-          "ru": "Однажды утром в июне молодая женщина и маленькая девочка шли по горам Швейцарии."
+          "ru": "Однажды июньским утром молодая женщина и маленькая девочка поднимаются на гору в Швейцарии."
         },
         {
           "en": "When they reach the village of Dorfli, an older woman calls to them.",
-          "ru": "Когда они добрались до деревни Дорфли, пожилая женщина позвала их."
+          "ru": "Когда они достигают деревни Дорфли, их зовет пожилая женщина."
         },
         {
-          "en": "'Dete! Where are you going? Is that the daughter of your dead sister?'",
-          "ru": "'Дета! Куда вы направляетесь? Это дочь вашей покойной сестры?'"
+          "en": "‘Dete!",
+          "ru": "«Дете!"
         },
         {
-          "en": "'Yes, Barbel. I’m taking her to her grandfather.'",
-          "ru": "'Да, Барбель. Я беру ее к ее дедушке'."
+          "en": "Where are you going?",
+          "ru": "Куда ты идешь?"
         },
         {
-          "en": "'Please don’t! He’s very strange these days. He never visits the village, and he speaks to nobody.'",
-          "ru": "'Пожалуйста, не ходите! Он очень странный в последнее время. Он никогда не навещает деревню и не разговаривает ни с кем'."
+          "en": "Is that the daughter of your dead sister?’ ‘Yes, Barbel.",
+          "ru": "Это дочь твоей умершей сестры? — Да, Барбел."
         },
         {
-          "en": "'But I’ve got new work in Frankfurt. I can’t take care of Heidi now.'",
-          "ru": "'Но у меня новая работа в Франкфурте. Я не могу заботиться о Хейди'."
+          "en": "I’m taking her to her grandfather.’ ‘Please don’t!",
+          "ru": "Я отвезу ее к дедушке. — Пожалуйста, не надо!"
         },
         {
-          "en": "Just then, Peter the young goatherd arrives.",
-          "ru": "В этот момент появился молодой пастух по имени Петер."
+          "en": "He’s very strange these days.",
+          "ru": "Он очень странный в последнее время."
+        },
+        {
+          "en": "He never visits the village, and he speaks to nobody.’ ‘But I’ve got new work in Frankfurt.",
+          "ru": "Он никогда не посещает деревню и ни с кем не разговаривает. — Но у меня новая работа во Франкфурте."
+        },
+        {
+          "en": "I can’t take care of Heidi now.’ Just then, Peter the young goatherd arrives.",
+          "ru": "Я сейчас не могу позаботиться о Хайди». В этот момент приходит молодой пастух Питер."
         },
         {
           "en": "He takes Dete and Heidi up to the old man’s hut.",
-          "ru": "Он проводил Дета и Хейди к хижине старика."
+          "ru": "Он ведет Дете и Хайди в хижину старика."
         },
         {
-          "en": "'Here’s your granddaughter - Heidi,’ says Dete when they arrive.",
-          "ru": "'Вот ваша внучка - Хейди', - сказала Дета, когда они прибыли."
+          "en": "‘Here’s your granddaughter - Heidi,’ says Dete when they arrive.",
+          "ru": "«Вот ваша внучка — Хайди», — говорит Дете, когда они приходят."
         },
         {
-          "en": "'She must stay with you. I can’t take care of her any more.'",
-          "ru": "'Она должна остаться с вами. Я больше не могу о ней заботиться'."
+          "en": "‘She must stay with you.",
+          "ru": "— Она должна остаться с тобой."
         },
         {
-          "en": "'What?’ the old man cries.",
-          "ru": "'Что?' - закричал старик."
+          "en": "I can’t take care of her any more.’ ‘What?’ the old man cries.",
+          "ru": "Я больше не могу о ней заботиться. — Что? — плачет старик."
         },
         {
-          "en": "'Get out of here, Dete! And don’t come back!’",
-          "ru": "'Убирайтесь отсюда, Дета! И не возвращайтесь!'"
+          "en": "‘Get out of here, Dete!",
+          "ru": "— Уйди отсюда, Дете!"
         },
         {
-          "en": "'Goodbye, Heidi,’ Dete says.",
-          "ru": "'Прощай, Хейди', - сказала Дета."
+          "en": "And don’t come back!’ ‘Goodbye, Heidi,’ Dete says.",
+          "ru": "И не возвращайся! — До свидания, Хайди, — говорит Дете."
         },
         {
           "en": "She goes quickly down the mountain.",
-          "ru": "Она быстро спустилась с горы."
+          "ru": "Она быстро спускается с горы."
         },
         {
           "en": "Peter goes back to his goats.",
-          "ru": "Петер вернулся к своим козам."
+          "ru": "Петр возвращается к своим козам."
         },
         {
           "en": "Heidi looks about her.",
-          "ru": "Хейди огляделась."
+          "ru": "Хайди оглядывается по сторонам."
         },
         {
-          "en": "'Oh, Grandfather, it’s beautiful up here!’ she says.",
-          "ru": "'О, дедушка, здесь так красиво!' - сказала она."
+          "en": "‘Oh, Grandfather, it’s beautiful up here!’ she says.",
+          "ru": "«Ой, дедушка, как здесь красиво!» — говорит она."
         },
         {
           "en": "The old man says nothing, but he takes her into the hut.",
-          "ru": "Старик ничего не ответил, но взял ее в хижину."
+          "ru": "Старик ничего не говорит, но ведет ее в избу."
         },
         {
           "en": "Heidi finds a wonderful room there: the hayloft!",
-          "ru": "Хейди нашла там прекрасную комнату: чердак!"
+          "ru": "Хайди находит там чудесную комнату: сеновал!"
         },
         {
           "en": "All that afternoon, Grandfather makes a little chair for Heidi.",
-          "ru": "Весь тот день дедушка сделал для Хейди маленький стул."
+          "ru": "Весь день дедушка мастерил для Хайди маленький стульчик."
         },
         {
           "en": "That evening she sits in it at dinner.",
-          "ru": "Вечером она сидела на нем за ужином."
+          "ru": "В тот вечер она сидит в нем за ужином."
         },
         {
           "en": "She loves it!",
-          "ru": "Она его обожала!"
+          "ru": "Ей это нравится!"
         },
         {
           "en": "That night, there is lots of wind.",
-          "ru": "Той ночью дул сильный ветер."
+          "ru": "В ту ночь дует сильный ветер."
         },
         {
           "en": "Grandfather goes up to the hayloft.",
-          "ru": "Дедушка поднимается на чердак."
+          "ru": "Дедушка поднимается на сеновал."
         },
         {
           "en": "Heidi is sleeping there.",
-          "ru": "Хайди там спит."
+          "ru": "Хайди спит там."
         },
         {
           "en": "He smiles when he sees this and goes down to bed happily.",
-          "ru": "Увидев это, он улыбается и счастливо идет спать."
+          "ru": "Он улыбается, когда видит это, и счастливый ложится спать."
         },
         {
           "en": "Early the next morning, Peter comes to the hut for hayloft a room Grandfather's goats.",
-          "ru": "На следующее утро рано утром Пётр приходит в хижину за сеном для коз дедушки."
+          "ru": "Рано утром следующего дня Петр приходит в избу за сеновалом, в комнату Дедушкины козочки."
         },
         {
-          "en": "'Can Heidi come up the mountain with me?' he asks the old man.",
-          "ru": "— Может, Хайди пойдет со мной на гору? — спрашивает он старика."
+          "en": "‘Can Heidi come up the mountain with me?’ he asks the old man.",
+          "ru": "«Может ли Хайди подняться со мной на гору?» — спрашивает он старика."
         },
         {
-          "en": "'Do you want to?' Grandfather asks Heidi.",
-          "ru": "— Хочешь? — спрашивает дедушка Хайди."
+          "en": "‘Do you want to?’ Grandfather asks Heidi.",
+          "ru": "«Хочешь?» — спрашивает дедушка Хайди."
         },
         {
-          "en": "'Yes!' she answers.",
-          "ru": "— Да! — отвечает она."
+          "en": "‘Yes!’ she answers.",
+          "ru": "«Да!» — отвечает она."
         },
         {
-          "en": "'Take good care of her!' Grandfather tells Peter.",
-          "ru": "— Береги ее! — говорит дедушка Петру."
+          "en": "‘Take good care of her!’ Grandfather tells Peter.",
+          "ru": "«Позаботься о ней!» — говорит дедушка Питеру."
         },
         {
           "en": "Up on the mountain, the goats eat hungrily.",
-          "ru": "На горе козы голодными щиплют траву."
+          "ru": "На горе козы жадно едят."
         },
         {
           "en": "Peter lies down and sleeps.",
-          "ru": "Пётр ложится и засыпает."
+          "ru": "Питер ложится и спит."
         },
         {
           "en": "Heidi doesn't sleep.",
@@ -158,75 +166,67 @@
         },
         {
           "en": "Later, Peter sits up.",
-          "ru": "Позже Пётр поднимается."
+          "ru": "Позже Питер садится."
         },
         {
-          "en": "'Lunch time!' he says.",
-          "ru": "— Время обедать! — говорит он."
+          "en": "‘Lunch time!’ he says.",
+          "ru": "«Время обеда!» — говорит он."
         },
         {
           "en": "Heidi gives some of her lunch to him because he hasn’t got much.",
-          "ru": "Хайди дает ему часть своего обеда, потому что у него мало."
+          "ru": "Хайди отдает ему часть своего обеда, потому что у него его мало."
         },
         {
           "en": "Suddenly Peter gets up.",
-          "ru": "Вдруг Пётр вскакивает."
+          "ru": "Внезапно Питер встает."
         },
         {
           "en": "One of the goats is near a cliff!",
-          "ru": "Одна из коз находится возле обрыва!"
+          "ru": "Одна из коз возле обрыва!"
         },
         {
           "en": "Peter begins to run to it, but he falls down.",
-          "ru": "Пётр начинает бежать к ней, но падает."
+          "ru": "Питер начинает бежать к нему, но падает."
         },
         {
           "en": "Quickly, Heidi picks some flowers and calls the goat.",
-          "ru": "Быстро Хайди собирает цветы и зовет козу."
+          "ru": "Хайди быстро собирает цветы и зовет козу."
         },
         {
           "en": "It comes to her, and Heidi leads it away from the cliff.",
-          "ru": "Она подходит к ней, и Хайди ведет ее подальше от обрыва."
+          "ru": "Он подходит к ней, и Хайди уводит его от обрыва."
         },
         {
           "en": "Peter begins hitting a goat angrily.",
-          "ru": "Пётр начинает злиться и бить козла."
+          "ru": "Питер начинает сердито бить козу."
         },
         {
           "en": "‘Stop!’ Heidi cries.",
-          "ru": "«Хватит!» — кричит Гейди."
+          "ru": "«Стой!» — кричит Хайди."
         },
         {
-          "en": "‘Can I have some of your lunch tomorrow?’",
-          "ru": "«Можно мне часть твоего завтрака завтра?»"
-        },
-        {
-          "en": "‘Yes, and every day - but promise me one thing: never promise to say hit a goat again.’",
-          "ru": "«Да, и каждый день — но пообещай мне одно: больше никогда не обещай бить козла»"
-        },
-        {
-          "en": "‘All right,’ Peter laughs.",
-          "ru": "«Хорошо», — смеётся Пётр."
+          "en": "‘Can I have some of your lunch tomorrow?’ ‘Yes, and every day - but promise me one thing: never promise to say hit a goat again.’ ‘All right,’ Peter laughs.",
+          "ru": "— Могу я завтра пообедать? — Да, и каждый день, но обещай мне одну вещь: никогда больше не обещай сказать «ударь козу». «Хорошо», — смеется Питер."
         },
         {
           "en": "Back in Grandfather’s hut, Heidi talks about her wonderful day.",
-          "ru": "В хижине дедушки Гейди рассказывает о своём прекрасном дне."
+          "ru": "Вернувшись в хижину дедушки, Хайди рассказывает о своем чудесном дне."
         },
         {
           "en": "Not long after that, she is sleeping happily up in the hayloft.",
-          "ru": "Некоторое время спустя она сладко спит на чердаке."
+          "ru": "Вскоре после этого она счастливо спит на сеновале."
         },
         {
           "en": "Every day, Heidi goes up the mountain with Peter.",
-          "ru": "Каждый день Гейди идёт на гору с Петером."
+          "ru": "Каждый день Хайди вместе с Питером поднимается на гору."
         },
         {
           "en": "But soon the days are colder.",
-          "ru": "Но скоро дни становятся холоднее."
+          "ru": "Но вскоре дни становятся холоднее."
         },
         {
           "en": "In winter Peter must leave the mountains and go to school in Dorfli.",
-          "ru": "Зимой Пётр должен покинуть горы и пойти в школу в Дорфли."
+          "ru": "Зимой Питер должен покинуть горы и пойти в школу в Дорфли."
         },
         {
           "en": "He doesn’t like that!",
@@ -234,11 +234,15 @@
         },
         {
           "en": "One day, Peter comes up to the hut.",
-          "ru": "Однажды Пётр приходит в хижину."
+          "ru": "Однажды Петр подходит к хижине."
         },
         {
-          "en": "‘Can Heidi visit us? My grandmother wants to meet her,’ he says.",
-          "ru": "«Может, Гейди придёт к нам в гости? Моя бабушка хочет её встретить», — говорит он."
+          "en": "‘Can Heidi visit us?",
+          "ru": "«Может ли Хайди навестить нас?»"
+        },
+        {
+          "en": "My grandmother wants to meet her,’ he says.",
+          "ru": "Моя бабушка хочет с ней познакомиться», — говорит он."
         },
         {
           "en": "‘Of course she can,’ Grandfather says.",
@@ -246,111 +250,123 @@
         },
         {
           "en": "Two days after that, Grandfather takes Heidi to Grandmother’s little house.",
-          "ru": "Через два дня дедушка приводит Гейди в маленький домик бабушки."
+          "ru": "Через два дня дедушка отвозит Хайди в бабушкин домик."
         },
         {
-          "en": "‘Hello! It’s me, Heidi!’ she calls at the door.",
-          "ru": "«Привет! Это я, Гейди!», — кричит она в дверь."
+          "en": "‘Hello!",
+          "ru": "'Привет!"
         },
         {
-          "en": "‘Oh, Heidi! Come in. Peter talks about you a lot,’ the old woman says.",
-          "ru": "«О, Гейди! Заходи. Пётр много о тебе рассказывает», — говорит старушка."
+          "en": "It’s me, Heidi!’ she calls at the door.",
+          "ru": "Это я, Хайди! — кричит она в дверь."
+        },
+        {
+          "en": "‘Oh, Heidi!",
+          "ru": "«О, Хайди!"
+        },
+        {
+          "en": "Come in.",
+          "ru": "Заходите."
+        },
+        {
+          "en": "Peter talks about you a lot,’ the old woman says.",
+          "ru": "Питер много о тебе говорит, — говорит старуха."
         },
         {
           "en": "‘Brigitte!’ she asks her daughter.",
-          "ru": "«Бригитта!», — спрашивает она свою дочь."
+          "ru": "«Бриджит!» — спрашивает она дочь."
         },
         {
-          "en": "‘Can you look at Heidi and tell me all about her?’",
-          "ru": "«Смотри на Гейди и расскажи мне обо всём?»"
-        },
-        {
-          "en": "‘She’s beautiful, Mother!'",
-          "ru": "«Она прекрасна, мама!», — говорит Бригитта."
+          "en": "‘Can you look at Heidi and tell me all about her?’ ‘She’s beautiful, Mother!'",
+          "ru": "«Можете ли вы посмотреть на Хайди и рассказать мне все о ней?» «Она прекрасна, мама!»"
         },
         {
           "en": "‘Grandmother, can’t you see me?’ Heidi asks.",
-          "ru": "«Бабушка, ты меня не видишь?», — спрашивает Гейди."
+          "ru": "«Бабушка, ты меня не видишь?» — спрашивает Хайди."
         },
         {
-          "en": "‘No, Heidi. My eyes don’t work. I can’t see a thing.’",
-          "ru": "«Нет, Гейди. Мои глаза не работают. Я ничего не вижу»."
+          "en": "‘No, Heidi.",
+          "ru": "— Нет, Хайди."
         },
         {
-          "en": "Heidi begins to cry at that, but the old woman says, ‘Don’t cry.",
-          "ru": "Гейди начинает плакать, но старушка говорит: «Не плачь."
+          "en": "My eyes don’t work.",
+          "ru": "Мои глаза не работают."
         },
         {
-          "en": "Tell me, do you like living with Grandfather?’",
-          "ru": "Скажи, тебе нравится жить с дедушкой?"
+          "en": "I can’t see a thing.’ Heidi begins to cry at that, but the old woman says, ‘Don’t cry.",
+          "ru": "Я ничего не вижу». Хайди начинает плакать, но старуха говорит: «Не плачь."
         },
         {
-          "en": "Suddenly, there is a loud noise in the house.",
-          "ru": "Вдруг раздается громкий шум в доме."
+          "en": "Tell me, do you like living with Grandfather?’ Suddenly, there is a loud noise in the house.",
+          "ru": "Скажи, тебе нравится жить с дедушкой?» Внезапно в доме раздается сильный шум."
         },
         {
-          "en": "‘Listen to that! This old house is falling down, I tell you!’ Grandmother says.",
-          "ru": "«Слушай! Этот старый дом рушится, говорю же!», - говорит бабушка."
+          "en": "‘Listen to that!",
+          "ru": "«Послушайте это!"
+        },
+        {
+          "en": "This old house is falling down, I tell you!’ Grandmother says.",
+          "ru": "Этот старый дом рушится, говорю вам!» — говорит бабушка."
         },
         {
           "en": "‘Mother can’t sleep at night because the house moves in the wind,’ says Brigitte.",
-          "ru": "«Мама не может спать ночью, потому что дом шатается от ветра», - говорит Бригитта."
+          "ru": "«Мама не может спать по ночам, потому что дом движется на ветру», — говорит Бриджит."
         },
         {
-          "en": "Back home, Heidi asks Grandfather, ‘Can you fix Grandmother’s house? Please!’",
-          "ru": "Вернувшись домой, Хайди спрашивает дедушку: «Не можешь ли ты починить дом бабушки? Пожалуйста!»"
+          "en": "Back home, Heidi asks Grandfather, ‘Can you fix Grandmother’s house?",
+          "ru": "Вернувшись домой, Хайди спрашивает дедушку: «Ты можешь починить бабушкин дом?»"
         },
         {
-          "en": "In the end, he says yes.",
-          "ru": "В конце концов, он соглашается."
+          "en": "Please!’ In the end, he says yes.",
+          "ru": "Пожалуйста!» В конце концов он говорит «да»."
         },
         {
           "en": "After that, when Heidi visits Grandmother, Grandfather goes too and works on the house.",
-          "ru": "После этого, когда Хайди навещает бабушку, дедушка тоже идет и работает над домом."
+          "ru": "После этого, когда Хайди навещает бабушку, дедушка тоже идет и работает по дому."
         },
         {
           "en": "Soon it is OK, and Grandmother can sleep well in her bed again.",
-          "ru": "Вскоре все становится нормально, и бабушка снова может спокойно спать в своей постели."
+          "ru": "Вскоре все наладится, и бабушка снова сможет спокойно спать в своей постели."
         },
         {
           "en": "These are happy times for Heidi.",
-          "ru": "Это счастливое время для Хайди."
+          "ru": "Это счастливые времена для Хайди."
         },
         {
           "en": "But, after two years, the village pastor visits Grandfather’s hut one day.",
-          "ru": "Но через два года, один день пастор деревни посещает хижину дедушки."
+          "ru": "Но через два года однажды сельский пастор посетил хижину дедушки."
         },
         {
           "en": "He looks at Heidi and Grandfather, and he doesn’t smile.",
-          "ru": "Он смотрит на Хайди и дедушку, и не улыбается."
+          "ru": "Он смотрит на Хайди и дедушку и не улыбается."
         },
         {
           "en": "‘Why am I here?’ he asks them.",
-          "ru": "«Почему я здесь?» - спрашивает он их."
+          "ru": "«Почему я здесь?» — спрашивает он их."
         },
         {
           "en": "‘Do you know?’",
-          "ru": "«Вы знаете?»"
+          "ru": "— Ты знаешь?"
         },
         {
           "en": "Heidi lives with her grandfather in a hut on a mountain.",
-          "ru": "Хе́ди живёт с дедушкой в хижине на горе."
+          "ru": "Хайди живет со своим дедушкой в хижине на горе."
         },
         {
           "en": "Her parents are working in Frankfurt.",
-          "ru": "Её родители работают в Франкфурте."
+          "ru": "Ее родители работают во Франкфурте."
         },
         {
           "en": "One day, Heidi asks her grandfather if she can visit her grandmother.",
-          "ru": "Однажды Хе́ди спрашивает дедушку, может ли она посетить бабушку."
+          "ru": "Однажды Хайди спрашивает дедушку, может ли она навестить бабушку."
         },
         {
           "en": "It's late, so Heidi's grandfather tells her to go to sleep.",
-          "ru": "Уже поздно, поэтому дедушка Хе́ди говорит ей, чтобы она ложилась спать."
+          "ru": "Уже поздно, поэтому дедушка Хайди велит ей идти спать."
         },
         {
           "en": "Suddenly, Heidi and her grandfather hear a strange noise in the house.",
-          "ru": "Вдруг Хе́ди и дедушка слышат странный шум в доме."
+          "ru": "Внезапно Хайди и ее дедушка слышат в доме странный шум."
         }
       ]
     },
@@ -359,111 +375,91 @@
       "sentences": [
         {
           "en": "She needs a young friend.",
-          "ru": "Она нуждается в молодом друге."
+          "ru": "Ей нужен юный друг."
         },
         {
           "en": "Miss wants Heidi to come and live in their wonderful house, play something that you don’t have now with Clara, wear beautiful things, and learn.",
-          "ru": "Мисс хочет, чтобы Хейди приехала и жила в их прекрасном доме, играла в то, чего у нее сейчас нет с Кларой, одевалась в красивые вещи и училась."
+          "ru": "Мисс хочет, чтобы Хайди приехала и жила в их чудесном доме, играла с Кларой во что-то, чего у тебя сейчас нет, носила красивые вещи и училась."
         },
         {
           "en": "‘Stop!’ Grandfather says angrily.",
-          "ru": "«Стоять!» - грозно говорит дедушка."
+          "ru": "— Стоп! — сердито говорит дедушка."
         },
         {
           "en": "But Dete doesn’t stop.",
-          "ru": "Но Дета не останавливается."
+          "ru": "Но Дете не останавливается."
         },
         {
           "en": "‘Heidi’s nearly eight and she can’t read or write.",
-          "ru": "«Хейди почти восемь лет, и она не умеет читать и писать."
+          "ru": "«Хайди почти восемь, и она не умеет читать и писать."
         },
         {
-          "en": "She can’t stay here!’",
-          "ru": "Она не может остаться здесь!»"
+          "en": "She can’t stay here!’ Miss looks at Dete darkly.",
+          "ru": "Она не может оставаться здесь! Мисс мрачно смотрит на Дете."
         },
         {
-          "en": "Miss looks at Dete darkly.",
-          "ru": "Мисс смотрит на Дету мрачно."
-        },
-        {
-          "en": "‘Then take the child and go,’ he cries,",
-          "ru": "«Тогда возьмите ребенка и уходите», - кричит он,"
-        },
-        {
-          "en": "‘but I never want to see her here again!’",
-          "ru": "«но я никогда не хочу ее здесь видеть!»"
-        },
-        {
-          "en": "And he quickly leaves the hut.",
-          "ru": "И он быстро уходит из хижины."
+          "en": "‘Then take the child and go,’ he cries, ‘but I never want to see her here again!’ And he quickly leaves the hut.",
+          "ru": "«Тогда бери ребенка и уходи, — кричит он, — но я не хочу больше видеть ее здесь!» И быстро уходит из избы."
         },
         {
           "en": "‘I’m not going with you, Aunt Dete!’ Heidi cries.",
-          "ru": "«Я не пойду с тобой, тётя Дета!», - плачет Хейди."
+          "ru": "«Я не пойду с тобой, тетя Дете!» — плачет Хайди."
         },
         {
           "en": "‘Oh yes, you are!’ Dete answers.",
-          "ru": "«Ах да, ты пойдешь!», - отвечает Дета."
+          "ru": "«О да, это так!» — отвечает Дете."
         },
         {
           "en": "She takes Heidi by the hand and she pulls her down the mountain.",
-          "ru": "Она берет Хейди за руку и тащит ее вниз по горе."
+          "ru": "Она берет Хайди за руку и тянет ее вниз с горы."
         },
         {
           "en": "Two days later, they arrive at the Sesemanns’ house in Frankfurt.",
-          "ru": "Через два дня они приезжают в дом Сеземаннов в Франкфурте."
+          "ru": "Два дня спустя они приезжают в дом Зеземанов во Франкфурте."
         },
         {
-          "en": "Clara likes Heidi at once,",
-          "ru": "Клара сразу же нравится Хейди,"
-        },
-        {
-          "en": "but Fraulein Rottenmeier, the housekeeper, wants to send her away.",
-          "ru": "но Фройлейн Роттенмайер, горничная, хочет ее отправить прочь."
+          "en": "Clara likes Heidi at once, but Fraulein Rottenmeier, the housekeeper, wants to send her away.",
+          "ru": "Кларе сразу нравится Хайди, но домработница фройляйн Роттенмайер хочет отослать ее."
         },
         {
           "en": "‘Clara’s twelve,’ she says.",
-          "ru": "«Кларе двенадцать лет», - говорит она."
+          "ru": "«Кларе двенадцать», — говорит она."
         },
         {
-          "en": "‘So how can a little girl of eight be her friend? Take her away!",
-          "ru": "«Так как же маленькая девочка в восемь лет может быть ее подругой? Убирайте ее!,"
+          "en": "‘So how can a little girl of eight be her friend?",
+          "ru": "«Так как же восьмилетняя девочка может быть ее другом?»"
+        },
+        {
+          "en": "Take her away!",
+          "ru": "Уберите ее!"
         },
         {
           "en": "But Aunt Dete says goodbye quickly, and Heidi stays.",
-          "ru": "Но тётя Дета быстро прощается, и Хейди остается."
+          "ru": "Но тетя Дете быстро прощается, и Хайди остается."
         },
         {
-          "en": "Heidi likes Clara a lot,",
-          "ru": "Хейди очень любит Клару,"
-        },
-        {
-          "en": "but she misses her home in the mountains.",
-          "ru": "но она скучает по своему дому в горах."
+          "en": "Heidi likes Clara a lot, but she misses her home in the mountains.",
+          "ru": "Хайди очень нравится Клара, но она скучает по своему дому в горах."
         },
         {
           "en": "From her window she can only see houses.",
-          "ru": "Из ее окна она может видеть только дома."
+          "ru": "Из окна она видит только дома."
         },
         {
           "en": "One day, she runs out into the streets of Frankfurt and looks for a tower.",
-          "ru": "Однажды она бежит на улицы Франкфурта и ищет башню."
+          "ru": "Однажды она выбегает на улицы Франкфурта и ищет башню."
         },
         {
           "en": "Perhaps from there she can see better?",
-          "ru": "Может быть, оттуда она сможет лучше видеть?"
+          "ru": "Может быть, оттуда ей будет лучше видно?"
         },
         {
-          "en": "In the end she finds a tower,",
-          "ru": "В конце концов она находит башню,"
-        },
-        {
-          "en": "and a nice man there takes her up it.",
-          "ru": "и добрый человек там поднимает ее наверх."
+          "en": "In the end she finds a tower, and a nice man there takes her up it.",
+          "ru": "В конце концов она находит башню, и приятный мужчина берет ее наверх."
         },
         {
           "en": "But what can she see when she looks across the town?",
-          "ru": "Но что она видит, глядя на город?"
+          "ru": "Но что она может увидеть, взглянув на город?"
         },
         {
           "en": "More houses!",
@@ -471,59 +467,51 @@
         },
         {
           "en": "Oh! she cries.",
-          "ru": "«О!» - восклицает она."
+          "ru": "Ой! она плачет."
         },
         {
-          "en": "Where are the mountains?’ a man says,",
-          "ru": "«Где горы?» - говорит мужчина."
+          "en": "Where are the mountains?’ a man says, There are no mountains here, but I’ve got some kittens in my room.",
+          "ru": "Где горы?» Мужчина говорит: «Здесь нет гор, но у меня в комнате есть котята."
         },
         {
-          "en": "There are no mountains here, but I’ve got some kittens in my room.",
-          "ru": "«Здесь нет гор, но у меня в комнате есть котята."
-        },
-        {
-          "en": "Would you like some?’",
-          "ru": "Хочешь?"
-        },
-        {
-          "en": "'Yes, please!' Heidi cries.",
-          "ru": "«Да, пожалуйста!» - кричит Гейди."
+          "en": "Would you like some?’ ‘Yes, please!’ Heidi cries.",
+          "ru": "Хочешь немного? — Да, пожалуйста! — плачет Хайди."
         },
         {
           "en": "He gives two kittens to Heidi.",
-          "ru": "Он даёт Гейди двух котят."
+          "ru": "Он дарит Хайди двух котят."
         },
         {
           "en": "She puts them in her pockets and then walks quickly back to the Sesemanns’ house.",
-          "ru": "Она кладёт их в карманы и быстро возвращается в дом Сесманнов."
+          "ru": "Она кладет их в карманы и быстро идет обратно к дому Сеземанов."
         },
         {
           "en": "When she arrives, Fraulein Rottenmeier is very angry.",
-          "ru": "Когда она прибывает, Фройлейн Роттенмайер очень рассержена."
+          "ru": "Когда она приходит, фройляйн Роттенмайер очень злится."
         },
         {
-          "en": "'You must never leave the house again alone, you bad girl!’ she says.",
-          "ru": "«Ты больше никогда не должна покидать дом в одиночестве, плохая девочка!» - говорит она."
+          "en": "‘You must never leave the house again alone, you bad girl!’ she says.",
+          "ru": "«Ты никогда больше не должна выходить из дома одна, плохая девочка!» — говорит она."
         },
         {
-          "en": "Suddenly, she hears a strange noise from Heidi: ‘Meow!’",
-          "ru": "Вдруг она слышит странный шум от Гейди: «Мяу!»"
+          "en": "Suddenly, she hears a strange noise from Heidi: ‘Meow!’ ‘What’s that?’ cries Fraulein Rottenmeier.",
+          "ru": "Внезапно она слышит странный шум Хайди: «Мяу!» «Что это?» — кричит фройляйн Роттенмайер."
         },
         {
-          "en": "'What’s that?’ cries Fraulein Rottenmeier.",
-          "ru": "«Что это?» - кричит Фройлейн Роттенмайер."
-        },
-        {
-          "en": "'My kittens,’ Heidi smiles.",
-          "ru": "«Мои котята», - улыбается Гейди."
+          "en": "‘My kittens,’ Heidi smiles.",
+          "ru": "«Мои котята», — улыбается Хайди."
         },
         {
           "en": "She takes them out of her pockets.",
-          "ru": "Она достаёт их из карманов."
+          "ru": "Она достает их из карманов."
         },
         {
-          "en": "'Ugh! Take them away!’ Fraulein Rottenmeier cries.",
-          "ru": "«Ужас! Унеси их!» - кричит Фройлейн Роттенмайер."
+          "en": "‘Ugh!",
+          "ru": "'Фу!"
+        },
+        {
+          "en": "Take them away!’ Fraulein Rottenmeier cries.",
+          "ru": "Уберите их! — кричит фройляйн Роттенмайер."
         },
         {
           "en": "She doesn’t like cats.",
@@ -531,27 +519,23 @@
         },
         {
           "en": "Clara likes the kittens, so they stay.",
-          "ru": "Клара любит котят, поэтому они остаются."
+          "ru": "Кларе нравятся котята, поэтому они остаются."
         },
         {
           "en": "But, after that, the housekeeper is more and more unfriendly to Heidi, and Heidi feels more and more homesick.",
-          "ru": "Но после этого горничная всё более и более недружелюбна к Гейди, и Гейди всё больше и больше тоскует по дому."
+          "ru": "Но после этого домработница становится все более недружелюбной по отношению к Хайди, и Хайди все больше и больше тоскует по дому."
         },
         {
-          "en": "'I must leave soon!’ she thinks.",
-          "ru": "«Мне нужно уйти скоро!» - думает она."
+          "en": "‘I must leave soon!’ she thinks.",
+          "ru": "«Мне пора уходить!» — думает она."
         },
         {
           "en": "After some weeks, she is ready.",
           "ru": "Через несколько недель она готова."
         },
         {
-          "en": "Early one morning she is walking out of the front door when someone behind her says, ‘And where are you going?’",
-          "ru": "Однажды утром, выходя из передней двери, кто-то из-за неё говорит: «Куда ты идёшь?»"
-        },
-        {
-          "en": "She looks back slowly and - oh, no! - Fraulein Rottenmeier is looking at her with angry eyes!",
-          "ru": "Она медленно оглядывается и - о нет! - Фройлейн Роттенмайер смотрит на неё с гневными глазами!"
+          "en": "Early one morning she is walking out of the front door when someone behind her says, ‘And where are you going?’ She looks back slowly and - oh, no! - Fraulein Rottenmeier is looking at her with angry eyes!",
+          "ru": "Однажды рано утром она выходит из парадной двери, когда кто-то позади нее говорит: «А куда ты идешь?» Она медленно оглядывается и — о, нет! — Фройляйн Роттенмайер смотрит на нее злыми глазами!"
         }
       ]
     }
@@ -563,12 +547,12 @@
       "gram": ""
     },
     "about": {
-      "tr": "около",
+      "tr": "о, около",
       "ipa": "/əˈbaʊt/",
       "gram": ""
     },
     "across": {
-      "tr": "насквозь",
+      "tr": "через, поперёк",
       "ipa": "/əˈkrɔs/",
       "gram": ""
     },
@@ -668,7 +652,7 @@
       "gram": ""
     },
     "back": {
-      "tr": "зад",
+      "tr": "назад, спина",
       "ipa": "/bæk/",
       "gram": ""
     },
@@ -738,7 +722,7 @@
       "gram": ""
     },
     "by": {
-      "tr": "рядом",
+      "tr": "у, мимо, по",
       "ipa": "/baɪ/",
       "gram": ""
     },
@@ -893,7 +877,7 @@
       "gram": ""
     },
     "early": {
-      "tr": "раньше",
+      "tr": "ранний, рано",
       "ipa": "/ˈərli/",
       "gram": ""
     },
@@ -1073,7 +1057,7 @@
       "gram": ""
     },
     "grandfather’s": {
-      "tr": "grandfather’s",
+      "tr": "дедушка",
       "ipa": "",
       "gram": ""
     },
@@ -1273,7 +1257,7 @@
       "gram": ""
     },
     "it’s": {
-      "tr": "it’s",
+      "tr": "это",
       "ipa": "",
       "gram": ""
     },
@@ -1293,7 +1277,7 @@
       "gram": ""
     },
     "just": {
-      "tr": "только",
+      "tr": "только что, просто",
       "ipa": "/ʤɪst/",
       "gram": ""
     },
@@ -1308,7 +1292,7 @@
       "gram": ""
     },
     "late": {
-      "tr": "поздно",
+      "tr": "поздний, поздно",
       "ipa": "/leɪt/",
       "gram": ""
     },
@@ -1458,7 +1442,7 @@
       "gram": ""
     },
     "miss": {
-      "tr": "пропускать",
+      "tr": "скучать, пропустить",
       "ipa": "/mɪs/",
       "gram": ""
     },
@@ -1633,7 +1617,7 @@
       "gram": ""
     },
     "out": {
-      "tr": "внешний",
+      "tr": "наружу, из",
       "ipa": "/aʊt/",
       "gram": ""
     },
@@ -1713,7 +1697,7 @@
       "gram": ""
     },
     "right": {
-      "tr": "правильно",
+      "tr": "правильный, правый",
       "ipa": "/raɪt/",
       "gram": ""
     },
@@ -2098,7 +2082,7 @@
       "gram": ""
     },
     "well": {
-      "tr": "хорошо",
+      "tr": "хорошо, колодец",
       "ipa": "/wɛl/",
       "gram": ""
     },
