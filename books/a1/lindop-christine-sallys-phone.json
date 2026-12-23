@@ -9,187 +9,387 @@
       "sentences": [
         {
           "en": "Most of them are talking on their phones.",
-          "ru": "Большинство из них разговаривают по телефону."
+          "ru": "Большинство из них разговаривают по телефонам."
         },
         {
-          "en": "‘John? John! Get up and go to work. It’s late!’",
-          "ru": "«Джон? Джон! Встань и иди на работу. Уже поздно!»"
+          "en": "‘John?",
+          "ru": "'Джон?"
         },
         {
-          "en": "‘Have you got my money? I need it today. I must have it today.’",
-          "ru": "«У тебя есть мои деньги? Мне они нужны сегодня. Мне нужны они сегодня!»"
+          "en": "John!",
+          "ru": "Джон!"
         },
         {
-          "en": "‘Remember - go to the supermarket tonight. Don’t forget!’",
-          "ru": "«Помни - иди в супермаркет сегодня вечером. Не забудь!»"
+          "en": "Get up and go to work.",
+          "ru": "Вставай и иди на работу."
         },
         {
-          "en": "And Sally is listening to Andrew.",
-          "ru": "И Салли слушает Эндрю."
+          "en": "It’s late!’ ‘Have you got my money?",
+          "ru": "Уже поздно! — Мои деньги у тебя?"
         },
         {
-          "en": "‘Sally, meet me at six o’clock, not at half past six. OK?’",
-          "ru": "«Салли, встретимся в шесть часов, а не в полшестого. Хорошо?»"
+          "en": "I need it today.",
+          "ru": "Мне это нужно сегодня."
         },
         {
-          "en": "‘OK Andrew - but my blue skirt— ’",
-          "ru": "«Хорошо, Эндрю - но моя синяя юбка — »"
+          "en": "I must have it today.’ ‘Remember - go to the supermarket tonight.",
+          "ru": "Я должен получить его сегодня». «Помни, сходи сегодня вечером в супермаркет."
         },
         {
-          "en": "‘I must go, Sally - bye.’",
-          "ru": "«Мне нужно идти, Салли - пока.»"
+          "en": "Don’t forget!’ And Sally is listening to Andrew.",
+          "ru": "Не забудь!» И Салли слушает Эндрю."
         },
         {
-          "en": "Then the train goes into a tunnel.",
-          "ru": "Затем поезд входит в тоннель."
+          "en": "‘Sally, meet me at six o’clock, not at half past six.",
+          "ru": "– Салли, встретимся в шесть часов, а не в полшестого."
+        },
+        {
+          "en": "OK?’ ‘OK Andrew - but my blue skirt— ’ ‘I must go, Sally - bye.’ Then the train goes into a tunnel.",
+          "ru": "Хорошо?» «Хорошо, Эндрю, но моя синяя юбка…» «Мне пора идти, Салли, пока». Затем поезд въезжает в туннель."
         },
         {
           "en": "The people on the train can not talk on their phones.",
-          "ru": "Люди в поезде не могут разговаривать по телефону."
+          "ru": "Люди в поезде не могут разговаривать по телефонам."
         },
         {
           "en": "They must talk to the other people on the train.",
-          "ru": "Они должны разговаривать с другими людьми в поезде."
+          "ru": "Они должны поговорить с другими людьми в поезде."
         },
         {
-          "en": "‘Hello, Max! How are you?’",
-          "ru": "«Привет, Макс! Как дела?»"
+          "en": "‘Hello, Max!",
+          "ru": "«Привет, Макс!"
         },
         {
-          "en": "‘Oh, hello Graham! I’m very well.’",
-          "ru": "«О, привет, Грэм! У меня все хорошо.»"
+          "en": "How are you?’ ‘Oh, hello Graham!",
+          "ru": "Как дела? — О, привет, Грэм!"
         },
         {
-          "en": "‘Where are you working now, Lucy?’",
-          "ru": "«Где ты сейчас работаешь, Люси?»"
-        },
-        {
-          "en": "‘I’m in a new office in Bank Street.’",
-          "ru": "«Я в новом офисе на Банк-стрит.»"
-        },
-        {
-          "en": "‘Those are nice shoes, Jane.’",
-          "ru": "«У тебя красивые туфли, Джейн.»"
-        },
-        {
-          "en": "‘Thank you, Mary.’",
-          "ru": "«Спасибо, Мэри.»"
-        },
-        {
-          "en": "After three minutes, the train comes out of the tunnel.",
-          "ru": "Через три минуты поезд выходит из тоннеля."
+          "en": "I’m very well.’ ‘Where are you working now, Lucy?’ ‘I’m in a new office in Bank Street.’ ‘Those are nice shoes, Jane.’ ‘Thank you, Mary.’ After three minutes, the train comes out of the tunnel.",
+          "ru": "Я очень хорошо себя чувствую». «Где ты сейчас работаешь, Люси?» «Я в новом офисе на Бэнк-стрит». «Какие туфли, Джейн». «Спасибо, Мэри». Через три минуты поезд выходит из туннеля."
         },
         {
           "en": "Everyone talks on their phones again.",
-          "ru": "Все снова разговаривают по телефону."
+          "ru": "Все снова разговаривают по телефонам."
         },
         {
-          "en": "‘Hello? John? Are you out of bed now?’",
-          "ru": "«Алло? Джон? Ты уже встал?»"
+          "en": "‘Hello?",
+          "ru": "'Привет?"
         },
         {
-          "en": "Now Sally is at work.",
-          "ru": "Теперь Салли на работе."
+          "en": "John?",
+          "ru": "Джон?"
+        },
+        {
+          "en": "Are you out of bed now?’ Now Sally is at work.",
+          "ru": "Ты уже встал? Салли сейчас на работе."
         },
         {
           "en": "She is talking to her friend Claire, and she tells her about Andrew, Michael, and the blue skirt.",
-          "ru": "Она разговаривает со своей подругой Клэр, и рассказывает ей о Эндрю, Майкле и синей юбке."
+          "ru": "Она разговаривает со своей подругой Клэр и рассказывает ей об Эндрю, Майкле и синей юбке."
         },
         {
           "en": "‘It’s OK, Sally,’ Claire says.",
-          "ru": "«Все будет хорошо, Салли», - говорит Клэр."
+          "ru": "«Все в порядке, Салли», — говорит Клэр."
         },
         {
-          "en": "‘Let’s go out at lunchtime. We can find a new skirt. You can wear it tonight.’",
-          "ru": "«Давай выйдем на обед. Мы можем найти новую юбку. Ты сможешь надеть ее сегодня вечером»."
+          "en": "‘Let’s go out at lunchtime.",
+          "ru": "«Давай выйдем во время обеда."
         },
         {
-          "en": "Later, Claire and Sally are having coffee with Louise.",
-          "ru": "Позже Клэр и Салли пьют кофе с Луизой."
+          "en": "We can find a new skirt.",
+          "ru": "Мы можем найти новую юбку."
+        },
+        {
+          "en": "You can wear it tonight.’ Later, Claire and Sally are having coffee with Louise.",
+          "ru": "Ты можешь надеть его сегодня вечером». Позже Клэр и Салли пьют кофе с Луизой."
         },
         {
           "en": "She works with them.",
           "ru": "Она работает с ними."
         },
         {
-          "en": "Ring ring! It is Andrew again.",
-          "ru": "Звонок! Опять Эндрю."
+          "en": "Ring ring!",
+          "ru": "Кольцо, кольцо!"
         },
         {
-          "en": "‘Hi, Sally. Look, meet me at the Bar Bogart, not the Cosmo Bar - OK? The Bar Bogart is nearer. Bye.’",
-          "ru": "«Привет, Салли. Смотри, встретимся в баре «Богерт», а не в баре «Космо» - хорошо? Бар «Богерт» ближе. Пока.»"
+          "en": "It is Andrew again.",
+          "ru": "Это снова Андрей."
         },
         {
-          "en": "‘Bar Bogart,’ Claire says.",
-          "ru": "«Бар «Богерт», - говорит Клэр."
+          "en": "‘Hi, Sally.",
+          "ru": "«Привет, Салли."
         },
         {
-          "en": "‘Mmm - that’s nice.’",
-          "ru": "«Ммм - это неплохо.»"
+          "en": "Look, meet me at the Bar Bogart, not the Cosmo Bar - OK?",
+          "ru": "Слушай, встретимся в баре «Богарт», а не в «Космо-баре», ладно?"
         },
         {
-          "en": "‘Huh!’ Louise says.",
-          "ru": "«Фу!» - говорит Луиза."
+          "en": "The Bar Bogart is nearer.",
+          "ru": "Бар Богарт ближе."
         },
         {
-          "en": "‘Forget him, Sally. Who needs men?’",
-          "ru": "«Забудь его, Салли. Кому нужны мужчины?»"
+          "en": "Bye.’ ‘Bar Bogart,’ Claire says.",
+          "ru": "Пока. — Бар Богарт, — говорит Клэр."
         },
         {
-          "en": "Sally and Claire are looking at skirts. 'Do you like this one, Sally?' Claire says. 'Yes, it’s beautiful, but I never wear red.' 'Do you like red?' Claire asks. 'Yes, I do - but Andrew doesn’t.' 'Well,' Claire says, 'it’s a beautiful skirt. You like red. What do you want to do?' Sally buys the skirt. Claire goes back to work, but Sally wants a coffee. She goes into a cafe. She buys a coffee and sits down. Then she phones her mother. 'Hi, Mum. I’ve got a new skirt - it’s beautiful! I want to wear it tonight.' 'What colour is it?' 'It’s red.' 'That’s nice. Red is a good colour for you,' says her mother. Next to Sally, Paul is finishing his coffee. He phones his friend and talks to him. Then he stands up. The bag with the red skirt falls on the floor. 'Oh! I’m sorry,' Paul says. He puts down his phone and picks up the bag. 'Here’s your bag.' 'That’s OK,' Sally says. 'Thank you.' She smiles. 'What a nice smile!' Paul thinks. Paul picks up his phone and goes out of the cafe. Sally finishes her coffee. She picks up her bag and her phone, and goes back to work. Paul is in his office. Ring ring! 'What’s that noise?' Paul thinks. He answers the phone. It is Andrew. 'Hello, Sally?' 'It’s not Sally, it’s Paul.' 'Paul? Paul who? Where’s Sally?' 'Who’s Sally?'",
-          "ru": "Салли и Клэр рассматривают юбки. 'Тебе нравится эта, Салли?' - спрашивает Клэр. 'Да, она красивая, но я никогда не ношу красное.' 'Тебе нравится красное?' - спрашивает Клэр. 'Да, нравится - но Эндрю нет.' 'Ну, - говорит Клэр, - это красивая юбка. Тебе нравится красное. Что ты хочешь сделать?' Салли покупает юбку. Клэр возвращается к работе, но Салли хочет кофе. Она заходит в кафе. Заказывает кофе и садится. Потом звонит матери. 'Привет, мам. У меня новая юбка - она красивая! Я хочу надеть ее сегодня вечером.' 'Какого цвета она?' 'Красного.' 'Это хорошо. Красный тебе идет,' - говорит мать. Рядом с Салли Пол заканчивает свой кофе. Он звонит другу и разговаривает с ним. Потом встает. Сумка с красной юбкой падает на пол. 'Ой! Прости,' - говорит Пол. Он кладет телефон и поднимает сумку. 'Вот твоя сумка.' 'Спасибо,' - говорит Салли. 'Не за что.' Она улыбается. 'Какая красивая улыбка!' - думает Пол. Пол берет телефон и выходит из кафе. Салли заканчивает свой кофе. Она берет сумку и телефон и возвращается к работе. Пол сидит в своем офисе. Звонок! 'Что это за шум?' - думает Пол. Он берет трубку. Звонит Эндрю. 'Привет, Салли?' 'Это не Салли, это Пол.' 'Пол? Пол кто? Где Салли?' 'Кто такая Салли?'"
+          "en": "‘Mmm - that’s nice.’ ‘Huh!’ Louise says.",
+          "ru": "«Ммм, это здорово». «Ага!» — говорит Луиза."
         },
         {
-          "en": "There’s no Sally here.",
-          "ru": "— Здесь нет Салли."
+          "en": "‘Forget him, Sally.",
+          "ru": "— Забудь его, Салли."
         },
         {
-          "en": "'Huh!' Andrew finishes the call.",
-          "ru": "— Что?! — Андрей закончил звонок."
+          "en": "Who needs men?’",
+          "ru": "Кому нужны мужчины?"
+        },
+        {
+          "en": "Sally and Claire are looking at skirts.",
+          "ru": "Салли и Клэр рассматривают юбки."
+        },
+        {
+          "en": "'Do you like this one, Sally?'",
+          "ru": "— Тебе нравится этот, Салли?"
+        },
+        {
+          "en": "Claire says.",
+          "ru": "Клэр говорит."
+        },
+        {
+          "en": "'Yes, it’s beautiful, but I never wear red.'",
+          "ru": "«Да, это красиво, но я никогда не ношу красное»."
+        },
+        {
+          "en": "'Do you like red?'",
+          "ru": "— Тебе нравится красный?"
+        },
+        {
+          "en": "Claire asks.",
+          "ru": "— спрашивает Клэр."
+        },
+        {
+          "en": "'Yes, I do - but Andrew doesn’t.'",
+          "ru": "«Да, я знаю, но Эндрю нет»."
+        },
+        {
+          "en": "'Well,' Claire says, 'it’s a beautiful skirt.",
+          "ru": "«Ну, — говорит Клэр, — это красивая юбка."
+        },
+        {
+          "en": "You like red.",
+          "ru": "Тебе нравится красный."
+        },
+        {
+          "en": "What do you want to do?'",
+          "ru": "Что ты хочешь делать?'"
+        },
+        {
+          "en": "Sally buys the skirt.",
+          "ru": "Салли покупает юбку."
+        },
+        {
+          "en": "Claire goes back to work, but Sally wants a coffee.",
+          "ru": "Клэр возвращается на работу, но Салли хочет кофе."
+        },
+        {
+          "en": "She goes into a cafe.",
+          "ru": "Она заходит в кафе."
+        },
+        {
+          "en": "She buys a coffee and sits down.",
+          "ru": "Она покупает кофе и садится."
+        },
+        {
+          "en": "Then she phones her mother.",
+          "ru": "Затем она звонит матери."
+        },
+        {
+          "en": "'Hi, Mum.",
+          "ru": "«Привет, мама."
+        },
+        {
+          "en": "I’ve got a new skirt - it’s beautiful!",
+          "ru": "У меня новая юбка – она красивая!"
+        },
+        {
+          "en": "I want to wear it tonight.'",
+          "ru": "Я хочу надеть его сегодня вечером."
+        },
+        {
+          "en": "'What colour is it?'",
+          "ru": "«Какого он цвета?»"
+        },
+        {
+          "en": "'It’s red.'",
+          "ru": "«Он красный»."
+        },
+        {
+          "en": "'That’s nice.",
+          "ru": "'Это мило."
+        },
+        {
+          "en": "Red is a good colour for you,' says her mother.",
+          "ru": "Красный тебе идет», — говорит ее мать."
+        },
+        {
+          "en": "Next to Sally, Paul is finishing his coffee.",
+          "ru": "Рядом с Салли Пол допивает кофе."
+        },
+        {
+          "en": "He phones his friend and talks to him.",
+          "ru": "Он звонит своему другу и разговаривает с ним."
+        },
+        {
+          "en": "Then he stands up.",
+          "ru": "Затем он встает."
+        },
+        {
+          "en": "The bag with the red skirt falls on the floor.",
+          "ru": "Сумка с красной юбкой падает на пол."
+        },
+        {
+          "en": "'Oh!",
+          "ru": "'Ой!"
+        },
+        {
+          "en": "I’m sorry,' Paul says.",
+          "ru": "Мне очень жаль, — говорит Пол."
+        },
+        {
+          "en": "He puts down his phone and picks up the bag.",
+          "ru": "Он откладывает телефон и берет сумку."
+        },
+        {
+          "en": "'Here’s your bag.'",
+          "ru": "— Вот твоя сумка."
+        },
+        {
+          "en": "'That’s OK,' Sally says.",
+          "ru": "«Все в порядке», — говорит Салли."
+        },
+        {
+          "en": "'Thank you.'",
+          "ru": "'Спасибо.'"
+        },
+        {
+          "en": "She smiles.",
+          "ru": "Она улыбается."
+        },
+        {
+          "en": "'What a nice smile!'",
+          "ru": "«Какая милая улыбка!»"
+        },
+        {
+          "en": "Paul thinks.",
+          "ru": "Пол думает."
+        },
+        {
+          "en": "Paul picks up his phone and goes out of the cafe.",
+          "ru": "Пол берет телефон и выходит из кафе."
+        },
+        {
+          "en": "Sally finishes her coffee.",
+          "ru": "Салли допивает кофе."
+        },
+        {
+          "en": "She picks up her bag and her phone, and goes back to work.",
+          "ru": "Она берет сумку и телефон и возвращается на работу."
+        },
+        {
+          "en": "Paul is in his office.",
+          "ru": "Пол в своем офисе."
+        },
+        {
+          "en": "Ring ring!",
+          "ru": "Кольцо, кольцо!"
+        },
+        {
+          "en": "'What’s that noise?'",
+          "ru": "— Что это за шум?"
+        },
+        {
+          "en": "Paul thinks.",
+          "ru": "Пол думает."
+        },
+        {
+          "en": "He answers the phone.",
+          "ru": "Он отвечает на телефонный звонок."
+        },
+        {
+          "en": "It is Andrew.",
+          "ru": "Это Эндрю."
+        },
+        {
+          "en": "'Hello, Sally?'",
+          "ru": "— Привет, Салли?"
+        },
+        {
+          "en": "'It’s not Sally, it’s Paul.'",
+          "ru": "«Это не Салли, это Пол»."
+        },
+        {
+          "en": "'Paul?",
+          "ru": "'Пол?"
+        },
+        {
+          "en": "Paul who?",
+          "ru": "Пол, кто?"
+        },
+        {
+          "en": "Where’s Sally?'",
+          "ru": "Где Салли?"
+        },
+        {
+          "en": "'Who’s Sally?'",
+          "ru": "«Кто такая Салли?»"
+        },
+        {
+          "en": "There’s no Sally here.’ ‘Huh!’ Andrew finishes the call.",
+          "ru": "Салли здесь нет. — Ага! — заканчивает разговор Эндрю."
         },
         {
           "en": "Paul wants to phone his mother.",
-          "ru": "Пол хочет позвонить матери."
+          "ru": "Пол хочет позвонить своей матери."
         },
         {
           "en": "He finds ‘M um ’ on the phone, and presses the button.",
           "ru": "Он находит на телефоне «Мама» и нажимает кнопку."
         },
         {
-          "en": "'Hello, M um. It’s Paul.'",
-          "ru": "— Алло, Мама, это Пол."
+          "en": "‘Hello, M um.",
+          "ru": "«Здравствуйте, мэм."
         },
         {
-          "en": "'Paul? W ho’s Paul? I’m not Paul’s M um. I’m Sally’s Mum and Jack’s M um .'",
-          "ru": "— Пол? Кто такой Пол? Я не мама Пола. Я мама Салли и мама Джека."
+          "en": "It’s Paul.’ ‘Paul?",
+          "ru": "Это Пол. — Пол?"
         },
         {
-          "en": "'W hat’s happening?' Paul thinks.",
-          "ru": "— Что происходит? — думает Пол."
+          "en": "W ho’s Paul?",
+          "ru": "Кто такой Пол?"
         },
         {
-          "en": "'W hat number is that?' he asks.",
-          "ru": "— Какой номер? — спрашивает он."
+          "en": "I’m not Paul’s M um.",
+          "ru": "Я не мама Пола."
         },
         {
-          "en": "'It’s 0783 491839.'",
-          "ru": "— 0783 491839."
+          "en": "I’m Sally’s Mum and Jack’s M um .’ ‘W hat’s happening?’ Paul thinks.",
+          "ru": "Я мама Салли и мама Джека. — Что происходит? — думает Пол."
         },
         {
-          "en": "'I’m very sorry,' Paul says.",
-          "ru": "— Мне очень жаль, — говорит Пол."
+          "en": "‘W hat number is that?’ he asks.",
+          "ru": "«Что это за номер?» — спрашивает он."
         },
         {
-          "en": "'It’s the wrong number.'",
-          "ru": "— Не тот номер."
+          "en": "‘It’s 0783 491839.’ ‘I’m very sorry,’ Paul says.",
+          "ru": "«Это 0783 491839». «Мне очень жаль», — говорит Пол."
         },
         {
-          "en": "'T hat’s OK ,’ Sally’s Mum says.",
-          "ru": "— Хорошо, — говорит мама Салли."
+          "en": "‘It’s the wrong number.’ ‘T hat’s OK ,’ Sally’s Mum says.",
+          "ru": "«Это неправильный номер». «Все в порядке», — говорит мама Салли."
         },
         {
-          "en": "'W hat a nice voice!’ she thinks.",
-          "ru": "— Какой приятный голос! — думает она."
+          "en": "‘W hat a nice voice!’ she thinks.",
+          "ru": "«Какой приятный голос!» — думает она."
         },
         {
           "en": "Sally is at work.",
@@ -197,681 +397,997 @@
         },
         {
           "en": "Ring ring!",
-          "ru": "Звонок!"
+          "ru": "Кольцо, кольцо!"
         },
         {
-          "en": "'W hat’s that noise?’ Sally thinks.",
-          "ru": "— Что это за шум? — думает Салли."
+          "en": "‘W hat’s that noise?’ Sally thinks.",
+          "ru": "«Что это за шум?» — думает Салли."
         },
         {
           "en": "She answers the phone.",
-          "ru": "Она берет трубку."
+          "ru": "Она отвечает на телефонный звонок."
         },
         {
-          "en": "'Hello, is Paul there?'",
-          "ru": "— Алло, есть ли здесь Пол?"
+          "en": "‘Hello, is Paul there?’ ‘No, I’m sorry, this— ’ ‘Can you give a message to him?",
+          "ru": "«Здравствуйте, Пол здесь?» «Нет, извините, это…» «Вы можете передать ему сообщение?»"
         },
         {
-          "en": "'No, I’m sorry, this— ’",
-          "ru": "— Нет, извините, это..."
+          "en": "This is his sister Katharine.",
+          "ru": "Это его сестра Кэтрин."
         },
         {
-          "en": "'Can you give a message to him? This is his sister Katharine. There’s a party at my house tonight. It’s my birthday.'",
-          "ru": "— Вы можете передать ему сообщение? Это его сестра Кэтрин. У меня дома сегодня вечеринка. Это мой день рождения."
+          "en": "There’s a party at my house tonight.",
+          "ru": "Сегодня вечером у меня дома вечеринка."
         },
         {
-          "en": "'But I— ’",
-          "ru": "— Но я..."
+          "en": "It’s my birthday.’ ‘But I— ’ ‘8 o ’clo ck -O K ?",
+          "ru": "У меня день рождения. — Но я… — 8 часов, ОК?"
         },
         {
-          "en": "'8 o ’clo ck -O K ? Bye.'",
-          "ru": "— В восемь часов — хорошо? Пока."
+          "en": "Bye.’ Sally’s Phone Sally talks to Claire and Louise.",
+          "ru": "Пока. Телефон Салли. Салли разговаривает с Клэр и Луизой."
         },
         {
-          "en": "Sally’s Phone",
-          "ru": "— Телефон Салли"
+          "en": "‘I’ve got a message for Paul - hut who’s Paul?",
+          "ru": "«У меня есть сообщение для Пола, но кто такой Пол?»"
         },
         {
-          "en": "Sally talks to Claire and Louise.",
-          "ru": "Салли разговаривает с Клэр и Луизой."
+          "en": "Do you know a Paul, Claire?’ she asks.",
+          "ru": "Ты знаешь Пола, Клэр? – спрашивает она."
         },
         {
-          "en": "'I’ve got a message for Paul - hut who’s Paul? Do you know a Paul, Claire?’ she asks.",
-          "ru": "— У меня есть сообщение для Пола, — но кто такой Пол? Ты знаешь Пола, Клэр? — спрашивает она."
+          "en": "‘No.",
+          "ru": "'Нет."
         },
         {
-          "en": "'No. W hat’s the message?’ Claire asks.",
-          "ru": "— Нет. Какое сообщение? — спрашивает Клэр."
+          "en": "W hat’s the message?’ Claire asks.",
+          "ru": "В чем суть сообщения? — спрашивает Клэр."
         },
         {
-          "en": "'It’s his sister Katharine’s birthday, and she’s having a party tonight. Do you think it’s a wrong number?’",
-          "ru": "— Это день рождения его сестры Кэтрин, и она устраивает вечеринку сегодня вечером. Думаешь, это не тот номер?"
+          "en": "‘It’s his sister Katharine’s birthday, and she’s having a party tonight.",
+          "ru": "– Сегодня день рождения его сестры Кэтрин, и у нее сегодня вечеринка."
         },
         {
-          "en": "'Yes, I think it is,’ Claire says.",
-          "ru": "— Да, я думаю, что это не тот номер, — говорит Клэр."
+          "en": "Do you think it’s a wrong number?’ ‘Yes, I think it is,’ Claire says.",
+          "ru": "Думаешь, это неправильный номер? — Да, я так думаю, — говорит Клэр."
         },
         {
-          "en": "'Hey, Sally!’ Louise says.",
-          "ru": "— Эй, Салли! — говорит Луиза."
+          "en": "‘Hey, Sally!’ Louise says.",
+          "ru": "«Привет, Салли!» — говорит Луиза."
         },
         {
-          "en": "'Put on your red skirt and go to the party.'",
-          "ru": "— Надень свою красную юбку и иди на вечеринку."
+          "en": "‘Put on your red skirt and go to the party.’",
+          "ru": "«Надень свою красную юбку и иди на вечеринку»."
         },
         {
-          "en": "Paul talks to a friend at work. ‘This is Sally’s phone - and Sally’s got my phone.’ ‘But who is Sally?’ ‘I don’t know,’ says Paul. ‘Why don’t you phone her?’ ‘W hat’s my number?’ Paul asks. ‘I don’t know my number.’ ‘Why not?’ ‘Because I never call my number!’ Paul phones his mother. ‘M um, w hat’s the number of my phone?’ ‘Why do you want your phone number, Paul?’ ‘Because Sally’s got my phone.’ ‘W ho’s Sally?’ his mother asks. ‘I don’t know, but she’s got my phone, and I’ve got her phone.’ ‘I don’t understand.’ ‘I know,’ says Paul. ‘It doesn’t matter. Have you got my number?’ ‘Here it is. 0781 644834.’ ‘Thanks, M um .’ Paul phones Sally. ‘Hello, Sally - this is Paul.’ ‘Paul - are you Katharine’s brother?’ Sally asks. ‘Yes, that’s right. And I’ve got your phone.’ ‘My phone? Oh - wait a minute. The Cafe Cuba at lunchtime? The bag on the floor?’ ‘Yes, th at’s right. Well, we need to change phones.’ ‘OK - where are you now, Paul?’ ‘In College Road. I work there.’ ‘I work in M anchester Street. Can we meet in Queen’s Square?’ Sally asks. ‘OK. W hat time do you finish work?’ ‘At half past five.’ ‘Let’s meet in Queen’s Square at a quarter to six,’ says Paul. ‘Phone me then.’ ‘OK, Paul,’ says Sally. It is half past five. Sally puts on her new skirt. ‘Do you like it, Louise?’ she asks.",
-          "ru": "Пол разговаривает с другом на работе. «Это телефон Салли - и Салли у меня телефон». «Но кто такая Салли?» «Не знаю», - говорит Пол. «Почему бы тебе не позвонить ей?» «Какой мой номер?» - спрашивает Пол. «Я не знаю своего номера». «Почему?» «Потому что я никогда не звоню на свой номер!» Пол звонит матери. «Мам, какой номер у моего телефона?» «Зачем тебе нужен номер телефона, Пол?» «Потому что у Салли мой телефон». «Кто такая Салли?» - спрашивает его мать. «Я не знаю, но у нее мой телефон, а у меня ее телефон». «Я не понимаю». «Я знаю», - говорит Пол. «Это не важно. У тебя есть мой номер?» «Вот он. 0781 644834». «Спасибо, Мам». Пол звонит Салли. «Привет, Салли - это Пол». «Пол - ты брат Кэтрин?» - спрашивает Салли. «Да, это так. И у меня твой телефон». «Мой телефон? О - подожди минутку. Кафе Куба в обед? Сумка на полу?» «Да, это так. Ну, нам нужно поменять телефоны». «Хорошо - где ты сейчас, Пол?» «В Колледж Роуд. Я там работаю». «Я работаю на Манчестер Стрит. Не могли бы мы встретиться на Квинс Сквер?» - спрашивает Салли. «Хорошо. В котором часу ты заканчиваешь работу?» «В половине шестого». «Давайте встретимся на Квинс Сквер в четверть шестого», - говорит Пол. «Позвони мне тогда». «Хорошо, Пол», - говорит Салли. В половине шестого. Салли надевает свою новую юбку. «Тебе нравится, Луиза?» - спрашивает она. «О да."
+          "en": "Paul talks to a friend at work.",
+          "ru": "Пол разговаривает с другом на работе."
         },
         {
-          "en": "It’s very nice. It is twenty to six. Paul arrives in Queen’s Square. He looks for Sally. Is that Sally? He can not remember. He phones Sally. ‘Hello, Sally. It’s Paul. I’m in Queen’s Square.’ ‘Hello, Paul. I’m coming.’ Sally’s Phone There are lots of people in Queen’s Square, and many of them are talking on phones. Which is Paul? Sally can not remember. She phones Paul. ‘Paul - have you got black hair?’ ‘No, I haven’t.’ ‘Good!’ Sally thinks. ‘Have you got a book in your hand?’ asks Sally. ‘No, I haven’t.’ ‘Good!’ Sally thinks. Sally can not find Paul. ‘Where are you, Paul?’ ‘I’m near the trees.’ Sally goes across the square to the trees. ‘Are you Paul?’ Sally says. Paul looks at Sally. ‘She’s beautiful!’ he thinks. ‘Yes, I’m Paul.’ ‘He’s nice!’ Sally thinks. ‘I’m Sally. So - we meet again.’ ‘I’m sorry about your phone, Sally. Here it is.’ ‘That’s OK. Here’s your phone, Paul.’ ‘Sally - would you like a drink? I want to say sorry.’ ‘OK, but I haven’t got much time.’ Paul looks for a bar. ‘Let’s go to the Blue Moon. We can have a drink there.’ Sally’s Phone Paul and Sally are at the Blue Moon. Sally sits down at a table. Paul brings their drinks. ‘Here’s your drink, Sally. And I am sorry about your phone.’ ‘Forget it, Paul - it doesn’t matter. Oh, I’ve got a message for you. It’s from your sister Katharine.’ ‘From Katharine?’",
-          "ru": "Очень мило. Время двадцать до шести. Пол прибывает на Квинс-сквер. Он ищет Салли. Это Салли? Он не помнит. Он звонит Салли. «Привет, Салли, это Пол. Я на Квинс-сквер». «Привет, Пол. Я иду». Телефон Салли На Квинс-сквер много людей, и многие из них разговаривают по телефону. Кто это Пол? Салли не помнит. Она звонит Полу. «Пол, у тебя черные волосы?» «Нет, у меня нет». «Хорошо!» думает Салли. «У тебя в руке книга?» спрашивает Салли. «Нет, у меня нет». «Хорошо!» думает Салли. Салли не может найти Пола. «Где ты, Пол?» «Я возле деревьев». Салли переходит через площадь к деревьям. «Ты Пол?» спрашивает Салли. Пол смотрит на Салли. «Она красивая!» думает он. «Да, я Пол». «Он милый!» думает Салли. «Я Салли. Так что - мы снова встречаемся». «Извини за твой телефон, Салли. Вот он». «Это нормально. Вот твой телефон, Пол». «Салли, хочешь выпить? Я хочу извиниться». «Хорошо, но у меня мало времени». Пол ищет бар. «Давай пойдем в «Голубой Луну». Мы можем выпить там». Телефон Салли Пол и Салли в «Голубой Луне». Салли садится за стол. Пол приносит им напитки. «Вот твой напиток, Салли. И я извиняюсь за твой телефон». «Забудь об этом, Пол - это не важно. О, у меня есть сообщение для тебя. Это от твоей сестры Катарины». «От Катарины?"
+          "en": "‘This is Sally’s phone - and Sally’s got my phone.’ ‘But who is Sally?’ ‘I don’t know,’ says Paul.",
+          "ru": "«Это телефон Салли, а мой телефон у Салли». «Но кто такая Салли?» «Я не знаю», — говорит Пол."
         },
         {
-          "en": "‘What is it?’ ‘She says that it’s her birthday today, and there’s a party at her house.’ ‘Oh no!’ Paul says. ‘I always forget birthdays. What can I do?’ Sally looks across the square. Near the trees a woman is selling flowers. ‘Buy some flowers for your sister, and take them to the party,’ she says to Paul. ‘Of course! That’s the answer. Look, Sally - do you want to come to the party with me? Katharine always has good parties.’ ‘Well, I . . .’ Sally says. ‘Oh, I must tell you,’ Paul says. ‘I’ve got a message for you from Andrew. He says— ’ ‘It doesn’t matter, Paul,’ says Sally. ‘I don’t want the message. I would like to go to the party with you. But I must do something before we go.’ Sally takes her phone out of her bag and turns it off. In the Bar Bogart, Andrew phones Sally. Sally does not answer. ‘Sally?’ says Andrew. ‘Sally? Answer me!’ Sally and Paul leave the Blue Moon. ‘That’s a nice skirt,’ says Paul. ‘I like red.’ Sally smiles at him.",
-          "ru": "— Что это? — Она говорит, что сегодня ее день рождения, и у нее вечеринка дома. — О нет! — говорит Пол. — Я всегда забываю дни рождения. Что я могу сделать? Салли смотрит через площадь. Рядом с деревьями женщина продает цветы. — Купи цветы для сестры и отнеси их на вечеринку, — говорит она Полу. — Конечно! Вот и ответ. Посмотри, Салли, хочешь ли ты пойти на вечеринку со мной? Катрин всегда устраивает хорошие вечеринки. — Ну, я... — говорит Салли. — О, я должен тебе сказать, — говорит Пол. — У меня есть для тебя сообщение от Эндрю. Он говорит... — Неважно, Пол, — говорит Салли. — Мне не нужно сообщение. Я бы хотела пойти на вечеринку с тобой. Но мне нужно кое-что сделать, прежде чем мы пойдем. Салли достает телефон из сумки и выключает его. В баре «Богерт» Эндрю звонит Салли. Салли не отвечает. — Салли? — говорит Эндрю. — Салли? Ответь мне! Салли и Пол уходят из «Синего Луны». — У тебя красивая юбка, — говорит Пол. — Мне нравится красный цвет. Салли улыбается ему."
+          "en": "‘Why don’t you phone her?’ ‘W hat’s my number?’ Paul asks.",
+          "ru": "«Почему бы тебе не позвонить ей?» «Какой у меня номер?» — спрашивает Пол."
+        },
+        {
+          "en": "‘I don’t know my number.’ ‘Why not?’ ‘Because I never call my number!’ Paul phones his mother.",
+          "ru": "«Я не знаю своего номера». «Почему бы и нет?» «Потому что я никогда не набираю свой номер!» Пол звонит матери."
+        },
+        {
+          "en": "‘M um, w hat’s the number of my phone?’ ‘Why do you want your phone number, Paul?’ ‘Because Sally’s got my phone.’ ‘W ho’s Sally?’ his mother asks.",
+          "ru": "«Мама, какой номер моего телефона?» «Почему тебе нужен твой номер телефона, Пол?» «Потому что мой телефон у Салли». «Кто такая Салли?» — спрашивает его мать."
+        },
+        {
+          "en": "‘I don’t know, but she’s got my phone, and I’ve got her phone.’ ‘I don’t understand.’ ‘I know,’ says Paul.",
+          "ru": "«Я не знаю, но у нее есть мой телефон, а у меня есть ее телефон». «Я не понимаю». «Я знаю», — говорит Пол."
+        },
+        {
+          "en": "‘It doesn’t matter.",
+          "ru": "«Это не имеет значения."
+        },
+        {
+          "en": "Have you got my number?’ ‘Here it is.",
+          "ru": "У вас есть мой номер? — Вот он."
+        },
+        {
+          "en": "0781 644834.’ ‘Thanks, M um .’ Paul phones Sally.",
+          "ru": "0781 644834. — Спасибо, мам. — Пол звонит Салли."
+        },
+        {
+          "en": "‘Hello, Sally - this is Paul.’ ‘Paul - are you Katharine’s brother?’ Sally asks.",
+          "ru": "«Привет, Салли, это Пол». «Пол, ты брат Кэтрин?» — спрашивает Салли."
+        },
+        {
+          "en": "‘Yes, that’s right.",
+          "ru": "«Да, это правда."
+        },
+        {
+          "en": "And I’ve got your phone.’ ‘My phone?",
+          "ru": "И у меня есть твой телефон. — Мой телефон?"
+        },
+        {
+          "en": "Oh - wait a minute.",
+          "ru": "Ой, подожди минутку."
+        },
+        {
+          "en": "The Cafe Cuba at lunchtime?",
+          "ru": "Кафе Куба во время обеда?"
+        },
+        {
+          "en": "The bag on the floor?’ ‘Yes, th at’s right.",
+          "ru": "Сумка на полу? — Да, это правда."
+        },
+        {
+          "en": "Well, we need to change phones.’ ‘OK - where are you now, Paul?’ ‘In College Road.",
+          "ru": "Что ж, нам нужно сменить телефоны. — Хорошо, где ты сейчас, Пол? — На Колледж-роуд."
+        },
+        {
+          "en": "I work there.’ ‘I work in M anchester Street.",
+          "ru": "Я там работаю. — Я работаю на Манчестер-стрит."
+        },
+        {
+          "en": "Can we meet in Queen’s Square?’ Sally asks.",
+          "ru": "Можем ли мы встретиться на площади Королевы? — спрашивает Салли."
+        },
+        {
+          "en": "‘OK.",
+          "ru": "'ХОРОШО."
+        },
+        {
+          "en": "W hat time do you finish work?’ ‘At half past five.’ ‘Let’s meet in Queen’s Square at a quarter to six,’ says Paul.",
+          "ru": "Во сколько вы заканчиваете работу? — В половине пятого. — Давай встретимся на Квинс-сквер без четверти шесть, — говорит Пол."
+        },
+        {
+          "en": "‘Phone me then.’ ‘OK, Paul,’ says Sally.",
+          "ru": "– Тогда позвони мне. – Хорошо, Пол, – говорит Салли."
+        },
+        {
+          "en": "It is half past five.",
+          "ru": "Сейчас половина пятого."
+        },
+        {
+          "en": "Sally puts on her new skirt.",
+          "ru": "Салли надевает новую юбку."
+        },
+        {
+          "en": "‘Do you like it, Louise?’ she asks.",
+          "ru": "«Тебе это нравится, Луиза?» — спрашивает она."
+        },
+        {
+          "en": "It’s very nice.",
+          "ru": "Это очень приятно."
+        },
+        {
+          "en": "It is twenty to six.",
+          "ru": "Без двадцати шесть."
+        },
+        {
+          "en": "Paul arrives in Queen’s Square.",
+          "ru": "Пол прибывает на площадь Королевы."
+        },
+        {
+          "en": "He looks for Sally.",
+          "ru": "Он ищет Салли."
+        },
+        {
+          "en": "Is that Sally?",
+          "ru": "Это Салли?"
+        },
+        {
+          "en": "He can not remember.",
+          "ru": "Он не может вспомнить."
+        },
+        {
+          "en": "He phones Sally.",
+          "ru": "Он звонит Салли."
+        },
+        {
+          "en": "‘Hello, Sally.",
+          "ru": "«Привет, Салли."
+        },
+        {
+          "en": "It’s Paul.",
+          "ru": "Это Пол."
+        },
+        {
+          "en": "I’m in Queen’s Square.’ ‘Hello, Paul.",
+          "ru": "Я на Квинс-сквер. — Привет, Пол."
+        },
+        {
+          "en": "I’m coming.’ Sally’s Phone There are lots of people in Queen’s Square, and many of them are talking on phones.",
+          "ru": "Я приду». Телефон Салли. На площади Королевы много людей, и многие из них разговаривают по телефонам."
+        },
+        {
+          "en": "Which is Paul?",
+          "ru": "Какой Пол?"
+        },
+        {
+          "en": "Sally can not remember.",
+          "ru": "Салли не может вспомнить."
+        },
+        {
+          "en": "She phones Paul.",
+          "ru": "Она звонит Полу."
+        },
+        {
+          "en": "‘Paul - have you got black hair?’ ‘No, I haven’t.’ ‘Good!’ Sally thinks.",
+          "ru": "«Пол, у тебя черные волосы?» «Нет, у меня нет». «Хорошо!» — думает Салли."
+        },
+        {
+          "en": "‘Have you got a book in your hand?’ asks Sally.",
+          "ru": "«У тебя в руках книга?» — спрашивает Салли."
+        },
+        {
+          "en": "‘No, I haven’t.’ ‘Good!’ Sally thinks.",
+          "ru": "«Нет, не видела». «Хорошо!» – думает Салли."
+        },
+        {
+          "en": "Sally can not find Paul.",
+          "ru": "Салли не может найти Пола."
+        },
+        {
+          "en": "‘Where are you, Paul?’ ‘I’m near the trees.’ Sally goes across the square to the trees.",
+          "ru": "— Где ты, Пол? — Я возле деревьев. Салли идет через площадь к деревьям."
+        },
+        {
+          "en": "‘Are you Paul?’ Sally says.",
+          "ru": "«Вы Пол?» — спрашивает Салли."
+        },
+        {
+          "en": "Paul looks at Sally.",
+          "ru": "Пол смотрит на Салли."
+        },
+        {
+          "en": "‘She’s beautiful!’ he thinks.",
+          "ru": "«Она красивая!» — думает он."
+        },
+        {
+          "en": "‘Yes, I’m Paul.’ ‘He’s nice!’ Sally thinks.",
+          "ru": "«Да, я Пол». «Он милый!» — думает Салли."
+        },
+        {
+          "en": "‘I’m Sally.",
+          "ru": "«Я Салли."
+        },
+        {
+          "en": "So - we meet again.’ ‘I’m sorry about your phone, Sally.",
+          "ru": "Итак, мы снова встречаемся. — Мне жаль твой телефон, Салли."
+        },
+        {
+          "en": "Here it is.’ ‘That’s OK.",
+          "ru": "Вот оно. — Все в порядке."
+        },
+        {
+          "en": "Here’s your phone, Paul.’ ‘Sally - would you like a drink?",
+          "ru": "Вот твой телефон, Пол. — Салли, хочешь выпить?"
+        },
+        {
+          "en": "I want to say sorry.’ ‘OK, but I haven’t got much time.’ Paul looks for a bar.",
+          "ru": "Я хочу извиниться. — Хорошо, но у меня мало времени. Пол ищет бар."
+        },
+        {
+          "en": "‘Let’s go to the Blue Moon.",
+          "ru": "«Поехали на Голубую Луну."
+        },
+        {
+          "en": "We can have a drink there.’ Sally’s Phone Paul and Sally are at the Blue Moon.",
+          "ru": "Там мы сможем выпить». Телефон Салли. Пол и Салли находятся в «Голубой луне»."
+        },
+        {
+          "en": "Sally sits down at a table.",
+          "ru": "Салли садится за стол."
+        },
+        {
+          "en": "Paul brings their drinks.",
+          "ru": "Пол приносит напитки."
+        },
+        {
+          "en": "‘Here’s your drink, Sally.",
+          "ru": "— Вот твой напиток, Салли."
+        },
+        {
+          "en": "And I am sorry about your phone.’ ‘Forget it, Paul - it doesn’t matter.",
+          "ru": "И мне жаль, что у тебя телефон. — Забудь об этом, Пол, это не имеет значения."
+        },
+        {
+          "en": "Oh, I’ve got a message for you.",
+          "ru": "О, у меня есть для тебя сообщение."
+        },
+        {
+          "en": "It’s from your sister Katharine.’ ‘From Katharine?’",
+          "ru": "Это от твоей сестры Кэтрин. — От Кэтрин?"
+        },
+        {
+          "en": "‘What is it?’ ‘She says that it’s her birthday today, and there’s a party at her house.’ ‘Oh no!’ Paul says.",
+          "ru": "«Что такое?» «Она говорит, что у нее сегодня день рождения и что у нее дома вечеринка». «О нет!» — говорит Пол."
+        },
+        {
+          "en": "‘I always forget birthdays.",
+          "ru": "«Я всегда забываю дни рождения."
+        },
+        {
+          "en": "What can I do?’ Sally looks across the square.",
+          "ru": "Что я могу сделать? Салли оглядывает площадь."
+        },
+        {
+          "en": "Near the trees a woman is selling flowers.",
+          "ru": "Возле деревьев женщина продает цветы."
+        },
+        {
+          "en": "‘Buy some flowers for your sister, and take them to the party,’ she says to Paul.",
+          "ru": "«Купи сестре цветов и отнеси их на вечеринку», — говорит она Полу."
+        },
+        {
+          "en": "‘Of course!",
+          "ru": "'Конечно!"
+        },
+        {
+          "en": "That’s the answer.",
+          "ru": "Это ответ."
+        },
+        {
+          "en": "Look, Sally - do you want to come to the party with me?",
+          "ru": "Слушай, Салли, ты хочешь пойти со мной на вечеринку?"
+        },
+        {
+          "en": "Katharine always has good parties.’ ‘Well, I . . .’ Sally says.",
+          "ru": "У Кэтрин всегда хорошие вечеринки. . — говорит Салли."
+        },
+        {
+          "en": "‘Oh, I must tell you,’ Paul says.",
+          "ru": "«О, я должен вам сказать», — говорит Пол."
+        },
+        {
+          "en": "‘I’ve got a message for you from Andrew.",
+          "ru": "— У меня для тебя сообщение от Эндрю."
+        },
+        {
+          "en": "He says— ’ ‘It doesn’t matter, Paul,’ says Sally.",
+          "ru": "Он говорит… — Это не имеет значения, Пол, — говорит Салли."
+        },
+        {
+          "en": "‘I don’t want the message.",
+          "ru": "«Мне не нужно это сообщение."
+        },
+        {
+          "en": "I would like to go to the party with you.",
+          "ru": "Я бы хотел пойти с тобой на вечеринку."
+        },
+        {
+          "en": "But I must do something before we go.’ Sally takes her phone out of her bag and turns it off.",
+          "ru": "Но мне нужно кое-что сделать, прежде чем мы уйдем. Салли достает из сумки телефон и выключает его."
+        },
+        {
+          "en": "In the Bar Bogart, Andrew phones Sally.",
+          "ru": "В баре «Богарт» Эндрю звонит Салли."
+        },
+        {
+          "en": "Sally does not answer.",
+          "ru": "Салли не отвечает."
+        },
+        {
+          "en": "‘Sally?’ says Andrew.",
+          "ru": "— Салли? — говорит Эндрю."
+        },
+        {
+          "en": "‘Sally?",
+          "ru": "'Салли?"
+        },
+        {
+          "en": "Answer me!’ Sally and Paul leave the Blue Moon.",
+          "ru": "Ответьте мне!» Салли и Пол покидают «Голубую луну»."
+        },
+        {
+          "en": "‘That’s a nice skirt,’ says Paul.",
+          "ru": "«Хорошая юбка», — говорит Пол."
+        },
+        {
+          "en": "‘I like red.’ Sally smiles at him.",
+          "ru": "— Мне нравится красный, — улыбается ему Салли."
         }
       ]
     }
   ],
   "words": {
     "a": {
-      "tr": "a",
+      "tr": "а",
       "ipa": "/ə/",
       "gram": ""
     },
     "about": {
-      "tr": "about",
+      "tr": "о, около",
       "ipa": "/əˈbaʊt/",
       "gram": ""
     },
     "across": {
-      "tr": "across",
+      "tr": "через, поперёк",
       "ipa": "/əˈkrɔs/",
       "gram": ""
     },
     "after": {
-      "tr": "after",
+      "tr": "после",
       "ipa": "/ˈæftər/",
       "gram": ""
     },
     "again": {
-      "tr": "again",
+      "tr": "снова",
       "ipa": "/əˈgɛn/",
       "gram": ""
     },
     "always": {
-      "tr": "always",
+      "tr": "всегда",
       "ipa": "/ˈɔlˌweɪz/",
       "gram": ""
     },
     "am": {
-      "tr": "am",
+      "tr": "я",
       "ipa": "/æm/",
       "gram": "от be"
     },
     "anchester": {
-      "tr": "anchester",
+      "tr": "анчестер",
       "ipa": "",
       "gram": ""
     },
     "and": {
-      "tr": "and",
+      "tr": "и",
       "ipa": "/ənd/",
       "gram": ""
     },
     "andrew": {
-      "tr": "andrew",
+      "tr": "эндрю",
       "ipa": "/ˈændru/",
       "gram": ""
     },
     "answer": {
-      "tr": "answer",
+      "tr": "ответить",
       "ipa": "/ˈænsər/",
       "gram": ""
     },
     "answers": {
-      "tr": "answers",
+      "tr": "ответы",
       "ipa": "/ˈænsərz/",
       "gram": "от answer"
     },
     "are": {
-      "tr": "are",
+      "tr": "являются",
       "ipa": "/ər/",
       "gram": "от be"
     },
     "arrives": {
-      "tr": "arrives",
+      "tr": "прибывает",
       "ipa": "/əraɪvz/",
       "gram": "от arrive"
     },
     "asks": {
-      "tr": "asks",
+      "tr": "спрашивает",
       "ipa": "/æsks/",
       "gram": "от ask"
     },
     "at": {
-      "tr": "at",
+      "tr": "в",
       "ipa": "/æt/",
       "gram": ""
     },
     "at’s": {
-      "tr": "at’s",
+      "tr": "в это",
       "ipa": "",
       "gram": ""
     },
     "back": {
-      "tr": "back",
+      "tr": "назад, спина",
       "ipa": "/bæk/",
       "gram": ""
     },
     "bag": {
-      "tr": "bag",
+      "tr": "сумка",
       "ipa": "/bæg/",
       "gram": ""
     },
     "bank": {
-      "tr": "bank",
+      "tr": "банк",
       "ipa": "/bæŋk/",
       "gram": ""
     },
     "bar": {
-      "tr": "bar",
+      "tr": "бар",
       "ipa": "/bɑr/",
       "gram": ""
     },
     "beautiful": {
-      "tr": "beautiful",
+      "tr": "красивый",
       "ipa": "/ˈbjutəfəl/",
       "gram": ""
     },
     "because": {
-      "tr": "because",
+      "tr": "потому что",
       "ipa": "/bɪˈkəz/",
       "gram": ""
     },
     "bed": {
-      "tr": "bed",
+      "tr": "кровать",
       "ipa": "/bɛd/",
       "gram": ""
     },
     "before": {
-      "tr": "before",
+      "tr": "раньше",
       "ipa": "/ˌbiˈfɔr/",
       "gram": ""
     },
     "birthday": {
-      "tr": "birthday",
+      "tr": "день рождения",
       "ipa": "/ˈbərθˌdeɪ/",
       "gram": ""
     },
     "birthdays": {
-      "tr": "birthdays",
+      "tr": "дни рождения",
       "ipa": "/ˈbərθˌdeɪz/",
       "gram": ""
     },
     "black": {
-      "tr": "black",
+      "tr": "черный",
       "ipa": "/blæk/",
       "gram": ""
     },
     "blue": {
-      "tr": "blue",
+      "tr": "синий",
       "ipa": "/blu/",
       "gram": ""
     },
     "bogart": {
-      "tr": "bogart",
+      "tr": "богарт",
       "ipa": "/ˈboʊˌgɑrt/",
       "gram": ""
     },
     "book": {
-      "tr": "book",
+      "tr": "книга",
       "ipa": "/bʊk/",
       "gram": ""
     },
     "brings": {
-      "tr": "brings",
+      "tr": "приносит",
       "ipa": "/brɪŋz/",
       "gram": "от bring"
     },
     "brother": {
-      "tr": "brother",
+      "tr": "брат",
       "ipa": "/ˈbrəðər/",
       "gram": ""
     },
     "but": {
-      "tr": "but",
+      "tr": "но",
       "ipa": "/bət/",
       "gram": ""
     },
     "button": {
-      "tr": "button",
+      "tr": "кнопка",
       "ipa": "/ˈbətən/",
       "gram": ""
     },
     "buy": {
-      "tr": "buy",
+      "tr": "купить",
       "ipa": "/baɪ/",
       "gram": ""
     },
     "buys": {
-      "tr": "buys",
+      "tr": "покупает",
       "ipa": "/baɪz/",
       "gram": "от buy"
     },
     "bye": {
-      "tr": "bye",
+      "tr": "пока",
       "ipa": "/baɪ/",
       "gram": ""
     },
     "cafe": {
-      "tr": "cafe",
+      "tr": "кафе",
       "ipa": "/kəˈfeɪ/",
       "gram": ""
     },
     "call": {
-      "tr": "call",
+      "tr": "позвонить",
       "ipa": "/kɔl/",
       "gram": ""
     },
     "can": {
-      "tr": "can",
+      "tr": "может",
       "ipa": "/kən/",
       "gram": ""
     },
     "change": {
-      "tr": "change",
+      "tr": "изменить",
       "ipa": "/ʧeɪnʤ/",
       "gram": ""
     },
     "ck": {
-      "tr": "ck",
+      "tr": "ск",
       "ipa": "",
       "gram": ""
     },
     "claire": {
-      "tr": "claire",
+      "tr": "клэр",
       "ipa": "/klɛr/",
       "gram": ""
     },
     "clo": {
-      "tr": "clo",
+      "tr": "кло",
       "ipa": "",
       "gram": ""
     },
     "coffee": {
-      "tr": "coffee",
+      "tr": "кофе",
       "ipa": "/ˈkɔfi/",
       "gram": ""
     },
     "college": {
-      "tr": "college",
+      "tr": "колледж",
       "ipa": "/ˈkɑlɪʤ/",
       "gram": ""
     },
     "colour": {
-      "tr": "colour",
+      "tr": "цвет",
       "ipa": "/ˈkələr/",
       "gram": ""
     },
     "come": {
-      "tr": "come",
+      "tr": "приди",
       "ipa": "/kəm/",
       "gram": ""
     },
     "comes": {
-      "tr": "comes",
+      "tr": "приходит",
       "ipa": "/kəmz/",
       "gram": "от come"
     },
     "coming": {
-      "tr": "coming",
+      "tr": "приход",
       "ipa": "/ˈkəmɪŋ/",
       "gram": "от come"
     },
     "cosmo": {
-      "tr": "cosmo",
+      "tr": "космо",
       "ipa": "/ˈkɔzmoʊ/",
       "gram": ""
     },
     "course": {
-      "tr": "course",
+      "tr": "курс",
       "ipa": "/kɔrs/",
       "gram": ""
     },
     "cuba": {
-      "tr": "cuba",
+      "tr": "куба",
       "ipa": "/ˈkjubə/",
       "gram": ""
     },
     "do": {
-      "tr": "do",
+      "tr": "делать",
       "ipa": "/du/",
       "gram": ""
     },
     "does": {
-      "tr": "does",
+      "tr": "делает",
       "ipa": "/dɪz/",
       "gram": "от do"
     },
     "doesn’t": {
-      "tr": "doesn’t",
+      "tr": "нет",
       "ipa": "",
       "gram": ""
     },
     "don’t": {
-      "tr": "don’t",
+      "tr": "не делай",
       "ipa": "",
       "gram": ""
     },
     "down": {
-      "tr": "down",
+      "tr": "вниз",
       "ipa": "/daʊn/",
       "gram": ""
     },
     "drink": {
-      "tr": "drink",
+      "tr": "пить",
       "ipa": "/drɪŋk/",
       "gram": ""
     },
     "drinks": {
-      "tr": "drinks",
+      "tr": "напитки",
       "ipa": "/drɪŋks/",
       "gram": "от drink"
     },
     "everyone": {
-      "tr": "everyone",
+      "tr": "все",
       "ipa": "/ˈɛvriˌwən/",
       "gram": ""
     },
     "falls": {
-      "tr": "falls",
+      "tr": "падает",
       "ipa": "/fɔlz/",
       "gram": "от fall"
     },
     "find": {
-      "tr": "find",
+      "tr": "найти",
       "ipa": "/faɪnd/",
       "gram": ""
     },
     "finds": {
-      "tr": "finds",
+      "tr": "находит",
       "ipa": "/faɪndz/",
       "gram": "от find"
     },
     "finish": {
-      "tr": "finish",
+      "tr": "закончить",
       "ipa": "/ˈfɪnɪʃ/",
       "gram": ""
     },
     "finishes": {
-      "tr": "finishes",
+      "tr": "заканчивается",
       "ipa": "/ˈfɪnɪʃɪz/",
       "gram": "от finish"
     },
     "finishing": {
-      "tr": "finishing",
+      "tr": "отделка",
       "ipa": "/ˈfɪnɪʃɪŋ/",
       "gram": "от finish"
     },
     "five": {
-      "tr": "five",
+      "tr": "пять",
       "ipa": "/faɪv/",
       "gram": ""
     },
     "floor": {
-      "tr": "floor",
+      "tr": "пол",
       "ipa": "/flɔr/",
       "gram": ""
     },
     "flowers": {
-      "tr": "flowers",
+      "tr": "цветы",
       "ipa": "/flaʊərz/",
       "gram": "от flower"
     },
     "for": {
-      "tr": "for",
+      "tr": "для",
       "ipa": "/fər/",
       "gram": ""
     },
     "forget": {
-      "tr": "forget",
+      "tr": "забыть",
       "ipa": "/fərˈgɛt/",
       "gram": ""
     },
     "friend": {
-      "tr": "friend",
+      "tr": "друг",
       "ipa": "/frɛnd/",
       "gram": ""
     },
     "from": {
-      "tr": "from",
+      "tr": "из",
       "ipa": "/frəm/",
       "gram": ""
     },
     "get": {
-      "tr": "get",
+      "tr": "получить",
       "ipa": "/gɪt/",
       "gram": ""
     },
     "give": {
-      "tr": "give",
+      "tr": "дать",
       "ipa": "/gɪv/",
       "gram": ""
     },
     "go": {
-      "tr": "go",
+      "tr": "идти",
       "ipa": "/goʊ/",
       "gram": ""
     },
     "goes": {
-      "tr": "goes",
+      "tr": "идет",
       "ipa": "/goʊz/",
       "gram": "от go"
     },
     "good": {
-      "tr": "good",
+      "tr": "хорошо",
       "ipa": "/gʊd/",
       "gram": ""
     },
     "got": {
-      "tr": "got",
+      "tr": "получил",
       "ipa": "/gɑt/",
       "gram": "от get"
     },
     "graham": {
-      "tr": "graham",
+      "tr": "грэм",
       "ipa": "/græm/",
       "gram": ""
     },
     "hair": {
-      "tr": "hair",
+      "tr": "волосы",
       "ipa": "/hɛr/",
       "gram": ""
     },
     "half": {
-      "tr": "half",
+      "tr": "половина",
       "ipa": "/hæf/",
       "gram": ""
     },
     "hand": {
-      "tr": "hand",
+      "tr": "рука",
       "ipa": "/hænd/",
       "gram": ""
     },
     "happening": {
-      "tr": "happening",
+      "tr": "происходит",
       "ipa": "/ˈhæpənɪŋ/",
       "gram": "от happen"
     },
     "has": {
-      "tr": "has",
+      "tr": "имеет",
       "ipa": "/həz/",
       "gram": "от have"
     },
     "hat": {
-      "tr": "hat",
+      "tr": "шляпа",
       "ipa": "/hæt/",
       "gram": ""
     },
     "hat’s": {
-      "tr": "hat’s",
+      "tr": "шляпа",
       "ipa": "",
       "gram": ""
     },
     "have": {
-      "tr": "have",
+      "tr": "иметь",
       "ipa": "/hæv/",
       "gram": ""
     },
     "haven’t": {
-      "tr": "haven’t",
+      "tr": "нет",
       "ipa": "",
       "gram": ""
     },
     "having": {
-      "tr": "having",
+      "tr": "имея",
       "ipa": "/ˈhævɪŋ/",
       "gram": "от have"
     },
     "he": {
-      "tr": "he",
+      "tr": "он",
       "ipa": "/hi/",
       "gram": ""
     },
     "hello": {
-      "tr": "hello",
+      "tr": "привет",
       "ipa": "/hɛˈloʊ/",
       "gram": ""
     },
     "her": {
-      "tr": "her",
+      "tr": "она",
       "ipa": "/hər/",
       "gram": ""
     },
     "here": {
-      "tr": "here",
+      "tr": "здесь",
       "ipa": "/hir/",
       "gram": ""
     },
     "here’s": {
-      "tr": "here’s",
+      "tr": "вот",
       "ipa": "",
       "gram": ""
     },
     "hey": {
-      "tr": "hey",
+      "tr": "эй",
       "ipa": "/heɪ/",
       "gram": ""
     },
     "he’s": {
-      "tr": "he’s",
+      "tr": "он",
       "ipa": "",
       "gram": ""
     },
     "hi": {
-      "tr": "hi",
+      "tr": "привет",
       "ipa": "/haɪ/",
       "gram": ""
     },
     "him": {
-      "tr": "him",
+      "tr": "он",
       "ipa": "/ɪm/",
       "gram": ""
     },
     "his": {
-      "tr": "his",
+      "tr": "его",
       "ipa": "/hɪz/",
       "gram": ""
     },
     "house": {
-      "tr": "house",
+      "tr": "дом",
       "ipa": "/haʊs/",
       "gram": ""
     },
     "how": {
-      "tr": "how",
+      "tr": "как",
       "ipa": "/haʊ/",
       "gram": ""
     },
     "ho’s": {
-      "tr": "ho’s",
+      "tr": "хо",
       "ipa": "",
       "gram": ""
     },
     "huh": {
-      "tr": "huh",
+      "tr": "да",
       "ipa": "/hə/",
       "gram": ""
     },
     "hut": {
-      "tr": "hut",
+      "tr": "хижина",
       "ipa": "/hət/",
       "gram": ""
     },
     "i": {
-      "tr": "i",
+      "tr": "я",
       "ipa": "/aɪ/",
       "gram": ""
     },
     "in": {
-      "tr": "in",
+      "tr": "в",
       "ipa": "/ɪn/",
       "gram": ""
     },
     "into": {
-      "tr": "into",
+      "tr": "в",
       "ipa": "/ˈɪntu/",
       "gram": ""
     },
     "is": {
-      "tr": "is",
+      "tr": "есть",
       "ipa": "/ɪz/",
       "gram": "от be"
     },
     "it": {
-      "tr": "it",
+      "tr": "это",
       "ipa": "/ɪt/",
       "gram": ""
     },
     "it’s": {
-      "tr": "it’s",
+      "tr": "это",
       "ipa": "",
       "gram": ""
     },
     "i’m": {
-      "tr": "i’m",
+      "tr": "я",
       "ipa": "",
       "gram": ""
     },
     "i’ve": {
-      "tr": "i’ve",
+      "tr": "у меня есть",
       "ipa": "",
       "gram": ""
     },
     "jack’s": {
-      "tr": "jack’s",
+      "tr": "джекс",
       "ipa": "",
       "gram": ""
     },
     "jane": {
-      "tr": "jane",
+      "tr": "джейн",
       "ipa": "/ʤeɪn/",
       "gram": ""
     },
     "john": {
-      "tr": "john",
+      "tr": "джон",
       "ipa": "/ʤɑn/",
       "gram": ""
     },
     "katharine": {
-      "tr": "katharine",
+      "tr": "кэтрин",
       "ipa": "/ˈkæθrɪn/",
       "gram": ""
     },
     "katharine’s": {
-      "tr": "katharine’s",
+      "tr": "кэтрин",
       "ipa": "",
       "gram": ""
     },
@@ -881,7 +1397,7 @@
       "gram": ""
     },
     "late": {
-      "tr": "поздний",
+      "tr": "поздний, поздно",
       "ipa": "/leɪt/",
       "gram": ""
     },
@@ -1116,7 +1632,7 @@
       "gram": ""
     },
     "off": {
-      "tr": "выключить",
+      "tr": "с, от, прочь",
       "ipa": "/ɔf/",
       "gram": ""
     },
@@ -1151,7 +1667,7 @@
       "gram": ""
     },
     "out": {
-      "tr": "внешний",
+      "tr": "наружу, из",
       "ipa": "/aʊt/",
       "gram": ""
     },
@@ -1171,7 +1687,7 @@
       "gram": ""
     },
     "past": {
-      "tr": "прошлый",
+      "tr": "мимо, прошлый",
       "ipa": "/pæst/",
       "gram": ""
     },
@@ -1241,7 +1757,7 @@
       "gram": ""
     },
     "right": {
-      "tr": "правильный",
+      "tr": "правильный, правый",
       "ipa": "/raɪt/",
       "gram": ""
     },
@@ -1346,7 +1862,7 @@
       "gram": ""
     },
     "sorry": {
-      "tr": "извините",
+      "tr": "извините, жаль",
       "ipa": "/ˈsɑri/",
       "gram": ""
     },
@@ -1411,7 +1927,7 @@
       "gram": "от tell"
     },
     "th": {
-      "tr": "th",
+      "tr": "й",
       "ipa": "/ˈtiˈeɪʧ/",
       "gram": ""
     },
@@ -1591,7 +2107,7 @@
       "gram": ""
     },
     "well": {
-      "tr": "хорошо",
+      "tr": "хорошо, колодец",
       "ipa": "/wɛl/",
       "gram": ""
     },
