@@ -8,36 +8,32 @@
       "title": "Chapter 1",
       "sentences": [
         {
-          "en": "1 My first sea journey\n2 Down the coast of Africa\n3 The storm and the shipwreck\n4 A new life on an island\n5 Learning to live alone",
-          "ru": "1 Мое первое морское путешествие\n2 По побережью Африки\n3 Буря и крушение\n4 Новая жизнь на острове\n5 Учение жить одному"
+          "en": "1 My first sea journey 2 Down the coast of Africa 3 The storm and the shipwreck 4 A new life on an island 5 Learning to live alone",
+          "ru": "1 Мое первое морское путешествие 2 Вдоль побережья Африки 3 Шторм и кораблекрушение 4 Новая жизнь на острове 5 Учимся жить в одиночестве"
         },
         {
-          "en": "My first sea journey",
-          "ru": "Моя первая морская поездка"
-        },
-        {
-          "en": "Before I begin my story, I would like to tell you a little about myself.",
-          "ru": "Перед тем, как начать свою историю, я хотел бы рассказать вам немного о себе."
+          "en": "My first sea journey Before I begin my story, I would like to tell you a little about myself.",
+          "ru": "Мое первое морское путешествие Прежде чем начать свой рассказ, мне хотелось бы немного рассказать о себе."
         },
         {
           "en": "I was born in the year 1632, in the city of York in the north of England.",
-          "ru": "Я родился в 1632 году в городе Йорк на севере Англии."
+          "ru": "Я родился в 1632 году в городе Йорке на севере Англии."
         },
         {
           "en": "My father was German, but he came to live and work in England.",
-          "ru": "Мой отец был немцем, но он приехал жить и работать в Англии."
+          "ru": "Мой отец был немцем, но приехал жить и работать в Англию."
         },
         {
           "en": "Soon after that, he married my mother, who was English.",
-          "ru": "Вскоре после этого он женился на моей матери, которая была англичанкой."
+          "ru": "Вскоре после этого он женился на моей матери, англичанке."
         },
         {
           "en": "Her family name was Robinson, so, when I was born, they called me Robinson, after her.",
-          "ru": "Фамилия её была Робинсон, поэтому, когда я родился, назвали меня Робинсоном, в честь неё."
+          "ru": "Ее фамилия была Робинсон, поэтому, когда я родился, меня назвали Робинсоном в ее честь."
         },
         {
           "en": "My father did well in his business and I went to a good school.",
-          "ru": "Мой отец хорошо зарабатывал, и я пошёл в хорошую школу."
+          "ru": "Мой отец преуспел в своем бизнесе, и я пошел в хорошую школу."
         },
         {
           "en": "He wanted me to get a good job and live a quiet, comfortable life.",
@@ -45,67 +41,79 @@
         },
         {
           "en": "But I didn't want that.",
-          "ru": "Но я этого не хотел."
+          "ru": "Но я не хотел этого."
         },
         {
           "en": "I wanted adventure and an exciting life.",
-          "ru": "Я хотел приключений и насыщенной жизни."
+          "ru": "Мне хотелось приключений и интересной жизни."
         },
         {
           "en": "I wanted adventure and an exciting life.",
-          "ru": "Я хотел приключений и насыщенной жизни."
+          "ru": "Мне хотелось приключений и интересной жизни."
         },
         {
           "en": "My first sea journey 'I want to be a sailor and go to sea,' I told my mother and father.",
-          "ru": "Моя первая морская поездка 'Я хочу быть моряком и отправиться в море,' - сказал я матери и отцу."
+          "ru": "Моё первое морское путешествие «Я хочу стать моряком и выйти в море», — сказал я матери и отцу."
         },
         {
           "en": "They were very unhappy about this.",
-          "ru": "Они были очень расстроены этим."
+          "ru": "Они были очень недовольны этим."
         },
         {
-          "en": "'Oh, I don't want to die!' I cried.",
-          "ru": "'О, я не хочу умереть!' - заплакал я."
+          "en": "'Oh, I don't want to die!'",
+          "ru": "«О, я не хочу умирать!»"
         },
         {
-          "en": "'I want to live! If I live, I'll go home and never go to sea again!'",
-          "ru": "'Я хочу жить! Если я выживу, я вернусь домой и больше никогда не пойду в море!'"
+          "en": "I cried.",
+          "ru": "Я плакал."
+        },
+        {
+          "en": "'I want to live!",
+          "ru": "«Я хочу жить!»"
+        },
+        {
+          "en": "If I live, I'll go home and never go to sea again!",
+          "ru": "Если я выживу, я пойду домой и никогда больше не выйду в море!"
         },
         {
           "en": "'Please don't go,' my father said.",
-          "ru": "'Пожалуйста, не уходи,' - сказал мой отец."
+          "ru": "«Пожалуйста, не уходи», — сказал мой отец."
         },
         {
-          "en": "'You won't be happy, you know. Sailors have a difficult and dangerous life.",
-          "ru": "'Ты не будешь счастлив, знаешь. Жизнь моряка трудна и опасна."
+          "en": "'You won't be happy, you know.",
+          "ru": "— Знаешь, ты не будешь счастлив."
+        },
+        {
+          "en": "Sailors have a difficult and dangerous life.",
+          "ru": "У моряков трудная и опасная жизнь."
         },
         {
           "en": "And because I loved him, and he was unhappy, I tried to forget about the sea.",
-          "ru": "И потому что я любил его, и он был несчастлив, я пытался забыть о море."
+          "ru": "А поскольку я любила его, а он был несчастен, я старалась забыть о море."
         },
         {
           "en": "But I couldn't forget, and about a year later, I saw a friend in town.",
-          "ru": "Но я не мог забыть, и примерно через год я встретил друга в городе."
+          "ru": "Но я не мог забыть и примерно через год увидел друга в городе."
         },
         {
-          "en": "His father had a ship, and my friend said to me, 'We're sailing to London tomorrow. Why don't you come with us?'",
-          "ru": "Отец его имел корабль, и мой друг сказал мне: 'Мы завтра плывём в Лондон. Не хочешь ли ты с нами отправиться?'"
+          "en": "His father had a ship, and my friend said to me, 'We're sailing to London tomorrow.",
+          "ru": "У его отца был корабль, и мой друг сказал мне: «Завтра мы отплываем в Лондон»."
+        },
+        {
+          "en": "Why don't you come with us?",
+          "ru": "Почему бы тебе не пойти с нами?"
         },
         {
           "en": "After a few drinks with my friend, I felt better.",
           "ru": "После нескольких выпивок с другом я почувствовал себя лучше."
         },
         {
-          "en": "I forgot",
-          "ru": "Я забыл."
-        },
-        {
-          "en": "And so, on September 1st, 1651, I went to Hull, and about the danger and decided not to go home.",
-          "ru": "И так, 1 сентября 1651 года я отправился в Х Hull, и, подумав о опасности, решил не возвращаться домой."
+          "en": "I forgot And so, on September 1st, 1651, I went to Hull, and about the danger and decided not to go home.",
+          "ru": "Я забыл И вот, 1 сентября 1651 года, я отправился в Халл и по поводу опасности решил не возвращаться домой."
         },
         {
           "en": "I didn't want my friends and family to laugh at me!",
-          "ru": "Я не хотел, чтобы мои друзья и семья над мной смеялись!"
+          "ru": "Я не хотел, чтобы мои друзья и семья смеялись надо мной!"
         },
         {
           "en": "But, a few days later, there was a strong wind.",
@@ -117,87 +125,87 @@
         },
         {
           "en": "I was very ill, and very afraid.",
-          "ru": "Я очень плохо себя чувствовал и был очень напуган."
+          "ru": "Я был очень болен и очень боялся."
         },
         {
           "en": "I stayed in London for some time, but I still wanted to go to sea.",
-          "ru": "Я некоторое время пробыл в Лондоне, но все еще хотел отправиться в море."
+          "ru": "Я пробыл в Лондоне какое-то время, но мне все равно хотелось выйти на море."
         },
         {
           "en": "So, when the captain of a ship asked me to go with him to Guinea in Africa, I agreed.",
-          "ru": "Поэтому, когда капитан корабля попросил меня отправиться с ним в Гвинею в Африку, я согласился."
+          "ru": "Итак, когда капитан корабля попросил меня поехать с ним в Гвинею в Африке, я согласился."
         },
         {
           "en": "And so I went to sea for the second time.",
-          "ru": "И так я отправился в море во второй раз."
+          "ru": "И вот я пошёл в море во второй раз."
         },
         {
           "en": "It was a good ship and everything went well at first, but I was very ill again.",
-          "ru": "Корабль был хорошим, и все шло хорошо сначала, но я снова сильно заболел."
+          "ru": "Это был хороший корабль, и поначалу все шло хорошо, но я снова сильно заболел."
         },
         {
           "en": "Then, when we were near the Canary Islands, a Turkish pirate ship came after us.",
-          "ru": "Затем, когда мы были неподалеку от Канарских островов, за нами последовал турецкий пиратский корабль."
+          "ru": "Затем, когда мы были недалеко от Канарских островов, за нами преследовал турецкий пиратский корабль."
         },
         {
           "en": "They were famous thieves of the sea at that time.",
-          "ru": "Они были знаменитыми морскими разбойниками в то время."
+          "ru": "В то время это были известные морские воры."
         },
         {
           "en": "There was a long, hard fight, but when it finished, we and the ship were prisoners.",
-          "ru": "Произошла долгая и трудная битва, но когда она закончилась, мы и корабль оказались пленниками."
+          "ru": "Был долгий и тяжелый бой, но когда он закончился, мы и корабль оказались в плену."
         },
         {
           "en": "The Turkish captain and his men took us to Sallee in Morocco.",
-          "ru": "Турецкий капитан и его люди отвезли нас в Сале в Марокко."
+          "ru": "Турецкий капитан и его люди отвезли нас в Салли в Марокко."
         },
         {
           "en": "They wanted to sell us as slaves in the markets there.",
-          "ru": "Они хотели продать нас в рабство на рынках там."
+          "ru": "Нас хотели продать в рабство на тамошних рынках."
         },
         {
           "en": "But in the end the Turkish captain decided to keep me for himself, and took me home with him.",
-          "ru": "Но в конце концов турецкий капитан решил оставить меня у себя и взял меня домой."
+          "ru": "Но в конце концов турецкий капитан решил оставить меня себе и забрал с собой домой."
         },
         {
           "en": "This was a sudden and terrible change in my life.",
-          "ru": "Это было внезапное и ужасное изменение в моей жизни."
+          "ru": "Это была внезапная и ужасная перемена в моей жизни."
         },
         {
           "en": "I was now a slave and this Turkish captain was my master.",
-          "ru": "Я теперь был рабом, и этот турецкий капитан был моим хозяином."
+          "ru": "Теперь я был рабом, а этот турецкий капитан был моим хозяином."
         },
         {
-          "en": "Down the coast ofAfrica",
-          "ru": "Вдоль побережья Африки"
-        },
-        {
-          "en": "For two long years I lived the life of a slave.",
-          "ru": "В течение двух долгих лет я жил жизнью раба."
+          "en": "Down the coast ofAfrica For two long years I lived the life of a slave.",
+          "ru": "Вдоль побережья Африки Два долгих года я жил жизнью раба."
         },
         {
           "en": "I worked in the house and the garden, and every day I planned to escape, but it was never possible.",
-          "ru": "Я работал в доме и в саду, и каждый день я планировал бежать, но это никогда не было возможно."
+          "ru": "Я работал по дому и в саду и каждый день планировал сбежать, но это так и не удалось."
         },
         {
           "en": "I thought about it day and night.",
-          "ru": "Я думал о том день и ночь."
+          "ru": "Я думал об этом день и ночь."
         },
         {
           "en": "My master liked to go fishing in a little boat, and he always took me with him.",
-          "ru": "Мой хозяин любил рыбачить на маленькой лодке, и он всегда брал меня с собой."
+          "ru": "Мой хозяин любил ловить рыбу на маленькой лодке и всегда брал меня с собой."
         },
         {
           "en": "A man called Moely, -and a young boy also went with us.",
-          "ru": "С нами также ходил мужчина по имени Моэли и молодой мальчик."
+          "ru": "С нами пошел мужчина по имени Моули и маленький мальчик."
         },
         {
-          "en": "One day my master said to us, 'Some of my friends want to go fishing tomorrow. Get the boat ready.",
-          "ru": "Однажды мой хозяин сказал нам: «Некоторые мои друзья хотят порыбачить завтра. Подготовьте лодку»."
+          "en": "One day my master said to us, 'Some of my friends want to go fishing tomorrow.",
+          "ru": "Однажды мой хозяин сказал нам: «Некоторые из моих друзей хотят завтра пойти на рыбалку."
+        },
+        {
+          "en": "Get the boat ready.",
+          "ru": "Подготовьте лодку."
         },
         {
           "en": "So we put a lot of food and drink on the boat, and the next morning, we waited for my master and his friends.",
-          "ru": "Мы наложили на лодку много еды и питья, и на следующее утро мы ждали моего хозяина и его друзей."
+          "ru": "Итак, мы погрузили в лодку много еды и питья, а на следующее утро стали ждать моего хозяина и его друзей."
         },
         {
           "en": "But when my master arrived, he was alone.",
@@ -205,107 +213,111 @@
         },
         {
           "en": "'My friends don't want to go fishing today,' he said to me.",
-          "ru": "«Мои друзья не хотят сегодня рыбачить», - сказал он мне."
+          "ru": "«Мои друзья не хотят сегодня идти на рыбалку», — сказал он мне."
         },
         {
-          "en": "'But you go with Moely and the boy, and catch some fish for our supper tonight.'",
-          "ru": "«Но ты пойди с Моэли и мальчиком, и поймай немного рыбы для нашего ужина сегодня вечером»."
+          "en": "'But you go with Moely and the boy, and catch some fish for our supper tonight.",
+          "ru": "— Но ты пойдешь с Моули и мальчиком и поймаешь рыбу для нашего ужина сегодня вечером."
         },
         {
           "en": "'Yes, master,' I answered quietly, but inside I was excited.",
-          "ru": "«Да, хозяин», - ответил я тихо, но внутри я был взволнован."
+          "ru": "— Да, хозяин, — тихо ответил я, но внутри я был взволнован."
         },
         {
           "en": "'Perhaps now I can escape,' I said to myself.",
-          "ru": "«Может быть, теперь я смогу сбежать», - сказал я себе."
+          "ru": "«Может быть, теперь я смогу сбежать», — сказал я себе."
         },
         {
           "en": "My master went back to his friends and we took the boat out to sea.",
-          "ru": "Мой хозяин вернулся к своим друзьям, и мы вышли на лодку в море."
+          "ru": "Мой хозяин вернулся к своим друзьям, и мы вышли на лодке в море."
         },
         {
           "en": "For a time we fished quietly, and then I moved carefully behind Moely and knocked him into the water.",
-          "ru": "На некоторое время мы рыбачили спокойно, а затем я осторожно подошел к Моэли и толкнул его в воду."
+          "ru": "Некоторое время мы ловили рыбу спокойно, а затем я осторожно подошел к Моули сзади и сбил его в воду."
         },
         {
-          "en": "'Swim! I cried.",
-          "ru": "«Плыви!», - закричал я."
+          "en": "'Swim!",
+          "ru": "'Плавать!"
         },
         {
-          "en": "'Swim to the shore!'",
-          "ru": "«Плыви к берегу!»"
+          "en": "I cried.",
+          "ru": "Я плакал."
+        },
+        {
+          "en": "'Swim to the shore!",
+          "ru": "«Плывите к берегу!»"
         },
         {
           "en": "My master liked to shoot seabirds and so there were guns on the boat.",
-          "ru": "Мой хозяин любил стрелять в морских птиц, и поэтому на лодке были ружья."
+          "ru": "Мой хозяин любил стрелять в морских птиц, поэтому на лодке было ружье."
         },
         {
           "en": "Quickly, I took one of these guns.",
-          "ru": "Быстро я взял одно из этих ружей."
+          "ru": "Я быстро взял один из этих пистолетов."
         },
         {
-          "en": "Moely was swimming after the boat and I shouted to him: Robinson Crusoe Down the coast of Africa",
-          "ru": "Моэли плыл за лодкой, и я крикнул ему: Робинзон Крузо вдоль побережья Африки"
+          "en": "Moely was swimming after the boat and I shouted to him: Robinson Crusoe Down the coast of Africa Then I said to the boy, 'Xury, if you help me, I'll be a good friend to you.",
+          "ru": "Моули плыл за лодкой, и я крикнул ему: Робинзон Крузо Вниз по побережью Африки. Затем я сказал мальчику: «Ксури, если ты мне поможешь, я буду тебе хорошим другом»."
         },
         {
-          "en": "Then I said to the boy, 'Xury, if you help me, I'll be a good friend to you. If you don't help me, I'll push you into the sea too.",
-          "ru": "Затем я сказал мальчику: «Сюри, если ты мне поможешь, я буду к тебе хорошим другом. Если ты мне не поможешь, я тоже закину тебя в море»."
+          "en": "If you don't help me, I'll push you into the sea too.",
+          "ru": "Если ты мне не поможешь, я столкну и тебя в море."
         },
         {
           "en": "But Xury was happy to help me.",
-          "ru": "Но Сюри был рад мне помочь."
+          "ru": "Но Ксури был рад мне помочь."
         },
         {
           "en": "'I'll go all over the world with you,' he cried.",
-          "ru": "«Я поеду с тобой по всему миру», - закричал он."
+          "ru": "«Я пойду с тобой по всему миру», — кричал он."
         },
         {
           "en": "I wanted to sail to the Canary Islands, but I was afraid to go too far from the shore.",
-          "ru": "Я хотел отправиться на Канарские острова, но боялся уйти слишком далеко от берега."
+          "ru": "Я хотел плыть на Канарские острова, но боялся отойти слишком далеко от берега."
         },
         {
           "en": "It was only a small boat.",
-          "ru": "Это была только маленькая лодка."
+          "ru": "Это была всего лишь маленькая лодка."
         },
         {
           "en": "And so we sailed on south for some days.",
-          "ru": "Мы продолжали плыть на юг несколько дней."
+          "ru": "И так мы плыли на юг несколько дней."
         },
         {
           "en": "We had very little water, and it was dangerous country here, with many wild animals.",
-          "ru": "У нас было очень мало воды, и это было опасное место, с множеством диких животных."
+          "ru": "У нас было очень мало воды, и это была опасная страна со множеством диких животных."
         },
         {
           "en": "We were afraid, but we often had to go on shore to get more water.",
-          "ru": "Мы боялись, но часто вынуждены были высаживаться на берег, чтобы добыть больше воды."
+          "ru": "Мы боялись, но нам часто приходилось выходить на берег за водой."
         },
         {
           "en": "Once I used a gun to shoot a wild animal.",
-          "ru": "Однажды я использовал ружье, чтобы застрелить дикое животное."
+          "ru": "Однажды я выстрелил из ружья в дикое животное."
         },
         {
           "en": "I don't know what animal it was, but it made a good meal.",
-          "ru": "Я не знаю, какое это было животное, но оно стало хорошим обедом."
+          "ru": "Я не знаю, что это было за животное, но из него получалась хорошая еда."
         },
         {
           "en": "For about ten or twelve days we sailed on south, down the coast of Africa.",
-          "ru": "Примерно десять или двенадцать дней мы плыли на юг, вдоль побережья Африки."
+          "ru": "Дней десять-двенадцать мы плыли на юг, вдоль побережья Африки."
         },
         {
           "en": "Then one day we saw some people on the shore - strange, wild people, who did not look friendly.",
-          "ru": "Тогда однажды мы увидели людей на берегу - странных, диких людей, которые не выглядели дружелюбными."
+          "ru": "И вот однажды мы увидели на берегу каких-то людей — странных, диких людей, которые не выглядели дружелюбными."
         },
         {
           "en": "By now we had very little food, and we really needed help.",
-          "ru": "К этому времени у нас было очень мало еды, и нам действительно нужна была помощь."
+          "ru": "К тому времени у нас было очень мало еды, и нам очень нужна была помощь."
         },
         {
           "en": "We were afraid, but we had to go on shore.",
-          "ru": "Мы боялись, но нам пришлось высадиться на берег."
+          "ru": "Мы боялись, но пришлось сойти на берег."
         },
         {
           "en": "At first, they were afraid of us, too.",
-          "ru": "Сначала они тоже боялись нас."
+          "ru": "Поначалу они тоже нас боялись."
         },
         {
           "en": "Perhaps white people never visited this coast.",
@@ -313,39 +325,39 @@
         },
         {
           "en": "We did not speak their language, of course, so we used our hands and faces to show that we were hungry.",
-          "ru": "Конечно, мы не говорили на их языке, поэтому мы использовали руки и лица, чтобы показать, что мы голодные."
+          "ru": "Мы, конечно, не говорили на их языке, поэтому руками и лицами показывали, что голодны."
         },
         {
           "en": "They came with food for us, but then they moved away quickly.",
-          "ru": "Они пришли с едой для нас, но затем быстро отошли."
+          "ru": "Они пришли с едой для нас, но потом быстро ушли."
         },
         {
           "en": "We carried the food to our boat, and they watched us.",
-          "ru": "Мы перенесли еду на нашу лодку, и они наблюдали за нами."
+          "ru": "Мы несли еду в нашу лодку, и они наблюдали за нами."
         },
         {
           "en": "I tried to thank them, but I had nothing to give them.",
-          "ru": "Я попытался поблагодарить их, но у меня не было ничего, чтобы им дать."
+          "ru": "Я пытался их отблагодарить, но мне нечего было им дать."
         },
         {
           "en": "Just then two big wild cats came down to the shore",
-          "ru": "В этот самый момент к берегу спустились два больших диких кота"
+          "ru": "В этот момент на берег спустились две большие дикие кошки."
         },
         {
           "en": "I think they were leopards. from the mountains.",
-          "ru": "Я думаю, это были леопарды из гор."
+          "ru": "Я думаю, что это были леопарды. с гор."
         },
         {
           "en": "I think they were leopards.",
-          "ru": "Я думаю, это были леопарды."
+          "ru": "Я думаю, что это были леопарды."
         },
         {
           "en": "The people were afraid of these wild cats, and the women cried out.",
-          "ru": "Люди боялись этих диких кошек, и женщины кричали."
+          "ru": "Люди боялись этих диких кошек, а женщины кричали."
         },
         {
           "en": "Quickly, I took a gun, and shot one of the animals.",
-          "ru": "Быстро я взял ружье и застрелил одного из животных."
+          "ru": "Я быстро взял пистолет и застрелил одно из животных."
         },
         {
           "en": "The second wild cat ran back up into the mountains.",
@@ -353,31 +365,31 @@
         },
         {
           "en": "Guns were new to these African people, and they were afraid of the loud noise and the smoke.",
-          "ru": "Ружья были новыми для этих африканцев, и они боялись громкого звука и дыма."
+          "ru": "Оружие было новым для этих африканцев, и они боялись громкого шума и дыма."
         },
         {
           "en": "But they were happy about the dead wild cat.",
-          "ru": "Но они были рады убитой дикой кошке."
+          "ru": "Но они были рады мертвому дикому коту."
         },
         {
           "en": "I gave them the meat of the dead animal, and they gave us more food and water.",
-          "ru": "Я дал им мясо убитого животного, и они дали нам больше еды и воды."
+          "ru": "Я дал им мясо мертвого животного, а они дали нам еще еды и воды."
         },
         {
           "en": "We now had a lot of food and water, and we sailed on.",
-          "ru": "Теперь у нас было много еды и воды, и мы отправились в путь."
+          "ru": "Теперь у нас было много еды и воды, и мы поплыли дальше."
         },
         {
           "en": "Eleven days later we came near the Cape Verde Islands.",
-          "ru": "Через одиннадцать дней мы подошли к островам Кабо-Верде."
+          "ru": "Одиннадцать дней спустя мы подошли к островам Зеленого Мыса."
         },
         {
           "en": "Then I remembered the guns which made a lot of smoke.",
-          "ru": "Тогда я вспомнил ружья, которые производили много дыма."
+          "ru": "Потом я вспомнил о ружьях, от которых было много дыма."
         },
         {
           "en": "We could see them, but we couldn't get near because there was no wind.",
-          "ru": "Мы могли их видеть, но не могли подойти, потому что не было ветра."
+          "ru": "Мы могли их видеть, но не могли приблизиться, потому что не было ветра."
         },
         {
           "en": "We waited.",
@@ -385,23 +397,23 @@
         },
         {
           "en": "A few minutes later the ship saw us and turned.",
-          "ru": "Через несколько минут корабль нас заметил и повернул."
+          "ru": "Через несколько минут корабль увидел нас и повернул."
         },
         {
-          "en": "Suddenly Xury called to me, 'Look, a ship!'",
-          "ru": "Вдруг Xury крикнул мне: «Смотри, корабль!»"
+          "en": "Suddenly Xury called to me, 'Look, a ship!",
+          "ru": "Внезапно Ксури позвал меня: «Смотри, корабль!»"
         },
         {
           "en": "When we were on the ship, the Portuguese captain listened to my story.",
-          "ru": "Когда мы были на корабле, португальский капитан выслушал мою историю."
+          "ru": "Когда мы были на корабле, португальский капитан выслушал мой рассказ."
         },
         {
           "en": "He was going to Brazil and agreed to help me, but he wanted nothing for his help.",
-          "ru": "Он ехал в Бразилию и согласился помочь мне, но ничего не хотел за свою помощь."
+          "ru": "Он собирался в Бразилию и согласился мне помочь, но за свою помощь ему ничего не требовалось."
         },
         {
           "en": "'No,' he said, when I tried to pay him.",
-          "ru": "«Нет», - сказал он, когда я пытался заплатить ему."
+          "ru": "«Нет», — сказал он, когда я попытался заплатить ему."
         },
         {
           "en": "When day came, the sea was quiet again.",
@@ -409,43 +421,43 @@
         },
         {
           "en": "I looked for our ship and, to my surprise, it was still there and still in one piece.",
-          "ru": "Я искал наш корабль и, к моему удивлению, он все еще там был и цел."
+          "ru": "Я поискал наш корабль, и, к моему удивлению, он все еще был там и в целости и сохранности."
         },
         {
           "en": "'I think I can swim to it,' I said to myself.",
-          "ru": "'Я думаю, я могу до него доплыть,' - сказал я себе."
+          "ru": "«Думаю, я смогу доплыть до него», — сказал я себе."
         },
         {
           "en": "So I walked down to the sea and before long, I was at the ship and was swimming round it.",
-          "ru": "Так я пошел к морю, и вскоре я был у корабля и плыл вокруг него."
+          "ru": "Итак, я спустился к морю и вскоре оказался у корабля и плавал вокруг него."
         },
         {
           "en": "But how could I get on to it?",
-          "ru": "Но как мне на него попасть?"
+          "ru": "Но как я мог дойти до этого?"
         },
         {
           "en": "In the end, I got in through a hole in the side, but it wasn't easy.",
-          "ru": "В конце концов, я пробрался внутрь через отверстие в борту, но это было нелегко."
+          "ru": "В конце концов мне удалось проникнуть через дыру в боку, но это было непросто."
         },
         {
           "en": "I fell from the wet sand.",
-          "ru": "Я упал с влажного песка."
+          "ru": "Я упал с мокрого песка."
         },
         {
           "en": "There was a lot of water in the ship, but the sand under the sea was still holding the ship in one place.",
-          "ru": "В корабле было много воды, но песок под водой все еще удерживал корабль на месте."
+          "ru": "В корабле было много воды, но песок под водой все еще удерживал корабль на одном месте."
         },
         {
           "en": "The back of the ship was high out of the water, and I was very thankful for this because all the ship's food was there.",
-          "ru": "Корма корабля была высоко над водой, и я был очень благодарен за это, потому что все провизии корабля были там."
+          "ru": "Задняя часть корабля возвышалась над водой, и я был очень благодарен за это, потому что вся корабельная еда была там."
         },
         {
           "en": "I was very hungry so I began to eat something at once.",
-          "ru": "Я был очень голоден, поэтому я начал есть что-нибудь сразу."
+          "ru": "Я был очень голоден, поэтому сразу начал что-нибудь есть."
         },
         {
           "en": "At first I was very thankful to be alive.",
-          "ru": "Сначала я был очень благодарен за то, что жив."
+          "ru": "Сначала я был очень благодарен, что остался жив."
         },
         {
           "en": "Slowly, I got to my feet and went higher up the shore.",
@@ -457,7 +469,7 @@
         },
         {
           "en": "I could see our ship, but it was wrecked and there was nobody near it.",
-          "ru": "Я видел наш корабль, но он был разбит, и рядом с ним никого не было."
+          "ru": "Я видел наш корабль, но он потерпел крушение и рядом с ним никого не было."
         },
         {
           "en": "There was nobody in the water.",
@@ -469,15 +481,15 @@
         },
         {
           "en": "I was alive, but in a hip, and after a few strange wild country, with no food, no water, and no minutes, I found some gun. long pieces of wood.",
-          "ru": "Я был жив, но в лодке, и через несколько странных диких минут, я нашел ружье. длинные куски дерева."
+          "ru": "Я был жив, но в бедре, и после нескольких странных диких стран, без еды, без воды и без минут, я нашел какой-то пистолет. длинные куски дерева."
         },
         {
           "en": "I It was dark now and I was tired.",
-          "ru": "Было темно, и я был уставшим."
+          "ru": "Было уже темно, и я устал."
         },
         {
           "en": "I was afraid to sleep tied them togetherwith on the shore.",
-          "ru": "Я боялся спать на берегу."
+          "ru": "Я боялась спать, связав их вместе и на берегу."
         },
         {
           "en": "Perhaps there were wild animals there.",
@@ -485,23 +497,23 @@
         },
         {
           "en": "So I tied the pieces ofwood went up into a tree and I stayed there all night.",
-          "ru": "Поэтому я залез на дерево и провел там всю ночь."
+          "ru": "Итак, я связал куски дерева, поднялся на дерево и оставался там всю ночь."
         },
         {
           "en": "Robinson Crusoe A new life on an island from the ship.",
-          "ru": "Робинзон Крузо Новая жизнь на острове из корабля."
+          "ru": "Робинзон Крузо Новая жизнь на острове с корабля."
         },
         {
           "en": "There The next day I thought about the possible dangers on he island.",
-          "ru": "На следующий день я подумал о возможных опасностях на острове."
+          "ru": "Там На следующий день я думал о возможных опасностях на острове."
         },
         {
           "en": "Were there wild animals, and perhaps wild ople too, on my island?",
-          "ru": "Были ли там дикие животные, и, возможно, дикие люди на моем острове?"
+          "ru": "Были ли на моем острове дикие животные и, возможно, дикие животные?"
         },
         {
           "en": "I didn't know, but I was very fraid.",
-          "ru": "Я не знал, но был очень напуган."
+          "ru": "Я не знал, но мне было очень страшно."
         },
         {
           "en": "So I decided to build a very strong fence.",
@@ -509,31 +521,31 @@
         },
         {
           "en": "I cut own young trees and put them in the ground, in a halfcircle around the front of my tent.",
-          "ru": "Я срубил молодые деревья и посадил их в землю, в полукруге перед моей палаткой."
+          "ru": "Я срезал молодые деревья и сажал их в землю полукругом перед палаткой."
         },
         {
           "en": "I used many of the hip's ropes too, and in the end my fence was as strong as a seven stone wall.",
-          "ru": "Я использовал много веревок с корабля, и в конце концов мой забор был таким же прочным, как каменная стена."
+          "ru": "Я также использовал множество набедренных веревок, и в конце концов мой забор стал крепким, как стена из семи камней."
         },
         {
           "en": "Nobody could get over it, through it, or round it.",
-          "ru": "Никто не мог перелезть через него, пробраться сквозь него или обойти его."
+          "ru": "Никто не мог преодолеть это, пройти сквозь него или обойти его."
         },
         {
           "en": "Making tents and building fences is hard work.",
-          "ru": "Строительство палаток и заборов - тяжелая работа."
+          "ru": "Изготовление палаток и строительство заборов – тяжелая работа."
         },
         {
           "en": "I needed many tools to help me.",
-          "ru": "Мне понадобилось много инструментов, чтобы помочь мне."
+          "ru": "Мне нужно было много инструментов, чтобы помочь мне."
         },
         {
           "en": "So I decided to go back to the sea, but in the end I got everything on to the shore.",
-          "ru": "Я решил вернуться к морю, но в конце концов всё выгрузил на берег."
+          "ru": "Поэтому я решил вернуться к морю, но в итоге все вынес на берег."
         },
         {
           "en": "I went back to the ship again, and get some more things.",
-          "ru": "Я вернулся к кораблю и взял ещё немного вещей."
+          "ru": "Я снова вернулся на корабль и взял еще кое-что."
         },
         {
           "en": "Now I needed somewhere to keep my things.",
@@ -541,131 +553,123 @@
         },
         {
           "en": "I went back twelve times, but soon after my twelfth trip there were some hills around me, so I decided to build myself a little house on one of them.",
-          "ru": "Я возвращался двенадцать раз, но вскоре после двенадцатой поездки вокруг меня появились холмы, поэтому я решил построить себе маленький домик на одном из них."
+          "ru": "Я возвращался туда двенадцать раз, но вскоре после двенадцатого путешествия вокруг меня появились холмы, и я решил построить себе домик на одном из них."
         },
         {
           "en": "I walked to the top of the highest hill and looked down.",
-          "ru": "Я поднялся на вершину самого высокого холма и огляделся."
+          "ru": "Я подошел к вершине самого высокого холма и посмотрел вниз."
         },
         {
           "en": "I was very unhappy, because I saw then that I was on an island.",
-          "ru": "Я был очень несчастлив, потому что тогда я увидел, что я на острове."
+          "ru": "Я был очень недоволен, потому что увидел тогда, что нахожусь на острове."
         },
         {
           "en": "There were two smaller islands a few miles away, and after that, only the sea.",
-          "ru": "В нескольких милях от меня были два маленьких острова, а после них — только море."
+          "ru": "В нескольких милях отсюда было два острова поменьше, а дальше только море."
         },
         {
           "en": "Just the sea, for mile after mile after mile.",
-          "ru": "Только море, на милю за милю за милю."
+          "ru": "Только море, миля за милей."
         },
         {
           "en": "After a time, I found a little cave in the side of a hill.",
-          "ru": "Через некоторое время я нашел маленькую пещеру в склоне холма."
+          "ru": "Через некоторое время я нашел небольшую пещеру на склоне холма."
         },
         {
           "en": "In front of it, there was a good place to make a home.",
-          "ru": "Перед ней было хорошее место, чтобы сделать дом."
+          "ru": "Перед ним было хорошее место для строительства дома."
         },
         {
           "en": "So, I used the ship's sails, rope, and pieces of wood, and after a lot of hard work I had a very fine tent.",
-          "ru": "Так что я использовал паруса корабля, веревки и куски дерева, и после многочисленных трудов у меня получился очень хороший шатер."
+          "ru": "Итак, я использовал корабельные паруса, веревку и куски дерева, и после долгой тяжелой работы у меня получилась очень хорошая палатка."
         },
         {
           "en": "The cave at the back of my tent was a good place to keep my food, and so I called it my 'kitchen'.",
-          "ru": "Пещера в задней части моего шатра была хорошим местом, чтобы хранить еду, поэтому я назвал ее своей «кухней»."
+          "ru": "Пещера позади моей палатки была хорошим местом для хранения еды, поэтому я назвал ее своей «кухней»."
         },
         {
           "en": "That night, I went to sleep in my new home.",
-          "ru": "Той ночью я уснул в своем новом доме."
+          "ru": "Той ночью я пошел спать в свой новый дом."
         },
         {
           "en": "There was another terrible storm.",
-          "ru": "Наступила еще одна ужасная буря."
+          "ru": "Был еще один ужасный шторм."
         },
         {
           "en": "The next morning, I looked around for places to put all my food, and all my tools and guns.",
-          "ru": "На следующее утро я осмотрелся в поисках мест, чтобы положить всю свою еду, все свои инструменты и ружья."
+          "ru": "На следующее утро я огляделся в поисках места, где можно было бы разместить всю свою еду, все свои инструменты и оружие."
         },
         {
           "en": "But when I looked out to sea, there was no ship.",
-          "ru": "Но когда я посмотрел на море, там не было корабля."
+          "ru": "Но когда я посмотрел на море, корабля не было."
         },
         {
           "en": "Every time I wanted a piece of wood, I had to cut down a tree.",
-          "ru": "Каждый раз, когда мне нужно было дерево, мне приходилось срубать его."
+          "ru": "Каждый раз, когда мне нужен был кусок дерева, мне приходилось срубать дерево."
         },
         {
           "en": "It was long, slow, difficult work, and during that time I asked myself, 'Why am I alive, and why are all my friends dead?'",
-          "ru": "Это была долгая, медленная, трудная работа, и во время этого я спросил себя: «Зачем я живу, и почему все мои друзья мертвы?»"
+          "ru": "Это была долгая, медленная и трудная работа, и за это время я спросил себя: «Почему я жив и почему все мои друзья мертвы?»"
         },
         {
-          "en": "What next months I learnt to be very clever with my tools.",
-          "ru": "В следующие месяцы я научился очень ловко пользоваться своими инструментами."
-        },
-        {
-          "en": "here was no hurry.",
-          "ru": "Здесь не было спешки."
+          "en": "What next months I learnt to be very clever with my tools. here was no hurry.",
+          "ru": "В следующие месяцы я научился очень умело обращаться со своими инструментами. здесь некуда было спешить."
         },
         {
           "en": "I had all the time in the world.",
-          "ru": "У меня было всё время в мире."
+          "ru": "У меня было все время мира."
         },
         {
           "en": "How can I ever escape from it?",
-          "ru": "Что будет со мной дальше, будучи в одиночестве на этом острове?"
+          "ru": "Как я могу убежать от этого?"
         },
         {
           "en": "I also went out every day, and I always had my gun with me.",
-          "ru": "Как мне когда-нибудь сбежать отсюда? Я каждый день выходил на улицу, и всегда брал с собой ружье."
+          "ru": "Я также каждый день выходил на улицу и всегда носил с собой пистолет."
         },
         {
           "en": "Sometimes I killed a wild animal, and then I had meat to eat.",
-          "ru": "Иногда я убивал дикое животное, и тогда у меня было мясо."
+          "ru": "Иногда я убивал дикое животное, а потом ел мясо."
         },
         {
           "en": "But when it got dark, I had to go to bed because I had no light.",
-          "ru": "Но когда наступала ночь, мне приходилось ложиться спать, потому что у меня не было света."
+          "ru": "Но когда стемнело, мне пришлось лечь спать, потому что у меня не было света."
         },
         {
           "en": "I couldn't read or write because I couldn't see.",
           "ru": "Я не мог читать и писать, потому что не мог видеть."
         },
         {
-          "en": "For a long time, I didn't know what to do.",
-          "ru": "Долгое время я не знал, что делать."
+          "en": "'or a long time, I didn't know what to do.",
+          "ru": "'или долгое время я не знал, что делать."
         },
         {
           "en": "But in the end, I learnt how to use the fat of dead animals to make a light.",
-          "ru": "Но в конце концов я научился использовать жир мёртвых животных, чтобы сделать свет."
+          "ru": "Но в конце концов я научился использовать жир мертвых животных, чтобы сделать свет."
         },
         {
-          "en": "I CAME HERE ON 30TH SEPTEMBER 1659",
-          "ru": "Я ПРИШЁЛ ЗДЕСЬ 30 СЕНТЯБРЯ 1659 года."
-        },
-        {
-          "en": "The weather on my island was usually very hot, and there were often storms and heavy rain.",
-          "ru": "Погода на моём острове обычно была очень жаркой, и часто случались штормы и сильные дожди."
+          "en": "I CAME HERE ON 30TH SEPTEMBER 1659 The weather on my island was usually very hot, and there were often storms and heavy rain.",
+          "ru": "Я ПРИШЕЛ СЮДА 30 СЕНТЯБРЯ 1659 ГОДА. Погода на моем острове обычно была очень жаркой, часто бывали штормы и проливные дожди."
         },
         {
           "en": "The next June, it rained all the time, and I couldn't go out very often.",
-          "ru": "В следующем июне, всё время лило, и я не мог часто выходить."
+          "ru": "В июне следующего года все время шел дождь, и я не мог часто выходить на улицу."
         },
         {
           "en": "I was also ill for some weeks, but I still needed a lot of things.",
-          "ru": "Я также болел несколько недель, но всё ещё нуждался во многих вещах."
+          "ru": "Я тоже болел несколько недель, но мне все еще требовалось много вещей."
         },
         {
           "en": "'Well,' I said, 'I'm going to have to make them.",
-          "ru": "'Ну,' - сказал я, - 'мне придётся их сделать."
+          "ru": "«Ну, — сказал я, — мне придется их сделать."
         },
         {
           "en": "So, every day, I worked.",
-          "ru": "Так что каждый день я работал."
+          "ru": "Итак, каждый день я работал."
         },
         {
           "en": "When I was stronger, I began to go out again.",
-          "ru": "Когда я стал сильнее, я начал снова выходить."
+          "ru": "Когда я окреп, я снова начал выходить на улицу."
         },
         {
           "en": "The first time I killed a wild animal, and the second time I caught a big turtle.",
@@ -673,35 +677,35 @@
         },
         {
           "en": "I had a large cave in the side of the hill.",
-          "ru": "У меня была большая пещера в склоне холма."
+          "ru": "У меня была большая пещера на склоне холма."
         },
         {
           "en": "Then I needed a table and a chair, and that was my next job.",
-          "ru": "Потом мне понадобилась мебель - стол и стул, и это стало моей следующей задачей."
+          "ru": "Потом мне понадобились стол и стул, и это была моя следующая работа."
         },
         {
           "en": "I had to work on them for a long time.",
-          "ru": "Я должен был долго над ними работать."
+          "ru": "Мне пришлось долго над ними работать."
         },
         {
           "en": "I also wanted to make pots to keep my food in.",
-          "ru": "Я также хотел сделать горшки, чтобы хранить еду."
+          "ru": "Я также хотел сделать горшки, чтобы хранить в них еду."
         },
         {
           "en": "I wanted very much to make a harder, stronger pot - a pot that would not break in a fire.",
-          "ru": "Я очень хотел сделать более прочный, крепкий горшок - горшок, который не сломается в огне."
+          "ru": "Мне очень хотелось сделать горшок потверже и крепче — горшок, который не разбился бы в огне."
         },
         {
           "en": "I tried many times, but I could not do it.",
-          "ru": "Я много раз пытался, но не мог этого сделать."
+          "ru": "Я пробовал много раз, но у меня не получалось."
         },
         {
           "en": "Then one day I was lucky.",
-          "ru": "Тогда однажды мне повезло."
+          "ru": "И вот однажды мне повезло."
         },
         {
           "en": "I made some new pots and put them in a very hot fire.",
-          "ru": "Я сделал несколько новых горшков и поставил их в очень горячий огонь."
+          "ru": "Я сделал несколько новых кастрюль и поставил их на очень горячий огонь."
         },
         {
           "en": "They changed colour, but did not break.",
@@ -709,7 +713,7 @@
         },
         {
           "en": "I left them there for many hours, and when I took them out they were hard and strong.",
-          "ru": "Я оставил их там на много часов, и когда я достал их, они были твердыми и прочными."
+          "ru": "Я оставил их там на много часов, а когда вынул, они оказались твердыми и крепкими."
         },
         {
           "en": "My first pot!",
@@ -717,11 +721,11 @@
         },
         {
           "en": "That night I went to sleep in a tree for the second time, and the next day I went on with my journey.",
-          "ru": "Той ночью я вторым разом спал на дереве, а на следующий день продолжил свое путешествие."
+          "ru": "Той ночью я во второй раз заснул на дереве, а на следующий день продолжил свое путешествие."
         },
         {
           "en": "First, I walked along the side of a little river.",
-          "ru": "Сначала я пошел вдоль берега маленькой реки."
+          "ru": "Сначала я пошел по берегу небольшой речки."
         },
         {
           "en": "There, I found open ground without trees.",
@@ -729,27 +733,27 @@
         },
         {
           "en": "Later, I came to more trees with many different fruits.",
-          "ru": "Позже я пришел к более густым лесам с множеством разных фруктов."
+          "ru": "Позже я подошел к деревьям с множеством разных фруктов."
         },
         {
           "en": "I decided to take a lot of the fruit, and to put it to dry in the sun for a time.",
-          "ru": "Я решил взять много фруктов и высушить их на солнце на некоторое время."
+          "ru": "Я решил взять много фруктов и положить их на некоторое время сушиться на солнце."
         },
         {
           "en": "Then I could keep it for many months.",
-          "ru": "Тогда я мог хранить их в течение многих месяцев."
+          "ru": "Тогда я мог бы хранить его в течение многих месяцев."
         },
         {
           "en": "Soon I came to an opening in the hills.",
-          "ru": "Скоро я добрался до ущелья в горах."
+          "ru": "Вскоре я подошел к расщелине в холмах."
         },
         {
           "en": "In front of me, everything was strong.",
-          "ru": "Впереди меня все было прочным."
+          "ru": "Передо мной все было сильным."
         },
         {
           "en": "That night I was very happy.",
-          "ru": "Той ночью я был очень счастлив."
+          "ru": "В тот вечер я был очень счастлив."
         },
         {
           "en": "I had hot water for green, and there were flowers everywhere.",
@@ -757,11 +761,11 @@
         },
         {
           "en": "There were also a lot of different birds and animals.",
-          "ru": "Там также было много разных птиц и животных."
+          "ru": "Также было много разных птиц и животных."
         },
         {
           "en": "I saw that my house was on the worst side of the island.",
-          "ru": "Я увидел, что мой дом находился на худшей стороне острова."
+          "ru": "Я увидел, что мой дом находится на худшей стороне острова."
         },
         {
           "en": "But I didn't want to move from there.",
@@ -769,11 +773,11 @@
         },
         {
           "en": "It was my home now.",
-          "ru": "Это был мой дом."
+          "ru": "Теперь это был мой дом."
         },
         {
           "en": "I stayed away for three days, and then I came home.",
-          "ru": "Я ушел прочь на три дня, а потом вернулся домой."
+          "ru": "Я отсутствовал три дня, а потом вернулся домой."
         },
         {
           "en": "But I often went back to the other, greener side of the island.",
@@ -781,19 +785,19 @@
         },
         {
           "en": "And so my life went on.",
-          "ru": "И так продолжалась моя жизнь."
+          "ru": "Так и продолжалась моя жизнь."
         },
         {
           "en": "Every month I learnt to do or make something new.",
-          "ru": "Каждый месяц я учился делать или создавать что-то новое."
+          "ru": "Каждый месяц я учился делать что-то новое."
         },
         {
           "en": "But I had troubles and accidents too.",
-          "ru": "Но у меня были и неприятности, и несчастные случаи."
+          "ru": "Но у меня тоже были неприятности и несчастные случаи."
         },
         {
           "en": "Once there was a terrible storm with very heavy rain.",
-          "ru": "Однажды был страшный шторм с очень сильным дождем."
+          "ru": "Однажды случилась страшная буря с очень сильным дождем."
         },
         {
           "en": "The roof of my cave fell in, and nearly killed me!",
@@ -801,31 +805,31 @@
         },
         {
           "en": "I had to build it up again with many pieces of wood.",
-          "ru": "Мне пришлось ее восстановить из многих кусков дерева."
+          "ru": "Мне пришлось строить его заново из множества кусков дерева."
         },
         {
           "en": "I had a lot of food now.",
-          "ru": "У меня было много еды."
+          "ru": "Теперь у меня было много еды."
         },
         {
           "en": "I cooked it over a fire or dried it in the sun.",
-          "ru": "Я готовил ее на огне или сушил на солнце."
+          "ru": "Я готовила его на огне или сушила на солнце."
         },
         {
           "en": "One day I found a little bag.",
-          "ru": "Однажды я нашел маленький мешок."
+          "ru": "Однажды я нашел маленькую сумку."
         },
         {
           "en": "We used it on the ship, to keep the chickens' food in.",
-          "ru": "Мы использовали его на корабле, чтобы хранить корм для кур."
+          "ru": "Мы использовали его на корабле, чтобы хранить еду для кур."
         },
         {
           "en": "There was still some of the food in the bag, and I dropped some of it onto the ground.",
-          "ru": "В мешке все еще оставалась часть корма, и я уронил часть его на землю."
+          "ru": "В сумке еще оставалось немного еды, и я уронил ее на землю."
         },
         {
           "en": "A month later I saw something bright green there, and after six months I had a very small field of corn.",
-          "ru": "Через месяц я увидел что-то ярко-зеленое там, и через шесть месяцев у меня появился маленький поле пшеницы."
+          "ru": "Через месяц я увидел там что-то ярко-зеленое, а через шесть месяцев у меня было очень маленькое кукурузное поле."
         },
         {
           "en": "I was very excited.",
@@ -833,11 +837,11 @@
         },
         {
           "en": "Perhaps now I could make my own bread!",
-          "ru": "Может быть, теперь я смогу печь свой хлеб!"
+          "ru": "Возможно, теперь я смогу испечь свой хлеб!"
         },
         {
           "en": "So I always had meat during the rainy months when I could not go out with a gun.",
-          "ru": "В дождливые месяцы, когда я не мог выйти с ружьем, я всегда имел мясо."
+          "ru": "Поэтому в дождливые месяцы, когда я не мог выйти с ружьем, у меня всегда было мясо."
         },
         {
           "en": "I learnt to make bread from corn.",
@@ -845,67 +849,67 @@
         },
         {
           "en": "Many people eat bread, but how many people can take corn from a field and make bread out of it without help?",
-          "ru": "Многие люди едят хлеб, но сколько людей могут взять кукурузу с поля и сделать из нее хлеб без помощи?"
+          "ru": "Многие люди едят хлеб, но сколько людей смогут взять кукурузу с поля и испечь из нее хлеб без посторонней помощи?"
         },
         {
           "en": "I had to learn and to make many new things, and it was a year before I cooked and ate my first bread.",
-          "ru": "Мне пришлось учиться и делать много новых вещей, и прошло целое года, прежде чем я приготовил и съел свой первый хлеб."
+          "ru": "Мне пришлось учиться и делать много нового, и прошел год, прежде чем я приготовил и съел свой первый хлеб."
         },
         {
           "en": "During all this time I never stopped thinking about my escape.",
-          "ru": "В это время я никогда не переставал думать о своем побеге."
+          "ru": "Все это время я не переставал думать о своем побеге."
         },
         {
           "en": "When I travelled across to the other side of the island, I could see the other islands, and I said to myself, 'Perhaps I can get there with a boat.",
-          "ru": "Когда я путешествовал на другую сторону острова, я мог видеть другие острова, и я сказал себе: 'Возможно, я смогу добраться туда на лодке."
+          "ru": "Когда я переправился на другую сторону острова, я увидел другие острова и сказал себе: «Возможно, я смогу добраться туда на лодке»."
         },
         {
           "en": "Perhaps I can get back to England one day.'",
-          "ru": "Возможно, я смогу вернуться в Англию когда-нибудь.'"
+          "ru": "Возможно, однажды я смогу вернуться в Англию»."
         },
         {
           "en": "So I decided to make myself a boat.",
-          "ru": "Поэтому я решил сделать себе лодку."
+          "ru": "Вот я и решил сделать себе лодку."
         },
         {
           "en": "I cut down a big tree, and then began to make a long hole in it.",
-          "ru": "Я срубил большое дерево и начал делать в нем длинную дыру."
+          "ru": "Я срубил большое дерево, а затем начал проделывать в нем длинную яму."
         },
         {
           "en": "It was hard on the other side of the island.",
-          "ru": "Жизнь на другом конце острова была трудной."
+          "ru": "На другой стороне острова было тяжело."
         },
         {
           "en": "I also built myself a second house, and so I had two homes.",
-          "ru": "Я построил себе второй дом, и у меня стало два дома."
+          "ru": "Я также построил себе второй дом, и так у меня было два дома."
         },
         {
           "en": "My life was still busy from morning to night.",
-          "ru": "Моя жизнь была все еще занята с утра до вечера."
+          "ru": "Моя жизнь по-прежнему была занята с утра до ночи."
         },
         {
           "en": "There were always things to do or to make.",
-          "ru": "Всегда было что делать или что-то сделать."
+          "ru": "Всегда было чем заняться или что-то сделать."
         },
         {
           "en": "I learnt to make new clothes for myself from the skins of dead animals.",
-          "ru": "Я научился делать новую одежду для себя из шкур убитых животных."
+          "ru": "Я научился шить себе новую одежду из шкур мертвых животных."
         },
         {
           "en": "Then, one year, something strange and terrible happened.",
-          "ru": "Потом, однажды, произошло что-то странное и ужасное."
+          "ru": "Затем, однажды, произошло что-то странное и ужасное."
         },
         {
           "en": "I often walked along the shore, and one day I saw something in the sand.",
-          "ru": "Я часто гулял по берегу, и однажды увидел что-то в песке."
+          "ru": "Я часто гулял по берегу и однажды увидел что-то на песке."
         },
         {
           "en": "I went over to look at it more carefully, and stopped in sudden surprise.",
-          "ru": "Я подошел, чтобы посмотреть на это более внимательно, и остановился от внезапного удивления."
+          "ru": "Я подошел, чтобы рассмотреть его повнимательнее, и остановился в неожиданном удивлении."
         },
         {
           "en": "It was a footprint - the footprint of a man!",
-          "ru": "Это была следы - след человека!"
+          "ru": "Это был след — след человека!"
         },
         {
           "en": "Who could this be?",
@@ -913,11 +917,15 @@
         },
         {
           "en": "Afraid, I looked around me.",
-          "ru": "Испугавшись, я огляделся."
+          "ru": "Испугавшись, я оглянулся вокруг."
         },
         {
-          "en": "I listened. I waited.",
-          "ru": "Я слушал. Я ждал."
+          "en": "I listened.",
+          "ru": "Я слушал."
+        },
+        {
+          "en": "I waited.",
+          "ru": "Я ждал."
         },
         {
           "en": "Nothing.",
@@ -925,7 +933,7 @@
         },
         {
           "en": "I was more and more afraid.",
-          "ru": "Я все больше и больше боялся."
+          "ru": "Я боялся все больше и больше."
         },
         {
           "en": "Perhaps this man was one of those wild people who killed and ate other men!",
@@ -933,15 +941,15 @@
         },
         {
           "en": "I looked everywhere, but there was nobody, and no other footprint.",
-          "ru": "Я искал повсюду, но никого не было, и никаких других следов."
+          "ru": "Я посмотрел повсюду, но никого не было и никаких других следов."
         },
         {
           "en": "I turned and hurried home.",
-          "ru": "Я повернулся и поспешил домой."
+          "ru": "Я развернулся и поспешил домой."
         },
         {
           "en": "'There's someone on my island,' I said to myself.",
-          "ru": "'На моем острове есть кто-то', - сказал я себе."
+          "ru": "«На моем острове кто-то есть», — сказал я себе."
         },
         {
           "en": "Perhaps he knows about me.",
@@ -949,7 +957,7 @@
         },
         {
           "en": "Perhaps he's watching me now from behind a tree.",
-          "ru": "Возможно, он сейчас наблюдает за мной из-за дерева."
+          "ru": "Возможно, он наблюдает за мной сейчас из-за дерева."
         },
         {
           "en": "Perhaps he wants to kill me.",
@@ -961,163 +969,163 @@
         },
         {
           "en": "The next day I got all my guns ready and I put more wood and young trees around my house.",
-          "ru": "На следующий день я собрал все свои ружья и поставил больше дерева и молодых деревьев вокруг моего дома."
+          "ru": "На следующий день я приготовил все свои ружья и посадил вокруг дома еще дров и молодых деревьев."
         },
         {
-          "en": "Now nobody could see me.",
-          "ru": "Теперь никто меня не мог видеть."
+          "en": "Nobody could see me now.",
+          "ru": "Теперь меня никто не мог видеть."
         },
         {
           "en": "But, after fifteen years alone on the island, I was afraid, and I did not leave my cave for three days.",
-          "ru": "Но, пробыв пятнадцать лет в одиночестве на острове, я боялся, и три дня не выходил из своей пещеры."
+          "ru": "Но после пятнадцати лет одиночества на острове я испугался и три дня не выходил из своей пещеры."
         },
         {
           "en": "Soon I had goat's milk to drink.",
-          "ru": "Вскоре у меня появилась козья молочка."
+          "ru": "Вскоре мне пришлось пить козье молоко."
         },
         {
           "en": "But for two years I was afraid.",
-          "ru": "Но в течение двух лет я боялся."
+          "ru": "Но два года я боялся."
         },
         {
           "en": "I stayed near my home and I never used my guns because I didn't want to make a noise.",
-          "ru": "Я оставался близко к дому и никогда не пользовался своими ружьями, потому что не хотел шуметь."
+          "ru": "Я оставался рядом с домом и никогда не пользовался оружием, потому что не хотел поднимать шум."
         },
         {
           "en": "I could not forget the footprint, but I saw and heard nothing more, and slowly I began to feel happier.",
-          "ru": "Я не мог забыть след, но я ничего не видел и не слышал, и постепенно стал чувствовать себя счастливее."
+          "ru": "Я не мог забыть след, но больше ничего не видел и не слышал и постепенно начал чувствовать себя счастливее."
         },
         {
           "en": "One day, a year later, I was over on the west side of the island.",
-          "ru": "Однажды, через год, я был на западном берегу острова."
+          "ru": "Однажды, год спустя, я был на западной стороне острова."
         },
         {
           "en": "From there I could see the other islands, and I could also see a boat, far out to sea.",
-          "ru": "Оттуда я мог видеть другие острова, и я также мог видеть лодку, далеко в море."
+          "ru": "Отсюда я мог видеть другие острова, а также лодку далеко в море."
         },
         {
           "en": "'If you have a boat,' I thought, 'it's easy to sail across to this island.'",
-          "ru": "'Если у тебя есть лодка,' подумал я, 'то легко переплыть на этот остров.'"
+          "ru": "«Если у вас есть лодка, — подумал я, — то легко доплыть до этого острова»."
         },
         {
           "en": "Perhaps quickly, I went up the hill to watch.",
-          "ru": "Возможно, быстро, я поднялся на холм, чтобы посмотреть."
+          "ru": "Возможно, быстро я поднялся на холм, чтобы посмотреть."
         },
         {
           "en": "That explains the footprint - it was a visitor from one of the other islands.",
-          "ru": "Это объясняет след - это был посетитель с одного из других островов."
+          "ru": "Это объясняет след: это был гость с одного из других островов."
         },
         {
           "en": "There were nine men around the fire, and they were looking their terrible food.",
-          "ru": "Вокруг костра было девять мужчин, и они ели свою ужасную пищу."
+          "ru": "Вокруг костра стояло девять человек, и они искали свою ужасную еду."
         },
         {
           "en": "Then these wild men danced around the fire, singing and shouting.",
-          "ru": "Затем эти дикари танцевали вокруг костра, поющие и крича."
+          "ru": "Затем эти дикие люди танцевали вокруг костра, пели и кричали."
         },
         {
           "en": "This went on for about two hours, and then they got into their boats and sailed away.",
-          "ru": "Это продолжалось около двух часов, а затем они сели в свои лодки и отплыли."
+          "ru": "Это продолжалось около двух часов, а затем они сели в свои лодки и уплыли."
         },
         {
           "en": "I went down to the shore and saw the blood of the dead men on the sand.",
-          "ru": "Я спустился к берегу и увидел кровь мертвых людей на песке."
+          "ru": "Я спустился на берег и увидел кровь мертвецов на песке."
         },
         {
           "en": "'The next time they come, I'll try to catch one of the prisoners of the wild men,' I said to myself.",
-          "ru": "'В следующий раз, когда они придут, я попытаюсь поймать одного из пленников диких людей,' - сказал я себе."
+          "ru": "«В следующий раз, когда они придут, я постараюсь поймать одного из пленников дикарей», — сказал я себе."
         },
         {
           "en": "'I'm going to kill them,' I said angrily.",
-          "ru": "'Я их убью,' - гневно пробормотал я."
+          "ru": "— Я убью их, — сказал я сердито."
         },
         {
           "en": "'I'll be happy to be alive and perhaps he'll help me to escape.",
-          "ru": "'Я буду счастлив быть живым, и, возможно, он поможет мне сбежать."
+          "ru": "«Я буду рад, что остался жив, и, возможно, он поможет мне сбежать."
         },
         {
           "en": "I watched day and night, but for a year and a half there were no boats.",
-          "ru": "Я наблюдал день и ночь, но полтора года не было ни одного судна."
+          "ru": "Я наблюдал день и ночь, но лодок не было уже полтора года."
         },
         {
           "en": "Then one day five boats came.",
-          "ru": "Потом однажды пришли пять лодок."
+          "ru": "И вот однажды пришли пять лодок."
         },
         {
           "en": "There were about thirty men and they had two prisoners.",
-          "ru": "В них было около тридцати человек, и у них были два пленника."
+          "ru": "Их было около тридцати человек, и у них было двое пленных."
         },
         {
           "en": "They made their fire on the sand and danced round it.",
-          "ru": "Они развели костер на песке и танцевали вокруг него."
+          "ru": "Они разожгли огонь на песке и танцевали вокруг него."
         },
         {
           "en": "Then they killed one of the prisoners and began to cook their terrible meal.",
-          "ru": "Затем они убили одного из пленников и начали готовить свое ужасное блюдо."
+          "ru": "Затем они убили одного из пленников и начали готовить свою ужасную еду."
         },
         {
           "en": "The other prisoner waited under the trees, with two men to watch him.",
-          "ru": "Другой пленник ждал под деревьями, под присмотром двух мужчин."
+          "ru": "Другой заключенный ждал под деревьями, и за ним наблюдали двое мужчин."
         },
         {
           "en": "Suddenly, the prisoner turned and ran.",
-          "ru": "Вдруг пленник повернулся и побежал."
+          "ru": "Внезапно заключенный повернулся и побежал."
         },
         {
           "en": "The two men ran after him, but the other wild men were busy round the fire and did not see what was happening.",
-          "ru": "Двое мужчин бросились за ним, но остальные дикие люди были заняты вокруг костра и не заметили, что происходит."
+          "ru": "Двое мужчин побежали за ним, но другие дикари были заняты вокруг костра и не видели, что происходит."
         },
         {
           "en": "The prisoner ran like a wild goat, and soon I saw that he was coming near the bottom of my hill.",
-          "ru": "Пленник бежал как дикая коза, и вскоре я увидел, что он приближается к подножию моей горы."
+          "ru": "Пленник бежал, как дикая коза, и вскоре я увидел, что он приближается к подножию моего холма."
         },
         {
           "en": "As fast as I could, I ran down the hill and jumped out of the trees.",
-          "ru": "Я как можно быстрее побежал вниз по склону и выскочил из деревьев."
+          "ru": "Так быстро, как только мог, я побежал вниз с холма и выпрыгнул из деревьев."
         },
         {
           "en": "I was the only one alive.",
-          "ru": "Я был единственный выживший."
+          "ru": "Я был единственным живым."
         },
         {
           "en": "The bodies of the other sailors were lost in the sea.",
-          "ru": "Тела других моряков погибли в море."
+          "ru": "Тела остальных моряков потерялись в море."
         },
         {
           "en": "I hit the first wild man with the wooden end of my gun and he fell down.",
-          "ru": "Я ударил первого дикого человека деревянной частью моего ружья, и он упал."
+          "ru": "Я ударил первого дикаря деревянным наконечником ружья, и он упал."
         },
         {
           "en": "I had to shoot the second man.",
-          "ru": "Мне пришлось застрелить второго."
+          "ru": "Мне пришлось застрелить второго мужчину."
         },
         {
           "en": "The poor prisoner did not move.",
-          "ru": "Бедный пленник не шевелился."
+          "ru": "Бедный заключенный не пошевелился."
         },
         {
           "en": "He was afraid of the noise of my gun.",
-          "ru": "Он боялся шума моего ружья."
+          "ru": "Он боялся шума моего пистолета."
         },
         {
           "en": "I called to him and tried to show him that I was friendly.",
-          "ru": "Я позвал его и попытался показать, что я дружелюбен."
+          "ru": "Я позвонил ему и попытался показать ему, что я дружелюбен."
         },
         {
           "en": "Slowly, he moved nearer to me, but just then the first wild man began to get up from the ground.",
-          "ru": "Медленно он подошел ко мне, но в тот момент первый дикий человек начал подниматься с земли."
+          "ru": "Медленно он приблизился ко мне, но в этот момент первый дикий человек начал подниматься с земли."
         },
         {
           "en": "Then the prisoner spoke and I understood that he wanted my sword.",
-          "ru": "Тогда пленник заговорил, и я понял, что он хочет моего меча."
+          "ru": "Потом пленник заговорил, и я понял, что ему нужен мой меч."
         },
         {
           "en": "How happy I was to hear words again!",
-          "ru": "Как я был счастлив снова услышать слова!"
+          "ru": "Как я был рад снова услышать слова!"
         },
         {
           "en": "I gave him my sword, and at once he cut off the head of his enemy.",
-          "ru": "Я отдал ему свой меч, и тот сразу же отрубил голову своего врага."
+          "ru": "Я дал ему свой меч, и он тут же отрубил голову своему врагу."
         },
         {
           "en": "We hurried to hide the dead bodies under some leaves.",
@@ -1125,155 +1133,167 @@
         },
         {
           "en": "I took my prisoner to my secret place on the other side of the island and gave him food and drink.",
-          "ru": "Я взял пленника в свое тайное место на другой стороне острова и дал ему еду и питьё."
+          "ru": "Я отвел пленника в свое тайное место на другой стороне острова и накормил его и напоил."
         },
         {
           "en": "After that, he went to sleep.",
-          "ru": "После этого он уснул."
+          "ru": "После этого он пошел спать."
         },
         {
           "en": "He was a fine young man, about twenty-five years old, well-built, with a kind face and a nice smile.",
-          "ru": "Он был прекрасным молодым человеком, лет двадцати пяти, крепкого телосложения, с добрым лицом и приятной улыбкой."
+          "ru": "Это был симпатичный молодой человек лет двадцати пяти, хорошо сложенный, с добрым лицом и милой улыбкой."
         },
         {
           "en": "He had a brown skin, black hair, bright eyes and strong white teeth.",
-          "ru": "У него была смуглая кожа, черные волосы, яркие глаза и крепкие белые зубы."
+          "ru": "У него была коричневая кожа, черные волосы, яркие глаза и крепкие белые зубы."
         },
         {
           "en": "I decided to give him the name of 'Man Friday', because I first saw him on a Friday.",
-          "ru": "Я решил назвать его «Пятница», потому что впервые увидел его в пятницу."
+          "ru": "Я решил дать ему имя «Человек Пятница», потому что впервые увидел его в пятницу."
         },
         {
           "en": "When he woke up in the morning, he ran out to me.",
-          "ru": "Когда он проснулся утром, он побежал ко мне."
+          "ru": "Проснувшись утром, он побежал ко мне."
         },
         {
           "en": "I was milking my goats in the field, and he got down on the ground and put his head near my foot.",
-          "ru": "Я доила коз на поле, и он присел на землю и положил голову у моего ног."
+          "ru": "Я доил коз в поле, а он опустился на землю и положил голову мне под ногу."
         },
         {
           "en": "I understood that he was thanking me, and I tried to show him that I was his friend.",
-          "ru": "Я поняла, что он благодарит меня, и я попыталась показать ему, что я его друг."
+          "ru": "Я понял, что он меня благодарит, и постарался показать ему, что я его друг."
         },
         {
           "en": "I began to teach him to speak English, and soon he could say his name, 'Master', and 'Yes' and 'No'.",
-          "ru": "Я начала учить его говорить по-английски, и вскоре он мог произносить свое имя, «Мастер», и «Да» и «Нет»."
+          "ru": "Я начал учить его говорить по-английски, и вскоре он мог произносить свое имя: «Мастер», «Да» и «Нет»."
         },
         {
           "en": "How good it was to hear a man's voice again!",
-          "ru": "Как хорошо было слышать голос мужчины снова!"
+          "ru": "Как приятно было снова услышать мужской голос!"
         },
         {
           "en": "Later that day we went back to my house.",
-          "ru": "Позже в тот день мы вернулись в мой дом."
+          "ru": "Позже в тот же день мы вернулись ко мне домой."
         },
         {
           "en": "We went fully along the beach, but there were no boats and wild men.",
-          "ru": "Мы шли вдоль всего берега, но не было ни лодок, ни диких людей."
+          "ru": "Мы прошли полностью вдоль пляжа, но лодок и дикарей не было."
         },
         {
           "en": "Just you and bones all over the sand.",
-          "ru": "Только ты и кости повсюду по песку."
+          "ru": "Только ты и кости на песке."
         },
         {
           "en": "I felt there were bones all over the sand.",
-          "ru": "Я чувствовала, что кости повсюду по песку."
+          "ru": "Я чувствовал, что весь песок был разбросан костями."
         },
         {
           "en": "Robinson Crusoe Man Friday was ill, but Friday wanted to eat the pieces of men's bodies which were still on the ground.",
-          "ru": "Робинзон Крузо Пятница болела, но Пятница хотела есть остатки тел людей, которые все еще лежали на земле."
+          "ru": "Робинзон Крузо Пятница был болен, но Пятница хотела съесть куски человеческих тел, которые все еще лежали на земле."
         },
         {
           "en": "I looked, and there to the north-west, between the sea and the sky, was a long thin piece of land.",
-          "ru": "Я посмотрела, и там, на северо-западе, между морем и небом, была длинная узкая полоска земли."
+          "ru": "Я посмотрел, а там на северо-западе, между морем и небом, был длинный тонкий кусок земли."
         },
         {
           "en": "I learnt later that it was the island of Trinidad, and that my island was in the mouth of the River Orinoco on the north coast of South America.",
-          "ru": "Я узнала позже, что это остров Тринидад, и что мой остров находился у устья реки Ориноко на северном побережье Южной Америки."
+          "ru": "Позже я узнал, что это был остров Тринидад, а мой остров находился в устье реки Ориноко на северном побережье Южной Америки."
         },
         {
           "en": "When we got to my house, I gave Man Friday some trousers, and I made him a coat and a hat.",
-          "ru": "Когда мы добрались до моего дома, я дал Пятнице штаны, и я сделал ему пальто и шляпу."
+          "ru": "Когда мы добрались до моего дома, я подарил Человеку Пятнице брюки, а также сшил ему пальто и шляпу."
         },
         {
           "en": "He liked his new clothes very much.",
-          "ru": "Ему очень понравились его новые вещи."
+          "ru": "Ему очень понравилась его новая одежда."
         },
         {
           "en": "Then I made him a little tent to sleep in, but for a few weeks I always took my gun to bed with me.",
-          "ru": "Затем я сделал ему маленький шатер, чтобы он мог спать, но на протяжении нескольких недель я всегда брал с собой ружье в постель."
+          "ru": "Потом я сделал ему небольшую палатку, в которой он мог спать, но в течение нескольких недель я всегда брал с собой в постель пистолет."
         },
         {
           "en": "Perhaps Friday was still a wild man and would try to kill me in the night.",
-          "ru": "Возможно, Пятница все еще был диким человеком и попытался бы убить меня ночью."
+          "ru": "Возможно, Пятница все еще был диким человеком и попытается убить меня ночью."
         },
         {
           "en": "At first, Friday was very afraid of my gun.",
-          "ru": "Сначала Пятница очень боялся моего ружья."
+          "ru": "Поначалу Пятница очень боялась моего пистолета."
         },
         {
           "en": "Sometimes he talked to it, and asked it not to kill him.",
-          "ru": "Иногда он разговаривал с ним и просил его не убивать его."
+          "ru": "Иногда он разговаривал с ним и просил не убивать его."
         },
         {
           "en": "Friday was a quick learner and his English got better day by day.",
-          "ru": "Фрайдей был быстрым учеником, и его английский становился лучше с каждым днем."
+          "ru": "Пятница быстро учился, и его английский становился лучше с каждым днем."
         },
         {
           "en": "He helped me with the goats and with the work in the cornfields, and soon we were good friends.",
-          "ru": "Он помогал мне с козами и с работой на полях, и вскоре мы стали хорошими друзьями."
+          "ru": "Он помогал мне с козами и с работой на кукурузных полях, и вскоре мы стали хорошими друзьями."
         },
         {
           "en": "I enjoyed teaching him and, most of all, having a friend to talk to.",
-          "ru": "Мне нравилось его учить, и, прежде всего, иметь друга, с которым можно поговорить."
+          "ru": "Мне нравилось учить его и, самое главное, иметь друга, с которым можно было поговорить."
         },
         {
           "en": "This was the happiest of all my years on the island.",
-          "ru": "Это были самые счастливые годы моей жизни на острове."
+          "ru": "Это были самые счастливые годы за все мои годы на острове."
         },
         {
           "en": "Friday and I lived together happily for three years.",
-          "ru": "Фрайдей и я жили вместе счастливо в течение трех лет."
+          "ru": "Мы с Пятницей счастливо прожили вместе три года."
         },
         {
           "en": "I told him the story of my adventures and about life in England, and he told me about his country and his people.",
-          "ru": "Я рассказал ему историю своих приключений и о жизни в Англии, а он рассказал мне о своей стране и своем народе."
+          "ru": "Я рассказал ему историю своих приключений и жизни в Англии, а он рассказал мне о своей стране и своем народе."
         },
         {
           "en": "One day we were at the top of the highest hill on the island, and we were looking out to sea.",
-          "ru": "Однажды мы были на вершине самой высокой горы на острове, и мы смотрели на море."
+          "ru": "Однажды мы были на вершине самого высокого холма на острове и смотрели на море."
         },
         {
           "en": "It was a very clear day and we could see a long way.",
-          "ru": "День был очень ясным, и мы могли видеть очень далеко."
+          "ru": "День был очень ясный, и мы могли видеть далеко."
         },
         {
           "en": "Suddenly, Friday began to jump up and down, very excited.",
-          "ru": "Внезапно Фрайдей начал прыгать вверх и вниз, очень возбужденный."
+          "ru": "Внезапно Пятница начала подпрыгивать, очень взволнованная."
         },
         {
-          "en": "'What's the matter?' I said.",
-          "ru": "«Что случилось?» - спросил я."
+          "en": "'What's the matter?'",
+          "ru": "— В чем дело?"
         },
         {
-          "en": "'Look, Master, look!' Friday cried.",
-          "ru": "«Посмотри, Мастер, посмотри!» - закричал Фрайдей."
+          "en": "I said.",
+          "ru": "Я сказал."
         },
         {
-          "en": "'I can see my country. Look over there!'",
-          "ru": "«Я вижу свою страну. Посмотри туда!»"
+          "en": "'Look, Master, look!'",
+          "ru": "«Смотри, Мастер, смотри!»"
+        },
+        {
+          "en": "Friday cried.",
+          "ru": "Пятница плакала."
+        },
+        {
+          "en": "'I can see my country.",
+          "ru": "«Я вижу свою страну."
+        },
+        {
+          "en": "Look over there!'",
+          "ru": "Посмотрите туда!"
         },
         {
           "en": "Robinson Crusoe I began to think again about escape.",
-          "ru": "Робинзон Крузо Я снова задумался о побеге."
+          "ru": "Робинзон Крузо Я снова начал думать о побеге."
         },
         {
           "en": "Perhaps Friday wanted to go home too.",
-          "ru": "Возможно, Фрайдей тоже хотел вернуться домой."
+          "ru": "Возможно, Пятница тоже хотела домой."
         },
         {
           "en": "Perhaps together we could get to his country.",
-          "ru": "Возможно, вместе мы могли добраться до его страны."
+          "ru": "Возможно, вместе мы сможем добраться до его страны."
         },
         {
           "en": "But what then?",
@@ -1281,43 +1301,151 @@
         },
         {
           "en": "Would Friday still be my friend, or would his people kill me and eat me?",
-          "ru": "Останется ли Фрайдей моим другом, или его люди убьют меня и съедят?"
+          "ru": "Будет ли Пятница по-прежнему моим другом, или его люди убьют и съедят меня?"
         },
         {
           "en": "I was now in my twenty-seventh year on the island, and I took Friday to the other side of the island and showed him my big canoe.",
-          "ru": "Мне было уже двадцать седьмой год на острове, и я отвёл Фрайдея на другую сторону острова и показал ему мою большую лодку."
+          "ru": "Мне шел двадцать седьмой год на острове, и я взял Пятницу на другую сторону острова и показал ему свое большое каноэ."
         },
         {
           "en": "It still lay under the trees.",
-          "ru": "Она всё ещё лежала под деревьями."
+          "ru": "Он все еще лежал под деревьями."
         },
         {
           "en": "We worked hard to get the corn in, and to make a lot of bread.",
-          "ru": "Мы усердно работали, чтобы собрать урожай, и испечь много хлеба."
+          "ru": "Мы много работали, чтобы доставить кукурузу и испечь много хлеба."
         },
         {
-          "en": "We was very old now, and there were holes in the wood. We had dried fruit and salted meat, and big pots to keep water in. One evening Friday went out to look for a turtle for meat and eggs. But in less than an hour he was back, and he looked very afraid. 'Master! Master!' he cried. 'There's a great ship near the island, and men are coming to the shore in a boat!' 'Oh yes,' he answered. 'A boat like this can carry a lot of food and drink. 'Then we'll make another canoe like it, and you can go home in it,' I said. But Friday looked very unhappy. 'Why are you angry with me?' he asked. 'What have I done? Why do you want to send me home? 'But I thought you wanted to go home,' I said. 'Yes. But you must come with me. Kill me if you want, but don't send me away from you! Then I saw that Friday was a true friend, and so I agreed to go with him. We began work on the canoe at once. Friday chose the tree himself - he understood wood better than I did - and we cut it down. We worked hard and in a month the boat was finished. Two weeks later it was in the sea, and we began to get ready for our long journey. 'There's a great ship near the island!' I jumped up and ran with him down to the shore. To my great surprise, I saw that it was an English ship! But why was it here?",
-          "ru": "Мы были очень старыми, и в дереве были дыры. У нас были сушеные фрукты и соленое мясо, а также большие котлы для хранения воды. Однажды вечером Пятница вышла на поиски черепахи для мяса и яиц. Но менее чем через час он вернулся, и он выглядел очень испуганным. «Хозяин! Хозяин!» - закричал он. «Рядом с островом огромный корабль, и люди подходят к берегу на лодке!» «Да, конечно», - ответил он. «Такая лодка может нести много еды и питья». «Тогда мы построим еще одну лодку, и ты сможешь вернуться домой», - сказал я. Но Пятница выглядел очень несчастным. «Почему ты сердишься на меня?» - спросил он. «Что я сделал? Почему ты хочешь отправить меня домой?» «Но я думал, что ты хочешь вернуться домой», - сказал я. «Да. Но ты должен идти со мной. Убей меня, если хочешь, но не отправляй меня прочь от тебя!» Тогда я понял, что Пятница - верный друг, и я согласился пойти с ним. Мы сразу же начали строить лодку. Пятница сам выбрал дерево - он лучше меня понимал дерево - и мы его срубили. Мы много работали, и через месяц лодка была готова. Через две недели она оказалась в море, и мы начали готовиться к долгому путешествию. «Рядом с островом огромный корабль!» Я вскочил и побежал с ним к берегу. К моему большому удивлению, я увидел, что это английский корабль! Но почему он здесь?"
+          "en": "We was very old now, and there were holes in the wood.",
+          "ru": "Мы были уже очень старыми, и в дереве были дыры."
+        },
+        {
+          "en": "We had dried fruit and salted meat, and big pots to keep water in.",
+          "ru": "У нас были сухофрукты, соленое мясо и большие кастрюли для хранения воды."
+        },
+        {
+          "en": "One evening Friday went out to look for a turtle for meat and eggs.",
+          "ru": "Однажды вечером в пятницу вышел искать черепаху ради мяса и яиц."
+        },
+        {
+          "en": "But in less than an hour he was back, and he looked very afraid.",
+          "ru": "Но менее чем через час он вернулся и выглядел очень испуганным."
+        },
+        {
+          "en": "'Master!",
+          "ru": "'Владелец!"
+        },
+        {
+          "en": "Master!' he cried.",
+          "ru": "Владелец!' - кричал он."
+        },
+        {
+          "en": "'There's a great ship near the island, and men are coming to the shore in a boat!'",
+          "ru": "— Около острова стоит большой корабль, и люди подходят к берегу на лодке!"
+        },
+        {
+          "en": "'Oh yes,' he answered.",
+          "ru": "«О да», — ответил он."
+        },
+        {
+          "en": "'A boat like this can carry a lot of food and drink.",
+          "ru": "«Такая лодка может перевозить много еды и питья."
+        },
+        {
+          "en": "'Then we'll make another canoe like it, and you can go home in it,' I said.",
+          "ru": "«Тогда мы сделаем еще одно такое же каноэ, и ты сможешь отправиться на нем домой», — сказал я."
+        },
+        {
+          "en": "But Friday looked very unhappy.",
+          "ru": "Но Пятница выглядела очень несчастной."
+        },
+        {
+          "en": "'Why are you angry with me?' he asked.",
+          "ru": "— Почему ты сердишься на меня? — спросил он."
+        },
+        {
+          "en": "'What have I done?",
+          "ru": "«Что я сделал?"
+        },
+        {
+          "en": "Why do you want to send me home?",
+          "ru": "Почему ты хочешь отправить меня домой?"
+        },
+        {
+          "en": "'But I thought you wanted to go home,' I said.",
+          "ru": "— Но я думал, ты хочешь пойти домой, — сказал я."
+        },
+        {
+          "en": "'Yes.",
+          "ru": "'Да."
+        },
+        {
+          "en": "But you must come with me.",
+          "ru": "Но ты должен пойти со мной."
+        },
+        {
+          "en": "Kill me if you want, but don't send me away from you!",
+          "ru": "Убей меня, если хочешь, но не отсылай меня от себя!"
+        },
+        {
+          "en": "Then I saw that Friday was a true friend, and so I agreed to go with him.",
+          "ru": "Потом я увидел, что Пятница — настоящий друг, и согласился пойти с ним."
+        },
+        {
+          "en": "We began work on the canoe at once.",
+          "ru": "Мы сразу же приступили к работе над каноэ."
+        },
+        {
+          "en": "Friday chose the tree himself - he understood wood better than I did - and we cut it down.",
+          "ru": "Пятница сам выбрал дерево — он разбирался в древесине лучше меня — и мы срубили его."
+        },
+        {
+          "en": "We worked hard and in a month the boat was finished.",
+          "ru": "Мы много работали и через месяц лодка была готова."
+        },
+        {
+          "en": "Two weeks later it was in the sea, and we began to get ready for our long journey.",
+          "ru": "Через две недели он был в море, и мы начали собираться в дальнее путешествие."
+        },
+        {
+          "en": "'There's a great ship near the island!'",
+          "ru": "— Рядом с островом стоит большой корабль!"
+        },
+        {
+          "en": "I jumped up and ran with him down to the shore.",
+          "ru": "Я вскочил и побежал с ним к берегу."
+        },
+        {
+          "en": "To my great surprise, I saw that it was an English ship!",
+          "ru": "К моему великому удивлению, я увидел, что это английский корабль!"
+        },
+        {
+          "en": "But why was it here?",
+          "ru": "Но почему оно оказалось здесь?"
         },
         {
           "en": "English ships never came this way.",
-          "ru": "Английские корабли никогда сюда не заходили."
+          "ru": "Английские корабли никогда не заходили этим путем."
         },
         {
           "en": "Perhaps they were pirates!",
-          "ru": "Может быть, они были пиратами!"
+          "ru": "Возможно, это были пираты!"
         },
         {
-          "en": "'Don't let them see you, Friday!' I called.",
-          "ru": "«Не давай им тебя увидеть, Фрайдей!» — крикнул я."
+          "en": "'Don't let them see you, Friday!'",
+          "ru": "— Не позволяй им увидеть тебя, Пятница!"
+        },
+        {
+          "en": "I called.",
+          "ru": "Я позвонил."
         },
         {
           "en": "'We'll hide in the trees and watch.",
-          "ru": "«Мы спрячемся в деревьях и будем наблюдать»."
+          "ru": "— Мы спрячемся за деревьями и будем наблюдать."
         },
         {
           "en": "There were eleven men in the boat, but three of them were prisoners.",
-          "ru": "В лодке было одиннадцать человек, но трое из них были пленниками."
+          "ru": "В лодке было одиннадцать человек, но трое из них были пленными."
         },
         {
           "en": "Their arms were tied with rope, but their legs were free and they could walk.",
@@ -1325,19 +1453,19 @@
         },
         {
           "en": "The other sailors pushed the three prisoners up the beach, laughing and shouting and hitting them.",
-          "ru": "Другие моряки толкнули трех пленников на берег, смеясь, крича и бьют их."
+          "ru": "Остальные матросы, смеясь, крича и избивая троих заключенных, вытолкнули их на берег."
         },
         {
           "en": "Then some of them sat down on the sand and began to drink.",
-          "ru": "Затем некоторые из них сели на песок и начали пить."
+          "ru": "Тогда некоторые из них сели на песок и начали пить."
         },
         {
           "en": "Others walked away to look at the island, and two men stayed to watch the boat.",
-          "ru": "Другие ушли посмотреть на остров, а двое остались смотреть на лодку."
+          "ru": "Остальные ушли посмотреть на остров, а двое мужчин остались наблюдать за лодкой."
         },
         {
           "en": "The three prisoners walked slowly along the beach and sat down under a tree, not far from us.",
-          "ru": "Трое пленников медленно шли по берегу и сели под деревом, недалеко от нас."
+          "ru": "Трое заключенных медленно прошли вдоль пляжа и сели под деревом недалеко от нас."
         },
         {
           "en": "They looked very unhappy.",
@@ -1345,15 +1473,15 @@
         },
         {
           "en": "Perhaps they thought I was a wild man myself, with my long hair and beard.",
-          "ru": "Возможно, они думали, что я сам дикий человек, с моей длинной волосами и бородой."
+          "ru": "Возможно, они думали, что я сам дикарь с моими длинными волосами и бородой."
         },
         {
           "en": "Very quietly, I came up behind them through the trees, and called out to them in English.",
-          "ru": "Очень тихо я подошел к ним из-за деревьев и позвал их по-английски."
+          "ru": "Очень тихо я подошел к ним сзади через деревья и окликнул их по-английски."
         },
         {
           "en": "'Don't be afraid,' I said.",
-          "ru": "«Не бойся», — сказал я."
+          "ru": "— Не бойся, — сказал я."
         },
         {
           "en": "'I'm an Englishman.",
@@ -1361,11 +1489,11 @@
         },
         {
           "en": "Perhaps I can help you.",
-          "ru": "Возможно, я могу тебе помочь."
+          "ru": "Возможно, я смогу вам помочь."
         },
         {
           "en": "'Do these mutineers have guns?'",
-          "ru": "«У этих мятежников есть ружья?»"
+          "ru": "— У этих мятежников есть оружие?"
         },
         {
           "en": "The three men turned and looked at me.",
@@ -1373,27 +1501,27 @@
         },
         {
           "en": "They did not answer at once; they were too surprised.",
-          "ru": "Они не ответили сразу; они были слишком удивлены."
+          "ru": "Они ответили не сразу; они были слишком удивлены."
         },
         {
           "en": "Perhaps they thought I was a wild man myself, in my strange home.",
-          "ru": "Возможно, они думали, что я сам дикий человек, в своем странном доме."
+          "ru": "Возможно, в моем странном доме они думали, что я сам дикий человек."
         },
         {
           "en": "'Only two,' he answered, 'and they've left those on the boat.'",
-          "ru": "«Только два», — ответил он, — «и они оставили их на лодке»."
+          "ru": "«Только двое, — ответил он, — и их оставили на лодке»."
         },
         {
           "en": "'All right,' I said.",
-          "ru": "«Хорошо», — сказал я."
+          "ru": "— Хорошо, — сказал я."
         },
         {
-          "en": "We'll fight them, but if we get your made clothes of animals' skins, and with my long hair ship back for you, you must take me back to England.",
-          "ru": "Мы будем сражаться с ними, но если вы получите одежду из шкур животных, сшитую для вас, и я отправлю обратно вашу длинную бороду, вы должны забрать меня обратно в Англию."
+          "en": "We'll fight them, but if we get your made clothes of animals' skins, and with my long hair ship back for you, you must take me back to England.' and beard.",
+          "ru": "Мы будем сражаться с ними, но если мы вернем вам одежду из шкур животных и мой длинношерстный корабль, вы должны отвезти меня обратно в Англию. и борода."
         },
         {
-          "en": "— said the oldest man.",
-          "ru": "— сказал самый старый человек."
+          "en": "Then the oldest man spoke.",
+          "ru": "Затем заговорил самый старший мужчина."
         },
         {
           "en": "The captain agreed immediately and thanked me very warmly for my help.",
@@ -1401,163 +1529,175 @@
         },
         {
           "en": "Friday ran back to my house to get all the guns, and the captain and I made a plan.",
-          "ru": "Пятница побежала обратно в мой дом, чтобы взять все ружья, и капитан с моим согласием составили план."
+          "ru": "Пятница побежала ко мне домой за всем оружием, и мы с капитаном составили план."
         },
         {
-          "en": "Robinson Crusoe Escape from the island",
-          "ru": "Робинзон Крузо Побег с острова"
-        },
-        {
-          "en": "The first part was easy because the seamen were not ready for a fight.",
-          "ru": "Первая часть была легкой, потому что моряки не были готовы к бою."
+          "en": "Robinson Crusoe Escape from the island The first part was easy because the seamen were not ready for a fight.",
+          "ru": "Робинзон Крузо Побег с острова Первая часть была легкой, потому что моряки не были готовы к бою."
         },
         {
           "en": "We shot the two men at the boat, and the captain shot another man.",
-          "ru": "Мы застрелили двух мужчин на лодке, а капитан застрелил еще одного."
+          "ru": "Мы застрелили двоих мужчин на лодке, а капитан застрелил еще одного мужчину."
         },
         {
           "en": "This man, Tom Smith, was the worst of them all and he began the mutiny on the ship.",
-          "ru": "Этот человек, Том Смит, был худшим из них, и он начал мятеж на корабле."
+          "ru": "Этот человек, Том Смит, был худшим из всех, и он начал мятеж на корабле."
         },
         {
           "en": "Then the captain talked to the other five men, and they agreed to help him.",
-          "ru": "Затем капитан поговорил с другими пятью мужчинами, и они согласились ему помочь."
+          "ru": "Затем капитан поговорил с остальными пятью мужчинами, и они согласились помочь ему."
         },
         {
           "en": "They did not really want to be mutineers, but they were afraid of Tom Smith.",
-          "ru": "Они на самом деле не хотели быть мятежниками, но боялись Тома Смита."
+          "ru": "На самом деле они не хотели быть мятежниками, но боялись Тома Смита."
         },
         {
-          "en": "'Now,' I said to the captain, 'we must get back your ship. How many men are on it? '",
-          "ru": "— Теперь, — сказал я капитану, — мы должны вернуть ваш корабль. Сколько мужчин на нем?"
+          "en": "'Now,' I said to the captain, 'we must get back your ship.",
+          "ru": "«Теперь, — сказал я капитану, — мы должны вернуть ваш корабль."
         },
         {
-          "en": "'Twenty-six,' the captain replied, 'and they will fight hard because they won't want to go home. It is death for all mutineers in England. But not all the men are bad. I'm sure that some of them will help me.",
-          "ru": "'Двадцать шесть, — ответил капитан, — и они будут сражаться изо всех сил, потому что не хотят возвращаться домой. В Англии смерть ждет всех мятежников. Но не все мужчины плохие. Я уверен, что некоторые из них помогут мне."
+          "en": "How many men are on it?",
+          "ru": "Сколько мужчин на нем?"
+        },
+        {
+          "en": "'Twenty-six,' the captain replied, 'and they will fight hard because they won't want to go home.",
+          "ru": "«Двадцать шесть, — ответил капитан, — и они будут упорно сражаться, потому что не захотят идти домой."
+        },
+        {
+          "en": "It is death for all mutineers in England.",
+          "ru": "Это смерть для всех мятежников в Англии."
+        },
+        {
+          "en": "But not all the men are bad.",
+          "ru": "Но не все мужчины плохие."
+        },
+        {
+          "en": "I'm sure that some of them will help me.",
+          "ru": "Я уверен, что некоторые из них мне помогут."
         },
         {
           "en": "Just then we saw another boat, which was coming from the ship to the shore.",
-          "ru": "В тот момент мы увидели другую лодку, которая плыла от корабля к берегу."
+          "ru": "В этот момент мы увидели еще одну лодку, идущую от корабля к берегу."
         },
         {
           "en": "There were ten men in it, and they all had guns.",
-          "ru": "В ней было десять человек, и у всех были ружья."
+          "ru": "В нем было десять человек, и у всех было оружие."
         },
         {
           "en": "We ran into the trees and waited.",
-          "ru": "Мы побежали в деревья и ждали."
+          "ru": "Мы убежали за деревья и стали ждать."
         },
         {
           "en": "It was a long hard fight, but by now it was dark and this helped us very much.",
-          "ru": "Это была долгая и трудная битва, но к тому времени стемнело, и это очень помогло нам."
+          "ru": "Это был долгий и тяжелый бой, но уже стемнело, и это нам очень помогло."
         },
         {
           "en": "We ran here and there in the trees, calling and shouting.",
-          "ru": "Мы бегали тут и там по деревьям, крича и зная."
+          "ru": "Мы бегали туда и сюда по деревьям, крича и крича."
         },
         {
           "en": "The seamen could not see us and did not know how many men they were fighting.",
-          "ru": "Моряки нас не видели и не знали, сколько людей они сражаются."
+          "ru": "Моряки нас не видели и не знали, со сколькими людьми они сражаются."
         },
         {
           "en": "In the end the first officer shouted to them: 'Put down your guns and stop fighting!",
-          "ru": "В конце концов, первый офицер крикнул им: 'Сложите оружие и прекратите сражаться!"
+          "ru": "В конце концов первый офицер крикнул им: «Сложите оружие и прекратите сражаться!»"
         },
         {
-          "en": "'The captain has fifty island people to help him.",
-          "ru": "У капитана есть пятьдесят местных жителей, которые помогут ему."
+          "en": "The captain has fifty island people to help him.",
+          "ru": "У капитана есть пятьдесят островитян, которые ему помогут."
         },
         {
-          "en": "We can kill you all!'",
-          "ru": "Мы можем всех вас убить! '"
+          "en": "We can kill you all!",
+          "ru": "Мы можем убить вас всех!"
         },
         {
           "en": "So the seamen stopped fighting and we took their guns.",
-          "ru": "Моряки перестали сражаться, и мы взяли их оружие."
+          "ru": "Итак, моряки прекратили сражаться, и мы забрали у них оружие."
         },
         {
           "en": "Three of the men agreed to come back to the captain, and we put the others in my cave.",
-          "ru": "Три человека согласились вернуться к капитану, а мы посадили остальных в мою пещеру."
+          "ru": "Трое мужчин согласились вернуться к капитану, а остальных мы поместили в мою пещеру."
         },
         {
           "en": "Friday and I stayed to watch the prisoners, while the captain and his men went back to fight for the ship.",
-          "ru": "Пятница и я остались наблюдать за пленниками, в то время как капитан и его люди вернулись сражаться за корабль."
+          "ru": "Мы с Пятницей остались наблюдать за пленниками, а капитан и его люди вернулись, чтобы сражаться за корабль."
         },
         {
           "en": "All night we listened to the sound of guns and shouting, but in the morning, when the sun came up, the captain was master of his ship again.",
-          "ru": "Всю ночь мы слушали звуки выстрелов и криков, но утром, когда солнце поднялось, капитан снова стал хозяином своего корабля."
+          "ru": "Всю ночь мы слушали звуки орудий и крики, но утром, когда взошло солнце, капитан снова стал хозяином своего корабля."
         },
         {
           "en": "I went down to the shore to meet him.",
-          "ru": "Я спустился к берегу, чтобы встретить его."
+          "ru": "Я спустился на берег, чтобы встретить его."
         },
         {
           "en": "'My dear friend,' he cried.",
-          "ru": "'Мой дорогой друг,' - воскликнул он."
+          "ru": "«Мой дорогой друг», — воскликнул он."
         },
         {
           "en": "'There's your ship!'",
-          "ru": "Вот твой корабль!'"
+          "ru": "— Вот ваш корабль!"
         },
         {
           "en": "After twenty-seven years, two months and nineteen days, I said goodbye to my island and sailed home to England.",
-          "ru": "Прошло двадцать семь лет, два месяца и девятнадцать дней, прежде чем я попрощался с островом и отправился домой в Англию."
+          "ru": "Спустя двадцать семь лет, два месяца и девятнадцать дней я попрощался со своим островом и отплыл домой в Англию."
         },
         {
           "en": "When I came back to England, I felt like a stranger in the country.",
-          "ru": "Вернувшись в Англию, я чувствовал себя чужим в своей стране."
+          "ru": "Когда я вернулся в Англию, я почувствовал себя чужаком в этой стране."
         },
         {
           "en": "Many things were different, and not many people remembered me.",
-          "ru": "Многие вещи изменились, и мало кто помнил меня."
+          "ru": "Многие вещи были другими, и мало кто меня помнил."
         },
         {
           "en": "I went home to Yark, but my father and mother were dead, and also my two brothers.",
-          "ru": "Я вернулся в Йорк, но мой отец и мать, а также мои два брата, уже умерли."
+          "ru": "Я вернулся домой в Ярк, но мои отец и мать были мертвы, а также два моих брата."
         },
         {
           "en": "I did find the two sons of one of my brothers.",
-          "ru": "Я нашел двух сыновей одного из своих братьев."
+          "ru": "Я нашел двух сыновей одного из моих братьев."
         },
         {
           "en": "They were happy to learn that I was alive, and I was pleased to find some family.",
-          "ru": "Они были рады узнать, что я жив, и я был рад найти хоть какую-то родню."
+          "ru": "Они были рады узнать, что я жив, и мне было приятно найти семью."
         },
         {
           "en": "After some months I decided to go down to Lisbon in Portugal.",
-          "ru": "Через несколько месяцев я решил отправиться в Лиссабон, в Португалию."
+          "ru": "Через несколько месяцев я решил поехать в Лиссабон в Португалии."
         },
         {
           "en": "I had friends there who could help me to sell my land in Brazil, and I needed the money.",
-          "ru": "У меня там были друзья, которые могли помочь мне продать мою землю в Бразилии, и мне нужны были деньги."
+          "ru": "У меня там были друзья, которые могли помочь мне продать землю в Бразилии, и мне нужны были деньги."
         },
         {
           "en": "In Lisbon I found the Portuguese captain, who took me in his ship to Brazil, all those years ago.",
-          "ru": "В Лиссабоне я встретил португальского капитана, который брал меня на свою корабль в Бразилию много лет назад."
+          "ru": "В Лиссабоне я встретил португальского капитана, который много лет назад отвез меня на своем корабле в Бразилию."
         },
         {
           "en": "It was good to see him again, and he helped me with my business.",
-          "ru": "Было приятно его снова увидеть, и он помог мне с делами."
+          "ru": "Было приятно увидеть его снова, и он помог мне в моем бизнесе."
         },
         {
           "en": "Soon I was ready to go home again- by land.",
-          "ru": "Вскоре я был готов вернуться домой - по суше."
+          "ru": "Вскоре я был готов снова отправиться домой – по суше."
         },
         {
           "en": "No more adventures and dangers by sea for me!",
-          "ru": "Больше никаких приключений и опасностей на море для меня!"
+          "ru": "Никаких больше для меня приключений и опасностей на море!"
         },
         {
           "en": "It was a long, hard journey.",
-          "ru": "Путешествие было долгим и трудным."
+          "ru": "Это был долгий и трудный путь."
         },
         {
           "en": "We had to cross the mountains between Spain and France in winter, and the snow was deep.",
-          "ru": "Нам пришлось пересечь горы между Испанией и Францией зимой, и снег был глубоким."
+          "ru": "Зимой нам пришлось пересечь горы между Испанией и Францией, и снег был глубоким."
         },
         {
           "en": "Poor Friday was very afraid of the snow.",
-          "ru": "Бедный Фрайдей очень боялся снега."
+          "ru": "Бедная Пятница очень боялась снега."
         },
         {
           "en": "In his country it was always hot, and he did not like cold weather.",
@@ -1565,7 +1705,7 @@
         },
         {
           "en": "Poor Friday was very afraid of the snow.",
-          "ru": "Бедный Фрайдей очень боялся снега."
+          "ru": "Бедная Пятница очень боялась снега."
         },
         {
           "en": "Back in England I found a house and began to live a quiet life.",
@@ -1573,31 +1713,31 @@
         },
         {
           "en": "My two nephews came to live with me.",
-          "ru": "Мои два племянника приехали жить со мной."
+          "ru": "Ко мне переехали жить два моих племянника."
         },
         {
           "en": "The younger one wanted to be a sailor, and so I found him a place on a ship.",
-          "ru": "Младший хотел быть моряком, и я нашел ему место на корабле."
+          "ru": "Младший хотел стать моряком, и я нашел ему место на корабле."
         },
         {
           "en": "After a while I married, and had three children, two sons and a daughter.",
-          "ru": "Через некоторое время я женился и у меня родились трое детей: два сына и дочь."
+          "ru": "Через некоторое время я женился, и у меня родилось трое детей: два сына и дочь."
         },
         {
           "en": "Then my wife died, and my nephew, who was now the captain of a ship, came home to see me.",
-          "ru": "Затем умерла моя жена, и мой племянник, который к тому времени стал капитаном корабля, приехал домой, чтобы меня навестить."
+          "ru": "Потом моя жена умерла, и мой племянник, который теперь был капитаном корабля, пришел домой, чтобы навестить меня."
         },
         {
           "en": "He knew that I did not really like a quiet life.",
-          "ru": "Он знал, что я не очень любил спокойную жизнь."
+          "ru": "Он знал, что я не очень люблю спокойную жизнь."
         },
         {
           "en": "And so, in 1694, I went to sea again, and had many more adventures.",
-          "ru": "И так, в 1694 году я снова отправился в море и пережил много новых приключений."
+          "ru": "Итак, в 1694 году я снова вышел в море и пережил еще много приключений."
         },
         {
           "en": "Perhaps one day I'll write another book about them.",
-          "ru": "Возможно, однажды я напишу еще одну книгу об этом."
+          "ru": "Возможно, однажды я напишу о них еще одну книгу."
         }
       ]
     }
@@ -1609,7 +1749,7 @@
       "gram": ""
     },
     "about": {
-      "tr": "около",
+      "tr": "о, около",
       "ipa": "/əˈbaʊt/",
       "gram": ""
     },
@@ -1619,7 +1759,7 @@
       "gram": ""
     },
     "across": {
-      "tr": "насквозь",
+      "tr": "через, поперёк",
       "ipa": "/əˈkrɔs/",
       "gram": ""
     },
@@ -1799,7 +1939,7 @@
       "gram": ""
     },
     "back": {
-      "tr": "назад",
+      "tr": "назад, спина",
       "ipa": "/bæk/",
       "gram": ""
     },
@@ -1989,7 +2129,7 @@
       "gram": ""
     },
     "by": {
-      "tr": "по",
+      "tr": "у, мимо, по",
       "ipa": "/baɪ/",
       "gram": ""
     },
@@ -2489,7 +2629,7 @@
       "gram": ""
     },
     "fast": {
-      "tr": "быстрый",
+      "tr": "быстрый, быстро",
       "ipa": "/fæst/",
       "gram": ""
     },
@@ -2569,7 +2709,7 @@
       "gram": ""
     },
     "fine": {
-      "tr": "хороший",
+      "tr": "отлично, прекрасный",
       "ipa": "/faɪn/",
       "gram": ""
     },
@@ -2864,7 +3004,7 @@
       "gram": ""
     },
     "hard": {
-      "tr": "твёрдый",
+      "tr": "трудный, твёрдый",
       "ipa": "/hɑrd/",
       "gram": ""
     },
@@ -3179,7 +3319,7 @@
       "gram": ""
     },
     "just": {
-      "tr": "только",
+      "tr": "только что, просто",
       "ipa": "/ʤɪst/",
       "gram": ""
     },
@@ -3199,7 +3339,7 @@
       "gram": "от kill"
     },
     "kind": {
-      "tr": "добрый",
+      "tr": "добрый, вид",
       "ipa": "/kaɪnd/",
       "gram": ""
     },
@@ -3294,7 +3434,7 @@
       "gram": "от leave"
     },
     "left": {
-      "tr": "левый",
+      "tr": "левый, ушёл",
       "ipa": "/lɛft/",
       "gram": "от leave"
     },
@@ -3324,7 +3464,7 @@
       "gram": ""
     },
     "light": {
-      "tr": "свет",
+      "tr": "свет, лёгкий",
       "ipa": "/laɪt/",
       "gram": ""
     },
@@ -3729,7 +3869,7 @@
       "gram": ""
     },
     "off": {
-      "tr": "от",
+      "tr": "с, от, прочь",
       "ipa": "/ɔf/",
       "gram": ""
     },
@@ -3829,12 +3969,12 @@
       "gram": ""
     },
     "out": {
-      "tr": "внешний",
+      "tr": "наружу, из",
       "ipa": "/aʊt/",
       "gram": ""
     },
     "over": {
-      "tr": "над",
+      "tr": "над, через",
       "ipa": "/ˈoʊvər/",
       "gram": ""
     },
@@ -4034,7 +4174,7 @@
       "gram": "от reply"
     },
     "right": {
-      "tr": "правильный",
+      "tr": "правильный, правый",
       "ipa": "/raɪt/",
       "gram": ""
     },
@@ -4069,7 +4209,7 @@
       "gram": ""
     },
     "round": {
-      "tr": "круглый",
+      "tr": "вокруг, круглый",
       "ipa": "/raʊnd/",
       "gram": ""
     },
@@ -4414,7 +4554,7 @@
       "gram": "от stay"
     },
     "still": {
-      "tr": "ещё",
+      "tr": "всё ещё, тихий",
       "ipa": "/stɪl/",
       "gram": ""
     },
@@ -4579,7 +4719,7 @@
       "gram": ""
     },
     "th": {
-      "tr": "th",
+      "tr": "й",
       "ipa": "/ˈtiˈeɪʧ/",
       "gram": ""
     },
@@ -4709,7 +4849,7 @@
       "gram": ""
     },
     "through": {
-      "tr": "через",
+      "tr": "через, сквозь",
       "ipa": "/θru/",
       "gram": ""
     },
@@ -4999,7 +5139,7 @@
       "gram": ""
     },
     "watch": {
-      "tr": "часы",
+      "tr": "смотреть, часы",
       "ipa": "/wɔʧ/",
       "gram": ""
     },
@@ -5049,7 +5189,7 @@
       "gram": ""
     },
     "well": {
-      "tr": "хорошо",
+      "tr": "хорошо, колодец",
       "ipa": "/wɛl/",
       "gram": ""
     },
