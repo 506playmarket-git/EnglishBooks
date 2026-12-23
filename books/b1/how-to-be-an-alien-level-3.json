@@ -9,155 +9,327 @@
       "sentences": [
         {
           "en": "How to be an Alien",
-          "ru": "Как стать инопланетянином"
+          "ru": "Как быть инопланетянином"
         },
         {
-          "en": "A Warning to Beginners\n\nThe book begins with a warning to beginners about the complexities of English. It emphasizes that English is a difficult language to learn, especially for those who are not native speakers. The author suggests that beginners should be patient and persistent in their efforts to learn the language.\n\nIntroducing People\n\nThe book then introduces the basic rules for introducing people in English. It covers such topics as using titles and surnames, addressing people formally and informally, and using appropriate greetings.\n\nThe Weather\n\nThe book provides a guide to talking about the weather in English. It covers common weather expressions, how to ask about the weather, and how to describe the weather.\n\nExamples for Conversation\n\nThe book offers examples of everyday conversations in English. These examples illustrate how to use the language in real-life situations.\n\nSoul: Not Quite Saying What You Mean\n\nThis chapter explores the nuances of English language, particularly the use of idioms and expressions that may not have a literal meaning. It emphasizes the importance of understanding the cultural context behind these expressions.\n\nSex\n\nThe book discusses the appropriate language to use when talking about sex in English. It covers topics such as using euphemisms, avoiding offensive language, and being respectful of others' boundaries.\n\nThe Language\n\nThis chapter provides a general overview of the English language, including its history, grammar, and vocabulary.\n\nHow Not to Be Clever\n\nThe book warns against using overly complex or pretentious language. It encourages readers to communicate in a clear and concise manner.\n\nHow to Be Rude\n\nThis chapter explores the different ways to be rude in English. It provides examples of impolite language and behavior.\n\nHow to Compromise\n\nThe book offers advice on how to negotiate and compromise in English. It covers topics such as using polite language, finding common ground, and reaching a mutually agreeable solution.\n\nHow to Be a Hypocrite\n\nThis chapter examines the concept of hypocrisy in English language and culture. It provides examples of hypocritical behavior and language.\n\nSmall Pleasures\n\nThe book discusses the simple joys in life and how to express them in English.\n\nFavourite Things\n\nThis chapter encourages readers to talk about their favorite things in English.\n\nRemember\n\nThe book concludes with a reminder to practice and use the language regularly.",
-          "ru": "Книга начинается с предупреждения для начинающих о сложностях английского языка. Автор подчеркивает, что английский язык сложен для изучения, особенно для тех, кто не является носителем языка. Автор советует начинающим быть терпеливыми и настойчивыми в своих усилиях по изучению языка.\n\nЗатем книга знакомит с основными правилами представления людей на английском языке. Она охватывает такие темы, как использование званий и фамилий, обращение к людям формально и неформально, а также использование соответствующих приветствий.\n\nКнига предоставляет руководство по разговору о погоде на английском языке. Она охватывает общие выражения о погоде, как спросить о погоде и как описать погоду.\n\nКнига предлагает примеры повседневных разговоров на английском языке. Эти примеры иллюстрируют, как использовать язык в реальных жизненных ситуациях.\n\nЭтот раздел исследует тонкости английского языка, особенно использование идиом и выражений, которые могут не иметь буквального значения. Он подчеркивает важность понимания культурного контекста за этими выражениями.\n\nКнига обсуждает соответствующий язык, который следует использовать при разговоре о сексе на английском языке. Она охватывает такие темы, как использование эвфемизмов, избегание оскорбительной лексики и уважение к границам других.\n\nЭтот раздел предоставляет общий обзор английского языка, включая его историю, грамматику и словарный запас.\n\nКнига предупреждает против использования слишком сложной или претенциозной лексики. Она призывает читателей общаться ясно и кратко.\n\nЭтот раздел исследует различные способы быть грубым на английском языке. Он приводит примеры невоспитанной лексики и поведения.\n\nКнига предлагает советы о том, как вести переговоры и идти на компромисс на английском языке. Она охватывает такие темы, как использование вежливой лексики, поиск общих позиций и достижение взаимовыгодного решения.\n\nЭтот раздел рассматривает понятие лицемерия в английском языке и культуре. Он приводит примеры лицеприятного поведения и языка.\n\nКнига обсуждает простые радости жизни и как выразить их на английском языке.\n\nЭтот раздел побуждает читателей говорить о своих любимых вещах на английском языке.\n\nКнига завершается напоминанием о том, чтобы практиковать и использовать язык регулярно."
+          "en": "A Warning to Beginners The book begins with a warning to beginners about the complexities of English.",
+          "ru": "Предупреждение для начинающих. Книга начинается с предупреждения начинающим о сложностях английского языка."
+        },
+        {
+          "en": "It emphasizes that English is a difficult language to learn, especially for those who are not native speakers.",
+          "ru": "В нем подчеркивается, что английский язык труден для изучения, особенно для тех, кто не является его носителем."
+        },
+        {
+          "en": "The author suggests that beginners should be patient and persistent in their efforts to learn the language.",
+          "ru": "Автор предлагает новичкам быть терпеливыми и настойчивыми в своих усилиях по изучению языка."
+        },
+        {
+          "en": "Introducing People The book then introduces the basic rules for introducing people in English.",
+          "ru": "Знакомство с людьми Далее в книге представлены основные правила представления людей на английском языке."
+        },
+        {
+          "en": "It covers such topics as using titles and surnames, addressing people formally and informally, and using appropriate greetings.",
+          "ru": "В нем рассматриваются такие темы, как использование титулов и фамилий, формальное и неформальное обращение к людям, а также использование соответствующих приветствий."
+        },
+        {
+          "en": "The Weather The book provides a guide to talking about the weather in English.",
+          "ru": "Погода Книга представляет собой руководство по разговору о погоде на английском языке."
+        },
+        {
+          "en": "It covers common weather expressions, how to ask about the weather, and how to describe the weather.",
+          "ru": "В нем рассматриваются распространенные выражения погоды, как спрашивать о погоде и как ее описывать."
+        },
+        {
+          "en": "Examples for Conversation The book offers examples of everyday conversations in English.",
+          "ru": "Примеры разговорной речи В книге представлены примеры повседневной беседы на английском языке."
+        },
+        {
+          "en": "These examples illustrate how to use the language in real-life situations.",
+          "ru": "Эти примеры иллюстрируют, как использовать язык в реальных ситуациях."
+        },
+        {
+          "en": "Soul: Not Quite Saying What You Mean This chapter explores the nuances of English language, particularly the use of idioms and expressions that may not have a literal meaning.",
+          "ru": "Душа: не совсем говорю, что имеешь в виду. В этой главе исследуются нюансы английского языка, в частности, использование идиом и выражений, которые могут не иметь буквального значения."
+        },
+        {
+          "en": "It emphasizes the importance of understanding the cultural context behind these expressions.",
+          "ru": "Он подчеркивает важность понимания культурного контекста, стоящего за этими выражениями."
+        },
+        {
+          "en": "Sex The book discusses the appropriate language to use when talking about sex in English.",
+          "ru": "Секс В книге обсуждается, какой язык следует использовать при разговоре о сексе на английском языке."
+        },
+        {
+          "en": "It covers topics such as using euphemisms, avoiding offensive language, and being respectful of others' boundaries.",
+          "ru": "Он охватывает такие темы, как использование эвфемизмов, избегание оскорбительных выражений и уважение границ других."
+        },
+        {
+          "en": "The Language This chapter provides a general overview of the English language, including its history, grammar, and vocabulary.",
+          "ru": "Язык В этой главе представлен общий обзор английского языка, включая его историю, грамматику и словарный запас."
+        },
+        {
+          "en": "How Not to Be Clever The book warns against using overly complex or pretentious language.",
+          "ru": "Как не быть умным Книга предостерегает от использования слишком сложных или претенциозных формулировок."
+        },
+        {
+          "en": "It encourages readers to communicate in a clear and concise manner.",
+          "ru": "Он побуждает читателей общаться ясно и кратко."
+        },
+        {
+          "en": "How to Be Rude This chapter explores the different ways to be rude in English.",
+          "ru": "Как быть грубым В этой главе рассматриваются различные способы грубости на английском языке."
+        },
+        {
+          "en": "It provides examples of impolite language and behavior.",
+          "ru": "В нем приводятся примеры невежливых высказываний и поведения."
+        },
+        {
+          "en": "How to Compromise The book offers advice on how to negotiate and compromise in English.",
+          "ru": "Как идти на компромисс Книга предлагает советы о том, как вести переговоры и идти на компромисс на английском языке."
+        },
+        {
+          "en": "It covers topics such as using polite language, finding common ground, and reaching a mutually agreeable solution.",
+          "ru": "В нем рассматриваются такие темы, как использование вежливой речи, поиск точек соприкосновения и достижение взаимоприемлемого решения."
+        },
+        {
+          "en": "How to Be a Hypocrite This chapter examines the concept of hypocrisy in English language and culture.",
+          "ru": "Как быть лицемером В этой главе рассматривается понятие лицемерия в английском языке и культуре."
+        },
+        {
+          "en": "It provides examples of hypocritical behavior and language.",
+          "ru": "В нем приводятся примеры лицемерного поведения и языка."
+        },
+        {
+          "en": "Small Pleasures The book discusses the simple joys in life and how to express them in English.",
+          "ru": "Маленькие удовольствия В книге обсуждаются простые радости жизни и способы их выражения на английском языке."
+        },
+        {
+          "en": "Favourite Things This chapter encourages readers to talk about their favorite things in English.",
+          "ru": "Любимые вещи В этой главе читателям предлагается рассказать о своих любимых вещах на английском языке."
+        },
+        {
+          "en": "Remember The book concludes with a reminder to practice and use the language regularly.",
+          "ru": "Помните. Книга завершается напоминанием о необходимости регулярно практиковаться и использовать язык."
         },
         {
           "en": "The weather is the most important subject in the land.",
-          "ru": "Погода - самая важная тема в стране."
+          "ru": "Погода – самый важный предмет на земле."
         },
         {
           "en": "In Europe, people say, 'He is the type of person who talks about the weather,' to show that somebody is very boring.",
-          "ru": "В Европе говорят: «Он - тот тип человека, который говорит о погоде», чтобы показать, что кто-то очень скучный."
+          "ru": "В Европе люди говорят: «Он из тех людей, которые говорят о погоде», чтобы показать, что кто-то очень скучный."
         },
         {
           "en": "In England, the weather is always an interesting, exciting subject and you must be good at talking about it.",
-          "ru": "В Англии погода всегда является интересной и захватывающей темой, и вам нужно быть хорошим в ее обсуждении."
+          "ru": "В Англии погода — всегда интересная и захватывающая тема, и вы должны уметь о ней рассказывать."
         },
         {
           "en": "It is very nice when a lot of people buy a book by a new writer.",
-          "ru": "Очень приятно, когда много людей покупают книгу нового автора."
+          "ru": "Очень приятно, когда много людей покупают книгу нового писателя."
         },
         {
           "en": "I'm sorry, 'very nice' is not an English thing to say.",
-          "ru": "Извините, «очень приятно» - это не английское выражение."
+          "ru": "Извините, «очень приятно» — это не английское слово."
         },
         {
           "en": "It is not unpleasant when a lot of readers like a new book.",
-          "ru": "Неприятно, когда много читателей любят новую книгу."
+          "ru": "Неприятно, когда новая книга нравится многим читателям."
         },
         {
           "en": "Why was I unhappy?",
-          "ru": "Почему я был несчастлив?"
+          "ru": "Почему я был несчастен?"
         },
         {
-          "en": "I wrote this book to tell the English them different from other Europeans. In this book you will learn what I thought about them, or'where to get off as they say.I r.nanyuseful rules about being English.You will learn how to talk tlrought I was brave. I thought,'This book is going to make the English angry!'But no storm came!The English only said that ruy book was'quite amusing'.I was very unhappy. Then, a few weeks later, I heard about a woman who gave this book to her husbandbecauses he thought it was'quite amusing'. The man sat down, put his feet up, and read the book. His face became darker and darker.'Whenhe finished the book, he stood up and said,'Rude!Very,v ery rude ! He threw the book into the fire. What a good Englishman! He saidj ust the right thing, anrl I f'lt much better.",
-          "ru": "Я написал эту книгу, чтобы рассказать англичанам, чем они отличаются от других европейцев. В этой книге вы узнаете, что я думал о них, или, как они говорят, 'куда идти'. Я дам вам много полезных правил о том, как быть англичанином. Вы узнаете, как говорить, как будто я был храбрым. Я думал: 'Эта книга разозлит англичан!'. Но бури не было! Англичане только сказали, что моя книга 'довольно забавная'. Я был очень несчастен. Потом, через несколько недель, я услышал о женщине, которая подарила эту книгу своему мужу, потому что он считал ее 'довольно забавной'. Муж сел, положил ноги на стол и прочитал книгу. Его лицо становилось все темнее и темнее. Когда он закончил читать, он встал и сказал: 'Грубо! Очень грубо!'. Он бросил книгу в огонь. Какой хороший англичанин! Он сказал именно то, что нужно, и я почувствовал себя намного лучше."
+          "en": "I wrote this book to tell the English them different from other Europeans.",
+          "ru": "Я написал эту книгу, чтобы показать англичанам, что они отличаются от других европейцев."
         },
         {
-          "en": "I hoped to meet more men like him, but I never began, and made England his home for the rest of his life. During the war he worked for the BBC, making radio programmes for Hungary. I have written many more books since then but I don't remember them. Everybody thinks How to be an Alien is the only book that I have ever written. This is a problem. I am now in the middle of writing a very large and serious book, 750 pages long, about old Sumeria. I will win the Nobel Prize for it. It will make no difference; people will still think How to be an Alien is the only book that I have ever written. Seventy years on sale in bookshops on his seventieth birthday in 1982. He died in 1987. People ask me, 'When are you going to write another How to be an Alien?' I am sure they mean to be kind, but they quite understand my quiet reply: 'Never'. I think I am the right person to write about how to be an alien. I am an alien. I have been an alien all my life. I first understood that I was an alien when I was twenty-six years old.",
-          "ru": "Я надеялся встретить больше мужчин, похожих на него, но я никогда не начинал, и сделал Англию своим домом на остаток своей жизни. Во время войны он работал на BBC, создавая радиопрограммы для Венгрии. Я написал много других книг, но я не помню их. Все считают, что «Как стать инопланетянином» — единственная книга, которую я когда-либо написал. Это проблема. Сейчас я в середине написания очень большой и серьезной книги, 750 страниц, о древней Месопотамии. Я выиграю Нобелевскую премию за нее. Это не изменит ничего; люди все равно будут думать, что «Как стать инопланетянином» — единственная книга, которую я когда-либо написал. 70 лет спустя книга вышла в продажу в книжных магазинах в день его семидесятилетия в 1982 году. Он умер в 1987 году. Люди спрашивают меня: «Когда ты напишешь еще одну «Как стать инопланетянином»?» Я уверен, что они хотят быть добрыми, но они совершенно не понимают моего тихого ответа: «Никогда». Я думаю, что я тот человек, который должен написать о том, как стать инопланетянином. Я инопланетянин. Я был инопланетянином всю свою жизнь. Я впервые понял, что я инопланетянин, когда мне было двадцать шесть лет."
+          "en": "In this book you will learn what I thought about them, or'where to get off as they say.I r.nanyuseful rules about being English.You will learn how to talk tlrought I was brave.",
+          "ru": "В этой книге вы узнаете, что я о них думал, или, как говорится, «где остановиться». Я напишу несколько полезных правил, как быть англичанином. Вы узнаете, как говорить, несмотря на то, что я был храбрым."
         },
         {
-          "en": "In PART 1 THE MOST IMPORTANT RULES my country, Hungary.",
-          "ru": "В первой части, глава 1 «Предупреждение для начинающих», я рассказываю о том, что в моей стране, Венгрии,"
+          "en": "I thought,'This book is going to make the English angry!'But no storm came!The English only said that ruy book was'quite amusing'.I was very unhappy.",
+          "ru": "Я подумал: «Эта книга разозлит англичан!» Но бури не последовало! Англичане только сказали, что эта книга «весьма забавна». Я был очень недоволен."
         },
         {
-          "en": "everybody was an alien so I did not think I was very different or unusual.",
-          "ru": "все были чужаками, поэтому я не считал себя очень необычным."
+          "en": "Then, a few weeks later, I heard about a woman who gave this book to her husbandbecauses he thought it was'quite amusing'.",
+          "ru": "Затем, несколько недель спустя, я услышал о женщине, которая подарила эту книгу своему мужу, потому что он нашел ее «весьма забавной»."
         },
         {
-          "en": "Then I came to England and Chapter 1 A'W'arning to Beginners learned that I was different.",
-          "ru": "Потом я приехал в Англию и узнал, что я отличаюсь от других."
+          "en": "The man sat down, put his feet up, and read the book.",
+          "ru": "Мужчина сел, поднял ноги и прочитал книгу."
         },
         {
-          "en": "This was an unpleasant surprise.",
-          "ru": "Это было неприятным сюрпризом."
+          "en": "His face became darker and darker.'Whenhe finished the book, he stood up and said,'Rude!Very,v ery rude !",
+          "ru": "Его лицо становилось все темнее и темнее. Когда он закончил книгу, он встал и сказал: «Грубо! Очень, очень грубо!»"
         },
         {
-          "en": "I learned immediately that I was an alien.",
-          "ru": "Я сразу понял, что я чужак."
+          "en": "He threw the book into the fire.",
+          "ru": "Он бросил книгу в огонь."
         },
         {
-          "en": "people learn all In England everything is different.",
-          "ru": "В Англии все по-другому."
+          "en": "What a good Englishman!",
+          "ru": "Какой хороший англичанин!"
         },
         {
-          "en": "You must understand that important thingp in a few seconds.",
-          "ru": "Вы должны понимать, что важное нужно усвоить за несколько секунд."
+          "en": "He saidj ust the right thing, anrl I f'lt much better.",
+          "ru": "Он сказал правильные вещи, и мне стало намного лучше."
         },
         {
-          "en": "A long time ago I spent a lot of time with a young woman who was very proud of being English.",
-          "ru": "Когда-то давно я много времени проводил с молодой женщиной, которая очень гордилась тем, что является англичанкой."
+          "en": "I hoped to meet more men like him, but I never began, and made England his home for the rest of his life.",
+          "ru": "Я надеялся встретить больше таких людей, как он, но так и не начал и сделал Англию своим домом на всю оставшуюся жизнь."
+        },
+        {
+          "en": "During the war he worked for the BBC, making radio programmes for Hungary.",
+          "ru": "Во время войны он работал на BBC, создавая радиопрограммы для Венгрии."
+        },
+        {
+          "en": "I have written many more books since then but I don't remember them.",
+          "ru": "С тех пор я написал еще много книг, но не помню их."
+        },
+        {
+          "en": "Everybody thinks How to be an Alien is the only book that I have ever written.",
+          "ru": "Все думают, что «Как быть инопланетянином» — единственная книга, которую я когда-либо написал."
+        },
+        {
+          "en": "This is a problem.",
+          "ru": "Это проблема."
+        },
+        {
+          "en": "I am now in the middle of writing a very large and serious book, 750 pages long, about old Sumeria.",
+          "ru": "Сейчас я пишу очень большую и серьезную книгу в 750 страниц о древнем Шумере."
+        },
+        {
+          "en": "I will win the Nobel Prize for it.",
+          "ru": "За это я получу Нобелевскую премию."
+        },
+        {
+          "en": "It will make no difference; people will still think How to be an Alien is the only book that I have ever written.",
+          "ru": "Это не будет иметь никакого значения; люди все равно будут думать, что «Как быть инопланетянином» — единственная книга, которую я когда-либо написал."
+        },
+        {
+          "en": "Seventy years on sale in bookshops on his seventieth birthday in 1982.",
+          "ru": "«Семьдесят лет» продается в книжных магазинах в день его семидесятилетия в 1982 году."
+        },
+        {
+          "en": "He died in 1987.",
+          "ru": "Он умер в 1987 году."
+        },
+        {
+          "en": "People ask me, 'When are you going to write another How to be an Alien?'",
+          "ru": "Люди спрашивают меня: «Когда ты собираешься написать еще один «Как быть инопланетянином»?»"
+        },
+        {
+          "en": "I am sure they mean to be kind, but they quite understand my quiet reply: 'Never'.",
+          "ru": "Я уверен, они хотят быть добрыми, но они вполне понимают мой тихий ответ: «Никогда»."
+        },
+        {
+          "en": "I think I am the right person to write about how to be an alien.",
+          "ru": "Я думаю, что я тот человек, который может написать о том, как быть инопланетянином."
+        },
+        {
+          "en": "I am an alien.",
+          "ru": "Я инопланетянин."
+        },
+        {
+          "en": "I have been an alien all my life.",
+          "ru": "Я всю жизнь был инопланетянином."
+        },
+        {
+          "en": "I first understood that I was an alien when I was twenty-six years old.",
+          "ru": "Впервые я понял, что я инопланетянин, когда мне было двадцать шесть лет."
+        },
+        {
+          "en": "In PART 1 THE MOST IMPORTANT RULES my country, Hungary. everybody was an alien so I did not think I was very different or unusual.",
+          "ru": "В ЧАСТИ 1 САМЫЕ ВАЖНЫЕ ПРАВИЛА моей страны Венгрия. все были инопланетянами, поэтому я не считал себя чем-то особенным или необычным."
+        },
+        {
+          "en": "Then I came to England and Chapter 1 A'W'arning to Beginners learned that I was different.This was an unpleasant surprise.",
+          "ru": "Затем я приехал в Англию и узнал, что я другой. Это был неприятный сюрприз."
+        },
+        {
+          "en": "I learned immediately that I was an alien. people learn all In England everything is different.",
+          "ru": "Я сразу узнал, что я инопланетянин. люди учатся всему. В Англии все по-другому."
+        },
+        {
+          "en": "You must understand that important thingp in a few seconds.A long time ago I spent a lot of time with a young woman who was very proud of being English.",
+          "ru": "Вы должны понять эту важную вещь за несколько секунд. Давным-давно я провел много времени с молодой женщиной, которая очень гордилась тем, что она англичанка."
         },
         {
           "en": "One day, to my surprise, she asked me to marry her.",
-          "ru": "Однажды, к моему удивлению, она попросила меня жениться на ней."
+          "ru": "Однажды, к моему удивлению, она предложила мне жениться на ней."
         },
         {
           "en": "'No,' I replied,'I cannot marry you.",
-          "ru": "'Нет,' ответил я, 'я не могу жениться на тебе."
+          "ru": "«Нет, — ответил я, — я не могу жениться на тебе."
         },
         {
           "en": "My mother does not want me to marry a foreigner.'",
-          "ru": "Моя мать не хочет, чтобы я женился на иностранце.'"
+          "ru": "Моя мать не хочет, чтобы я вышла замуж за иностранца»."
         },
         {
-          "en": "She looked surprised and replied, 'Me, a foreigner? What a funny thing to say.",
-          "ru": "Она выглядела удивленной и ответила: 'Я, иностранка? Какая забавная вещь сказать,"
+          "en": "She looked surprised and replied, 'Me, a foreigner?",
+          "ru": "Она выглядела удивленной и ответила: «Я, иностранка?»"
         },
         {
-          "en": "I 'm English. You are the foreigner!'",
-          "ru": "Я англичанка. Ты - чужестранец!'"
+          "en": "What a funny thing to say.",
+          "ru": "Как смешно говорить."
         },
         {
-          "en": "And your clothes and the life of the country becomes happy, bright and colourful;",
-          "ru": "И твоя одежда, и жизнь страны становятся счастливыми, яркими и красочными;"
+          "en": "I 'm English.",
+          "ru": "Я англичанин."
         },
         {
-          "en": "on Sundays in England, the richest people wear their oldest clothes and the country becomes dark and sad.",
-          "ru": "по воскресеньям в Англии самые богатые люди носят свою старую одежду, и страна становится мрачной и грустной."
+          "en": "You are the foreigner!'",
+          "ru": "Ты иностранец!"
         },
         {
-          "en": "In Europe nobody talks about the weather;",
-          "ru": "В Европе никто не говорит о погоде;"
+          "en": "And your clothes and the life of the country becomes happy, bright and colourful; on Sundays in England, the richest people wear their oldest clothes and the country becomes dark and sad.",
+          "ru": "И ваша одежда и жизнь страны станут радостными, яркими и красочными; по воскресеньям в Англии самые богатые люди носят свою самую старую одежду, и в стране становится темно и грустно."
         },
         {
-          "en": "in England, you have to say 'Nice day, isn't it?' about two hundred times every day, or people think you are a bit boring.",
-          "ru": "в Англии вам нужно сказать «Хороший день, не так ли?» около двухсот раз в день, иначе люди подумают, что вы немного скучны."
+          "en": "In Europe nobody talks about the weather; in England, you have to say 'Nice day, isn't it?' about two hundred times every day, or people think you are a bit boring.",
+          "ru": "В Европе никто не говорит о погоде; в Англии нужно сказать: «Хороший день, не так ли?» примерно двести раз в день, иначе люди подумают, что ты немного скучный."
         },
         {
           "en": "In Europe you get Sunday newspapers on Monday.",
-          "ru": "В Европе газеты воскресенья выходят в понедельник."
+          "ru": "В Европе воскресные газеты поступают в понедельник."
         },
         {
           "en": "In England, a strange country, you get Sunday newspapers on Sunday.",
-          "ru": "В Англии, странной стране, газеты воскресенья выходят в воскресенье."
+          "ru": "В Англии, странной стране, по воскресеньям вы получаете воскресные газеты."
         },
         {
           "en": "On a European bus the driver uses the bell if he wants to drive.",
-          "ru": "В автобусе по Европе водитель использует звонок, если хочет поехать."
+          "ru": "В европейском автобусе водитель использует звонок, если хочет поехать."
         },
         {
           "en": "In England, only stupid people try to shout Latin and Greek.",
-          "ru": "В Англии только глупые люди пытаются выкрикивать латынь и греческий."
+          "ru": "В Англии только глупые люди пытаются кричать на латыни и на греческом."
         },
         {
           "en": "Only people who talk about Latin and Greek writers are those who have not read them.",
-          "ru": "Только те, кто говорит о латинских и греческих писателях, не читали их."
+          "ru": "О латинских и греческих писателях говорят только те, кто их не читал."
         },
         {
           "en": "In Europe, almost every country, big or small, fights wars to show they are the best; the English fight wars against those people who think they are the best.",
-          "ru": "В Европе почти каждое государство, большое или маленькое, ведёт войны, чтобы показать, что оно лучше всех; англичане воюют с теми, кто считает себя лучшим."
+          "ru": "В Европе почти каждая страна, большая или маленькая, ведет войны, чтобы показать, что они лучшие; Англичане ведут войны против тех людей, которые считают себя лучшими."
         },
         {
           "en": "The English already know which country is really the best.",
-          "ru": "Англичане уже знают, какая страна на самом деле лучшая."
+          "ru": "Англичане уже знают, какая страна действительно лучшая."
         },
         {
           "en": "Europeans cry and quickly get angry; instead of this the English just laugh quietly at their problems.",
-          "ru": "Европейцы плачут и быстро злятся; вместо этого англичане просто тихо смеются над их проблемами."
+          "ru": "Европейцы плачут и быстро злятся; вместо этого англичане просто тихо смеются над своими проблемами."
         },
         {
           "en": "In Europe people are either honest with you or they lie to you; in England people almost never lie, but they are almost never quite honest with you either.",
-          "ru": "В Европе люди либо честны с вами, либо лгут вам; в Англии люди почти никогда не лгут, но они почти никогда не бывают совсем честны с вами."
+          "ru": "В Европе люди либо честны с тобой, либо лгут тебе; в Англии люди почти никогда не лгут, но и почти никогда не бывают честны с тобой."
         },
         {
           "en": "Many Europeans think that life is a game; the English think cricket is a game.",
-          "ru": "Многие европейцы считают, что жизнь - это игра; англичане считают, что крикет - это игра."
+          "ru": "Многие европейцы думают, что жизнь — это игра; Англичане думают, что крикет — это игра."
         }
       ]
     },
@@ -166,15 +338,15 @@
       "sentences": [
         {
           "en": "This is the most important subject in the land.",
-          "ru": "Это самая важная тема в стране."
+          "ru": "Это самый важный предмет на земле."
         },
         {
           "en": "In Europe, people say, 'He is the type of person who talks about the weather,' to show that somebody is very boring.",
-          "ru": "В Европе люди говорят: «Он тот тип человека, который говорит о погоде», чтобы показать, что кто-то очень скучен."
+          "ru": "В Европе люди говорят: «Он из тех людей, которые говорят о погоде», чтобы показать, что кто-то очень скучный."
         },
         {
           "en": "In England, the weather is always an interesting, exciting subject and you must be good at talking about it.",
-          "ru": "В Англии погода всегда является интересной и захватывающей темой, и вам нужно хорошо уметь о ней говорить."
+          "ru": "В Англии погода — всегда интересная и захватывающая тема, и вы должны уметь о ней рассказывать."
         }
       ]
     },
@@ -186,80 +358,84 @@
           "ru": "Хороший день, не так ли?"
         },
         {
-          "en": "'Isn't it beautiful?'",
-          "ru": "— Не так ли красиво?"
+          "en": "'Isn't it beautiful?",
+          "ru": "«Разве это не красиво?"
         },
         {
-          "en": "The sun . . .",
-          "ru": "— Солнце..."
+          "en": "'The sun . . .",
+          "ru": "«Солнце. . ."
         },
         {
-          "en": "'Isn't it wonderful?'",
-          "ru": "— Не так ли чудесно?"
+          "en": "'Isn't it wonderful?",
+          "ru": "«Разве это не чудесно?"
         },
         {
-          "en": "'Yes, wonderful, isn't it?'",
-          "ru": "— Да, чудесно, не так ли?"
+          "en": "'Yes, wonderful, isn't it?",
+          "ru": "— Да, чудесно, не правда ли?"
         },
         {
-          "en": "'It's so nice when it's hot . . .'",
-          "ru": "— Так приятно, когда жарко..."
+          "en": "'It's so nice when it's hot . . .",
+          "ru": "«Как приятно, когда жарко. . ."
         },
         {
           "en": "'If he puts his hand to touch yours, don't take it.",
-          "ru": "— Если он положит руку на твою, не бери ее."
+          "ru": "— Если он протянет свою руку, чтобы коснуться твоей, не бери ее."
         },
         {
           "en": "When he stops trying to shake your hand, try to shake his.",
-          "ru": "Когда он перестанет пытаться пожать твою руку, попробуй пожать его."
+          "ru": "Когда он перестанет пытаться пожать вам руку, попробуйте пожать его."
         },
         {
-          "en": "'I really love it, don't you?'",
-          "ru": "— Я это очень люблю, не так ли?"
+          "en": "'I really love it, don't you?",
+          "ru": "«Мне это очень нравится, а вам?"
         },
         {
           "en": "Terrible day, isn't it?",
           "ru": "Ужасный день, не так ли?"
         },
         {
-          "en": "'Isn't it unpleasant?'",
-          "ru": "— Не так ли неприятно?"
+          "en": "'Isn't it unpleasant?",
+          "ru": "'Разве это не неприятно?"
         },
         {
-          "en": "The rain . . . I don't like the rain.",
-          "ru": "— Дождь... — Мне не нравится дождь."
+          "en": "'The rain . . .",
+          "ru": "«Дождь. . ."
+        },
+        {
+          "en": "I don't like the rain.",
+          "ru": "Я не люблю дождь."
         },
         {
           "en": "Just think - a day like this in July.",
-          "ru": "Просто представьте — такой день в июле."
+          "ru": "Подумайте только – такой день в июле."
         },
         {
           "en": "It rains in the morning, then a bit of sun and then rain, rain, rain, all day.",
-          "ru": "Дождь утром, потом немного солнца, а потом дождь, дождь, дождь, весь день."
+          "ru": "Утром идет дождь, затем немного солнца, а затем дождь, дождь, дождь, весь день."
         },
         {
-          "en": "'I remember the same July day in 1936... '",
-          "ru": "— Я помню ту же июльскую дату в 1936..."
+          "en": "'I remember the same July day in 1936...",
+          "ru": "«Я помню тот же июльский день 1936 года…"
         },
         {
-          "en": "'Yes, I remember too.'",
+          "en": "'Yes, I remember too.",
           "ru": "— Да, я тоже помню."
         },
         {
-          "en": "'Or was it 1928?'",
-          "ru": "— Или это было в 1928 году?"
+          "en": "'Or was it 1928?",
+          "ru": "— Или это был 1928 год?"
         },
         {
-          "en": "'Yes, it was.'",
+          "en": "'Yes, it was.",
           "ru": "— Да, это было."
         },
         {
-          "en": "'Or in 1939?'",
+          "en": "'Or in 1939?",
           "ru": "— Или в 1939 году?"
         },
         {
-          "en": "'Yes, that's right.'",
-          "ru": "— Да, это так."
+          "en": "'Yes, that's right.",
+          "ru": "«Да, это правда."
         },
         {
           "en": "Now look at the last few sentences of this conversation.",
@@ -267,15 +443,11 @@
         },
         {
           "en": "You can see a very important rule: you must always agree with other people when you talk about the weather.",
-          "ru": "Вы видите очень важное правило: вы должны всегда соглашаться с другими людьми, когда говорите о погоде."
+          "ru": "Вы можете увидеть очень важное правило: вы всегда должны соглашаться с другими людьми, когда говорите о погоде."
         },
         {
-          "en": "If it is raining and snowing and the wind is knocking down trees, and someone says, 'Nice day, isn't it?'",
-          "ru": "Если идет дождь и снег, а ветер срывает деревья, и кто-то говорит: «Хороший день, не так ли?»,"
-        },
-        {
-          "en": "answer immediately, 'Isn't it wonderful?'",
-          "ru": "отвечайте немедленно: «Не так ли чудесно?»."
+          "en": "If it is raining and snowing and the wind is knocking down trees, and someone says, 'Nice day, isn't it?' answer immediately, 'Isn't it wonderful?'",
+          "ru": "Если идет дождь и снег, ветер валит деревья, и кто-то говорит: «Хороший день, не так ли?» ответьте немедленно: «Разве это не чудесно?»"
         },
         {
           "en": "Learn these conversations by heart.",
@@ -287,31 +459,27 @@
         },
         {
           "en": "If you repeat these conversations every day for the rest of your life, it is possible that people will think you are clever, polite and amusing.",
-          "ru": "Если вы будете повторять эти разговоры каждый день до конца своей жизни, возможно, люди подумают, что вы умны, вежливы и забавны."
+          "ru": "Если вы будете повторять эти разговоры каждый день до конца своей жизни, возможно, люди сочтут вас умным, вежливым и забавным."
         },
         {
           "en": "Listen to the weather reports on the radio and you will hear different weather reports for different people.",
-          "ru": "Слушайте прогнозы погоды по радио, и вы сразу же услышите разные прогнозы для разных людей."
+          "ru": "Слушайте сводки погоды по радио, и вы услышите разные сводки погоды для разных людей."
         },
         {
           "en": "There is always a different report for farmers.",
-          "ru": "Для фермеров всегда есть свой особый прогноз."
+          "ru": "Для фермеров всегда разные отчеты."
         },
         {
-          "en": "For example, you hear, 'Tomorrow it will be bright and warm and there will be a lot of sunshine.'",
-          "ru": "Например, вы слышите: «Завтра будет ярко и тепло, и будет много солнца»."
-        },
-        {
-          "en": "but then some troublesome weather from another part of the world moves across Britain and changes the weather.",
-          "ru": "Но потом какая-то неприятная погода из другой части мира перемещается через Британию и меняет погоду."
+          "en": "For example, you hear, 'Tomorrow it will be bright and warm and there will be a lot of sunshine.' but then some troublesome weather from another part of the world moves across Britain and changes the weather.",
+          "ru": "Например, вы слышите: «Завтра будет ярко и тепло, и будет много солнечного света». но затем какая-то неприятная погода из другой части мира перемещается по Британии и меняет погоду."
         },
         {
           "en": "British weather has to mix with foreign weather, so often the radio tells you that it is a nice day but then you look outside and see that it is raining or snowing.",
-          "ru": "Погода в Британии должна смешиваться с иностранной погодой, поэтому часто по радио говорят, что сегодня хорошая погода, но потом вы смотрите наружу и видите, что идет дождь или снег."
+          "ru": "Британской погоде приходится смешиваться с зарубежной погодой, поэтому часто радио сообщает вам, что сегодня хороший день, но затем вы выглядываете на улицу и видите, что идет дождь или снег."
         },
         {
           "en": "Sometimes the radio will be cloudy and cold.",
-          "ru": "Иногда по радио говорят, что будет облачно и холодно."
+          "ru": "Иногда по радио будет пасмурно и холодно."
         },
         {
           "en": "There will be a lot of rain.",
@@ -319,15 +487,15 @@
         },
         {
           "en": "It says it is a rainy day and you see that the sun is shining brightly.",
-          "ru": "Говорят, что сегодня дождливый день, а вы видите, что солнце светит ярко."
+          "ru": "Там написано, что сегодня дождливый день, и вы видите, что ярко светит солнце."
         },
         {
-          "en": "Then, immediately after this you hear, 'Weather report for farmers. It will be bright and warm and there will be a lot of sunshine.'",
-          "ru": "Затем, сразу после этого, вы слышите: «Прогноз погоды для фермеров. Будет ярко и тепло, и будет много солнца»."
+          "en": "Then, immediately after this you hear, 'Weather report for farmers.",
+          "ru": "Затем сразу после этого вы слышите: «Сводка погоды для фермеров»."
         },
         {
-          "en": "but then some troublesome weather from another part of the world moves across Britain and changes the weather.",
-          "ru": "Но потом какая-то неприятная погода из другой части мира перемещается через Британию и меняет погоду."
+          "en": "It will be bright and warm and there will be a lot of sunshine.' but then some troublesome weather from another part of the world moves across Britain and changes the weather.",
+          "ru": "Будет светло и тепло, и будет много солнечного света». но затем какая-то неприятная погода из другой части мира перемещается по Британии и меняет погоду."
         }
       ]
     },
@@ -335,52 +503,64 @@
       "title": "Chapter            5",
       "sentences": [
         {
-          "en": "Soul: Not Quite Saying What you Mean",
-          "ru": "Душа: Не совсем то, что ты имеешь в виду"
-        },
-        {
-          "en": "Sometimes, to make all this quite clear, he shoots himself.",
-          "ru": "Иногда, чтобы все стало совершенно ясно, он застрелится."
+          "en": "Soul: Not Quite Saying What you Mean Sometimes, to make all this quite clear, he shoots himself.",
+          "ru": "Душа: не совсем говорю, что вы имеете в виду. Иногда, чтобы прояснить все это, он стреляет в себя."
         },
         {
           "en": "This happens every day in European countries where people have soul.",
-          "ru": "Это происходит каждый день в европейских странах, где есть душа."
+          "ru": "Это происходит каждый день в европейских странах, где у людей есть душа."
         },
         {
           "en": "Foreigners have souls; the English do not have souls.",
-          "ru": "У иностранцев есть души; у англичан нет."
+          "ru": "У иностранцев есть душа; у англичан нет души."
         },
         {
           "en": "In Europe you find many people who look sad.",
-          "ru": "В Европе вы найдете много людей, которые выглядят грустными."
+          "ru": "В Европе много людей, которые выглядят грустными."
         },
         {
           "en": "This is soul.",
-          "ru": "Это и есть душа."
+          "ru": "Это душа."
         },
         {
           "en": "The worst kind of soul says quietly, 'You're all right, you know.' belongs to the Slav people.",
-          "ru": "Худший вид души тихо говорит: 'Ты в порядке, знаешь.' принадлежит славянскому народу."
+          "ru": "Худшая душа тихо говорит: «Знаешь, с тобой все в порядке». принадлежит славянскому народу."
         },
         {
           "en": "Slavs are usually very deep thinkers.",
-          "ru": "Славяне обычно очень глубокомысленные."
+          "ru": "Славяне обычно очень глубокие мыслители."
         },
         {
           "en": "If he really loves her, he says, 'I really quite like you, in fact.'",
-          "ru": "Если он действительно любит ее, он говорит: 'Мне действительно очень нравится ты, на самом деле.'"
+          "ru": "Если он действительно любит ее, он говорит: «На самом деле, ты мне действительно очень нравишься»."
         },
         {
           "en": "They say things like this: 'sometimes I am so happy and sometimes I am so sad.",
-          "ru": "Они говорят такие вещи: 'Иногда я так счастлив, а иногда я так грустен."
+          "ru": "Они говорят примерно следующее: «Иногда я так счастлив, а иногда мне так грустно»."
         },
         {
-          "en": "If he wants to marry a girl, he says, 'I say . . . would you . . .? I am so sad. Can you explain why?' (You cannot explain, do not try.)",
-          "ru": "Если он хочет жениться на девушке, он говорит: 'Я говорю... ты... ? Я так грустен. Не можешь ли ты объяснить почему?' (Объяснить нельзя, не пытайся.)"
+          "en": "If he wants to marry a girl, he says, 'I say . . . would you . . .?",
+          "ru": "Если он хочет жениться на девушке, он говорит: «Я говорю… . . ты бы . . .?"
         },
         {
-          "en": "Or perhaps they say, 'I want to be in some other place, not here.' (Do not say, 'I'd like you to be in some other place, too.')",
-          "ru": "Или, может быть, они говорят: 'Я хочу быть в другом месте, не здесь.' (Не говори: 'Мне бы хотелось, чтобы ты был в другом месте тоже.')"
+          "en": "I am so sad.",
+          "ru": "Мне так грустно."
+        },
+        {
+          "en": "Can you explain why?'",
+          "ru": "Можете ли вы объяснить, почему?"
+        },
+        {
+          "en": "(You cannot explain, do not try.)",
+          "ru": "(Вы не можете объяснить, не пытайтесь.)"
+        },
+        {
+          "en": "Or perhaps they say, 'I want to be in some other place, not here.'",
+          "ru": "Или, возможно, они говорят: «Я хочу быть где-то в другом месте, а не здесь»."
+        },
+        {
+          "en": "(Do not say, 'I'd like you to be in some other place, too.')",
+          "ru": "(Не говорите: «Я бы хотел, чтобы ты тоже был в каком-то другом месте».)"
         },
         {
           "en": "All this is very deep.",
@@ -396,83 +576,55 @@
         },
         {
           "en": "Instead they say less than they mean.",
-          "ru": "Вместо этого они говорят меньше, чем они думают."
+          "ru": "Вместо этого они говорят меньше, чем имеют в виду."
         },
         {
           "en": "For example, if a European boy wants to tell a girl that he loves her, he goes down on his knees and tells her she is the sweetest, most beautiful and wonderful person in the world.",
-          "ru": "Например, если европейский мальчик хочет сказать девушке, что он ее любит, он падает на колени и говорит ей, что она самая сладкая, самая красивая и удивительная женщина в мире."
+          "ru": "Например, если европейский мальчик хочет сказать девушке, что любит ее, он опускается на колени и говорит ей, что она самый милый, самый красивый и замечательный человек на свете."
         },
         {
-          "en": "She has something in her, something r into it.",
-          "ru": "У неё есть что-то в себе, что-то, вставленное в неё."
+          "en": "She has something in her, something r into it.They made it colourlessand tastelessI.n the hands of special, and he cannot live one more minute without her. e English, tea became an unpleasantdrink, like dirry water, but still call it 'tea' Tea is the most important drink in Great Britain and Ireland. must never say,'I do not want a cup of tea,'or people will k that you are very strange and very foreign. ln an English home, you get a cup of tea at five o'clock in the rning when you are still trying to sleep.I f your friend brings u a cup of tea and you wake from your sweetestmorning sleep, must not say,'I think you are most unkind to wake me up Id like to shoot you!'You must smile your best five o'clock ile and say,'Thank you so much.",
+          "ru": "В ней что-то есть, что-то в ней есть. Они сделали ее бесцветной и безвкусной. В руках особенных, и он не может прожить без нее ни одной минуты. В английском языке чай стал неприятным напитком, как грязная вода, но его до сих пор называют «чаем». Чай — самый важный напиток в Великобритании и Ирландии. никогда не должен говорить: «Я не хочу чашку чая», иначе люди скажут, что вы очень странный и очень чужой. В английском доме вы получаете чашку чая в пять часов вечера, когда еще пытаетесь заснуть. Если ваш друг приносит вам чашку чая и вы просыпаетесь от сладкого утреннего сна, не следует говорить: «Я думаю, что вы очень не любезны, разбудив меня, я бы хотел вас пристрелить!» Вы должны улыбнуться, как лучше всего в пять часов, и сказать: «Большое вам спасибо»."
         },
         {
-          "en": "They made it colourlessand tastelessI.n the hands of special, and he cannot live one more minute without her.",
-          "ru": "Они сделали его бесцветным и безвкусным. В руках особенного, и он не может прожить ещё одну минуту без неё."
-        },
-        {
-          "en": "For the English, tea became an unpleasantdrink, like dirry water, but still call it 'tea'",
-          "ru": "Для англичан чай превратился в неприятный напиток, как грязная вода, но всё равно называют его 'чаем'."
-        },
-        {
-          "en": "Tea is the most important drink in Great Britain and Ireland.",
-          "ru": "Чай - самый важный напиток в Великобритании и Ирландии."
-        },
-        {
-          "en": "must never say,'I do not want a cup of tea,'or people will k that you are very strange and very foreign.",
-          "ru": "Никогда не говори: 'Я не хочу чашку чая', иначе люди подумают, что ты очень странный и очень чужой."
-        },
-        {
-          "en": "ln an English home, you get a cup of tea at five o'clock in the rning when you are still trying to sleep.",
-          "ru": "В английском доме тебе предлагают чашку чая в пять часов вечера, когда ты всё ещё пытаешься уснуть."
-        },
-        {
-          "en": "I f your friend brings u a cup of tea and you wake from your sweetestmorning sleep, must not say,'I think you are most unkind to wake me up Id like to shoot you!'",
-          "ru": "Если твой друг принесёт тебе чашку чая, и ты проснёшься от самого сладкого утреннего сна, не говори: 'Я думаю, ты очень недобр, раз разбудил меня. Я бы хотел тебя застрелить!'"
-        },
-        {
-          "en": "You must smile your best five o'clock ile and say,'Thank you so much. I do love a cup of tea at this of the morning.'",
-          "ru": "Ты должен улыбнуться своей лучшей улыбкой в пять часов и сказать: 'Спасибо так много. Я очень люблю чашку чая в это время утра'."
-        },
-        {
-          "en": "When your friend leavest he room, you can the tea down the toilet.",
-          "ru": "Когда твой друг покинет комнату, ты можешь вылить чай в унитаз."
+          "en": "I do love a cup of tea at this of the morning.'When your friend leavest he room, you can the tea down the toilet.",
+          "ru": "Я очень люблю выпить чашку чая в это утро. Когда твой друг выйдет из комнаты, ты можешь выпить чай в унитазе."
         },
         {
           "en": "Then you have tea for breakfast; you have tea at eleven o'clock in the morning; then after lunch; then you have tea at 'tea-time' at four o'clock in the afternoon); then after supper; and in at eleven o'clock at night.",
-          "ru": "Тогда вы пьете чай на завтрак; вы пьете чай в одиннадцать часов утра; затем после обеда; затем вы пьете чай в 'чаевое время' в четыре часа пополудни); затем после ужина; и в одиннадцать часов вечера."
+          "ru": "Затем вы пьете чай на завтрак; вы пьете чай в одиннадцать часов утра; затем после обеда; затем вы пьете чай во «время чая» в четыре часа дня); потом после ужина; и в одиннадцать часов вечера."
         },
         {
           "en": "You must drink more cups of tea if the weather is hot; if it is cold you find many people who look sad.",
-          "ru": "Вам нужно выпить больше чашек чая, если погода жаркая; если холодно, вы найдете много людей, которые выглядят грустными."
+          "ru": "Вы должны пить больше чашек чая, если погода жаркая; если холодно, вы встретите много людей, которые выглядят грустными."
         },
         {
           "en": "This is soul; if you are tired; if anybody thinks you are tired; if you are ill or afraid; before you go out; if you are out; if you have just returned.",
-          "ru": "Это душа; если вы устали; если кто-нибудь думает, что вы устали; если вы больны или боитесь; перед тем как выйти; если вы находитесь на улице; если вы только что вернулись."
+          "ru": "Это душа; если вы устали; если кто-то думает, что ты устал; если вы больны или боитесь; прежде чем выйти; если вас нет дома; если вы только что вернулись."
         },
         {
           "en": "It's nice, or else any other adjectives.",
-          "ru": "Это хорошо, или же любое другое прилагательное."
+          "ru": "Это приятно, или еще какие-нибудь прилагательные."
         },
         {
           "en": "You can say that the weather is nice, if you want a cup; if you do not want a cup; if you have no, a restaurant is nice, Mr So-and-so is nice, Mrs So-and-so's not had a cup for some time; if you have just had a cup.",
-          "ru": "Вы можете сказать, что погода хорошая, если вы хотите чашку; если вы не хотите чашку; если у вас нет, ресторан хорош, господин Имя-и-фамилия хорош, госпожа Имя-и-фамилия не пила чашку уже некоторое время; если вы только что выпили чашку."
+          "ru": "Вы можете сказать, что погода хорошая, если хотите чашку; если ты не хочешь чашку; если нет, то ресторан хорош, мистер Такой-то хорош, миссис Такая-то давно не пила чашку; если вы только что выпили чашку."
         },
         {
           "en": "It's nice, you had a nice cinema, and all this will be very nice.",
-          "ru": "Это хорошо, вы посмотрели хороший фильм, и все это будет очень хорошо."
+          "ru": "Это здорово, у вас был хороший кинотеатр, и все это будет очень здорово."
         },
         {
           "en": "You must not follow my example.",
-          "ru": "Не следуйте моему примеру."
+          "ru": "Вы не должны следовать моему примеру."
         },
         {
           "en": "I sleep at five o'clock in the morning; I have coffee for breakfast; I drink black coffee again at eleven o'clock and again during the day; I drink strange and unusual teas (with milk) at tea-time.",
-          "ru": "Я сплю в пять часов утра; я пью кофе на завтрак; я пью черный кофе снова в одиннадцать часов и снова в течение дня; я пью странные и необычные чаи (с молоком) во время чаепития."
+          "ru": "Я ложусь спать в пять часов утра; Я пью кофе на завтрак; Я пью черный кофе снова в одиннадцать часов и еще раз в течение дня; Я пью странные и необычные чаи (с молоком) во время чаепития."
         },
         {
           "en": "I knew a Polish Jew who had a strong Yiddish-Irish accent.",
-          "ru": "Я знал польского еврея, который имел сильный идиш-ирландский акцент."
+          "ru": "Я знал польского еврея, у которого был сильный идиш-ирландский акцент."
         },
         {
           "en": "People thought he was very interesting.",
@@ -480,11 +632,11 @@
         },
         {
           "en": "I have these funny foreign ways . . . and my poor wife (who was the easiest way to show that you have a good accent (or no one a good Englishwoman) now has them too, I'm sorry to say. foreign accent) is to hold a pipe or cigar in your mouth, to speak through your teeth and finish all your sentences with the question: 'isn't it?'",
-          "ru": "У меня есть эти забавные иностранные привычки... и моя бедная жена (которая была самым простым способом показать, что у вас хороший акцент (или никто не была настоящей англичанкой) теперь тоже ими обладает, мне жаль говорить. иностранный акцент) - это держать трубку или сигару во рту, говорить сквозь зубы и заканчивать все ваши предложения вопросом: 'не так ли?'"
+          "ru": "У меня есть эти забавные иностранные манеры. . . а моя бедная жена (которой проще всего было показать, что у тебя хороший акцент (или ни у одной хорошей англичанки) теперь он тоже, к сожалению, нет, иностранный акцент) - это держать во рту трубку или сигару, говорить сквозь зубы и заканчивать все предложения вопросом: \"не так ли?\""
         },
         {
           "en": "People will not understand you, but they will",
-          "ru": "Люди вас не поймут, но они будут"
+          "ru": "Люди вас не поймут, но поймут"
         }
       ]
     },
@@ -493,11 +645,11 @@
       "sentences": [
         {
           "en": "tl¡ink that you probably speakvery good English.",
-          "ru": "Он думает, что вы, вероятно, хорошо говорите по-английски."
+          "ru": "Я думаю, что вы, вероятно, очень хорошо говорите по-английски."
         },
         {
           "en": "European men and women have sex lives; English men and wonten have hot-water bottles.",
-          "ru": "Европейские мужчины и женщины имеют сексуальную жизнь; английские мужчины и женщины имеют горячие водогрейные бутылки."
+          "ru": "Европейские мужчины и женщины ведут половую жизнь; Английские мужчины часто имеют грелки."
         }
       ]
     },
@@ -505,32 +657,52 @@
       "title": "Chapter              8       The        Language",
       "sentences": [
         {
-          "en": "But the Oxford accent hurts your throat igent'.These are nice adjectivesbut the dictionaries are all a and is hard to use all the time. out of date.A modern Englishman usesthe word 'clever' to Sometimes you can forget to use it, speak with your foreign 'possibly a bit dishonest,un-English, un-Scottish,un-Welsh'. accent and then where are you? People will laugh at you. The In England it is bad manners to be clever or proud of your best way to look clever is to use long words, of course.These lligence. Perhaps you know that two and two make four, but words are often old Latin and Greek words, which the English must never say that two and two make four. language has taken in. Many foreigners have learned Latin and Greek in school and rhey find that (a) it is much easier ro learn . He usesf ew words but he savsa lot with them.A European. these words than the much shorter English words; (b) these words are usually very long and make you seem very intelligent (Jtrecht,where a war ended on the 11t h April, 1713.The river there is like the Guadalquivir in the Sierra de Cazorla and is all kilometres long.",
-          "ru": "Но оксфордский акцент раздражает горло. Это хорошие прилагательные, но словари устарели. Современный англичанин использует слово 'clever' для того, чтобы говорить с иностранным акцентом, а потом где ты? Люди будут над тобой смеяться. В Англии плохое воспитание быть умным или гордиться своим интеллектом. Возможно, вы знаете, что дважды два равняется четырем, но никогда не говорите, что дважды два равняется четырем. Англичанин стеснительный и тихий. Он не показывает, что он умный. Он использует мало слов, но много говорит с ними. Например, смотрит на красивое место и говорит: 'Это место похоже на Гуадалквивир в Сьерра де Казорла и протянулось на километры.'"
+          "en": "But the Oxford accent hurts your throat igent'.These are nice adjectivesbut the dictionaries are all a and is hard to use all the time. out of date.A modern Englishman usesthe word 'clever' to Sometimes you can forget to use it, speak with your foreign 'possibly a bit dishonest,un-English, un-Scottish,un-Welsh'. accent and then where are you?",
+          "ru": "Но оксфордский акцент очень болит в горле». Это хорошие прилагательные, но словари все такие, и ими трудно постоянно пользоваться. устарело. Современный англичанин использует слово «умный», чтобы иногда вы можете забыть его использовать, говоря со своим иностранцем «возможно, немного нечестно, не по-английски, не по-шотландски, не по-валлийски». акцент, а где ты?"
+        },
+        {
+          "en": "People will laugh at you.",
+          "ru": "Люди будут смеяться над вами."
+        },
+        {
+          "en": "The In England it is bad manners to be clever or proud of your best way to look clever is to use long words, of course.These lligence.",
+          "ru": "В Англии быть умным — дурной тон, а лучший способ выглядеть умным — это, конечно, использовать длинные слова."
+        },
+        {
+          "en": "Perhaps you know that two and two make four, but words are often old Latin and Greek words, which the English must never say that two and two make four. language has taken in.",
+          "ru": "Возможно, вы знаете, что дважды два равно четырем, но слова часто представляют собой старые латинские и греческие слова, о которых англичане никогда не должны говорить, что дважды два равно четырем. язык прижился."
+        },
+        {
+          "en": "Many foreigners have learned Latin and Greek in school and rhey find that (a) it is much easier ro learn .",
+          "ru": "Многие иностранцы изучали латынь и греческий язык в школе и обнаружили, что (а) учиться гораздо легче."
+        },
+        {
+          "en": "He usesf ew words but he savsa lot with them.A European. these words than the much shorter English words; (b) these words are usually very long and make you seem very intelligent (Jtrecht,where a war ended on the 11t h April, 1713.The river there is like the Guadalquivir in the Sierra de Cazorla and is all kilometres long.",
+          "ru": "Он использует мало слов, но много их использует. Европеец. эти слова, чем гораздо более короткие английские слова; (б) эти слова обычно очень длинные и заставляют вас казаться очень умным (Трехт, где война закончилась 11 апреля 1713 года. Река там похожа на Гвадалквивир в Сьерра-де-Касорла и имеет длину несколько километров."
         },
         {
           "en": "It runs south-west to the Atlantic Ocean.",
-          "ru": "Он течёт на юго-запад к Атлантическому океану."
+          "ru": "Он проходит на юго-запад к Атлантическому океану."
         },
         {
           "en": "When you know all the long words, remember to learn some short ones, too.",
-          "ru": "Когда вы знаете все длинные слова, запомните и некоторые короткие."
+          "ru": "Когда вы выучите все длинные слова, не забудьте выучить и несколько коротких."
         },
         {
           "en": "You cannot speak like this in England.",
-          "ru": "В Англии так говорить нельзя."
+          "ru": "В Англии нельзя так говорить."
         },
         {
           "en": "An Englishman looks at the same place.",
-          "ru": "Англичанин смотрит на одно и то же место."
+          "ru": "Англичанин смотрит туда же."
         },
         {
           "en": "He is silent for two or three hours and then he says, 'It's pretty, isn't it?'",
-          "ru": "Он молчит два или три часа, а потом говорит: «Красиво, правда?»"
+          "ru": "Он молчит часа два-три, а потом говорит: «Красиво, не правда ли?»"
         },
         {
           "en": "Do not forget that it is much easier to write in English than to speak English, because you can write without a foreign accent.",
-          "ru": "Не забудьте, что писать по-английски гораздо легче, чем говорить, потому что вы можете писать без иностранного акцента."
+          "ru": "Не забывайте, что писать по-английски гораздо проще, чем говорить по-английски, ведь писать можно без иностранного акцента."
         },
         {
           "en": "The capital city of Romania, Hungary or Bulgaria is ...",
@@ -538,15 +710,15 @@
         },
         {
           "en": "On a bus or in the street it is better to speak quietly in good German than to shout loudly in bad English.",
-          "ru": "В автобусе или на улице лучше говорить тихо по-немецки, чем кричать по-английски."
+          "ru": "В автобусе или на улице лучше тихо говорить на хорошем немецком, чем громко кричать на плохом английском."
         },
         {
           "en": "Anyway, all this language business is not easy.",
-          "ru": "В любом случае, все эти языковые дела нелегки."
+          "ru": "В любом случае, весь этот языковой бизнес непрост."
         },
         {
           "en": "After eight years in this country, a very kind woman told me the other day, 'You speak with a very good accent, but without any English.'",
-          "ru": "Через восемь лет в этой стране очень добрая женщина сказала мне на днях: «Вы говорите с очень хорошим акцентом, но без английского»"
+          "ru": "После восьми лет, проведенных в этой стране, очень добрая женщина сказала мне на днях: «Вы говорите с очень хорошим акцентом, но без всякого английского»."
         }
       ]
     },
@@ -554,28 +726,52 @@
       "title": "Chapter 11                  FIow        to    Comprotnise",
       "sentences": [
         {
-          "en": "the British, compromise is very important. Compromise means you bring together everything that is bad. For example, English agree to go to a party but then do not speak to anyone. ln an English house you can see that the English compromise. all right for their houses to have walls and a roof, but they be as cold inside as the garden outside. It is all right to have in an English home, but if you sit in front of it, your face is but your back is cold. It is a compromise; it answers the n of how to burn and catch a cold at the same time. It is easyt o be rude in Europe.Youjust shout and call f n an English pub, you can have a drink at five minutes after six peopleanímal names. you cannot have a drink at five minutes beforesix.This is a t7 compromise. To drink too much between three o'clock and six ildish becausethey played football and children's games when o'clock in the afternoon, you must stay at home. y were not fighting.",
-          "ru": "Для британцев очень важен компромисс. Компромисс означает, что вы объединяете все плохое. Например, англичане соглашаются пойти на вечеринку, но потом не разговаривают ни с кем. В английском доме можно увидеть, что англичане компромиссны. Хорошо, чтобы их дома имели стены и крышу, но внутри они такие же холодные, как и сад снаружи. Хорошо иметь в английском доме камин, но если вы сидите перед ним, ваше лицо теплое, но спина холодная. Это компромисс; он отвечает на вопрос, как одновременно греться и простудиться. В Европе легко быть грубым. Вы просто кричите и оскорбляете. В английском пабе вы можете выпить в пять минут после шести, но не раньше. Это компромисс. Если вы слишком много выпиваете между тремя часами и шестью часами пополудни, вам нужно остаться дома, потому что дети играли в футбол и детские игры, когда они не дрались."
+          "en": "the British, compromise is very important.",
+          "ru": "Британцы, компромисс очень важен."
+        },
+        {
+          "en": "Compromise means you bring together everything that is bad.",
+          "ru": "Компромисс означает, что вы объединяете все плохое."
+        },
+        {
+          "en": "For example, English agree to go to a party but then do not speak to anyone. ln an English house you can see that the English compromise. all right for their houses to have walls and a roof, but they be as cold inside as the garden outside.",
+          "ru": "Например, англичане соглашаются пойти на вечеринку, но потом ни с кем не разговаривают. В английском доме вы можете увидеть, что английский компромисс. хорошо, что их дома имеют стены и крышу, но внутри они так же холодны, как и в саду снаружи."
+        },
+        {
+          "en": "It is all right to have in an English home, but if you sit in front of it, your face is but your back is cold.",
+          "ru": "Это нормально иметь в английском доме, но если вы сядете перед ним, ваше лицо будет холодным, но спина будет холодной."
+        },
+        {
+          "en": "It is a compromise; it answers the n of how to burn and catch a cold at the same time.",
+          "ru": "Это компромисс; это отвечает на вопрос, как обгореть и простудиться одновременно."
+        },
+        {
+          "en": "It is easyt o be rude in Europe.Youjust shout and call f n an English pub, you can have a drink at five minutes after six peopleanímal names. you cannot have a drink at five minutes beforesix.This is a t7 compromise.",
+          "ru": "В Европе легко быть грубым. Просто кричишь и звонишь в английский паб, и через пять минут после шести человек, называющих имена животных, можно выпить. нельзя пить за пять минут до шести. Это компромисс Т7."
+        },
+        {
+          "en": "To drink too much between three o'clock and six ildish becausethey played football and children's games when o'clock in the afternoon, you must stay at home. y were not fighting.",
+          "ru": "Чтобы выпить слишком много между тремя и шестью часами дня, потому что они играли в футбол и детские игры во второй половине дня, вы должны оставаться дома. вы не дрались."
         },
         {
           "en": "The English language is a compromise between sensible, easy words and words which nobody understands.",
-          "ru": "Английский язык — компромисс между понятными, лёгкими словами и словами, которые никто не понимает."
+          "ru": "Английский язык — это компромисс между разумными, простыми словами и словами, которые никто не понимает."
         },
         {
           "en": "A visit to the cinema is a compromise: you must queue uncomfortably for three hours to get inside the cinema so that you can be comfortable for one hour during the film.",
-          "ru": "Посещение кинотеатра — компромисс: вам приходится стоять в очереди неуютно в течение трёх часов, чтобы попасть внутрь кинотеатра, чтобы потом быть комфортно в течение одного часа во время фильма."
+          "ru": "Посещение кинотеатра — это компромисс: чтобы попасть в кинотеатр, вам придется стоять в неудобной очереди в течение трех часов, чтобы вам было комфортно в течение часа во время фильма."
         },
         {
           "en": "English weather is a compromise between rain and snow.",
-          "ru": "Английская погода — компромисс между дождём и снегом."
+          "ru": "Английская погода – это компромисс между дождем и снегом."
         },
         {
           "en": "In fact, almost everything about life in England is a compromise.",
-          "ru": "Фактически, почти всё в жизни в Англии — компромисс."
+          "ru": "На самом деле, почти все в жизни в Англии — это компромисс."
         },
         {
           "en": "Why do grown-up people want to hit a little ball into a small hole?",
-          "ru": "Почему взрослые люди хотят бить маленький мяч в маленькую дырку?"
+          "ru": "Почему взрослым людям хочется забить маленький мячик в маленькую лунку?"
         },
         {
           "en": "(This is a very popular sport in England.)",
@@ -583,11 +779,11 @@
         },
         {
           "en": "Why are the great men in government who saved England in the war only called 'quite good men'?",
-          "ru": "Почему великие люди в правительстве, которые спасли Англию во время войны, называют только «довольно хорошими»?"
+          "ru": "Почему великих людей в правительстве, которые спасли Англию в войне, называют только «вполне хорошими людьми»?"
         },
         {
           "en": "Foreigners want to know: why do English...",
-          "ru": "Иностранцы хотят знать: почему англичане…"
+          "ru": "Иностранцы хотят знать: почему англичане..."
         }
       ]
     },
@@ -596,19 +792,19 @@
       "sentences": [
         {
           "en": "Ie sing when nobody is in the room?",
-          "ru": "Я пою, когда никого нет в комнате?"
+          "ru": "Т.е. петь, когда в комнате никого нет?"
         },
         {
           "en": "If somebody ls in the , the English will stay silent for months.",
-          "ru": "Если кто-то есть, англичане будут молчать месяцами."
+          "ru": "Если кто-то окажется в России, англичане будут молчать месяцами."
         },
         {
           "en": "If you want to be really and truly British, you must become a hypocrite.",
-          "ru": "Если вы хотите быть настоящим британцем, вам нужно стать лицемером."
+          "ru": "Если вы хотите быть по-настоящему британцем, вы должны стать лицемером."
         },
         {
           "en": "Now, how do you become a hypocrite?",
-          "ru": "А как же стать лицемером?"
+          "ru": "Как же стать лицемером?"
         }
       ]
     },
@@ -617,43 +813,43 @@
       "sentences": [
         {
           "en": "As some people say an example explains things best, I'll try this way.",
-          "ru": "Как говорят некоторые, пример лучше всего объясняет вещи, поэтому я попробую так."
+          "ru": "Поскольку некоторые люди говорят, что пример лучше всего объясняет вещи, я попробую следующим образом."
         },
         {
           "en": "England, people do not often get excited.",
-          "ru": "В Англии люди не часто возбуждаются."
+          "ru": "Англия, люди не часто волнуются."
         },
         {
           "en": "They do not enjoy things but they love to queue.",
-          "ru": "Они не наслаждаются вещами, но они любят стоять в очереди."
+          "ru": "Им не нравятся вещи, но они любят стоять в очереди."
         },
         {
           "en": "In Europe, if people are waiting at a bus-stop they look bored.",
-          "ru": "В Европе, если люди ждут автобуса на остановке, они выглядят уставшими."
+          "ru": "В Европе, если люди ждут на автобусной остановке, они выглядят скучающими."
         },
         {
           "en": "When the bus arrives they light to get on it.",
-          "ru": "Когда автобус прибывает, они торопятся сесть в него."
+          "ru": "Когда подъезжает автобус, они загораются, чтобы сесть в него."
         },
         {
           "en": "Most of them leave on the bus and some are very lucky and leave in an accident.",
-          "ru": "Большинство из них выходят из автобуса, и некоторые очень везучие выходят в результате аварии."
+          "ru": "Большинство из них уезжают на автобусе, а некоторым очень повезло, и они попадают в аварию."
         },
         {
           "en": "One Englishman waits at a bus-stop and, even if there no other people there, he starts a queue.",
-          "ru": "Один англичанин ждет на остановке автобуса, и даже если там нет других людей, он начинает стоять в очереди."
+          "ru": "Один англичанин ждет на остановке и, даже если там нет других людей, выстраивает очередь."
         },
         {
           "en": "The biggest and best queues are in front of cinemas.",
-          "ru": "Самые большие и лучшие очереди стоят перед кинотеатрами."
+          "ru": "Самые большие и лучшие очереди перед кинотеатрами."
         },
         {
           "en": "These queues have large cards that say: Queue here for 4s 6d; Queue for 9s 3d; Queue here for 16s Bd.",
-          "ru": "Эти очереди имеют большие таблички, на которых написано: «Очередь здесь за 4с 6д; Очередь за 9с 3д; Очередь здесь за 16с Bd»."
+          "ru": "В этих очередях есть большие карточки с надписью: Очередь здесь на 4 секунды 6 дней; Очередь на 9с 3д; Очередь здесь на 16s Bd."
         },
         {
           "en": "Nobody goes to a cinema if it does not have cards telling customers to queue.",
-          "ru": "Никто не идет в кинотеатр, если у него нет табличек, которые говорят клиентам, где стоять в очереди."
+          "ru": "Никто не пойдет в кинотеатр, если там нет карточек, предписывающих посетителям стоять в очереди."
         }
       ]
     },
@@ -662,11 +858,11 @@
       "sentences": [
         {
           "en": "At weekends, an Englishman queues up at the bus-stop, travels to Richmond, queues up for a boat, then queues up for tea.",
-          "ru": "В выходные англичанин стоит в очереди на автобусной остановке, едет в Ричмонд, стоит в очереди за лодкой, а потом в очереди за чаем."
+          "ru": "По выходным англичанин стоит в очереди на автобусной остановке, едет в Ричмонд, стоит в очереди за лодкой, затем за чаем."
         },
         {
           "en": "It is important to learn to enjoy small pleasures because that is terribly English.",
-          "ru": "Важно научиться получать удовольствие от маленьких радостей, потому что это очень английски."
+          "ru": "Важно научиться получать удовольствие от маленьких радостей, потому что это ужасно по-английски."
         },
         {
           "en": "All serious Englishmen play cricket and other games.",
@@ -674,19 +870,19 @@
         },
         {
           "en": "During the war, the French thought the English were very serious.",
-          "ru": "Во время войны французы считали англичан очень серьезными."
+          "ru": "Во время войны французы думали, что англичане настроены очень серьёзно."
         },
         {
           "en": "He has a very good time.",
-          "ru": "Ему очень хорошо."
+          "ru": "Он очень хорошо проводит время."
         },
         {
           "en": "Many English families spend pleasant evenings at home just by themselves for a few hours.",
-          "ru": "Многие английские семьи проводят приятные вечера дома, просто одни, в течение нескольких часов."
+          "ru": "Многие английские семьи проводят приятные вечера дома в одиночестве на несколько часов."
         },
         {
           "en": "The parents are very sad when the children leave them and queue up to go to bed.",
-          "ru": "Родители очень грустят, когда дети уходят от них и встают в очередь, чтобы идти спать."
+          "ru": "Родители очень расстраиваются, когда дети покидают их и выстраиваются в очередь, чтобы лечь спать."
         }
       ]
     },
@@ -695,7 +891,7 @@
       "sentences": [
         {
           "en": "If you go for a walk with a friend in England, don't say a single word for hours; if you go for a walk with your dog, talk to it all the time.",
-          "ru": "Если вы идете гулять с другом в Англии, не говорите ни слова в течение нескольких часов; если вы идете гулять с собакой, разговаривайте с ней всё время."
+          "ru": "Если вы идете на прогулку с другом в Англии, не говорите ни единого слова в течение нескольких часов; Если вы идете на прогулку с собакой, постоянно разговаривайте с ней."
         }
       ]
     },
@@ -704,67 +900,55 @@
       "sentences": [
         {
           "en": "Bloomsbury intellectuals do not want to look like each other so they all wear the same clothes: brown trousers, yellow shirt, green and blue jacket.",
-          "ru": "Интеллектуалы из Блумсбери не хотят выглядеть одинаково, поэтому все они носят одинаковую одежду: коричневые брюки, желтую рубашку, зеленую и синюю куртку."
+          "ru": "Интеллектуалы Блумсбери не хотят быть похожими друг на друга, поэтому все носят одну и ту же одежду: коричневые брюки, желтую рубашку, зелено-синюю куртку."
         },
         {
           "en": "They also like purple shoes.",
-          "ru": "Они также любят фиолетовые туфли."
+          "ru": "Еще им нравится фиолетовая обувь."
         },
         {
           "en": "They choose these clothes very carefully to show that they do not think clothes are important.",
-          "ru": "Они очень тщательно выбирают свою одежду, чтобы показать, что они не считают одежду важной."
+          "ru": "Они очень тщательно выбирают эту одежду, чтобы показать, что они не считают ее важной."
         },
         {
           "en": "It is terribly important that the B'I' always has a three-day beard because shaving is only for ordinary people.",
-          "ru": "Для B'I' очень важно всегда иметь трехдневную бороду, потому что бриться - это только для обычных людей."
+          "ru": "Чрезвычайно важно, чтобы у Б'И всегда была трехдневная борода, потому что бриться могут только обычные люди."
         },
         {
           "en": "(Some B'I's think thinking is only for ordinary people, too.)",
-          "ru": "(Некоторые B'I' считают, что мышление - это тоже только для обычных людей.)"
+          "ru": "(Некоторые Б'И думают, что мышление тоже доступно только обычным людям.)"
         },
         {
           "en": "At first it is quite difficult to shave a four-day beard so that it looks like a three-day beard, but with practice, a B.I. can always have a perfect three-day beard.",
-          "ru": "Сначала довольно трудно бриться на четырехдневную бороду, чтобы она выглядела как трехдневная, но с практикой B'I может всегда иметь идеальную трехдневную бороду."
+          "ru": "Поначалу сбрить четырехдневную бороду так, чтобы она выглядела как трехдневная, довольно сложно, но с практикой Б.И. всегда можно иметь идеальную трехдневную бороду."
         },
         {
           "en": "To be a Bloomsbury Intellectual you must be rude, because you have to show day and night that the silly little rules of the country are not meant for you.",
-          "ru": "Чтобы быть интеллектуалом из Блумсбери, вы должны быть грубым, потому что вы должны показывать день и ночь, что глупые маленькие правила страны не для вас."
+          "ru": "Чтобы быть интеллектуалом из Блумсбери, вы должны быть грубыми, потому что вам придется день и ночь доказывать, что глупые правила страны не предназначены для вас."
         },
         {
           "en": "If you find it is too difficult to stop being polite, to stop saying 'Hello', and 'How do you do?', then go to a Bloomsbury school for bad manners.",
-          "ru": "Если вы обнаружите, что слишком трудно перестать быть вежливым, перестать говорить «Здравствуйте» и «Как дела?», тогда идите в школу Блумсбери с плохими манерами."
+          "ru": "Если вы обнаружите, что слишком сложно перестать быть вежливым, перестать говорить «Привет» и «Как дела?», тогда идите в школу Блумсбери за плохие манеры."
         },
         {
           "en": "There you can learn to be rude.",
-          "ru": "Там вы можете научиться быть грубым."
+          "ru": "Там можно научиться грубить."
         },
         {
           "en": "After two weeks, you will not feel bad if, on purpose, you stand on the foot of somebody you do not like as you get on the bus.",
-          "ru": "Через две недели вы не будете чувствовать себя плохо, если нарочно встанете на ногу кому-то, кого не любите, когда садитесь на автобус."
+          "ru": "Через две недели вы не почувствуете себя плохо, если, садясь в автобус, намеренно встанете на ногу тому, кто вам не нравится."
         },
         {
-          "en": "The first thing a British film-maker wants to do is to teach how to make good films.",
-          "ru": "Первое, что хочет сделать британский кинорежиссер, - это научить, как снимать хорошие фильмы."
-        },
-        {
-          "en": "To do this you must not try to make films about American subjects.",
-          "ru": "Для этого вам не следует пытаться снимать фильмы на американские темы."
-        },
-        {
-          "en": "Here is the subject for an American film.",
-          "ru": "Вот тема для американского фильма."
+          "en": "The first thing a British film-maker wants to do is to teach how to make good films.To do this you must not try to make films about American subjects.Here is the subject for an American film.",
+          "ru": "Первое, что хочет сделать британский режиссер, — это научить снимать хорошие фильмы. Для этого не нужно пытаться снимать фильмы на американскую тематику. Вот тема для американского фильма."
         },
         {
           "en": "Do not use it.",
-          "ru": "Не используйте ее."
+          "ru": "Не используйте его."
         },
         {
-          "en": "A young man from Carthage (Kentucky), who can sing beautifully, goes to town.",
-          "ru": "Молодой человек из Картажа (Кентукки), который прекрасно поет, едет в город."
-        },
-        {
-          "en": "After many difficulties he becomes",
-          "ru": "После многих трудностей он становится"
+          "en": "A young man from Carthage (Kentucky), who can sing beautifully, goes to town.After many difficulties he becomes",
+          "ru": "Молодой человек из Карфагена (Кентукки), который прекрасно поет, едет в город. После многих трудностей он становится"
         }
       ]
     },
@@ -773,7 +957,7 @@
       "sentences": [
         {
           "en": "York's most famous singer.",
-          "ru": "Йоркский самый известный певец."
+          "ru": "Самый известный певец Йорка."
         },
         {
           "en": "At the same time he falls in love with a young girl who works in a local shop.",
@@ -781,27 +965,51 @@
         },
         {
           "en": "She is very beautiful but he knows that she also has the best voice in the city.",
-          "ru": "Она очень красивая, но он знает, что у нее также самый лучший голос в городе."
+          "ru": "Она очень красивая, но он знает, что у нее еще и лучший голос в городе."
         },
         {
           "en": "She helps her lover when she sings a song in his theatre in front of six million people.",
-          "ru": "Она помогает своему возлюбленному, когда поет песню в его театре перед шестью миллионами людей."
+          "ru": "Она помогает своему возлюбленному, когда поет песню в его театре перед шестью миллионами зрителей."
         },
         {
           "en": "The young and very famous singer marries the girl.",
-          "ru": "Молодой и очень знаменитый певец женится на девушке."
+          "ru": "Молодой и очень известный певец женится на девушке."
         },
         {
-          "en": "He takes photographs of the bottom of their Get and - your trousers'tres and shirts - are the most important things in the tops of their heads.Everybody is happy with this new way of your life.Always be drunk after 6.30 p.m. is very clever. making films and thinks that the film-maker English film-makers are different. They know that not all the * Mayfair is part of London where very rich people live.A playboy is a man _ people who watch fi.lms are stupid and some of them can enjoy intelligent films. zz Here are some important rules you must remember if you want to make a really and truly British film: 1 The famous writer, Mr Noel Coward, saysthat he met a r.rran who once saw a Cockney. Cockneys are people who were born in the east of London.They cannot speak good English and they cannot say the letter'h', but they are kind and have big hearts. Now all good people in films are Cockneys and every British film must have a Cockney. 2 Nothing is too good for a British film-maker - he must have the best.I have heard of a man (I do not know if this story is true, but it shows how British film-makers work) who made a film about Égypt. He built a sphinx in England. He sailed to Egypt (where there is a real sphinx) and he took his own sphinx.",
-          "ru": "Он фотографирует низ их Get и - ваши брюки и рубашки - самые важные вещи в верхней части их головы.Все довольны этим новым образом жизни. Всегда быть пьяным после 6.30 вечера очень умно. снимать фильмы и считает, что режиссер английские режиссеры разные. Они знают, что не все люди, которые смотрят фильмы, глупые, и некоторые из них могут наслаждаться умными фильмами. zz Вот несколько важных правил, которые вы должны запомнить, если хотите снять настоящий британский фильм: 1 Известный писатель, мистер Ноэль Ковард, говорит, что он встретил человека, который когда-то видел кокни. Кокни - это люди, родившиеся на востоке Лондона. Они не могут говорить по-английски и не могут произнести букву 'h', но они добрые и имеют большие сердца. Теперь все хорошие люди в фильмах - кокни, и в каждом британском фильме должен быть кокни. 2 Ничего лучшего для британского режиссера не бывает - у него должно быть лучшее. Я слышал историю о человеке (я не знаю, правда это или нет, но это показывает, как работают британские режиссеры), который снял фильм о Египте. Он построил сфинкса в Англии. Он отправился в Египет (где есть настоящий сфинкс) и взял свой собственный сфинкс."
+          "en": "He takes photographs of the bottom of their Get and - your trousers'tres and shirts - are the most important things in the tops of their heads.Everybody is happy with this new way of your life.Always be drunk after 6.30 p.m. is very clever. making films and thinks that the film-maker English film-makers are different.",
+          "ru": "Он фотографирует нижнюю часть их тела, а ваши брюки, брюки и рубашки - самое главное в их головах. Все довольны таким новым образом жизни. Всегда будьте пьяны после 18:30. очень умный. снимает фильмы и думает, что режиссёры Английские режиссёры разные."
+        },
+        {
+          "en": "They know that not all the * Mayfair is part of London where very rich people live.A playboy is a man _ people who watch fi.lms are stupid and some of them can enjoy intelligent films. zz Here are some important rules you must remember if you want to make a really and truly British film: 1 The famous writer, Mr Noel Coward, saysthat he met a r.rran who once saw a Cockney.",
+          "ru": "Они знают, что не весь Мэйфэр — это часть Лондона, где живут очень богатые люди. Плейбой — это мужчина. Люди, которые смотрят фильмы, глупы, и некоторые из них могут наслаждаться интеллектуальными фильмами. zz Вот несколько важных правил, которые вы должны запомнить, если хотите снять по-настоящему британский фильм: 1. Знаменитый писатель г-н Ноэл Кауард говорит, что он встретил бегуна, который однажды видел кокни."
+        },
+        {
+          "en": "Cockneys are people who were born in the east of London.They cannot speak good English and they cannot say the letter'h', but they are kind and have big hearts.",
+          "ru": "Кокни — это люди, родившиеся на востоке Лондона. Они не умеют хорошо говорить по-английски и не могут произнести букву «h», но они добры и имеют большое сердце."
+        },
+        {
+          "en": "Now all good people in films are Cockneys and every British film must have a Cockney.",
+          "ru": "Теперь все хорошие люди в кино — кокни, и в каждом британском фильме должен быть кокни."
+        },
+        {
+          "en": "2 Nothing is too good for a British film-maker - he must have the best.I have heard of a man (I do not know if this story is true, but it shows how British film-makers work) who made a film about Égypt.",
+          "ru": "2 Для британского режиссера нет ничего слишком хорошего – у него должно быть все самое лучшее. Я слышал о человеке (не знаю, правдива ли эта история, но она показывает, как работают британские кинематографисты), который снял фильм о Египте."
+        },
+        {
+          "en": "He built a sphinx in England.",
+          "ru": "Он построил сфинкса в Англии."
+        },
+        {
+          "en": "He sailed to Egypt (where there is a real sphinx) and he took his own sphinx.",
+          "ru": "Он отплыл в Египет (где есть настоящий сфинкс) и забрал своего сфинкса."
         },
         {
           "en": "He was quite right to do this, because the Egyptian sphinx is very old and great film-makers do not use anything old.",
-          "ru": "Он был совершенно прав, сделав это, потому что египетская сфинкс очень старая, и великие кинорежиссеры не используют ничего старого."
+          "ru": "Он был совершенно прав, ведь египетский сфинкс очень старый, а великие кинематографисты не используют ничего старого."
         },
         {
           "en": "Secondly, the old sphinx is good enough for the Egyptians but the Egyptians are foreigners; British film-makers need something better.",
-          "ru": "Во-вторых, старая сфинкс достаточно хороша для египтян, но египтяне - иностранцы; британским кинорежиссерам нужна что-то лучшее."
+          "ru": "Во-вторых, старый сфинкс достаточно хорош для египтян, но египтяне — иностранцы; Британским кинематографистам нужно что-то лучшее."
         },
         {
           "en": "To make a good film, change the story and the people a little.",
@@ -809,99 +1017,99 @@
         },
         {
           "en": "Make Peter Pan (a famous children's story) into a murder story.",
-          "ru": "Переделайте «Питера Пэна» (известную детскую историю) в историю убийства."
+          "ru": "Превратите Питера Пэна (известную детскую сказку) в историю об убийстве."
         },
         {
           "en": "Make the Concise Oxford Dictionary into a funny film and sing all the words!",
-          "ru": "Переделайте «Краткий Оксфордский словарь» в забавный фильм и спойте все слова!"
+          "ru": "Превратите «Краткий Оксфордский словарь» в забавный фильм и пропойте все слова!"
         },
         {
           "en": "It is the same to drive a car in England as any other country.",
-          "ru": "Водить машину в Англии так же, как и в любой другой стране."
+          "ru": "В Англии водить машину то же самое, что и в любой другой стране."
         },
         {
           "en": "To change a car wheel in the wind and rain is as pleasant outside a London pub as outside Rio de Janeiro.",
-          "ru": "Менять колесо автомобиля в ветре и дожде так же приятно у лондонского паба, как и у паба в Рио-де-Жанейро."
+          "ru": "Менять колесо автомобиля в ветер и дождь за пределами лондонского паба так же приятно, как и за пределами Рио-де-Жанейро."
         },
         {
           "en": "It is no more funny to try to start your car in Moscow than in Manchester.",
-          "ru": "Не более смешно пытаться завести свой автомобиль в Москве, чем в Манчестере."
+          "ru": "Пытаться завести машину в Москве не смешнее, чем в Манчестере."
         },
         {
           "en": "If your car stops moving anywhere - in Sydney or in Edinburgh - you will still have to push it.",
-          "ru": "Если ваш автомобиль остановится где-нибудь - в Сиднее или в Эдинбурге - вам все равно придется толкать его."
+          "ru": "Если ваша машина где-нибудь перестанет двигаться — в Сиднее или в Эдинбурге — вам все равно придется ее толкать."
         },
         {
           "en": "The famous writer, Mr. Noel Coward, says that he met a man who saw a Cockney.",
-          "ru": "Известный писатель, мистер Ноэль Ковард, говорит, что он встретил человека, который видел лондонского жителя."
+          "ru": "Знаменитый писатель г-н Ноэль Кауард рассказывает, что встретил человека, который видел кокни."
         },
         {
           "en": "A in large letters on the front (c) you can read the word POLICE and back of these cars.",
-          "ru": "А на большой надпись на передней (c) и задней части этих машин можно прочитать слово «полиция»."
+          "ru": "А спереди (с) большими буквами можно прочитать слово ПОЛИЦИЯ и сзади этих машин."
         },
         {
           "en": "I think England is the only country in the world where you must drive at thirty miles an hour in English towns.",
-          "ru": "Я думаю, Англия - единственная страна в мире, где в городских районах Англии нужно ездить со скоростью тридцать миль в час."
+          "ru": "Я думаю, что Англия — единственная страна в мире, где в английских городах нужно ехать со скоростью тридцать миль в час."
         },
         {
           "en": "The must leave your car lights on when you park your car at night in police watch carefully for drivers who go too fasr.",
-          "ru": "Необходимо оставлять фары включенными, когда вы оставляете машину на ночь. Полиция внимательно следит за водителями, которые едут слишком быстро."
+          "ru": "Когда вы паркуете машину ночью, вы должны оставлять включенными фары, чтобы полиция внимательно следила за водителями, которые едут слишком быстро."
         },
         {
           "en": "The fight a busy streetwith lom of street lights'Then, when you come back against bad drivers is very clever and very English.",
-          "ru": "Борьба на оживленной улице с множеством фонарей. Затем, когда вы возвращаетесь к машине, вы не можете завести ее снова."
+          "ru": "Борьба на оживленной улице с множеством уличных фонарей. Затем, когда вы отыгрываете плохих водителей, это очень умно и очень по-английски."
         },
         {
           "en": "It is difiicult to to the car, you cannot start 1t again' The car will not work; it is dead.",
-          "ru": "Машина не заведется; она мертва."
+          "ru": "Машину трудно завести, нельзя снова завести. Машина не заработает; оно мертво."
         },
         {
-          "en": "But this is wonderful! There are fewer cars on the road and and have very good eyes,y ou will seethese cars.",
-          "ru": "Но это прекрасно! На дорогах меньше машин, и если у вас очень хорошие глаза, вы увидите эти машины."
+          "en": "But this is wonderful!",
+          "ru": "Но это прекрасно!"
         },
         {
-          "en": "Remember: the number of road crashesgoes down'This makes the roads safe!",
-          "ru": "Помните: количество дорожно-транспортных происшествий снижается. Это делает дороги безопасными!"
+          "en": "There are fewer cars on the road and and have very good eyes,y ou will seethese cars.Remember: the number of road crashesgoes down'This makes the roads safe!",
+          "ru": "На дороге меньше машин, и у вас очень хорошие глаза, и вы увидите эти машины. Помните: количество дорожно-транспортных происшествий снижается. Это делает дороги безопасными!"
         },
         {
-          "en": "(a) the police always drive blue cars 3 Only car drivers know the answer to this difficult question: (b) three policemen sit in each car",
-          "ru": "(а) полицейские всегда ездят на синих машинах 3 Только водители знают ответ на этот сложный вопрос: (б) в каждой машине сидят три полицейских."
+          "en": "(a) the police always drive blue cars 3 Only car drivers know the answer to this difficult question: (b) three policemen sit in each car What are taxis for?",
+          "ru": "(а) полиция всегда ездит на синих машинах 3 Только водители автомобилей знают ответ на этот трудный вопрос: (б) в каждой машине сидят по три полицейских Для чего нужны такси?"
         },
         {
-          "en": "What are taxis for? A person who is walking and looking for a taxi knows they are not there to carry passengers' Taxis are on the road to teach good manners to car drivers'",
-          "ru": "Для чего такси? Человек, идущий и ищущий такси, знает, что они не предназначены для перевозки пассажиров. Такси на дороге, чтобы учить водителей хороших манер."
+          "en": "A person who is walking and looking for a taxi knows they are not there to carry passengers' Taxis are on the road to teach good manners to car drivers' They teach us never to be too brave; they make us remember that we do not know what the next minute will bring for us, if we can drive down the road or if a taxi will hit us from the back or the side . . .",
+          "ru": "Человек, который идет пешком и ищет такси, знает, что они здесь не для того, чтобы возить пассажиров. Такси находятся на дороге, чтобы учить водителей автомобилей хорошим манерам. Они учат нас никогда не быть слишком смелыми; они заставляют нас помнить, что мы не знаем, что принесет нам следующая минута, сможем ли мы проехать по дороге или нас ударит такси сзади или сбоку. . ."
         },
         {
-          "en": "They teach us never to be too brave; they make us remember that we do not know what the next minute will bring for us, if we can drive down the road or if a taxi will hit us from the back or the side . . . 4 Car drivers are at war with other people.",
-          "ru": "Они учат нас никогда не быть слишком смелыми; они напоминают нам, что мы не знаем, что принесет нам следующая минута, сможем ли мы проехать по дороге или нас сбивает такси сзади или сбоку... 4 Водители ведут войну с другими людьми."
+          "en": "4 Car drivers are at war with other people' Three cars can park there for half an hour on Sunday morrung betweenTand8a.m.",
+          "ru": "4 Водители автомобилей воюют с другими людьми. Три машины могут припарковаться там на полчаса в воскресенье утром между 8 утра и 8 утра."
         },
         {
-          "en": "Three cars can park there for half an hour on Sunday morrung betweenTand8a.m. It ís no morefunny to try to st6rt your car in Moscowt han ín Manchester.",
-          "ru": "Три машины могут припарковаться там на полчаса в воскресенье с 7 до 8 утра. Не смешно пытаться завести машину в Москве, как и в Манчестере."
+          "en": "It ís no morefunny to try to st6rt your car in Moscowt han ín Manchester.",
+          "ru": "Пытаться завести машину в Москве не смешнее, чем в Манчестере."
         },
         {
           "en": "They are angry - they will have to wait all day for another bus.",
-          "ru": "Они злятся - им придется ждать целый день другой автобус."
+          "ru": "Они злятся – им придется целый день ждать очередной автобус."
         },
         {
           "en": "If you become a bus driver in England, play these three very amusing games.",
-          "ru": "Если ты станешь водителем автобуса в Англии, поиграй в эти три очень забавные игры."
+          "ru": "Если вы станете водителем автобуса в Англии, сыграйте в эти три очень забавные игры."
         },
         {
           "en": "If you stop the bus at a bus-stop, drive away again quickly and suddenly.",
-          "ru": "Если ты остановишь автобус на остановке, быстро и внезапно снова уедь."
+          "ru": "Если вы остановили автобус на остановке, снова быстро и резко уезжайте."
         },
         {
           "en": "If you are lucky, people will try to get on your bus and they will fall off when you drive away.",
-          "ru": "Если повезет, люди попытаются сесть в твой автобус, и они упадут, когда ты уедешь."
+          "ru": "Если вам повезет, люди попытаются сесть в ваш автобус и упадут, когда вы уедете."
         },
         {
           "en": "It is very amusing for the driver to see these people fall off the bus.",
-          "ru": "Водителю очень весело смотреть, как эти люди падают с автобуса."
+          "ru": "Водителю очень забавно видеть, как эти люди выпадают из автобуса."
         },
         {
           "en": "(Sometimes people fall down and get dirty or sometimes they break their leg.",
-          "ru": "(Иногда люди падают и пачкаются или иногда они ломают ногу."
+          "ru": "(Иногда люди падают и пачкаются, а иногда ломают ногу."
         },
         {
           "en": "And they always get angry.",
@@ -909,39 +1117,39 @@
         },
         {
           "en": "Some people are very boring.",
-          "ru": "Некоторые люди очень скучные."
+          "ru": "Некоторым людям очень скучно."
         },
         {
           "en": "They won't laugh at anything.)",
-          "ru": "Они не смеются ни над чем.)"
+          "ru": "Они ни над чем не будут смеяться.)"
         },
         {
           "en": "Drive up to a bus-stop.",
-          "ru": "Подъедь к остановке."
+          "ru": "Подъехать к автобусной остановке."
         },
         {
           "en": "Hide behind a large lorry or another bus.",
-          "ru": "Спрячься за большим грузовиком или другим автобусом."
+          "ru": "Спрячьтесь за большим грузовиком или другим автобусом."
         },
         {
           "en": "Then, when you get to the bus-stop, do not stop but drive away fast.",
-          "ru": "А потом, когда ты подъедешь к остановке, не останавливайся, а быстро уедь."
+          "ru": "Затем, когда доберетесь до автобусной остановки, не останавливайтесь, а быстро уезжайте."
         },
         {
           "en": "It is very amusing to see the faces of the people who",
-          "ru": "Очень весело смотреть на лица людей, которые"
+          "ru": "Очень забавно видеть лица людей, которые"
         },
         {
           "en": "The newspaper offices are all in Fleet Street, the people who make men's clothes are all in Saville Row and the car salesmen are in Great Portland Street.",
-          "ru": "Офисы газет расположены на Флит-стрит, люди, которые шьют мужскую одежду, все на Савилл-роу, а автосалоны — на Грейт Портленд-стрит."
+          "ru": "Все редакции газет находятся на Флит-стрит, все производители мужской одежды — на Сэвилл-Роу, а продавцы автомобилей — на Грейт-Портленд-стрит."
         },
         {
           "en": "Theatres are near Piccadilly Circus and cinemas are in Leicester Square.",
-          "ru": "Театры находятся около Пикадилли-Серклса, а кинотеатры — на Лестер-сквер."
+          "ru": "Театры находятся недалеко от площади Пикадилли, а кинотеатры — на Лестер-сквер."
         },
         {
           "en": "Soon all the fruit and vegetable shops will move to Hornsey Lane, all the butchers to the Mile End Road and all the men's toilets to Bloomsbury.",
-          "ru": "Вскоре все магазины фруктов и овощей переедут на Хорнси-лейн, все мясники — на Мил-Энд-роуд, а все мужские туалеты — на Блумсбери."
+          "ru": "Вскоре все фруктовые и овощные магазины переедут на Хорнси-лейн, все мясники — на Майл-Энд-роуд, а все мужские туалеты — в Блумсбери."
         },
         {
           "en": "Now I want to tell you about how to build an English town.",
@@ -949,47 +1157,47 @@
         },
         {
           "en": "It is very amusing to see the faces of the people who you must understand that an English town is built to make life as difficult as possible for foreigners.",
-          "ru": "Очень забавно наблюдать лица людей, которые должны понять, что английский город построен так, чтобы жизнь для иностранцев была как можно труднее."
+          "ru": "Очень забавно видеть лица людей, которые должны понимать, что английский город построен для того, чтобы максимально усложнить жизнь иностранцам."
         },
         {
           "en": "First of all, never build a straight street.",
-          "ru": "Во-первых, никогда не стройте прямую улицу."
+          "ru": "Прежде всего, никогда не стройте прямую улицу."
         },
         {
           "en": "The English do not like to be able to see two ends of a street.",
-          "ru": "Англичане не любят видеть два конца улицы."
+          "ru": "Англичанам не нравится видеть два конца улицы."
         },
         {
           "en": "Make bends in the streets or just call it a 'street', call it a 'road', 'way', 'park', 'garden', etc. make them S-shaped.",
-          "ru": "Делайте изгибы на улицах или просто называйте ее «улица», «дорога», «проспект», «парк», «сад» и т. д. делайте их в форме буквы «С»."
+          "ru": "Делайте повороты улиц или просто называйте их «улицей», называйте «дорогой», «дорогой», «парком», «садом» и т. д. делайте их S-образными."
         },
         {
           "en": "The letters L, T, V, W, and O also make good shapes for streets.",
-          "ru": "Буквы «L», «T», «V», «W» и «O» также хорошо подходят для улиц."
+          "ru": "Буквы L, T, V, W и O также хорошо подходят для улиц."
         },
         {
           "en": "It would please the Greeks if you built a few A or B-shaped streets.",
-          "ru": "Грекам было бы приятно, если бы вы построили несколько улиц в форме букв «A» или «B»."
+          "ru": "Грекам было бы приятно, если бы вы построили несколько улиц в форме А или Б."
         },
         {
           "en": "Maybe you could build streets like Russian or Chinese letters, too.",
-          "ru": "Может быть, вы могли бы построить улицы, похожие на русские или китайские буквы."
+          "ru": "Может быть, вы тоже могли бы построить улицы, похожие на русские или китайские буквы."
         },
         {
           "en": "(a) Put all the streets with the same name in the same part of town.",
-          "ru": "(a) Поместите все улицы с одинаковым названием в одну часть города."
+          "ru": "а) Поместите все улицы с одинаковым названием в одну и ту же часть города."
         },
         {
           "en": "The town: Belsize Park, Belsize Street, Belsize Gardens,Belsize Way.",
-          "ru": "Город: Белсиз-Парк, Белсиз-стрит, Белсиз-Гарденс, Белсиз-Уэй."
+          "ru": "Город: Белсайз-Парк, Белсайз-стрит, Белсайз-Гарденс, Белсайз-Уэй."
         },
         {
           "en": "British are free people so they are free to build their houses in etc. circles.",
-          "ru": "Британцы - свободные люди, поэтому они свободны строить свои дома в т.д. кругах."
+          "ru": "Британцы — свободные люди, поэтому они могут свободно строить свои дома в и т. д. кругах."
         },
         {
           "en": "(b) Put a number of streets with the same name in different parts of the town.",
-          "ru": "(б) Положите несколько улиц с одинаковым названием в разных частях города."
+          "ru": "(б) Поместите несколько улиц с одинаковым названием в разных частях города."
         },
         {
           "en": "Make sure that nobody can find the houses.",
@@ -997,183 +1205,179 @@
         },
         {
           "en": "European people of the town.",
-          "ru": "Европейцы этого города."
+          "ru": "Европейские жители города."
         },
         {
           "en": "If you have twenty Princes Squares and twenty Warwick Roads, put the numbers 1,3,5,7 on one side of the street and 2,4,6,8 on the other side of the street.",
-          "ru": "Если у вас двадцать Принсес-сквер и двадцать Уорвик-роудс, поставьте номера 1, 3, 5, 7 на одну сторону улицы, а 2, 4, 6, 8 - на другую сторону улицы."
+          "ru": "Если у вас двадцать Принсес-сквер и двадцать Уорик-роуд, поместите цифры 1,3,5,7 на одной стороне улицы и 2,4,6,8 на другой стороне улицы."
         },
         {
           "en": "Nobody will be able to find the right place.",
-          "ru": "Никто не сможет найти правильное место."
+          "ru": "Никто не сможет найти подходящее место."
         },
         {
           "en": "The small numbers always start at one end of the street, then suddenly stop and continue the numbers going back the other way.",
-          "ru": "Малые номера всегда начинаются с одного конца улицы, затем внезапно останавливаются и продолжают номера, идущие в обратном направлении."
+          "ru": "Небольшие числа всегда начинаются с одного конца улицы, затем внезапно останавливаются и продолжают движение в другую сторону."
         },
         {
           "en": "Paint the street name in large letters on a piece of wood.",
-          "ru": "Покрасьте название улицы большими буквами на куске дерева."
+          "ru": "Нарисуйте название улицы большими буквами на куске дерева."
         },
         {
           "en": "Hide this piece of wood carefully.",
-          "ru": "Спрячьте этот кусок дерева аккуратно."
+          "ru": "Тщательно спрячьте этот кусок дерева."
         },
         {
           "en": "Put it very high on the wall or very low behind the flowers in someone's garden, or in a shadow - where people cannot see it.",
-          "ru": "Положите его очень высоко на стене или очень низко за цветами в саду кого-нибудь, или в тени - там, где люди не могут его видеть."
+          "ru": "Поместите его очень высоко на стене или очень низко за цветами в чьем-нибудь саду или в тени, где люди его не увидят."
         },
         {
           "en": "Even better, take the street name to your bank and ask the bank to keep it for you.",
-          "ru": "Еще лучше, возьмите название улицы в банк и попросите банк хранить его для вас."
+          "ru": "Еще лучше, отнесите название улицы в свой банк и попросите банк сохранить его для вас."
         },
         {
           "en": "If you don't, somebody will find out where they are.",
-          "ru": "Если вы этого не сделаете, кто-нибудь узнает, где они находятся."
+          "ru": "Если вы этого не сделаете, кто-нибудь узнает, где они."
         },
         {
           "en": "And you can do more!",
-          "ru": "И вы можете сделать еще больше!"
+          "ru": "И вы можете больше!"
         },
         {
           "en": "Many people do not have numbers on their houses.",
-          "ru": "Многие люди не имеют номеров на своих домах."
+          "ru": "У многих людей на домах нет номеров."
         },
         {
           "en": "You can leave out some numbers and you can continue the numbers in a side street; you can also give the same number to two or three houses.",
-          "ru": "Вы можете пропустить некоторые номера, и вы можете продолжить номера на боковой улице; вы также можете дать один и тот же номер двум или трем домам."
+          "ru": "Вы можете пропустить некоторые цифры и продолжить цифры в переулке; вы также можете дать одно и то же число двум или трем домам."
         },
         {
           "en": "7 To really worry foreigners, make four streets into squares like this (see the picture below).",
-          "ru": "7 Чтобы действительно беспокоить иностранцев, сделайте четыре улицы в виде квадратов, как это (см. рисунок ниже)."
+          "ru": "7 Чтобы по-настоящему обеспокоить иностранцев, превратите четыре улицы в такие квадраты (см. картинку ниже)."
         },
         {
           "en": "It is possible to build their houses; instead they give their houses names.",
-          "ru": "Можно строить их дома; вместо этого они дают своим домам имена."
+          "ru": "Можно построить свои дома; вместо этого они дают своим домам имена."
         },
         {
           "en": "It is very amusing to go to a street with two different names - one name for each side of it!",
-          "ru": "Очень забавно идти по улице с двумя разными именами - одно имя для каждой стороны!"
+          "ru": "Очень забавно выйти на улицу с двумя разными названиями – по одному на каждую сторону!"
         },
         {
           "en": "Or you can visit a house called 'The House' and find that there are three apple trees in the garden.",
-          "ru": "Или вы можете посетить дом, названный «Дом», и обнаружить, что в саду растут три яблони."
+          "ru": "Или вы можете посетить дом под названием «Дом» и обнаружить, что в саду растут три яблони."
         },
         {
           "en": "If the road bends, give a different name to the second part of it but, if it bends a lot so it is really two different streets, you can keep the same name.",
-          "ru": "Если дорога изгибается, дайте второму ее участку другое имя, но если она сильно изгибается, становясь фактически двумя разными улицами, вы можете оставить то же имя."
+          "ru": "Если дорога изгибается, дайте второй ее части другое название, но если она сильно изгибается и на самом деле это две разные улицы, вы можете оставить то же имя."
         },
         {
           "en": "If the street is long and straight, give it many different names (High Holborn, New Oxford Street, Oxford Street, Bayswater Road, Notting Hill Gate, Holland Park, etc.).",
-          "ru": "Если улица длинная и прямая, дайте ей много разных имен (Хай-Холборн, Нью-Оксфорд-стрит, Оксфорд-стрит, Бейсвутер-роуд, Ноттинг-Хилл-гейт, Холланд-парк и т. д.)."
+          "ru": "Если улица длинная и прямая, дайте ей много разных названий (Хай-Холборн, Нью-Оксфорд-стрит, Оксфорд-стрит, Бэйсуотер-роуд, Ноттинг-Хилл-Гейт, Холланд-Парк и т. д.)."
         },
         {
           "en": "Some clever foreigners will find the street that they want, so they will not ask too many questions or they have terrible hard for them.",
-          "ru": "Некоторые умные иностранцы найдут нужную им улицу, поэтому они не будут задавать слишком много вопросов или у них будут ужасные трудности."
+          "ru": "Некоторые умные иностранцы найдут ту улицу, которую хотят, поэтому не будут задавать слишком много вопросов, иначе им будет очень тяжело."
         },
         {
           "en": "English Civil Servants are very different from European Civil Servants.",
-          "ru": "Английские гражданские служащие очень отличаются от европейских."
+          "ru": "Английские государственные служащие сильно отличаются от европейских государственных служащих."
         },
         {
           "en": "In Europe (but not in Scandinavian countries), Civil Servants seem to think that they are soldiers.",
-          "ru": "В Европе (но не в скандинавских странах) гражданские служащие кажутся теми, кто считает себя солдатами."
+          "ru": "В Европе (но не в скандинавских странах) государственные служащие, похоже, думают, что они солдаты."
         },
         {
           "en": "They shout and give you orders.",
-          "ru": "Они кричат и дают вам приказы."
+          "ru": "Они кричат ​​и отдают вам приказы."
         },
         {
           "en": "When they speak, you hear the sound of guns.",
-          "ru": "Когда они говорят, вы слышите звук пушек."
+          "ru": "Когда они говорят, вы слышите звуки оружия."
         },
         {
           "en": "They cannot lose wars so they lose their papers instead.",
-          "ru": "Они не могут проиграть войны, поэтому теряют свои бумаги."
+          "ru": "Они не могут проигрывать войны, поэтому вместо этого теряют свои документы."
         },
         {
           "en": "They think the most important Servant always smiles happily and says 'no'.",
-          "ru": "Они думают, что самый важный Служащий всегда улыбается и говорит «нет»."
+          "ru": "Они думают, что самый важный Слуга всегда счастливо улыбается и говорит «нет»."
         },
         {
           "en": "The cleverest thing in the world is to make more jobs for more Civil Servants.",
-          "ru": "Самое умное в мире - создавать больше рабочих мест для большего числа гражданских служащих."
+          "ru": "Самая умная вещь в мире — создать больше рабочих мест для большего количества государственных служащих."
         },
         {
-          "en": "Sometimes European Civil Servants have their offices on the same floor:",
-          "ru": "Иногда европейские гражданские служащие располагают свои офисы на одном этаже:"
-        },
-        {
-          "en": "a Difficult Person goes to a Civil Servant's office on the third floor and asks a question.",
-          "ru": "Трудолюбивый человек идет в кабинет гражданского служащего на третьем этаже и задает вопрос."
+          "en": "Sometimes European Civil Servants have their offices on the same floor: a Difficult Person goes to a Civil Servant's office on the third floor and asks a question.",
+          "ru": "Иногда офисы европейских госслужащих располагаются на одном этаже: «Трудный человек» идет в кабинет госслужащего на третьем этаже и задает вопрос."
         },
         {
           "en": "'I don't know,' the Civil Servant says.",
-          "ru": "«Не знаю», - говорит гражданский служащий."
+          "ru": "«Я не знаю», — говорит госслужащий."
         },
         {
           "en": "'Go and ask the Civil Servant in the office on the fifth floor.'",
-          "ru": "«Идите и спросите у гражданского служащего в кабинете на пятом этаже»."
+          "ru": "— Идите и спросите госслужащего в кабинете на пятом этаже."
         },
         {
           "en": "The Difficult Person goes to the office on the fifth floor and asks the question again.",
-          "ru": "Трудолюбивый человек идет в кабинет на пятом этаже и задает вопрос снова."
+          "ru": "Сложный человек идет в кабинет на пятом этаже и снова задает вопрос."
         },
         {
           "en": "'I don't know,' the Civil Servant on the fifth floor says.",
-          "ru": "«Не знаю», - говорит гражданский служащий на пятом этаже."
+          "ru": "«Я не знаю», — говорит госслужащий с пятого этажа."
         },
         {
           "en": "'Go to the office on the second floor.'",
-          "ru": "«Идите в кабинет на втором этаже»."
+          "ru": "— Идите в офис на втором этаже."
         },
         {
           "en": "The Difficult Person goes to the office on the second floor and asks the question again.",
-          "ru": "Трудолюбивый человек идет в кабинет на втором этаже и задает вопрос снова."
+          "ru": "Сложный человек идет в кабинет на втором этаже и снова задает вопрос."
         },
         {
           "en": "'Go to the third floor,' the Civil Servant on the second floor says.",
-          "ru": "«Идите на третий этаж», - говорит гражданский служащий на втором этаже."
+          "ru": "«Идите на третий этаж», — говорит госслужащий на втором этаже."
         },
         {
           "en": "So the Difficult Person goes back to the office on the third floor and speaks to the same Civil Servant in the same office again.",
-          "ru": "Так Трудолюбивый человек возвращается в кабинет на третьем этаже и говорит с тем же гражданским служащим в том же кабинете снова."
+          "ru": "Итак, Трудный Человек возвращается в офис на третьем этаже и снова разговаривает с тем же государственным служащим в том же офисе."
         },
         {
           "en": "'But to go to the fifth floor!' the first Civil Servant shouts.",
-          "ru": "«Но идти на пятый этаж!», - кричит первый гражданский служащий."
+          "ru": "— Но пойти на пятый этаж! — кричит первый госслужащий."
         },
         {
           "en": "The Difficult Person goes to the fifth floor and another Civil Servant sends him back to the second floor.",
-          "ru": "Трудолюбивый человек идет на пятый этаж, и другой гражданский служащий отправляет его обратно на второй этаж."
+          "ru": "«Трудный человек» идет на пятый этаж, а другой госслужащий отправляет его обратно на второй этаж."
         },
         {
           "en": "Round and round and round.",
-          "ru": "Круг за кругом и круг за кругом."
+          "ru": "Круглый, круглый и круглый."
         },
         {
           "en": "European Civil Servants play this game all day until the Difficult Person is tired and goes home or goes mad and asks someone to take him to a hospital for mad people.",
-          "ru": "Европейские гражданские служащие играют в эту игру целый день, пока Трудолюбивый человек не устанет и не уйдет домой, или не сойдет с ума и не попросит кого-нибудь отвезти его в больницу для душевнобольных."
+          "ru": "Европейские государственные служащие играют в эту игру целый день, пока Трудный Человек не устанет и не пойдет домой или не сойдет с ума и не попросит кого-нибудь отвезти его в больницу для сумасшедших."
         },
         {
-          "en": "If this happens, the Civil Servant says, 'Not here!'",
-          "ru": "Если это произойдет, гражданский служащий скажет: «Не здесь!»"
+          "en": "If this happens, the Civil Servant says, 'Not here!',",
+          "ru": "Если это произойдет, госслужащий говорит: «Не здесь!»,"
         },
         {
           "en": "A Civil Servant is a man or woman who works for the government.",
-          "ru": "Гражданский служащий - это мужчина или женщина, работающая на правительство."
+          "ru": "Государственный служащий – это мужчина или женщина, работающие на правительство."
         },
         {
           "en": "In Europe, Civil Servants seem to think that they are soldiers.",
-          "ru": "В Европе гражданские служащие кажутся теми, кто думает, что они солдаты."
+          "ru": "В Европе государственные служащие, кажется, думают, что они солдаты."
         },
         {
           "en": "Soon the Difficult Person does not want to go to hospital and They shout and give you orders.",
-          "ru": "Вскоре Трудный Человек не хочет идти в больницу и кричит, отдавая вам приказы."
+          "ru": "Вскоре Трудный Человек не хочет идти в больницу, и Они кричат ​​и отдают вам приказы."
         },
         {
           "en": "But in England, Civil Servants are different.",
-          "ru": "Но в Англии гражданские служащие отличаются."
+          "ru": "Но в Англии государственные служащие другие."
         },
         {
           "en": "They do not think that they are soldiers, they think that they are businessmen.",
@@ -1181,175 +1385,163 @@
         },
         {
           "en": "They are polite and kind and always smile and say yes when somebody asks a question.",
-          "ru": "Они вежливы и добры и всегда улыбаются и говорят «да», когда кто-то задает вопрос."
+          "ru": "Они вежливы и добры, всегда улыбаются и отвечают «да», когда кто-то задает вопрос."
         },
         {
           "en": "So everybody leaves British Civil Servants in their offices and they are able to spend all day quietly reading murder stories.",
-          "ru": "Так что все оставляют британских гражданских служащих в их офисах, и они могут проводить весь день, тихо читая детективные истории."
+          "ru": "Таким образом, все оставляют британских государственных служащих в своих офисах, и они могут спокойно проводить весь день, читая истории об убийствах."
         },
         {
           "en": "Why, you ask, do Difficult People in Britain leave British Civil Servants in their offices without asking them to do any work?",
-          "ru": "Почему, спросите вы, Трудные Люди в Британии оставляют британских гражданских служащих в их офисах, не прося их сделать что-либо?"
+          "ru": "Почему, спросите вы, «трудные люди» в Британии оставляют британских государственных служащих в своих офисах, не предлагая им выполнять какую-либо работу?"
         },
         {
           "en": "The Fact will tell you.",
-          "ru": "Факт расскажет вам."
+          "ru": "Факт скажет вам."
         },
         {
           "en": "There was some trouble on the Pacific Island of Charamak.",
-          "ru": "На тихоокеанском острове Charamak возникли некоторые проблемы."
+          "ru": "На тихоокеанском острове Чарамак произошла некоторая беда."
         },
         {
           "en": "A group of ten English and two American soldiers went to the island.",
-          "ru": "Группа из десяти английских и двух американских солдат отправилась на остров."
+          "ru": "На остров отправилась группа из десяти английских и двух американских солдат."
         },
         {
           "en": "After a short flight, Civil Servants never decide anything.",
-          "ru": "После короткого полета гражданские служащие никогда не принимают никаких решений."
+          "ru": "После недолгого полета госслужащие так ничего и не решают."
         },
         {
-          "en": "He stayed, and a short time later he got this letter:",
-          "ru": "Он остался, и через некоторое время получил это письмо:"
-        },
-        {
-          "en": "'The Buburuk people were not easy to fight but, at the same time, they were not difficult to fight.",
-          "ru": "«Народ Бубурук не был простым противником, но в то же время не был и сложным."
+          "en": "He stayed, and a short time later he got this letter: 'The Buburuk people were not easy to fight but, at the same time, they were not difficult to fight.",
+          "ru": "Он остался и вскоре получил такое письмо: «С народом Бубурука было нелегко бороться, но в то же время с ним было несложно бороться."
         },
         {
           "en": "We are Dear Sir, not sure of the number of Buburuk prisoners but we think it is more than 215.",
-          "ru": "Мы, уважаемый сэр, не уверены в количестве пленных из Бубурука, но полагаем, что их более 215."
+          "ru": "Уважаемый господин, мы не уверены в количестве заключенных Бубурука, но мы думаем, что оно превышает 215."
         },
         {
           "en": "We are very sorry to tell you that the Government has looked through more than 216, but not all your papers again and has decided that you cannot stay in this country.",
-          "ru": "Мы очень сожалеем, что должны сообщить вам, что правительство пересмотрело более 216 документов, но не всех ваших, и решило, что вы не можете оставаться в этой стране."
+          "ru": "Нам очень жаль сообщать вам, что правительство еще раз просмотрело более 216, но не все ваши документы, и решило, что вы не можете оставаться в этой стране."
         },
         {
           "en": "We are terribly sorry to tell you that you must leave in the next 24 hours.",
-          "ru": "Мы очень сожалеем, что должны сообщить вам, что вам необходимо покинуть страну в течение следующих 24 часов."
+          "ru": "Нам очень жаль сообщать вам, что вам придется уйти в ближайшие 24 часа."
         },
         {
           "en": "If you do not, we will have to make you leave.",
-          "ru": "Если вы этого не сделаете, мы будем вынуждены заставить вас уйти."
+          "ru": "Если вы этого не сделаете, нам придется заставить вас уйти."
         },
         {
           "en": "Your's truly.",
           "ru": "С уважением."
         },
         {
-          "en": "A man from the government said:",
-          "ru": "Один из представителей правительства сказал:"
+          "en": "A man from the government said: In Europe, rich and important people have friends, cousins and brothers that they know who are Civil Servants and who help them to get everything that they want.",
+          "ru": "Представитель правительства сказал: «В Европе у богатых и влиятельных людей есть друзья, двоюродные братья и братья, которых они знают, которые являются государственными служащими и которые помогают им получить все, что они хотят."
         },
         {
-          "en": "In Europe, rich and important people have friends, cousins and brothers that they know who are Civil Servants and who help them to get everything that they want.",
-          "ru": "В Европе богатые и важные люди имеют друзей, кузенов и братьев, которых они знают, и которые являются государственными служащими и помогают им получить все, что они хотят."
-        },
-        {
-          "en": "In England, if your friends ...",
-          "ru": "В Англии, если ваши друзья ...»"
+          "en": "In England, if your friends ...',",
+          "ru": "В Англии, если твои друзья...',"
         },
         {
           "en": "The most interesting thing about the fight on Charamak is Reggie Tilbury.",
-          "ru": "Самым интересным в битве на Charamak является Реджи Тилбери."
+          "ru": "Самое интересное в бою на Чарамаке – это Реджи Тилбери."
         },
         {
           "en": "He is the fifth son of the Earl of Bayswater.",
-          "ru": "Он пятый сын графа Бейсвутер."
+          "ru": "Он пятый сын графа Бэйсуотера."
         },
         {
           "en": "He went to Oxford University and is good at several sports.",
-          "ru": "Он учился в Оксфордском университете и хорошо играет в несколько видов спорта."
+          "ru": "Он учился в Оксфордском университете и хорош в нескольких видах спорта."
         },
         {
           "en": "When I talked to his wife (Lady Clarisse, the daughter of Lord Elasson) today, she wore a black suit and a small black and yellow hat.",
-          "ru": "Когда я разговаривал с его женой (леди Кларисс, дочерью лорда Элассона) сегодня, она была в черном костюме и маленькой шляпе черного и желтого цвета."
+          "ru": "Когда я сегодня разговаривал с его женой (леди Клариссой, дочерью лорда Элассона), она была одета в черный костюм и маленькую черно-желтую шляпку."
         },
         {
           "en": "She said, 'Reggie was always very interested in war.'",
-          "ru": "Она сказала: «Реджи всегда был очень заинтересован в войне»."
+          "ru": "Она сказала: «Реджи всегда очень интересовался войной»."
         },
         {
-          "en": "Later she said, 'It was very clever of him, wasn't it?'",
+          "en": "Later she said, 'It was very clever of him, wasn't it?",
           "ru": "Позже она сказала: «Это было очень умно с его стороны, не так ли?»"
         },
         {
-          "en": "If you write for an American newspaper, you just say this:",
-          "ru": "Если вы пишете для американской газеты, вы просто скажете это:"
-        },
-        {
-          "en": "Perhaps you decide to write a letter to The Times about all this:",
-          "ru": "Возможно, вы решите написать письмо в «Таймс» обо всем этом:"
-        },
-        {
-          "en": "The Oklahoma Sun Sir- About the fight on Charamak.",
-          "ru": "«Оклахома Сун» Господин- О битве на Charamak."
+          "en": "If you write for an American newspaper, you just say this: Perhaps you decide to write a letter to The Times about all this: The Oklahoma Sun Sir- About the fight on Charamak.",
+          "ru": "Если вы пишете для американской газеты, вы просто говорите следующее: Возможно, вы решите написать обо всем этом в «Таймс»: «Оклахома Сан», сэр. О бое на Чарамаке."
         },
         {
           "en": "We great English writer John Flat 'Americans win the war in the Pacific Ocean' lived on Charamak in 1693.",
-          "ru": "Мы великий английский писатель Джон Флэт «Американцы выиграли войну в Тихом океане» жил на Charamak в 1693 году."
+          "ru": "Великий английский писатель Джон Флэт, «Американцы выигрывают войну в Тихом океане», жил на Чарамаке в 1693 году."
         },
         {
           "en": "When he was there, he wrote his famous book, 'The Fish'.",
-          "ru": "Когда он был там, он написал свою знаменитую книгу «Рыба»."
+          "ru": "Там он написал свою знаменитую книгу «Рыба»."
         },
         {
-          "en": "Yours, etc. Chapter 24 If Naturalized",
-          "ru": "С уважением, глава 24 Если натурализованный"
+          "en": "Yours, etc. Chapter 24 If Naturalized The next day you will see this answer: The verb to naturalize shows that you must become British to be a natural person.",
+          "ru": "Ваш и т. д. Глава 24. Если натурализовались На следующий день вы увидите такой ответ: Глагол натурализовать показывает, что вы должны стать британцем, чтобы стать физическим лицом."
         },
         {
-          "en": "The next day you will see this answer:",
-          "ru": "На следующий день вы увидите этот ответ:"
+          "en": "I write to tell you that many people, like Mr. ..., think John Flat wrote Look at the word 'natural' in a dictionary.",
+          "ru": "Я пишу, чтобы сказать вам, что многие люди, такие как мистер ..., думают, что Джон Флэт написал «Посмотрите на слово «естественный» в словаре."
         },
         {
-          "en": "The verb to naturalize shows that you must become British to be a natural person.",
-          "ru": "Глагол «натурализовать» означает, что вам нужно стать британцем, чтобы стать натуральным лицом."
+          "en": "It means 'real'.",
+          "ru": "Это означает «настоящий»."
         },
         {
-          "en": "I write to tell you that many people, like Mr. ..., think John Flat wrote Look at the word 'natural' in a dictionary. It means 'real'. So if you are not naturalized, you are not a real person. To become a real person, you must become British. You must ask the British government to make you British. The government can say yes or no. If the government says yes and you become British, you must change the way that you think and live. You must not say the thing that you think and you must look down on everything that you really are (an alien).",
-          "ru": "Я пишу вам, чтобы рассказать, что многие люди, как господин ..., считают, что Джон Флэт написал «Посмотри на слово «естественный» в словаре. Оно значит «реальный». Так что если ты не натурализован, ты не настоящий человек. Чтобы стать настоящим человеком, ты должен стать британцем. Ты должен попросить британское правительство сделать тебя британцем. Правительство может сказать да или нет. Если правительство скажет да, и ты станешь британцем, тебе нужно изменить то, как ты думаешь и живешь. Ты не должен говорить то, что думаешь, и ты должен смотреть свысока на все, что ты на самом деле являешься (инопланетянином)."
+          "en": "So if you are not naturalized, you are not a real person.",
+          "ru": "Итак, если вы не натурализованы, вы не настоящий человек."
         },
         {
-          "en": "He does not like his mother because she is a good businesswoman;",
-          "ru": "Он не любит свою мать, потому что она хорошая бизнес-леди;"
+          "en": "To become a real person, you must become British.",
+          "ru": "Чтобы стать настоящим человеком, вы должны стать британцем."
         },
         {
-          "en": "he does not like his wife because he does not like her family,",
-          "ru": "он не любит свою жену, потому что не любит ее семью,"
+          "en": "You must ask the British government to make you British.",
+          "ru": "Вы должны попросить британское правительство сделать вас британцем."
         },
         {
-          "en": "and he does not like his brother because he is a soldier.",
-          "ru": "и он не любит своего брата, потому что он солдат."
+          "en": "The government can say yes or no.",
+          "ru": "Правительство может сказать да или нет."
+        },
+        {
+          "en": "If the government says yes and you become British, you must change the way that you think and live.",
+          "ru": "Если правительство скажет «да» и вы станете британцем, вы должны изменить свой образ мышления и жизни."
+        },
+        {
+          "en": "You must not say the thing that you think and you must look down on everything that you really are (an alien).",
+          "ru": "Вы не должны говорить то, что думаете, и должны смотреть свысока на все, чем вы на самом деле являетесь (инопланетянин)."
+        },
+        {
+          "en": "He does not like his mother because she is a good businesswoman; he does not like his wife because he does not like her family, and he does not like his brother because he is a soldier.",
+          "ru": "Он не любит свою мать, потому что она хорошая деловая женщина; он не любит свою жену, потому что ему не нравится ее семья, и он не любит своего брата, потому что он солдат."
         },
         {
           "en": "Gregory does like his seven-year-old son because their noses are the same shape.",
-          "ru": "Грегори любит своего семилетнего сына, потому что у них одинаковая форма носа."
+          "ru": "Грегори нравится его семилетний сын, потому что их носы одинаковой формы."
         },
         {
-          "en": "If you are naturalized, remember:",
-          "ru": "Если вы натурализовались, помните:"
-        },
-        {
-          "en": "1 You must eat porridge for breakfast and say that you like it.",
-          "ru": "1 Вы должны есть кашу на завтрак и говорить, что вам это нравится."
+          "en": "If you are naturalized, remember: 1 You must eat porridge for breakfast and say that you like it.",
+          "ru": "Если вы натурализованы, помните: 1. Вы должны съесть на завтрак кашу и сказать, что она вам нравится."
         },
         {
           "en": "2 Speak English all the time, even with other 'aliens'.",
-          "ru": "2 Говорите по-английски все время, даже с другими «инопланетянами»."
+          "ru": "2 Постоянно говорите по-английски, даже с другими «инопланетянами»."
         },
         {
           "en": "Do not speak the language of the country you came from.",
-          "ru": "Не говорите на языке страны, откуда вы приехали."
+          "ru": "Не говорите на языке страны, из которой вы приехали."
         },
         {
           "en": "It is very un-English to understand or speak another language.",
           "ru": "Очень не по-английски понимать или говорить на другом языке."
         },
         {
-          "en": "If you must speak French, which is not too bad,",
-          "ru": "Если вам нужно говорить по-французски, что не так уж плохо,"
-        },
-        {
-          "en": "then only speak it with a very bad accent.",
-          "ru": "то говорите на нем только с очень плохим акцентом."
+          "en": "If you must speak French, which is not too bad, then only speak it with a very bad accent.",
+          "ru": "Если вам нужно говорить по-французски, что не так уж и плохо, то только с очень плохим акцентом."
         },
         {
           "en": "3 Change your library or home.",
@@ -1357,19 +1549,19 @@
         },
         {
           "en": "Only read books by English writers.",
-          "ru": "Читайте только книги английских авторов."
+          "ru": "Читайте только книги английских писателей."
         },
         {
           "en": "Throw out famous Russian writers and buy books about English birds.",
-          "ru": "Выбросьте знаменитых русских писателей и купите книги о английских птицах."
+          "ru": "Выкиньте известных русских писателей и купите книги об английских птицах."
         },
         {
           "en": "Throw out famous French writers and read 'The Life of a Scottish Fish' instead.",
-          "ru": "Выбросьте знаменитых французских писателей и вместо этого почитайте «Жизнь шотландской рыбы»."
+          "ru": "Выкиньте известных французских писателей и вместо этого прочтите «Жизнь шотландской рыбки»."
         },
         {
           "en": "4 When you talk about the English, always say 'we'.",
-          "ru": "4 Когда вы говорите о англичанах, всегда говорите «мы»."
+          "ru": "4 Когда вы говорите об англичанах, всегда говорите «мы»."
         },
         {
           "en": "But be careful.",
@@ -1377,19 +1569,15 @@
         },
         {
           "en": "I know a naturalized British man who repeated 'We Englishmen' when he was talking to another young man.",
-          "ru": "Я знаю натурализованного британца, который повторил «Мы англичане», когда разговаривал с другим молодым человеком."
+          "ru": "Я знаю натурализованного британца, который повторял «Мы, англичане», когда разговаривал с другим молодым человеком."
         },
         {
-          "en": "The young man looked at him, took his pipe out of his mouth and said quietly,",
-          "ru": "Молодой человек посмотрел на него, вынул трубку изо рта и тихо сказал,"
-        },
-        {
-          "en": "'Sorry sir, but I'm a Welshman.'",
-          "ru": "'Извините, сэр, но я валлийский'."
+          "en": "The young man looked at him, took his pipe out of his mouth and said quietly, 'Sorry sir, but I'm a Welshman.'",
+          "ru": "Молодой человек посмотрел на него, вынул трубку изо рта и тихо сказал: «Извините, сэр, но я валлиец»."
         },
         {
           "en": "Then he turned his back and walked away.",
-          "ru": "Затем он отвернулся и ушел."
+          "ru": "Затем он повернулся спиной и ушел."
         }
       ]
     }
@@ -1411,7 +1599,7 @@
       "gram": ""
     },
     "about": {
-      "tr": "около",
+      "tr": "о, около",
       "ipa": "/əˈbaʊt/",
       "gram": ""
     },
@@ -1426,7 +1614,7 @@
       "gram": ""
     },
     "across": {
-      "tr": "насквозь",
+      "tr": "через, поперёк",
       "ipa": "/əˈkrɔs/",
       "gram": ""
     },
@@ -1631,7 +1819,7 @@
       "gram": "от be"
     },
     "arning": {
-      "tr": "arning",
+      "tr": "получение",
       "ipa": "",
       "gram": ""
     },
@@ -1691,12 +1879,12 @@
       "gram": ""
     },
     "b'i": {
-      "tr": "b'i",
+      "tr": "б'и",
       "ipa": "",
       "gram": ""
     },
     "back": {
-      "tr": "назад",
+      "tr": "назад, спина",
       "ipa": "/bæk/",
       "gram": ""
     },
@@ -1726,12 +1914,12 @@
       "gram": ""
     },
     "bbc": {
-      "tr": "bbc",
+      "tr": "би-би-си",
       "ipa": "/ˌbibiˈsi/",
       "gram": ""
     },
     "bd": {
-      "tr": "bd",
+      "tr": "др.",
       "ipa": "",
       "gram": ""
     },
@@ -2096,7 +2284,7 @@
       "gram": ""
     },
     "by": {
-      "tr": "рядом с",
+      "tr": "у, мимо, по",
       "ipa": "/baɪ/",
       "gram": ""
     },
@@ -2826,7 +3014,7 @@
       "gram": ""
     },
     "even": {
-      "tr": "даже",
+      "tr": "даже, ровный",
       "ipa": "/ˈivɪn/",
       "gram": ""
     },
@@ -2976,7 +3164,7 @@
       "gram": ""
     },
     "fast": {
-      "tr": "быстрый",
+      "tr": "быстрый, быстро",
       "ipa": "/fæst/",
       "gram": ""
     },
@@ -3396,7 +3584,7 @@
       "gram": ""
     },
     "hard": {
-      "tr": "твёрдый",
+      "tr": "трудный, твёрдый",
       "ipa": "/hɑrd/",
       "gram": ""
     },
@@ -3856,7 +4044,7 @@
       "gram": ""
     },
     "just": {
-      "tr": "только",
+      "tr": "только что, просто",
       "ipa": "/ʤɪst/",
       "gram": ""
     },
@@ -3876,7 +4064,7 @@
       "gram": ""
     },
     "kind": {
-      "tr": "добрый",
+      "tr": "добрый, вид",
       "ipa": "/kaɪnd/",
       "gram": ""
     },
@@ -3996,7 +4184,7 @@
       "gram": ""
     },
     "letter'h": {
-      "tr": "letter'h",
+      "tr": "буква \"ч\"",
       "ipa": "",
       "gram": ""
     },
@@ -4021,7 +4209,7 @@
       "gram": ""
     },
     "light": {
-      "tr": "свет",
+      "tr": "свет, лёгкий",
       "ipa": "/laɪt/",
       "gram": ""
     },
@@ -4031,7 +4219,7 @@
       "gram": "от light"
     },
     "lights'then": {
-      "tr": "lights'then",
+      "tr": "огни'тогда",
       "ipa": "",
       "gram": ""
     },
@@ -4071,17 +4259,17 @@
       "gram": "от live"
     },
     "lligence": {
-      "tr": "lligence",
+      "tr": "усердие",
       "ipa": "",
       "gram": ""
     },
     "lms": {
-      "tr": "lms",
+      "tr": "фильмы",
       "ipa": "",
       "gram": ""
     },
     "ln": {
-      "tr": "ln",
+      "tr": "ин",
       "ipa": "/leɪn/",
       "gram": ""
     },
@@ -4091,7 +4279,7 @@
       "gram": ""
     },
     "lom": {
-      "tr": "lom",
+      "tr": "лом",
       "ipa": "",
       "gram": ""
     },
@@ -4171,7 +4359,7 @@
       "gram": ""
     },
     "ls": {
-      "tr": "ls",
+      "tr": "лс",
       "ipa": "/ˈɛˈlɛs/",
       "gram": ""
     },
@@ -4221,7 +4409,7 @@
       "gram": "от make"
     },
     "mal": {
-      "tr": "mal",
+      "tr": "плохой",
       "ipa": "/mæl/",
       "gram": ""
     },
@@ -4281,7 +4469,7 @@
       "gram": ""
     },
     "mean": {
-      "tr": "означает",
+      "tr": "значить, злой",
       "ipa": "/min/",
       "gram": ""
     },
@@ -4381,7 +4569,7 @@
       "gram": ""
     },
     "morefunny": {
-      "tr": "morefunny",
+      "tr": "смешнее",
       "ipa": "",
       "gram": ""
     },
@@ -4391,7 +4579,7 @@
       "gram": ""
     },
     "morrung": {
-      "tr": "morrung",
+      "tr": "моррунг",
       "ipa": "",
       "gram": ""
     },
@@ -4631,7 +4819,7 @@
       "gram": ""
     },
     "off": {
-      "tr": "от",
+      "tr": "с, от, прочь",
       "ipa": "/ɔf/",
       "gram": ""
     },
@@ -4736,7 +4924,7 @@
       "gram": ""
     },
     "out": {
-      "tr": "внешний",
+      "tr": "наружу, из",
       "ipa": "/aʊt/",
       "gram": ""
     },
@@ -5251,7 +5439,7 @@
       "gram": ""
     },
     "right": {
-      "tr": "правильный",
+      "tr": "правильный, правый",
       "ipa": "/raɪt/",
       "gram": ""
     },
@@ -5301,7 +5489,7 @@
       "gram": ""
     },
     "round": {
-      "tr": "круглый",
+      "tr": "вокруг, круглый",
       "ipa": "/raʊnd/",
       "gram": ""
     },
@@ -5596,602 +5784,602 @@
       "gram": "от shirt"
     },
     "shoes": {
-      "tr": "shoes",
+      "tr": "обувь",
       "ipa": "/ʃuz/",
       "gram": "от shoe"
     },
     "shoot": {
-      "tr": "shoot",
+      "tr": "стрелять",
       "ipa": "/ʃut/",
       "gram": ""
     },
     "shoots": {
-      "tr": "shoots",
+      "tr": "стреляет",
       "ipa": "/ʃuts/",
       "gram": "от shoot"
     },
     "shop": {
-      "tr": "shop",
+      "tr": "магазин",
       "ipa": "/ʃɑp/",
       "gram": ""
     },
     "shops": {
-      "tr": "shops",
+      "tr": "магазины",
       "ipa": "/ʃɑps/",
       "gram": "от shop"
     },
     "short": {
-      "tr": "short",
+      "tr": "короткий",
       "ipa": "/ʃɔrt/",
       "gram": ""
     },
     "shorter": {
-      "tr": "shorter",
+      "tr": "короче",
       "ipa": "/ˈʃɔrtər/",
       "gram": ""
     },
     "should": {
-      "tr": "should",
+      "tr": "должен",
       "ipa": "/ʃʊd/",
       "gram": ""
     },
     "shout": {
-      "tr": "shout",
+      "tr": "кричать",
       "ipa": "/ʃaʊt/",
       "gram": ""
     },
     "shouts": {
-      "tr": "shouts",
+      "tr": "кричит",
       "ipa": "/ʃaʊts/",
       "gram": "от shout"
     },
     "show": {
-      "tr": "show",
+      "tr": "показать",
       "ipa": "/ʃoʊ/",
       "gram": ""
     },
     "shows": {
-      "tr": "shows",
+      "tr": "шоу",
       "ipa": "/ʃoʊz/",
       "gram": "от show"
     },
     "side": {
-      "tr": "side",
+      "tr": "сторона",
       "ipa": "/saɪd/",
       "gram": ""
     },
     "sierra": {
-      "tr": "sierra",
+      "tr": "сьерра",
       "ipa": "/siˈɛrə/",
       "gram": ""
     },
     "silent": {
-      "tr": "silent",
+      "tr": "тихий",
       "ipa": "/ˈsaɪlənt/",
       "gram": ""
     },
     "silly": {
-      "tr": "silly",
+      "tr": "глупый",
       "ipa": "/ˈsɪli/",
       "gram": ""
     },
     "simple": {
-      "tr": "simple",
+      "tr": "простой",
       "ipa": "/ˈsɪmpəl/",
       "gram": ""
     },
     "since": {
-      "tr": "since",
+      "tr": "с тех пор",
       "ipa": "/sɪns/",
       "gram": ""
     },
     "sing": {
-      "tr": "sing",
+      "tr": "петь",
       "ipa": "/sɪŋ/",
       "gram": ""
     },
     "singer": {
-      "tr": "singer",
+      "tr": "певец",
       "ipa": "/ˈsɪŋər/",
       "gram": ""
     },
     "single": {
-      "tr": "single",
+      "tr": "одинокий",
       "ipa": "/ˈsɪŋgəl/",
       "gram": ""
     },
     "sings": {
-      "tr": "sings",
+      "tr": "поет",
       "ipa": "/sɪŋz/",
       "gram": "от sing"
     },
     "sir": {
-      "tr": "sir",
+      "tr": "сэр",
       "ipa": "/sər/",
       "gram": ""
     },
     "sit": {
-      "tr": "sit",
+      "tr": "сидеть",
       "ipa": "/sɪt/",
       "gram": ""
     },
     "situations": {
-      "tr": "situations",
+      "tr": "ситуации",
       "ipa": "/ˌsɪʧuˈeɪʃənz/",
       "gram": ""
     },
     "six": {
-      "tr": "six",
+      "tr": "шесть",
       "ipa": "/sɪks/",
       "gram": ""
     },
     "slav": {
-      "tr": "slav",
+      "tr": "славянин",
       "ipa": "/slɑv/",
       "gram": ""
     },
     "slavs": {
-      "tr": "slavs",
+      "tr": "славяне",
       "ipa": "/slɑvz/",
       "gram": ""
     },
     "sleep": {
-      "tr": "sleep",
+      "tr": "спать",
       "ipa": "/slip/",
       "gram": ""
     },
     "small": {
-      "tr": "small",
+      "tr": "маленький",
       "ipa": "/smɔl/",
       "gram": ""
     },
     "smile": {
-      "tr": "smile",
+      "tr": "улыбка",
       "ipa": "/smaɪl/",
       "gram": ""
     },
     "smiles": {
-      "tr": "smiles",
+      "tr": "улыбки",
       "ipa": "/smaɪlz/",
       "gram": "от smile"
     },
     "snow": {
-      "tr": "snow",
+      "tr": "снег",
       "ipa": "/snoʊ/",
       "gram": ""
     },
     "snowing": {
-      "tr": "snowing",
+      "tr": "идет снег",
       "ipa": "/snoʊɪŋ/",
       "gram": "от snow"
     },
     "so": {
-      "tr": "so",
+      "tr": "так",
       "ipa": "/soʊ/",
       "gram": ""
     },
     "so's": {
-      "tr": "so's",
+      "tr": "так и есть",
       "ipa": "/soʊz/",
       "gram": ""
     },
     "soldier": {
-      "tr": "soldier",
+      "tr": "солдат",
       "ipa": "/ˈsoʊlʤər/",
       "gram": ""
     },
     "soldiers": {
-      "tr": "soldiers",
+      "tr": "солдаты",
       "ipa": "/ˈsoʊlʤərz/",
       "gram": "от soldier"
     },
     "solution": {
-      "tr": "solution",
+      "tr": "решение",
       "ipa": "/səˈluʃən/",
       "gram": ""
     },
     "some": {
-      "tr": "some",
+      "tr": "некоторые",
       "ipa": "/səm/",
       "gram": ""
     },
     "somebody": {
-      "tr": "somebody",
+      "tr": "кто-то",
       "ipa": "/ˈsəmˌbɑdi/",
       "gram": ""
     },
     "someone": {
-      "tr": "someone",
+      "tr": "кто-то",
       "ipa": "/ˈsəmˌwən/",
       "gram": ""
     },
     "someone's": {
-      "tr": "someone's",
+      "tr": "чей-то",
       "ipa": "/ˈsəmˌwənz/",
       "gram": ""
     },
     "something": {
-      "tr": "something",
+      "tr": "что-то",
       "ipa": "/ˈsəmθɪŋ/",
       "gram": ""
     },
     "sometimes": {
-      "tr": "sometimes",
+      "tr": "иногда",
       "ipa": "/ˈsəmˌtaɪmz/",
       "gram": ""
     },
     "son": {
-      "tr": "son",
+      "tr": "сын",
       "ipa": "/sən/",
       "gram": ""
     },
     "song": {
-      "tr": "song",
+      "tr": "песня",
       "ipa": "/sɔŋ/",
       "gram": ""
     },
     "soon": {
-      "tr": "soon",
+      "tr": "скоро",
       "ipa": "/sun/",
       "gram": ""
     },
     "sorry": {
-      "tr": "sorry",
+      "tr": "извините, жаль",
       "ipa": "/ˈsɑri/",
       "gram": ""
     },
     "soul": {
-      "tr": "soul",
+      "tr": "душа",
       "ipa": "/soʊl/",
       "gram": ""
     },
     "souls": {
-      "tr": "souls",
+      "tr": "души",
       "ipa": "/soʊlz/",
       "gram": ""
     },
     "sound": {
-      "tr": "sound",
+      "tr": "звук",
       "ipa": "/saʊnd/",
       "gram": ""
     },
     "south": {
-      "tr": "south",
+      "tr": "юг",
       "ipa": "/saʊθ/",
       "gram": ""
     },
     "speak": {
-      "tr": "speak",
+      "tr": "говорить",
       "ipa": "/spik/",
       "gram": ""
     },
     "speakers": {
-      "tr": "speakers",
+      "tr": "ораторы",
       "ipa": "/ˈspikərz/",
       "gram": ""
     },
     "speaks": {
-      "tr": "speaks",
+      "tr": "говорит",
       "ipa": "/spiks/",
       "gram": "от speak"
     },
     "speakvery": {
-      "tr": "speakvery",
+      "tr": "говорить очень",
       "ipa": "",
       "gram": ""
     },
     "special": {
-      "tr": "special",
+      "tr": "особенный",
       "ipa": "/ˈspɛʃəl/",
       "gram": ""
     },
     "spend": {
-      "tr": "spend",
+      "tr": "тратить",
       "ipa": "/spɛnd/",
       "gram": ""
     },
     "spent": {
-      "tr": "spent",
+      "tr": "потратил",
       "ipa": "/spɛnt/",
       "gram": "от spend"
     },
     "sphinx": {
-      "tr": "sphinx",
+      "tr": "сфинкс",
       "ipa": "/sfɪŋks/",
       "gram": ""
     },
     "sport": {
-      "tr": "sport",
+      "tr": "спорт",
       "ipa": "/spɔrt/",
       "gram": ""
     },
     "sports": {
-      "tr": "sports",
+      "tr": "спорт",
       "ipa": "/spɔrts/",
       "gram": "от sport"
     },
     "square": {
-      "tr": "square",
+      "tr": "квадрат",
       "ipa": "/skwɛr/",
       "gram": ""
     },
     "squares": {
-      "tr": "squares",
+      "tr": "квадраты",
       "ipa": "/skwɛrz/",
       "gram": "от square"
     },
     "st": {
-      "tr": "st",
+      "tr": "ул.",
       "ipa": "",
       "gram": ""
     },
     "stand": {
-      "tr": "stand",
+      "tr": "стоять",
       "ipa": "/stænd/",
       "gram": ""
     },
     "start": {
-      "tr": "start",
+      "tr": "начать",
       "ipa": "/stɑrt/",
       "gram": ""
     },
     "starts": {
-      "tr": "starts",
+      "tr": "начинается",
       "ipa": "/stɑrts/",
       "gram": "от start"
     },
     "stay": {
-      "tr": "stay",
+      "tr": "остаться",
       "ipa": "/steɪ/",
       "gram": ""
     },
     "stayed": {
-      "tr": "stayed",
+      "tr": "остался",
       "ipa": "/steɪd/",
       "gram": "от stay"
     },
     "still": {
-      "tr": "still",
+      "tr": "всё ещё, тихий",
       "ipa": "/stɪl/",
       "gram": ""
     },
     "stood": {
-      "tr": "stood",
+      "tr": "стоял",
       "ipa": "/stʊd/",
       "gram": "от stand"
     },
     "stop": {
-      "tr": "stop",
+      "tr": "стоп",
       "ipa": "/stɑp/",
       "gram": ""
     },
     "stops": {
-      "tr": "stops",
+      "tr": "останавливается",
       "ipa": "/stɑps/",
       "gram": "от stop"
     },
     "stories": {
-      "tr": "stories",
+      "tr": "истории",
       "ipa": "/ˈstɔriz/",
       "gram": ""
     },
     "storm": {
-      "tr": "storm",
+      "tr": "шторм",
       "ipa": "/stɔrm/",
       "gram": ""
     },
     "story": {
-      "tr": "story",
+      "tr": "история",
       "ipa": "/ˈstɔri/",
       "gram": ""
     },
     "straight": {
-      "tr": "straight",
+      "tr": "прямой",
       "ipa": "/streɪt/",
       "gram": ""
     },
     "strange": {
-      "tr": "strange",
+      "tr": "странный",
       "ipa": "/streɪnʤ/",
       "gram": ""
     },
     "street": {
-      "tr": "street",
+      "tr": "улица",
       "ipa": "/strit/",
       "gram": ""
     },
     "streets": {
-      "tr": "streets",
+      "tr": "улицы",
       "ipa": "/strits/",
       "gram": ""
     },
     "streetwith": {
-      "tr": "streetwith",
+      "tr": "улицас",
       "ipa": "",
       "gram": ""
     },
     "strong": {
-      "tr": "strong",
+      "tr": "сильный",
       "ipa": "/strɔŋ/",
       "gram": ""
     },
     "stupid": {
-      "tr": "stupid",
+      "tr": "глупый",
       "ipa": "/ˈstupɪd/",
       "gram": ""
     },
     "subject": {
-      "tr": "subject",
+      "tr": "предмет",
       "ipa": "/ˈsəbʤɪkt/",
       "gram": ""
     },
     "subjects": {
-      "tr": "subjects",
+      "tr": "предметы",
       "ipa": "/ˈsəbʤɪkts/",
       "gram": "от subject"
     },
     "such": {
-      "tr": "such",
+      "tr": "такой",
       "ipa": "/səʧ/",
       "gram": ""
     },
     "suddenly": {
-      "tr": "suddenly",
+      "tr": "внезапно",
       "ipa": "/ˈsədənli/",
       "gram": ""
     },
     "suggests": {
-      "tr": "suggests",
+      "tr": "предполагает",
       "ipa": "/səˈʤɛsts/",
       "gram": "от suggest"
     },
     "suit": {
-      "tr": "suit",
+      "tr": "костюм",
       "ipa": "/sut/",
       "gram": ""
     },
     "sumeria": {
-      "tr": "sumeria",
+      "tr": "шумер",
       "ipa": "/səˈməriə/",
       "gram": ""
     },
     "sun": {
-      "tr": "sun",
+      "tr": "солнце",
       "ipa": "/sən/",
       "gram": ""
     },
     "sunday": {
-      "tr": "sunday",
+      "tr": "воскресенье",
       "ipa": "/ˈsənˌdi/",
       "gram": ""
     },
     "sundays": {
-      "tr": "sundays",
+      "tr": "воскресенья",
       "ipa": "/ˈsənˌdiz/",
       "gram": ""
     },
     "sunshine": {
-      "tr": "sunshine",
+      "tr": "солнечный свет",
       "ipa": "/ˈsənˌʃaɪn/",
       "gram": ""
     },
     "supper": {
-      "tr": "supper",
+      "tr": "ужин",
       "ipa": "/ˈsəpər/",
       "gram": ""
     },
     "sure": {
-      "tr": "sure",
+      "tr": "конечно",
       "ipa": "/ʃʊr/",
       "gram": ""
     },
     "surnames": {
-      "tr": "surnames",
+      "tr": "фамилии",
       "ipa": "/ˈsərˌneɪmz/",
       "gram": ""
     },
     "surprise": {
-      "tr": "surprise",
+      "tr": "сюрприз",
       "ipa": "/səˈpraɪz/",
       "gram": ""
     },
     "surprised": {
-      "tr": "surprised",
+      "tr": "удивлен",
       "ipa": "/səˈpraɪzd/",
       "gram": "от surprise"
     },
     "sweetest": {
-      "tr": "sweetest",
+      "tr": "самый сладкий",
       "ipa": "/sˈwitəst/",
       "gram": ""
     },
     "sweetestmorning": {
-      "tr": "sweetestmorning",
+      "tr": "сладкое утро",
       "ipa": "",
       "gram": ""
     },
     "sydney": {
-      "tr": "sydney",
+      "tr": "сидней",
       "ipa": "/ˈsɪdni/",
       "gram": ""
     },
     "take": {
-      "tr": "take",
+      "tr": "взять",
       "ipa": "/teɪk/",
       "gram": ""
     },
     "taken": {
-      "tr": "taken",
+      "tr": "взято",
       "ipa": "/ˈteɪkən/",
       "gram": "от take"
     },
     "takes": {
-      "tr": "takes",
+      "tr": "берет",
       "ipa": "/teɪks/",
       "gram": "от take"
     },
     "talk": {
-      "tr": "talk",
+      "tr": "говорить",
       "ipa": "/tɔk/",
       "gram": ""
     },
     "talked": {
-      "tr": "talked",
+      "tr": "говорил",
       "ipa": "/tɔkt/",
       "gram": "от talk"
     },
     "talking": {
-      "tr": "talking",
+      "tr": "говорить",
       "ipa": "/ˈtɔkɪŋ/",
       "gram": "от talk"
     },
     "talks": {
-      "tr": "talks",
+      "tr": "переговоры",
       "ipa": "/tɔks/",
       "gram": "от talk"
     },
     "tastelessi": {
-      "tr": "tastelessi",
+      "tr": "безвкусный",
       "ipa": "",
       "gram": ""
     },
     "taxi": {
-      "tr": "taxi",
+      "tr": "такси",
       "ipa": "/ˈtæksi/",
       "gram": ""
     },
     "taxis": {
-      "tr": "taxis",
+      "tr": "такси",
       "ipa": "/ˈtæksiz/",
       "gram": ""
     },
     "tea": {
-      "tr": "tea",
+      "tr": "чай",
       "ipa": "/ti/",
       "gram": ""
     },
     "teach": {
-      "tr": "teach",
+      "tr": "учить",
       "ipa": "/tiʧ/",
       "gram": ""
     },
     "teas": {
-      "tr": "teas",
+      "tr": "чаи",
       "ipa": "/tiz/",
       "gram": ""
     },
     "teeth": {
-      "tr": "teeth",
+      "tr": "зубы",
       "ipa": "/tiθ/",
       "gram": ""
     },
     "tell": {
-      "tr": "tell",
+      "tr": "рассказать",
       "ipa": "/tɛl/",
       "gram": ""
     },
     "telling": {
-      "tr": "telling",
+      "tr": "рассказывать",
       "ipa": "/ˈtɛlɪŋ/",
       "gram": "от tell"
     },
@@ -6291,7 +6479,7 @@
       "gram": ""
     },
     "thingp": {
-      "tr": "none",
+      "tr": "вещьп",
       "ipa": "",
       "gram": ""
     },
@@ -6361,7 +6549,7 @@
       "gram": ""
     },
     "through": {
-      "tr": "через",
+      "tr": "через, сквозь",
       "ipa": "/θru/",
       "gram": ""
     },
@@ -6371,7 +6559,7 @@
       "gram": ""
     },
     "tilbury": {
-      "tr": "none",
+      "tr": "тилбери",
       "ipa": "/ˈtɪlˌbɛri/",
       "gram": ""
     },
@@ -6396,12 +6584,12 @@
       "gram": "от title"
     },
     "tl": {
-      "tr": "none",
+      "tr": "тл",
       "ipa": "",
       "gram": ""
     },
     "tlrought": {
-      "tr": "none",
+      "tr": "благодаря",
       "ipa": "",
       "gram": ""
     },
@@ -6501,7 +6689,7 @@
       "gram": ""
     },
     "trousers'tres": {
-      "tr": "none",
+      "tr": "брюки",
       "ipa": "",
       "gram": ""
     },
@@ -6546,7 +6734,7 @@
       "gram": ""
     },
     "un": {
-      "tr": "none",
+      "tr": "оон",
       "ipa": "/ˈjuˈɛn/",
       "gram": ""
     },
@@ -6596,7 +6784,7 @@
       "gram": ""
     },
     "unpleasantdrink": {
-      "tr": "none",
+      "tr": "неприятный напиток",
       "ipa": "",
       "gram": ""
     },
@@ -6631,12 +6819,12 @@
       "gram": "от use"
     },
     "usesf": {
-      "tr": "none",
+      "tr": "использует",
       "ipa": "",
       "gram": ""
     },
     "usesthe": {
-      "tr": "none",
+      "tr": "использует",
       "ipa": "",
       "gram": ""
     },
@@ -6646,7 +6834,7 @@
       "gram": "от use"
     },
     "ust": {
-      "tr": "none",
+      "tr": "просто",
       "ipa": "",
       "gram": ""
     },
@@ -6766,7 +6954,7 @@
       "gram": "от war"
     },
     "warwick": {
-      "tr": "none",
+      "tr": "уорик",
       "ipa": "/ˈwɔrwɪk/",
       "gram": ""
     },
@@ -6776,7 +6964,7 @@
       "gram": "от be"
     },
     "was'quite": {
-      "tr": "none",
+      "tr": "было'довольно",
       "ipa": "",
       "gram": ""
     },
@@ -6786,7 +6974,7 @@
       "gram": ""
     },
     "watch": {
-      "tr": "часы",
+      "tr": "смотреть, часы",
       "ipa": "/wɔʧ/",
       "gram": ""
     },
