@@ -9,11 +9,11 @@
       "sentences": [
         {
           "en": "The land was white and silent, and without life.",
-          "ru": "Земля была белая и безмолвная, лишенная жизни."
+          "ru": "Земля была белой, безмолвной и безжизненной."
         },
         {
           "en": "This was the Arctic.",
-          "ru": "Это был Арктика."
+          "ru": "Это была Арктика."
         },
         {
           "en": "But there was life on the land.",
@@ -21,19 +21,19 @@
         },
         {
           "en": "A group of dogs pulled a sled, and on the sled was a long, narrow box.",
-          "ru": "Группа собак тянула сани, а на санях лежал длинный, узкий ящик."
+          "ru": "Группа собак тянула сани, а на санях стоял длинный узкий ящик."
         },
         {
           "en": "In front of the dogs, a man walked with his head down against the cold.",
-          "ru": "Впереди собак шел мужчина, склонив голову против холода."
+          "ru": "Перед собаками шел человек, опустив голову от холода."
         },
         {
           "en": "Another man walked behind the sled.",
-          "ru": "За санями шел другой мужчина."
+          "ru": "За санями шел еще один мужчина."
         },
         {
           "en": "A third man was in the box.",
-          "ru": "Третий мужчина находился в ящике."
+          "ru": "В ящике находился третий мужчина."
         },
         {
           "en": "Dead.",
@@ -41,15 +41,15 @@
         },
         {
           "en": "He was a young English lord and they were taking him across country for his funeral.",
-          "ru": "Он был молодым английским лордом, и его везли через страну на похороны."
+          "ru": "Это был молодой английский лорд, и его везли через всю страну на похороны."
         },
         {
           "en": "The thin light of the day was going fast when they heard the first soft, far-away cry.",
-          "ru": "Тонкий свет дня быстро угасал, когда они услышали первый мягкий, далекий крик."
+          "ru": "Тусклый дневной свет быстро приближался, когда они услышали первый тихий, далекий крик."
         },
         {
           "en": "The front man turned and looked ‘They’re coming after us, Bill,” the front man said.",
-          "ru": "Лидирующий мужчина повернулся и посмотрел. «Они идут за нами, Билл», — сказал мужчина впереди."
+          "ru": "Фронтмен повернулся и посмотрел: «Они идут за нами, Билл», — сказал фронтмен."
         },
         {
           "en": "‘They want food, Henry,” his friend answered.",
@@ -57,11 +57,11 @@
         },
         {
           "en": "When was dark, they made their camp under some trees, and both men and dogs stayed near the fire.",
-          "ru": "Когда стемнело, они разбили лагерь под деревьями, и мужчины и собаки оставались возле костра."
+          "ru": "Когда стемнело, они разбили лагерь под деревьями, а люди и собаки остались возле костра."
         },
         {
           "en": "‘How many dogs have we got, Henry?’ Bill asked.",
-          "ru": "«Сколько у нас собак, Генри?», — спросил Билл."
+          "ru": "«Сколько у нас собак, Генри?» — спросил Билл."
         },
         {
           "en": "‘Six,” Henry replied.",
@@ -69,187 +69,275 @@
         },
         {
           "en": "‘Well, T took six fish out of the bag to feed them,” Bill said.",
-          "ru": "«Ну, я вынул шесть рыб из сумки, чтобы их накормить», — сказал Билл."
+          "ru": "«Ну, я достал из сумки шесть рыбок, чтобы накормить их», — сказал Билл."
         },
         {
-          "en": "‘And Big Ear didn’t get any fish.’",
-          "ru": "«И Большой Ухо не получил ни одной рыбы»."
-        },
-        {
-          "en": "‘But there’s only six dogs now,” Henry said.",
-          "ru": "«Но у нас осталось только шесть собак», — сказал Генри."
+          "en": "‘And Big Ear didn’t get any fish.’ ‘But there’s only six dogs now,” Henry said.",
+          "ru": "— А Большое Ухо не поймало ни одной рыбы. — Но сейчас здесь только шесть собак, — сказал Генри."
         },
         {
           "en": "‘Well, T saw seven,” Bill said.",
           "ru": "«Ну, я видел семь», — сказал Билл."
         },
         {
-          "en": "‘The other one ran away.’",
-          "ru": "«Другой убежал»."
+          "en": "‘The other one ran away.’ Henry finished eating, then said, ‘Was it . . .",
+          "ru": "— Другой убежал. Генри закончил есть, а затем сказал: — Это было? . ."
         },
         {
-          "en": "Henry finished eating, then said, ‘Was it . . . A long, sad cry came from somewhere out in the darkness. . a wolf?’",
-          "ru": "Генри закончил есть и сказал: «Это было…». Из какой-то части тьмы донесся длинный, печальный крик. …волк?»"
-        },
-        {
-          "en": "The cries of wolves came from every side.",
-          "ru": "Крики волков раздавались со всех сторон."
+          "en": "A long, sad cry came from somewhere out in the darkness. . a wolf?’ The cries of wolves came from every side.",
+          "ru": "Откуда-то из темноты донесся долгий печальный крик. . волк?» Крики волков доносились со всех сторон."
         },
         {
           "en": "Suddenly, Bill saw a pair of eyes in the darkness.",
-          "ru": "Внезапно Билл увидел пару глаз в темноте."
+          "ru": "Внезапно Билл увидел в темноте пару глаз."
         },
         {
           "en": "Henry saw them, too.",
-          "ru": "Генри тоже их увидел."
+          "ru": "Генри тоже их видел."
         },
         {
           "en": "Soon there was a circle of eyes around their camp.",
-          "ru": "Вскоре вокруг их лагеря образовался круг глаз."
+          "ru": "Вскоре вокруг их лагеря появился кружок глаз."
         },
         {
           "en": "The two men slept side by side.",
-          "ru": "Два мужчины спали бок о бок."
+          "ru": "Двое мужчин спали рядом."
         },
         {
           "en": "The fire burned down and the circle of eyes got nearer.",
-          "ru": "Огонь погас, и круг глаз стал ближе."
+          "ru": "Огонь догорел, и круг глаз приблизился."
         },
         {
-          "en": "She gets a dog to follow her, then the other wolves jump on it and eat. That's what happened to Frog and Fatty. A noise came from the fire and the she-wolf ran back into the darkness. In the morning, Henry cooked breakfast, then woke. ‘Spanker’s gone,’ he said. ‘He broke his rope and the wolves have him now.’ Light came at nine o’clock. At twelve o’clock there was sun in the south. Then came the grey afternoon. Henry was behind the sled. He gave a whistle, and Bill turned and looked. The she-wolf was following about a hundred metres behind them. When they stopped, the she-wolf stopped. ‘What a strange colour!’ Bill said. ‘I've never seen a red wolf before. He got his gun from the sled, but the wolf ran away. They made their camp early that night. The dogs were tired, but there were still three of them in the morning. In the middle of the day the sled turned over. While the men were trying to turn it up the right way, One Ear ran away across the snow. The she-wolf was waiting. A minute later, about ten more wolves came out of the trees. They ran after One Ear, and Bill quickly got his gun from the sled and ran after them. Soon after, Henry heard the sound of the gun. Three times. He heard the angry growling of the wolves. A minute later he heard One Ear’s cry of pain, and a man’s scream. And that was all. The land was silent again. Henry sat for a long time on the sled.",
-          "ru": "Она заставила собаку следовать за ней, затем другие волки прыгнули на нее и съели ее. Так случилось с Жабой и Толстяком. Из огня раздался шум, и волчица вернулась в темноту. Утром Генри приготовил завтрак, а затем проснулся. «Спанкер пропал», - сказал он. «Он порвал свою верёвку, и волки забрали его». Свет появился в девять часов. В двенадцать часов солнце было на юге. Затем наступила серая послеполуденная тьма. Генри был позади саней. Он свистнул, и Билл повернулся и посмотрел. Волчица следовала примерно в ста метрах позади них. Когда они остановились, волчица остановилась. «Какого цвета!», - сказал Билл. «Я никогда раньше не видел красную волчицу». Он достал свою винтовку из саней, но волчица убежала. Они разбили лагерь рано вечером. Собаки были уставшими, но утром их было все еще трое. В середине дня санки перевернулись. Пока мужчины пытались перевернуть их в правильное положение, Один Ухо убежал по снегу. Волчица ждала. Через минуту из деревьев вышли еще около десяти волков. Они бросились за Одним Ухом, и Билл быстро достал свою винтовку из саней и побежал за ними. Вскоре после этого Генри услышал звук выстрела. Три раза. Он услышал грозный рык волков. Через минуту он услышал крик боли Одним Ухом и крик мужчины. И все. Земля снова замолчала. Генри сидел на санках очень долго."
+          "en": "She gets a dog to follow her, then the other wolves jump on it and eat.",
+          "ru": "Она заставляет собаку следовать за ней, а затем другие волки прыгают на нее и едят."
+        },
+        {
+          "en": "That's what happened to Frog and Fatty.",
+          "ru": "Вот что случилось с Фрогом и Фатти."
+        },
+        {
+          "en": "A noise came from the fire and the she-wolf ran back into the darkness.",
+          "ru": "Из костра послышался шум, и волчица убежала обратно в темноту."
+        },
+        {
+          "en": "In the morning, Henry cooked breakfast, then woke.",
+          "ru": "Утром Генри приготовил завтрак и проснулся."
+        },
+        {
+          "en": "‘Spanker’s gone,’ he said.",
+          "ru": "— Спанкер ушел, — сказал он."
+        },
+        {
+          "en": "‘He broke his rope and the wolves have him now.’ Light came at nine o’clock.",
+          "ru": "— Он порвал веревку, и теперь его схватили волки. Свет наступил в девять часов."
+        },
+        {
+          "en": "At twelve o’clock there was sun in the south.",
+          "ru": "В двенадцать часов на юге взошло солнце."
+        },
+        {
+          "en": "Then came the grey afternoon.",
+          "ru": "Затем наступил серый день."
+        },
+        {
+          "en": "Henry was behind the sled.",
+          "ru": "Генри был за санями."
+        },
+        {
+          "en": "He gave a whistle, and Bill turned and looked.",
+          "ru": "Он свистнул, и Билл обернулся и посмотрел."
+        },
+        {
+          "en": "The she-wolf was following about a hundred metres behind them.",
+          "ru": "Волчица следовала за ними метров в ста."
+        },
+        {
+          "en": "When they stopped, the she-wolf stopped.",
+          "ru": "Когда они остановились, волчица остановилась."
+        },
+        {
+          "en": "‘What a strange colour!’ Bill said.",
+          "ru": "«Какой странный цвет!» — сказал Билл."
+        },
+        {
+          "en": "‘I've never seen a red wolf before.",
+          "ru": "«Я никогда раньше не видел красного волка."
+        },
+        {
+          "en": "He got his gun from the sled, but the wolf ran away.",
+          "ru": "Он достал из саней ружье, но волк убежал."
+        },
+        {
+          "en": "They made their camp early that night.",
+          "ru": "Той ночью они разбили лагерь рано."
+        },
+        {
+          "en": "The dogs were tired, but there were still three of them in the morning.",
+          "ru": "Собаки устали, но утром их было еще трое."
+        },
+        {
+          "en": "In the middle of the day the sled turned over.",
+          "ru": "В середине дня сани перевернулись."
+        },
+        {
+          "en": "While the men were trying to turn it up the right way, One Ear ran away across the snow.",
+          "ru": "Пока мужчины пытались повернуть его в нужную сторону, Одноухий убежал по снегу."
+        },
+        {
+          "en": "The she-wolf was waiting.",
+          "ru": "Волчица ждала."
+        },
+        {
+          "en": "A minute later, about ten more wolves came out of the trees.",
+          "ru": "Через минуту из деревьев вышло еще около десяти волков."
+        },
+        {
+          "en": "They ran after One Ear, and Bill quickly got his gun from the sled and ran after them.",
+          "ru": "Они побежали за Одноухим, а Билл быстро достал из саней пистолет и побежал за ними."
+        },
+        {
+          "en": "Soon after, Henry heard the sound of the gun.",
+          "ru": "Вскоре после этого Генри услышал звук пистолета."
+        },
+        {
+          "en": "Three times.",
+          "ru": "Три раза."
+        },
+        {
+          "en": "He heard the angry growling of the wolves.",
+          "ru": "Он услышал сердитое рычание волков."
+        },
+        {
+          "en": "A minute later he heard One Ear’s cry of pain, and a man’s scream.",
+          "ru": "Через минуту он услышал крик боли Одноухого и мужской крик."
+        },
+        {
+          "en": "And that was all.",
+          "ru": "И это все."
+        },
+        {
+          "en": "The land was silent again.",
+          "ru": "Земля снова молчала."
+        },
+        {
+          "en": "Henry sat for a long time on the sled.",
+          "ru": "Генри долго сидел на санях."
         },
         {
           "en": "At last he got up and tied the two dogs to the sled.",
-          "ru": "Наконец он поднялся и привязал двух собак к саням."
+          "ru": "Наконец он встал и привязал двух собак к саням."
         },
         {
           "en": "But he did not go far.",
-          "ru": "Но он не далеко ушел."
+          "ru": "Но он не ушел далеко."
         },
         {
           "en": "As soon as it started to get dark, he stopped and made his camp for the night.",
-          "ru": "Как только стемнело, он остановился и развел костер на ночлег."
+          "ru": "Как только начало темнеть, он остановился и разбил лагерь на ночь."
         },
         {
           "en": "He made a fire, and the two dogs slept near him.",
-          "ru": "Он развел огонь, и две собаки спали рядом с ним."
+          "ru": "Он развел костер, и две собаки спали рядом с ним."
         },
         {
           "en": "He could see the circle of wolves in the darkness, and he did not sleep.",
-          "ru": "Он видел круг волков во тьме, и не спал."
+          "ru": "Он видел в темноте круг волков и не спал."
         },
         {
           "en": "Next morning he used some rope to pull the long box up into the trees.",
-          "ru": "На следующее утро он использовал веревку, чтобы подтянуть большой ящик на деревья."
+          "ru": "На следующее утро он воспользовался веревкой, чтобы вытащить длинный ящик на деревья."
         },
         {
-          "en": "'They got Bill, and perhaps they’ll get me,' he said to the dead lord.",
-          "ru": "'Они забрали Билла, и, возможно, они заберут меня', - сказал он мертвому лорду."
+          "en": "‘They got Bill, and perhaps they’ll get me,” he said to the dead lord.",
+          "ru": "«Они поймали Билла, и, возможно, они поймают меня», — сказал он мертвому лорду."
         },
         {
-          "en": "'But they won’t get you, young man.'",
-          "ru": "«Но они не заберут тебя, молодой человек»."
-        },
-        {
-          "en": "The she-wolf followed them all that day, and she was there again that night.",
-          "ru": "Шерсть-волчица следовала за ними весь день, и она снова была там ночью."
+          "en": "‘But they won’t get you, young man.’ The she-wolf followed them all that day, and she was there again that night.",
+          "ru": "— Но они не поймают тебя, молодой человек. Волчица следовала за ними весь день и снова была там в ту ночь."
         },
         {
           "en": "It was too dangerous to sleep, so Henry made a big fire and sat beside it with the dogs.",
-          "ru": "Слишком опасно было спать, поэтому Генри развел большой огонь и сидел у него с собаками."
+          "ru": "Спать было слишком опасно, поэтому Генри развел большой костер и сел рядом с собаками."
         },
         {
           "en": "The she-wolf watched him, only a metre or two away.",
-          "ru": "Шерсть-волчица наблюдала за ним, всего в метре или двух."
+          "ru": "Волчица наблюдала за ним всего в метре или двух от него."
         },
         {
           "en": "Henry took a stick from the fire and threw it at her, and she showed her fangs and moved away.",
-          "ru": "Генри взял палку из огня и бросил ее ей, и она показала клыки и отошла."
+          "ru": "Генри взял из костра палку и бросил ее в нее, а она показала клыки и отодвинулась."
         },
         {
           "en": "In the morning Henry tried to get to the sled, but the she-wolf jumped at him.",
-          "ru": "Утром Генри попытался добраться до саней, но шерсть-волчица бросилась на него."
+          "ru": "Утром Генрих попытался добраться до саней, но волчица прыгнула на него."
         },
         {
           "en": "It was now too dangerous to leave the He sat there for two days and two nights, throwing sticks from the fire when the wolves tried to get to him.",
-          "ru": "Теперь было слишком опасно уходить. Он сидел там два дня и две ночи, бросая палки из огня, когда волки пытались добраться до него."
+          "ru": "Покидать его теперь было слишком опасно. Он просидел там два дня и две ночи, бросая палки из костра, когда волки пытались добраться до него."
         },
         {
           "en": "Once, he felt the she-wolf’s teeth on his arm.",
-          "ru": "Однажды он почувствовал, как клыки шерсть-волчицы зацепились за его руку."
+          "ru": "Однажды он почувствовал зубы волчицы на своей руке."
         },
         {
           "en": "At last, he was too tired to fight them off and he went to sleep.",
-          "ru": "Наконец, он был слишком уставшим, чтобы бороться с ними, и уснул."
+          "ru": "Наконец он слишком устал, чтобы сопротивляться им, и пошел спать."
         },
         {
           "en": "He woke once, and saw the she-wolf watching him.",
-          "ru": "Он проснулся, и увидел, как шерсть-волчица наблюдает за ним."
+          "ru": "Однажды он проснулся и увидел, что волчица наблюдает за ним."
         },
         {
           "en": "Then he woke again, a little later.",
-          "ru": "Потом он снова проснулся, немного позже."
+          "ru": "Потом он проснулся снова, немного позже."
         },
         {
           "en": "Something was different.",
-          "ru": "Что-то было не так."
+          "ru": "Что-то было по-другому."
         },
         {
           "en": "Suddenly he understood.",
-          "ru": "Вдруг он понял."
+          "ru": "Внезапно он понял."
         },
         {
           "en": "The wolves weren’t there!",
-          "ru": "Волков больше не было!"
+          "ru": "Волков там не было!"
         },
         {
           "en": "He heard the sound of men and sleds in the snow.",
-          "ru": "Он услышал звук людей и саней в снегу."
+          "ru": "Он услышал шум людей и саней по снегу."
         },
         {
           "en": "Minutes later, they stopped at his camp in the trees.",
           "ru": "Через несколько минут они остановились у его лагеря на деревьях."
         },
         {
-          "en": "'Red she-wolf . . .",
-          "ru": "«Красная шерсть-волчица..."
+          "en": "‘Red she-wolf . . .",
+          "ru": "«Рыжая волчица. . ."
         },
         {
           "en": "Henry told them.",
-          "ru": "Генри рассказал им:"
+          "ru": "Генри рассказал им."
         },
         {
-          "en": "‘First she ate the dog food, then she ate the dogs . . after that, she ate Bill . . ‘",
-          "ru": "«Сначала она съела собачье корма, потом съела собак... А потом съела Билла..."
+          "en": "‘First she ate the dog food, then she ate the dogs . . after that, she ate Bill . .",
+          "ru": "«Сначала она съела собачий корм, затем съела собак. . после этого она съела Билла. ."
         },
         {
-          "en": "‘Where’s Lord Alfred?”",
-          "ru": "— Где лорд Альфред?"
+          "en": "‘Where’s Lord Alfred?” one of the men asked.",
+          "ru": "— Где лорд Альфред? — спросил один из мужчин."
         },
         {
-          "en": "one of the men asked.",
-          "ru": "— спросил один из мужчин."
+          "en": "‘In a tree,” Henry answered.",
+          "ru": "«На дереве», — ответил Генри."
         },
         {
-          "en": "‘In a tree,”",
-          "ru": "— В дереве,"
-        },
-        {
-          "en": "Henry answered.",
-          "ru": "— ответил Генри."
-        },
-        {
-          "en": "‘Dead, and in a box.’",
-          "ru": "— Мертвый, и в коробке."
-        },
-        {
-          "en": "And then his eyes closed, and he was asleep again.",
-          "ru": "И тогда его глаза закрылись, и он снова уснул."
+          "en": "‘Dead, and in a box.’ And then his eyes closed, and he was asleep again.",
+          "ru": "— Мертвый и в ящике. А потом его глаза закрылись, и он снова заснул."
         },
         {
           "en": "Far away came the cry of the hungry wolves looking for food.",
-          "ru": "Вдали раздался вой голодных волков, ищущих пищу."
+          "ru": "Далеко донесся крик голодных волков, ищущих еды."
         }
       ]
     },
@@ -258,27 +346,27 @@
       "sentences": [
         {
           "en": "One Eye the red she-wolf was the first to run away from the man near the fire.",
-          "ru": "Однаглазая рыжая волчица первой убежала от человека у костра."
+          "ru": "Первой убежала от мужчины возле костра Одноглазая рыжая волчица."
         },
         {
           "en": "Then the rest of the pack followed.",
-          "ru": "За ней пошла вся стая."
+          "ru": "Затем последовала остальная часть стаи."
         },
         {
           "en": "A large young grey wolf ran at the front, next to the she-wolf, and an old wolf with only one eye ran on the other side of her.",
-          "ru": "Впереди бежал большой молодой серый волк, рядом с волчицей, а слева от неё бежал старый волк с одним глазом."
+          "ru": "Впереди, рядом с волчицей, бежал большой молодой серый волк, а с другой стороны от нее бежал старый одноглазый волк."
         },
         {
           "en": "Both of them wanted to make the red she-wolf their mate, and they showed their teeth and growled at one another.",
-          "ru": "Оба хотели сделать рыжую волчицу своей подругой, и они показывали зубы и рычали друг на друга."
+          "ru": "Оба они хотели сделать рыжую волчицу своей парой, и они оскалили зубы и зарычали друг на друга."
         },
         {
           "en": "The hungry pack ran for the rest of that day, and all through the night.",
-          "ru": "Голодная стая бежала весь день и всю ночь."
+          "ru": "Голодная стая бежала остаток дня и всю ночь."
         },
         {
           "en": "And they were still running across that dead, white world the next day.",
-          "ru": "И они всё ещё бежали по этому мёртвому, белому миру на следующий день."
+          "ru": "И на следующий день они все еще бежали по этому мертвому белому миру."
         },
         {
           "en": "Then they found the moose.",
@@ -286,227 +374,227 @@
         },
         {
           "en": "It was a large animal, and it was alone.",
-          "ru": "Это было большое животное, и оно было одиноко."
+          "ru": "Это было большое животное, и оно было одиноким."
         },
         {
           "en": "Here was meat.",
-          "ru": "Вот и мясо."
+          "ru": "Здесь было мясо."
         },
         {
           "en": "The fight began immediately, and it was wild and terrible.",
-          "ru": "Схватка началась мгновенно, и она была дикой и ужасной."
+          "ru": "Драка началась немедленно, и она была дикой и ужасной."
         },
         {
           "en": "Fangs bit into the legs and sides of the moose.",
-          "ru": "Клыки впивались в ноги и бока лося."
+          "ru": "Клыки впились в ноги и бока лося."
         },
         {
           "en": "But the large animal killed four of the wolves, breaking open their heads with his great feet.",
-          "ru": "Но большое животное убило четырёх волков, раздавив им головы своими большими ногами."
+          "ru": "Но большое животное убило четырех волков, разбив им головы своими огромными ногами."
         },
         {
           "en": "At last he fell to the ground, and the she-wolf bit into his neck.",
-          "ru": "Наконец он упал на землю, и волчица укусила его в шею."
+          "ru": "Наконец он упал на землю, и волчица впилась ему в шею."
         },
         {
           "en": "The other wolves were quick to follow.",
-          "ru": "Другие волки быстро последовали её примеру."
+          "ru": "Остальные волки поспешили за ним."
         },
         {
           "en": "They started to pull his body open and eat him before he was fully dead.",
-          "ru": "Они начали рвать его тело и есть его, пока он не умер совсем."
+          "ru": "Они начали раздирать его тело и есть, прежде чем он был полностью мертв."
         },
         {
           "en": "Their stomachs full, the pack rested and slept for the rest of that day.",
-          "ru": "Наевшись, стая отдохнула и спала весь оставшийся день."
+          "ru": "С набитыми желудками стая отдыхала и спала остаток дня."
         },
         {
           "en": "Next morning, the she-wolf, the young grey wolf, and One Eye took half the pack down to the Mackenzie River and across the country to the east.",
-          "ru": "На следующее утро, волчица, молодой серый волк и Однаглазый взяли половину стаи к реке Маккензи и через страну на восток."
+          "ru": "На следующее утро волчица, молодой серый волк и Одноглазый отнесли половину стаи к реке Маккензи и через всю страну на восток."
         },
         {
           "en": "But slowly, in he-wolf and she-wolf pairs, the wolves went their different ways.",
-          "ru": "Но медленно, попарно, самцы и самки расходились."
+          "ru": "Но постепенно, в парах волк и волчица, волки разошлись."
         },
         {
           "en": "In the end the red she-wolf was alone with the two wolves who wanted her.",
-          "ru": "В конце концов, рыжая волчица осталась одна с двумя волками, которые хотели её."
+          "ru": "В конце концов рыжая волчица осталась одна с двумя волками, которые ее хотели."
         },
         {
           "en": "The fight happened soon after.",
-          "ru": "Схватка произошла вскоре после этого."
+          "ru": "Драка произошла вскоре после этого."
         },
         {
           "en": "It was fast, and to the death.",
-          "ru": "Это была быстрая и смертельная схватка."
+          "ru": "Это было быстро и смертельно."
         },
         {
           "en": "The younger wolf was stronger, but old One Eye was cleverer and he was soon the winner.",
-          "ru": "Младший волк был сильнее, но старый Один Глаз был хитрее, и вскоре победил."
+          "ru": "Младший волк был сильнее, но старый Одноглазый был умнее и вскоре стал победителем."
         },
         {
           "en": "The she-wolf sat and watched the fight.",
-          "ru": "Самка-волчица сидела и наблюдала за схваткой."
+          "ru": "Волчица сидела и наблюдала за боем."
         },
         {
           "en": "She was happy for One Eye to be the father of her cubs.",
-          "ru": "Она была рада, что Один Глаз станет отцом ее щенков."
+          "ru": "Она была рада, что Одноглазый стал отцом ее детенышей."
         },
         {
           "en": "They hunted and killed, and ate their meat together.",
-          "ru": "Они охотились и убивали, а затем ели свою добычу вместе."
+          "ru": "Они охотились, убивали и ели мясо вместе."
         },
         {
           "en": "They travelled across country until they came back to the Mackenzie River again.",
-          "ru": "Они путешествовали по стране, пока не вернулись к реке Маккензи."
+          "ru": "Они путешествовали по стране, пока снова не вернулись к реке Маккензи."
         },
         {
           "en": "When April came, the she-wolf looked for a place to have her cubs.",
-          "ru": "Когда наступил апрель, самка-волчица искала место, где бы родить своих щенков."
+          "ru": "Когда наступил апрель, волчица искала место, где бы родить своих детенышей."
         },
         {
           "en": "She was getting very heavy, and had to run slowly.",
-          "ru": "Она сильно поправилась и вынуждена была бегать медленно."
+          "ru": "Она становилась очень тяжелой, и ей приходилось бежать медленно."
         },
         {
           "en": "Then she found a narrow cave.",
-          "ru": "Тогда она нашла узкую пещеру."
+          "ru": "Затем она нашла узкую пещеру."
         },
         {
           "en": "She looked round it carefully before sitting down to rest inside it.",
-          "ru": "Она осмотрела ее внимательно, прежде чем присесть отдохнуть внутри."
+          "ru": "Она внимательно осмотрела его, прежде чем сесть и отдохнуть внутри."
         },
         {
           "en": "One Eye looked in at her, and then lay across the front of the cave.",
-          "ru": "Один Глаз заглянул к ней, а затем легла поперек входа в пещеру."
+          "ru": "Одноглазый посмотрел на нее, а затем лег на переднюю часть пещеры."
         },
         {
           "en": "He was tired, and he slept for a time.",
-          "ru": "Он был уставшим и некоторое время спал."
+          "ru": "Он устал и какое-то время спал."
         },
         {
           "en": "He was hungry, too, but his mate was too tired to hunt with him.",
-          "ru": "Он также был голодным, но его подруга была слишком уставшей, чтобы охотиться с ним."
+          "ru": "Он тоже был голоден, но его подруга слишком устала, чтобы охотиться вместе с ним."
         },
         {
           "en": "So he went out under the warm April sun alone.",
-          "ru": "Поэтому он вышел на теплом апрельском солнце в одиночестве."
+          "ru": "Поэтому он вышел под теплое апрельское солнце один."
         },
         {
           "en": "He came back eight hours later, hungrier than when he went out.",
-          "ru": "Он вернулся через восемь часов, более голодным, чем когда уходил."
+          "ru": "Он вернулся через восемь часов, более голодный, чем тогда, когда вышел."
         },
         {
           "en": "He stopped outside the cave.",
-          "ru": "Он остановился у входа в пещеру."
+          "ru": "Он остановился возле пещеры."
         },
         {
           "en": "Soft, strange sounds came from inside, and they were not the sounds of his mate.",
-          "ru": "Изнутри доносились мягкие, странные звуки, и они не были голосами его подруги."
+          "ru": "Изнутри доносились тихие странные звуки, и это не были звуки его пары."
         },
         {
           "en": "When he looked in, he saw five small cubs with their mother.",
-          "ru": "Когда он заглянул внутрь, он увидел пять маленьких щенков с их матерью."
+          "ru": "Заглянув внутрь, он увидел пятерых маленьких детенышей со своей матерью."
         },
         {
           "en": "He tried to go into the cave, but the she-wolf growled and showed her teeth, so he went away again.",
-          "ru": "Он попытался войти в пещеру, но самка-волчица зарычала и показала свои зубы, поэтому он снова ушел."
+          "ru": "Он попытался войти в пещеру, но волчица зарычала и показала зубы, и он снова ушел."
         },
         {
           "en": "Four of the cubs had red hair like the she-wolf, but one was grey, like One Eye.",
-          "ru": "Четыре щенка были рыжими, как самка-волчица, но один был серым, как Один Глаз."
+          "ru": "У четырех детенышей были рыжие волосы, как у волчицы, но один был седой, как Одноглазый."
         },
         {
           "en": "This cub was also the strongest, but like most animals in the wild he soon learned what being very hungry was like.",
-          "ru": "Этот щенок был также самым сильным, но, как и большинство животных в дикой природе, он вскоре узнал, что такое сильная голод."
+          "ru": "Этот детеныш также был самым сильным, но, как и большинство животных в дикой природе, он вскоре понял, что значит быть очень голодным."
         },
         {
           "en": "Every day One Eye went out to hunt, but there were no animals and there was no meat for him to bring back to the cave.",
-          "ru": "Каждый день Одного Глаза выходил на охоту, но не было ни животных, ни мяса, чтобы принести его обратно в пещеру."
+          "ru": "Каждый день Одноглазый выходил на охоту, но животных не было, и мяса, которое он мог бы принести обратно в пещеру, не было."
         },
         {
           "en": "The cubs became weak and tired, and soon all they could do was sleep.",
-          "ru": "Детеныши стали слабыми и уставшими, и вскоре все, что они могли делать, это спать."
+          "ru": "Детеныши ослабели и устали, и вскоре им оставалось только спать."
         },
         {
           "en": "Only the grey cub opened his eyes again.",
-          "ru": "Только серая детёныш снова открыл глаза."
+          "ru": "Только серый медвежонок снова открыл глаза."
         },
         {
           "en": "The other four died before One Eye could find food.",
-          "ru": "Четыре других умерли, прежде чем Один Глаз мог найти еду."
+          "ru": "Остальные четверо умерли прежде, чем Одноглазый смог найти еду."
         },
         {
           "en": "It was soon after this that the old wolf died fighting a lynx.",
-          "ru": "Вскоре после этого старый волк умер, сражаясь с рысью."
+          "ru": "Вскоре после этого старый волк погиб, сражаясь с рысью."
         },
         {
           "en": "Later the she-wolf went hunting for meat and she found old One Eye’s body near the lynx’s cave.",
-          "ru": "Позже самка-волчица отправилась на охоту за мясом и нашла тело старого Одного Глаза возле пещеры рыси."
+          "ru": "Позже волчица отправилась на охоту за мясом и нашла тело старого Одноглазого возле рысиной пещеры."
         },
         {
           "en": "She did not go into the cave.",
-          "ru": "Она не зашла в пещеру."
+          "ru": "Она не вошла в пещеру."
         },
         {
           "en": "The mother-lynx was inside with her cubs, and was too dangerous to fight.",
-          "ru": "Мать-рысь была внутри со своими детенышами, и сражаться с ней было слишком опасно."
+          "ru": "Мать-рысь находилась внутри со своими детенышами, и драться с ней было слишком опасно."
         },
         {
           "en": "One day while the she-wolf was out hunting, the grey wolf cub went to the mouth of the cave.",
-          "ru": "Однажды, когда самка-волчица была на охоте, серый волчий детеныш подошел к устью пещеры."
+          "ru": "Однажды, когда волчица была на охоте, серый волчонок подошел к устью пещеры."
         },
         {
           "en": "He looked out at the world for the first time.",
-          "ru": "Он впервые посмотрел на мир."
+          "ru": "Он впервые взглянул на мир."
         },
         {
           "en": "The light was very bright, but he saw the trees and the river.",
-          "ru": "Свет был очень ярким, но он увидел деревья и реку."
+          "ru": "Свет был очень яркий, но он видел деревья и реку."
         },
         {
           "en": "He saw the mountain and the sky above.",
-          "ru": "Он увидел гору и небо наверху."
+          "ru": "Он увидел гору и небо над головой."
         },
         {
           "en": "At first he was afraid, and the hairs on his back stood up.",
-          "ru": "Сначала он испугался, и шерсть на его спине встала дыбом."
+          "ru": "Сначала он испугался, и волосы на его спине встали дыбом."
         },
         {
           "en": "But nothing happened, and after a time he moved outside — and immediately fell half a metre down to the ground below!",
-          "ru": "Но ничего не произошло, и через некоторое время он вышел наружу — и сразу же упал на полметра вниз на землю!"
+          "ru": "Но ничего не произошло, и через некоторое время он вышел наружу — и тут же упал на полметра вниз, на землю внизу!"
         },
         {
           "en": "He hit his nose on the ground and cried out.",
-          "ru": "Он ударился носом о землю и закричал."
+          "ru": "Он ударился носом об землю и вскрикнул."
         },
         {
           "en": "Then he rolled down a hill.",
-          "ru": "Затем он покатился вниз по склону."
+          "ru": "Затем он скатился с холма."
         },
         {
           "en": "Over and over he went until at last he stopped.",
-          "ru": "Он катался снова и снова, пока наконец не остановился."
+          "ru": "Он шел снова и снова, пока наконец не остановился."
         },
         {
           "en": "For a minute or two the grey cub was afraid to move.",
-          "ru": "На минуту или две серый детеныш боялся двигаться."
+          "ru": "Минуту-две серый медвежонок боялся пошевелиться."
         },
         {
           "en": "He sat and looked around him.",
-          "ru": "Он сидел и смотрел по сторонам."
+          "ru": "Он сел и огляделся вокруг."
         },
         {
           "en": "Then he got up and began walking.",
-          "ru": "Затем он поднялся и начал идти."
+          "ru": "Затем он встал и начал идти."
         },
         {
           "en": "He walked into things or fell over them, and he hurt his feet on stones and his head on trees.",
-          "ru": "Он врезался в предметы или спотыкался о них, и он ушиб ноги о камни и голову о деревья."
+          "ru": "Он натыкался на предметы или падал на них, поранил ноги о камни и голову о деревья."
         },
         {
           "en": "He came to a stream and looked into the water.",
-          "ru": "Он подошел к ручью и посмотрел в воду."
+          "ru": "Он подошел к ручью и посмотрел на воду."
         }
       ]
     },
@@ -515,15 +603,15 @@
       "sentences": [
         {
           "en": "White Fang The world outside the cave was full of surprises for the little grey cub, but his world with his mother was a happy one.",
-          "ru": "Мир за пределами пещеры был полон сюрпризов для маленького серого котенка, но его мир с матерью был счастливым."
+          "ru": "Белый Клык Мир за пределами пещеры был полон сюрпризов для маленького серого детёныша, но его мир с матерью был счастливым."
         },
         {
           "en": "Then one morning the cub woke up and left the cave to run down to the stream for a drink.",
-          "ru": "Однажды утром котенок проснулся и вышел из пещеры, чтобы побежать к ручью за питьем."
+          "ru": "Однажды утром детеныш проснулся и вышел из пещеры, чтобы сбежать к ручью напиться."
         },
         {
           "en": "He was still half asleep after a night out hunting for meat.",
-          "ru": "Он все еще спал после ночной охоты на мясо."
+          "ru": "Он все еще был в полусне после ночной охоты за мясом."
         },
         {
           "en": "Suddenly, he saw five strange animals sitting under the trees.",
@@ -531,11 +619,11 @@
         },
         {
           "en": "They did not jump up or show their teeth, and they did not growl.",
-          "ru": "Они не прыгали и не показывали своих зубов, и не рычали."
+          "ru": "Они не вскочили, не показали зубов и не зарычали."
         },
         {
           "en": "They sat silently watching him, and he felt very small and weak.",
-          "ru": "Они молча наблюдали за ним, и он чувствовал себя очень маленьким и слабым."
+          "ru": "Они сидели молча, наблюдая за ним, и он чувствовал себя очень маленьким и слабым."
         },
         {
           "en": "The five men were Indians.",
@@ -543,183 +631,179 @@
         },
         {
           "en": "One of the Indians got up and walked across to the cub.",
-          "ru": "Один из индейцев встал и подошел к котенку."
+          "ru": "Один из индейцев встал и подошел к детенышу."
         },
         {
           "en": "He put out his hand, and the cub growled and showed his fangs.",
-          "ru": "Он протянул руку, и котенок зарычал и показал свои клыки."
+          "ru": "Он протянул руку, и детеныш зарычал и показал клыки."
         },
         {
           "en": "The Indian laughed.",
           "ru": "Индеец рассмеялся."
         },
         {
-          "en": "'Look!' he said. 'White fangs!'",
-          "ru": "'Посмотри!' - сказал он. 'Белые клыки!'"
+          "en": "‘Look!” he said.",
+          "ru": "'Смотреть!\" - сказал он."
         },
         {
-          "en": "The other Indians laughed loudly.",
-          "ru": "Другие индейцы громко рассмеялись."
+          "en": "‘White fangs!’ The other Indians laughed loudly.",
+          "ru": "— Белые клыки! — Остальные индейцы громко рассмеялись."
         },
         {
-          "en": "'Bring him here!' they said.",
-          "ru": "'Принесите его сюда!' - сказали они."
+          "en": "‘Bring him here!” they said.",
+          "ru": "«Приведите его сюда!» они сказали."
         },
         {
-          "en": "The first man put his hand near the cub again — and the cub moved quickly to bite",
-          "ru": "Первый мужчина снова протянул руку к котенку, - и котенок быстро бросился кусать"
-        },
-        {
-          "en": "Immediately the Indian hit the cub on the head and knocked him to the ground.",
-          "ru": "Немедленно индеец ударил котенка по голове и сбросил его на землю."
+          "en": "The first man put his hand near the cub again — and the cub moved quickly to bite Immediately the Indian hit the cub on the head and knocked him to the ground.",
+          "ru": "Первый мужчина снова поднес руку к детенышу — и детеныш быстро двинулся, чтобы укусить. Индеец тут же ударил детеныша по голове и повалил его на землю."
         },
         {
           "en": "The four other Indians started to laugh again, but they stopped when they heard a noise.",
-          "ru": "Четыре других индейца снова начали смеяться, но остановились, услышав шум."
+          "ru": "Четверо других индейцев снова начали смеяться, но остановились, услышав шум."
         },
         {
-          "en": "The cub heard it, too. It was his mother coming.",
-          "ru": "Котенок тоже его услышал. Это была его мать."
+          "en": "The cub heard it, too.",
+          "ru": "Медвежонок тоже это услышал."
+        },
+        {
+          "en": "It was his mother coming.",
+          "ru": "Это пришла его мать."
         },
         {
           "en": "The angry she-wolf ran into the middle of the group and growled loudly.",
-          "ru": "Злая волчица бросилась в середину группы и громко зарычала."
+          "ru": "Разъяренная волчица выбежала в середину группы и громко зарычала."
         },
         {
           "en": "The men quickly moved away from the cub.",
-          "ru": "Мужчины быстро отошли от котенка."
+          "ru": "Мужчины быстро отошли от детеныша."
         },
         {
           "en": "Then one of them looked at the she-wolf in surprise.",
-          "ru": "Затем один из них посмотрел на волчицу с удивлением."
+          "ru": "Тогда один из них удивленно посмотрел на волчицу."
         },
         {
-          "en": "'Kiche!' he called.",
-          "ru": "'Киче!' - крикнул он."
+          "en": "‘Kiche!’ he called.",
+          "ru": "— Киче! — позвал он."
         },
         {
           "en": "The she-wolf stopped growling and a strange light came into her eyes.",
-          "ru": "Волчица перестала рычать, и в ее глазах загорелся странный свет."
+          "ru": "Волчица перестала рычать, и в ее глазах появился странный свет."
         },
         {
-          "en": "'Kiche!' the man said again.",
-          "ru": "'Киче!' - снова сказал мужчина."
+          "en": "‘Kiche!” the man said again.",
+          "ru": "«Киче!» — снова сказал мужчина."
         },
         {
           "en": "And now the she-wolf became quiet and lay down on her stomach.",
-          "ru": "И теперь волчица успокоилась и легла на живот."
+          "ru": "И вот волчица притихла и легла на живот."
         },
         {
           "en": "Indian put his hand on the she-wolf’s head, and even more surprised when she didn’t bite him.",
-          "ru": "Индеец положил руку на голову волчицы и был ещё более удивлён, когда она его не укусила."
+          "ru": "Индеец положил руку на голову волчицы и еще больше удивился, когда она его не укусила."
         },
         {
           "en": "After this, the other men came across and touched the she-wolf and spoke to her.",
-          "ru": "После этого другие мужчины подошли и коснулись волчицы, говоря с ней."
+          "ru": "После этого другие мужчины подошли, прикоснулись к волчице и заговорили с ней."
         },
         {
           "en": "‘Her father was a wolf, but her mother was a dog,” one of the Indians said.",
-          "ru": "«Её отец был волком, но мать — собакой», — сказал один из индейцев."
+          "ru": "«Ее отец был волком, а мать — собакой», — сказал один из индейцев."
         },
         {
-          "en": "‘Do you remember, Three Eagles?’",
-          "ru": "«Ты помнишь, Три Орла?»"
+          "en": "‘Do you remember, Three Eagles?’ ‘Yes, Grey Beaver,” a second man said.",
+          "ru": "— Ты помнишь, Три Орла? — Да, Серый Бобер, — сказал второй мужчина."
         },
         {
-          "en": "‘Yes, Grey Beaver,” a second man said.",
-          "ru": "«Да, Серый Лось», — ответил второй мужчина."
+          "en": "‘She ran away a year ago.’ ‘Yes.",
+          "ru": "— Она сбежала год назад. — Да."
         },
         {
-          "en": "‘She ran away a year ago.’",
-          "ru": "«Она убежала год назад»."
+          "en": "Because there was no food for the dogs,” Grey Beaver said.",
+          "ru": "Потому что для собак не было еды», — сказал Серый Бобер."
         },
         {
-          "en": "‘Yes. Because there was no food for the dogs,” Grey Beaver said.",
-          "ru": "«Да. Потому что для собак не было еды», — сказал Серый Лось."
-        },
-        {
-          "en": "‘And since then she has lived with the wolves.’",
-          "ru": "«И с тех пор она жила с волками»."
-        },
-        {
-          "en": "He put his hand on the cub, and the cub growled and showed his fangs.",
-          "ru": "Он положил руку на птенца, и тот зарычал и показал свои клыки."
+          "en": "‘And since then she has lived with the wolves.’ He put his hand on the cub, and the cub growled and showed his fangs.",
+          "ru": "«И с тех пор она живет с волками». Он положил руку на детеныша, и тот зарычал и показал клыки."
         },
         {
           "en": "Grey Beaver immediately hit him on the nose and the cub closed his mouth.",
-          "ru": "Серый Лось немедленно ударил его по носу, и птенец закрыл пасть."
+          "ru": "Серый Бобер тут же ударил его по носу, и детеныш закрыл рот."
         },
         {
           "en": "Then the Indian rubbed the cub’s head between the ears, and up and down his back.",
-          "ru": "Затем индеец погладил голову птенца между ушами и по спине."
+          "ru": "Затем индеец потер голову детеныша между ушами, вверх и вниз по спине."
         },
         {
           "en": "‘His father was a wolf,” Grey Beaver said.",
-          "ru": "«Его отец был волком», — сказал Серый Лось."
+          "ru": "«Его отец был волком», — сказал Серый Бобер."
         },
         {
-          "en": "‘This cub is more wolf than dog. His fangs are white, so his name will be White Fang. He is my dog because Kiche was my brother’s dog, and my brother is dead.’",
-          "ru": "«Этот птенец — больше волк, чем собака. Его клыки белые, поэтому его имя будет Белый Fang. Он моя собака, потому что Киче была собакой моего брата, и мой брат умер»."
+          "en": "‘This cub is more wolf than dog.",
+          "ru": "«Этот детеныш больше волк, чем собака."
         },
         {
-          "en": "Grey Beaver tied Kiche to a small tree.",
-          "ru": "Серый Лось привязал Киче к маленькому дереву."
+          "en": "His fangs are white, so his name will be White Fang.",
+          "ru": "Клыки у него белые, поэтому имя его будет Белый Клык."
+        },
+        {
+          "en": "He is my dog because Kiche was my brother’s dog, and my brother is dead.’ Grey Beaver tied Kiche to a small tree.",
+          "ru": "Он моя собака, потому что Киче был собакой моего брата, а мой брат мертв». Серый Бобер привязал Киче к небольшому дереву."
         },
         {
           "en": "White Fang watched him, then went and lay down beside his mother.",
-          "ru": "Белый Fang наблюдал за ним, а затем лег рядом с матерью."
+          "ru": "Белый Клык наблюдал за ним, затем подошел и лег рядом с матерью."
         },
         {
           "en": "After a time, more man-animals arrived.",
-          "ru": "Через некоторое время прибыли ещё люди."
+          "ru": "Через некоторое время прибыли еще люди-животные."
         },
         {
           "en": "There were about forty men, women and children, and everyone was carrying something.",
-          "ru": "Их было около сорока мужчин, женщин и детей, и каждый несет что-то."
+          "ru": "Их было около сорока мужчин, женщин и детей, и каждый что-то нёс."
         },
         {
           "en": "There were dogs and young puppies, too, and these dogs carried heavy bags on their backs.",
-          "ru": "Там были и собаки, и молодые щенки, и эти собаки несли тяжелые сумки на своих спинах."
+          "ru": "Там были еще собаки и молодые щенки, и эти собаки несли на спинах тяжелые сумки."
         },
         {
           "en": "They saw the wolf cub and ran and jumped on him, but the Indians chased them away.",
-          "ru": "Они увидели волчонка и бросились на него, но индейцы отгоняли их."
+          "ru": "Они увидели волчонка, побежали и прыгнули на него, но индейцы их прогнали."
         },
         {
           "en": "White Fang learned something from this.",
-          "ru": "Белый Fang чему-то научился."
+          "ru": "Белый Клык извлек из этого кое-что."
         },
         {
           "en": "These mananimals did not bite or fight, but they had power over other animals.",
-          "ru": "Эти люди-животные не кусали и не дрались, но они имели власть над другими животными."
+          "ru": "Эти люди-животные не кусались и не дрались, но имели власть над другими животными."
         },
         {
           "en": "The group of Indians started to move away, and a small boy took Kiche and walked with her.",
-          "ru": "Группа индейцев начала уходить, и маленький мальчик взял Кичу и пошел с ней."
+          "ru": "Группа индейцев начала удаляться, а маленький мальчик взял Киче и пошел с ней."
         },
         {
           "en": "White Fang followed them, worried about this new adventure.",
-          "ru": "Вайт Фанг следовал за ними, беспокоясь о новом приключении."
+          "ru": "Белый Клык последовал за ними, обеспокоенный этим новым приключением."
         },
         {
           "en": "They walked along beside the stream until it met the Mackenzie River.",
-          "ru": "Они шли вдоль ручья, пока он не влился в реку Маккензи."
+          "ru": "Они шли вдоль ручья, пока он не встретил реку Маккензи."
         },
         {
           "en": "Here the Indians made their camp.",
-          "ru": "Здесь индейцы разбили лагерь."
+          "ru": "Здесь индейцы разбили свой лагерь."
         },
         {
           "en": "White Fang watched.",
-          "ru": "Вайт Фанг наблюдал."
+          "ru": "Белый Клык наблюдал."
         },
         {
           "en": "For him, it was all new and interesting.",
-          "ru": "Для него все было новым и интересным."
+          "ru": "Для него все это было ново и интересно."
         },
         {
           "en": "He moved away from his mother to look around.",
-          "ru": "Он отошел от матери, чтобы посмотреть вокруг."
+          "ru": "Он отошел от матери, чтобы осмотреться."
         },
         {
           "en": "After a minute or two, a puppy came up to him.",
@@ -727,63 +811,67 @@
         },
         {
           "en": "The dog’s name was Lip-lip, and he liked to fight.",
-          "ru": "Собаку звали Лип-лип, и он любил драться."
+          "ru": "Звали пса Лип-Лип, и он любил драться."
         },
         {
           "en": "White Fang was ready to be friendly until Lip-lip showed his teeth.",
-          "ru": "Вайт Фанг был готов к дружбе, пока Лип-лип не показал свои зубы."
+          "ru": "Белый Клык был готов быть дружелюбным, пока Лип-Лип не показал зубы."
         },
         {
           "en": "Then, suddenly, the young dog jumped at White Fang and bit him, three or four times.",
-          "ru": "Тогда внезапно молодой пес бросился на Вайта Фанга и укусил его три или четыре раза."
+          "ru": "Затем внезапно молодая собака прыгнула на Белого Клыка и укусила его три или четыре раза."
         },
         {
           "en": "White Fang ran to his mother, crying.",
-          "ru": "Вайт Фанг побежал к матери, плача."
+          "ru": "Белый Клык, плача, побежал к матери."
         },
         {
           "en": "To White Fang, the man-animals were like gods.",
-          "ru": "Для Вайта Фанга люди-животные были как боги."
+          "ru": "Для Белого Клыка люди-животные были подобны богам."
         },
         {
           "en": "When they walked, he got out of their way.",
-          "ru": "Когда они шли, он уходил с их пути."
+          "ru": "Когда они шли, он уступал им дорогу."
         },
         {
           "en": "When they called, he came.",
-          "ru": "Когда они звали, он приходил."
+          "ru": "Когда они позвонили, он пришел."
         },
         {
           "en": "One day, Three Eagles got ready to go on a journey up the Mackenzie River, and Grey Beaver gave him Kiche to take with him.",
-          "ru": "Однажды Три Орла готовились отправиться в путешествие вверх по реке Маккензи, и Грей Бивер дал ему Кичу."
+          "ru": "Однажды Три Орла собрались в путешествие вверх по реке Маккензи, и Серый Бобр дал ему Киче, чтобы он взял с собой."
         },
         {
           "en": "White Fang watched Three Eagles take his mother on to a canoe.",
-          "ru": "Вайт Фанг наблюдал, как Три Орлы уносят его мать на каноэ."
+          "ru": "Белый Клык видел, как Три Орла посадили его мать в каноэ."
         },
         {
           "en": "He jumped into the water and started to swim after them.",
-          "ru": "Он прыгнул в воду и начал плыть за ними."
+          "ru": "Он прыгнул в воду и поплыл за ними."
         },
         {
-          "en": "'Come back!' Grey Beaver shouted to him.",
-          "ru": "«Вернись!» - крикнул ему Грей Бивер."
+          "en": "‘Come back!",
+          "ru": "'Вернись!"
+        },
+        {
+          "en": "Grey Beaver shouted to him.",
+          "ru": "— крикнул ему Серый Бобер."
         },
         {
           "en": "The Indian got into his canoe and went after the cub.",
-          "ru": "Индеец сел в свой каноэ и погнался за щенком."
+          "ru": "Индеец сел в свое каноэ и пошел за детенышем."
         },
         {
           "en": "It did not take him long to catch White Fang and pull him out of the water.",
-          "ru": "Ему не понадобилось много времени, чтобы поймать Вайта Фанга и вытащить его из воды."
+          "ru": "Ему не потребовалось много времени, чтобы поймать Белого Клыка и вытащить его из воды."
         },
         {
           "en": "Holding him above the boat, Grey Beaver hit him hard.",
-          "ru": "Подняв его над лодкой, Грей Бивер сильно ударил его."
+          "ru": "Удерживая его над лодкой, Серый Бобер сильно ударил его."
         },
         {
           "en": "At first White Fang was surprised, then he was angry.",
-          "ru": "Сначала Вайт Фанг был удивлен, потом он рассердился."
+          "ru": "Белый Клык сначала удивился, потом рассердился."
         }
       ]
     },
@@ -792,7 +880,7 @@
       "sentences": [
         {
           "en": "There was always something interesting happening in the camp and White Fang was quick to learn.",
-          "ru": "В лагере всегда происходило что-то интересное, и Уайт Фанг быстро учился."
+          "ru": "В лагере всегда происходило что-то интересное, и Белый Клык быстро всему учился."
         },
         {
           "en": "Most of all, he learned how to fight.",
@@ -800,11 +888,11 @@
         },
         {
           "en": "His worst enemy was Lip-lip.",
-          "ru": "Его главным врагом был Лип-лип."
+          "ru": "Его злейшим врагом был Лип-Лип."
         },
         {
           "en": "White Fang was brave, but Lip-lip was bigger and stronger, and was always looking for a fight.",
-          "ru": "Уайт Фанг был храбрым, но Лип-лип был больше и сильнее, и всегда искал драку."
+          "ru": "Белый Клык был храбрым, но Губ-Лип был больше и сильнее и всегда был готов к битве."
         },
         {
           "en": "The other dogs were unfriendly, too.",
@@ -812,31 +900,31 @@
         },
         {
           "en": "They joined Lip-lip and started fights with the little wolf cub.",
-          "ru": "Они присоединились к Лип-липу и начали драться с маленьким волчатом."
+          "ru": "Они присоединились к Лип-Липу и затеяли драки с маленьким волчонком."
         },
         {
           "en": "And when it was time to eat, they chased him away.",
-          "ru": "А когда наступало время есть, они гоняли его прочь."
+          "ru": "А когда пришло время есть, они прогнали его."
         },
         {
           "en": "So White Fang learned how to fight harder and faster, and to hurt others quickly.",
-          "ru": "Так Уайт Фанг научился драться сильнее и быстрее, и быстро причинять боль другим."
+          "ru": "Так Белый Клык научился сражаться сильнее и быстрее и быстро причинять вред другим."
         },
         {
           "en": "He learned how to steal their food.",
-          "ru": "Он научился воровать их еду."
+          "ru": "Он научился воровать у них еду."
         },
         {
           "en": "And he became braver and angrier and more dangerous every day.",
-          "ru": "И он становился все более храбрым, злым и опасным с каждым днем."
+          "ru": "И с каждым днем ​​он становился все смелее, злее и опаснее."
         },
         {
           "en": "In the autumn of the year, the Indians took down their tepees, packed their bags and got their canoes ready to go hunting.",
-          "ru": "Осенью индейцы разобрали свои юрты, собрали свои вещи и подготовили свои каноэ для охоты."
+          "ru": "Осенью индейцы сняли вигвамы, упаковали сумки и приготовили каноэ для охоты."
         },
         {
           "en": "White Fang watched some of the canoes go down the river.",
-          "ru": "Уайт Фанг наблюдал, как некоторые каноэ спускаются по реке."
+          "ru": "Белый Клык наблюдал, как несколько каноэ плывут по реке."
         },
         {
           "en": "He understood what was happening and quickly decided not to go with them.",
@@ -844,39 +932,39 @@
         },
         {
           "en": "Now he could be free!",
-          "ru": "Теперь он мог быть свободным!"
+          "ru": "Теперь он мог быть свободен!"
         },
         {
           "en": "When nobody was looking, he ran through the trees and into a stream.",
-          "ru": "Когда никто не смотрел, он пробежал сквозь деревья и бросился в ручей."
+          "ru": "Когда никто не смотрел, он побежал через деревья в ручей."
         },
         {
           "en": "The water was very cold, but he wanted to hide his trail.",
-          "ru": "Вода была очень холодной, но он хотел скрыть свой след."
+          "ru": "Вода была очень холодной, но ему хотелось скрыть свой след."
         },
         {
           "en": "After some time, he climbed out of the stream and found a place in the undergrowth to lie down and sleep.",
-          "ru": "Через некоторое время он выбрался из ручья и нашел место в зарослях, чтобы лечь и поспать."
+          "ru": "Через некоторое время он выбрался из ручья и нашел в подлеске место, где можно прилечь и поспать."
         },
         {
           "en": "Later, he woke up to the sound of Grey Beaver's voice.",
-          "ru": "Позже он проснулся от голоса Грея Бивера."
+          "ru": "Позже он проснулся от звука голоса Серого Бобра."
         },
         {
           "en": "White Fang did not move.",
-          "ru": "Уайт Фанг не двигался."
+          "ru": "Белый Клык не пошевелился."
         },
         {
           "en": "Again and again Grey Beaver called his name, but at last everything went quiet.",
-          "ru": "Грей Бивер снова и снова звал его по имени, но наконец все стихло."
+          "ru": "Снова и снова Серый Бобер звал его по имени, но наконец все стихло."
         },
         {
           "en": "For a time, White Fang played between the trees, happy to be free.",
-          "ru": "На некоторое время Уайт Фанг играл между деревьями, счастлив быть свободным."
+          "ru": "Какое-то время Белый Клык играл между деревьями, счастливый быть свободным."
         },
         {
           "en": "Then it got dark and everything was silent.",
-          "ru": "Потом стемнело, и все затихло."
+          "ru": "Потом стемнело и все стихло."
         },
         {
           "en": "Only the trees made noises above him.",
@@ -884,7 +972,7 @@
         },
         {
           "en": "He was cold, but there was no warm side of a tepee to sleep against.",
-          "ru": "Ему было холодно, но не было теплого места в юрте, где можно было бы спать."
+          "ru": "Ему было холодно, но теплой стороны вигвама, где можно было бы спать, не было."
         },
         {
           "en": "And he was hungry.",
@@ -892,11 +980,11 @@
         },
         {
           "en": "He remembered the pieces of meat and the fish which the men threw to him in the camp.",
-          "ru": "Он вспомнил куски мяса и рыбу, которые люди бросали ему в лагере."
+          "ru": "Он вспомнил куски мяса и рыбы, которые ему бросали в лагере."
         },
         {
           "en": "White Fang ran back to the Indian village, but there was nobody there.",
-          "ru": "Белый Fang побежал обратно в индейский поселок, но там никого не было."
+          "ru": "Белый Клык побежал обратно в индейскую деревню, но там никого не было."
         },
         {
           "en": "Suddenly, he felt lonely and afraid.",
@@ -904,159 +992,159 @@
         },
         {
           "en": "The next morning he started to run along the river bank.",
-          "ru": "На следующее утро он начал бежать вдоль берега реки."
+          "ru": "На следующее утро он побежал по берегу реки."
         },
         {
           "en": "He ran all day without resting.",
-          "ru": "Он бежал целый день, не отдыхая."
+          "ru": "Он бежал весь день, не отдыхая."
         },
         {
           "en": "He climbed mountains and swam across streams, always following the big river.",
-          "ru": "Он карабкался по горам и переплывал ручьи, всегда следуя за большой рекой."
+          "ru": "Он взбирался на горы и переплывал ручьи, всегда следуя за большой рекой."
         },
         {
           "en": "It started to snow, but he ran all that night and again the next day.",
-          "ru": "Начался снег, но он бежал всю ночь и снова на следующий день."
+          "ru": "Пошел снег, но он бежал всю ночь и снова на следующий день."
         },
         {
           "en": "By now he was weak and hungry.",
-          "ru": "К этому времени он был слабым и голодным."
+          "ru": "К этому моменту он был слаб и голоден."
         },
         {
           "en": "When he was nearly too tired to stand up, he heard the sounds of the camp.",
-          "ru": "Когда он был почти слишком уставшим, чтобы стоять, он услышал звуки лагеря."
+          "ru": "Когда он уже почти слишком устал, чтобы вставать, он услышал звуки лагеря."
         },
         {
           "en": "Then, near the river bank he saw the fire!",
-          "ru": "Затем, неподалеку от берега реки, он увидел огонь!"
+          "ru": "Затем возле берега реки он увидел огонь!"
         },
         {
           "en": "And he could smell food cooking!",
-          "ru": "И он почувствовал запах готовящейся еды!"
+          "ru": "И он чувствовал запах готовящейся еды!"
         },
         {
           "en": "Grey Beaver sat next to the fire.",
-          "ru": "Серый Лось сидел рядом с огнем."
+          "ru": "Серый Бобер сидел возле костра."
         },
         {
           "en": "He looked up and saw the little grey cub.",
-          "ru": "Он поднял голову и увидел маленького серого щенка."
+          "ru": "Он поднял глаза и увидел маленького серого детеныша."
         },
         {
           "en": "White Fang crawled slowly across to the Indian.",
-          "ru": "Белый Fang медленно полз к индейцу."
+          "ru": "Белый Клык медленно подполз к индейцу."
         },
         {
           "en": "He lay down beside him and waited for Grey Beaver to hit him or shout at him.",
-          "ru": "Он легла рядом с ним и ждала, пока Серый Лось не ударит его или не закричит на него."
+          "ru": "Он лег рядом с ним и стал ждать, пока Серый Бобр ударит его или накричит на него."
         },
         {
           "en": "But Grey Beaver did not hit him, he gave White Fang some meat.",
-          "ru": "Но Серый Лось не ударил его, он дал Белому Fang кусок мяса."
+          "ru": "Но Серый Бобр его не ударил, он дал Белому Клыку мяса."
         },
         {
           "en": "White Fang smelled carefully, then started to eat.",
-          "ru": "Белый Fang осторожно нюхнул, а затем начал есть."
+          "ru": "Белый Клык осторожно понюхал, а затем начал есть."
         },
         {
           "en": "He was not afraid now.",
-          "ru": "Он больше не боялся."
+          "ru": "Теперь он не боялся."
         },
         {
           "en": "When was the middle of December, Grey Beaver went on a journey up the Mackenzie River.",
-          "ru": "Когда наступил середина декабря, Серый Лось отправился в путешествие вверх по реке Маккензи."
+          "ru": "В середине декабря Серый Бобер отправился в путешествие вверх по реке Маккензи."
         },
         {
           "en": "His son, Mit-sah, and his wife, Kloo-kooch, went with him.",
-          "ru": "С ним отправились его сын, Мит-са, и его жена, Клу-куч."
+          "ru": "С ним пошли его сын Мит-са и его жена Клу-кух."
         },
         {
           "en": "They took two sleds.",
-          "ru": "Они взяли две сани."
+          "ru": "Они взяли две санки."
         },
         {
           "en": "Grey Beaver was driving the bigger sled, and Mit-sah was driving the smaller sled.",
-          "ru": "Серый Лось управлял большей саней, а Мит-са - меньшей."
+          "ru": "Серый Бобер ехал на санях побольше, а Мит-са — на санях поменьше."
         },
         {
           "en": "White Fang was only eight months old, and Grey Beaver tied him to Mit-sah’s sled.",
-          "ru": "Белый Fang был только восьмимесячным щенком, и Грей Бивер привязал его к саням Мит-са."
+          "ru": "Белому Клыку было всего восемь месяцев, и Серый Бобр привязал его к саням Мит-са."
         },
         {
           "en": "Lip-lip ran at the front, with White Fang and five other puppies behind him.",
-          "ru": "Лип-лип бежал впереди, за ним следовали Белый Fang и еще пять щенков."
+          "ru": "Лип-Лип бежал впереди, за ним следовал Белый Клык и еще пять щенков."
         },
         {
           "en": "White Fang learned to be afraid of men’s hands.",
-          "ru": "Белый Fang научился бояться рук людей."
+          "ru": "Белый Клык научился бояться мужских рук."
         },
         {
           "en": "It was true that they sometimes threw him meat, but more often they threw sticks at him or hurt him.",
-          "ru": "Иногда они бросали ему мясо, но чаще — палки или били его."
+          "ru": "Правда, иногда они бросали в него мясо, но чаще бросали в него палки или ранили его."
         },
         {
           "en": "And in the village of Great Slave Lake, White Fang learned a new lesson.",
-          "ru": "И в деревне у Большого Славского озера Белый Fang выучил новый урок."
+          "ru": "А в деревне Великого Невольничьего озера Белый Клык получил новый урок."
         },
         {
           "en": "A boy was cutting up some meat when some of it fell on the ground near White Fang.",
-          "ru": "Мальчик резал мясо, когда часть его упала на землю рядом с Белым Fang."
+          "ru": "Мальчик резал мясо, когда часть его упала на землю возле Белого Клыка."
         },
         {
           "en": "Meat that fell on the ground was usually for the dogs, so the young wolf cub immediately started to eat it.",
-          "ru": "Мясо, упавшее на землю, обычно доставалось собакам, поэтому молодой волчонок тут же принялся его есть."
+          "ru": "Мясо, упавшее на землю, обычно предназначалось собакам, поэтому волчонок сразу же начинал его есть."
         },
         {
           "en": "Then he saw the boy put down his knife and pick up a large, heavy stick.",
-          "ru": "Потом он увидел, как мальчик положил нож и взял большую, тяжелую палку."
+          "ru": "Затем он увидел, как мальчик отложил нож и взял большую тяжелую палку."
         },
         {
           "en": "White Fang did not understand.",
-          "ru": "Белый Fang не понял."
+          "ru": "Белый Клык не понял."
         },
         {
           "en": "He ran away, but the boy chased him and tried to hit him.",
-          "ru": "Он убежал, но мальчик преследовал его и пытался ударить его."
+          "ru": "Он убежал, но мальчик преследовал его и пытался ударить."
         },
         {
           "en": "White Fang became angry.",
-          "ru": "Белый Fang рассердился."
+          "ru": "Белый Клык разозлился."
         },
         {
           "en": "Without stopping to think, he turned and bit the boy’s hand.",
-          "ru": "Не думая, он повернулся и укусил руку мальчика."
+          "ru": "Недолго думая, он повернулся и укусил мальчика за руку."
         },
         {
           "en": "Immediately he was sorry and afraid.",
-          "ru": "Немедленно он пожалел и испугался."
+          "ru": "Ему сразу стало жаль и страшно."
         },
         {
           "en": "He knew that it was wrong to bite the hand of a man-animal.",
-          "ru": "Он знал, что неправильно кусать руку человека-животного."
+          "ru": "Он знал, что кусать руку человека-животного нельзя."
         },
         {
           "en": "Later, the boy and his family came to see Grey Beaver.",
-          "ru": "Позже мальчик и его семья пришли к Грей Биверу."
+          "ru": "Позже мальчик и его семья пришли навестить Серого Бобра."
         },
         {
           "en": "But Grey Beaver, Klookooch and Mit-sah all spoke angrily to the boy and his family.",
-          "ru": "Но Грей Бивер, КLOOKOOCH и Мит-са все гневно говорили с мальчиком и его семьей."
+          "ru": "Но Серый Бобер, Клукух и Мит-са сердито разговаривали с мальчиком и его семьей."
         },
         {
-          "en": "'The boy was wrong to hit White Fang,' Grey Beaver told them.",
-          "ru": "«Мальчик был неправ, ударив Белого Fang», — сказал им Грей Бивер."
+          "en": "‘The boy was wrong to hit White Fang,” Grey Beaver told them.",
+          "ru": "«Мальчик был неправ, ударив Белого Клыка», — сказал им Серый Бобр."
         },
         {
           "en": "And after they went away, he did not hit the young cub.",
-          "ru": "И после того, как они ушли, он больше не бил маленького волчонка."
+          "ru": "И после того, как они ушли, он не ударил молодого детеныша."
         },
         {
           "en": "So White Fang learned that there were his gods, and there were other gods.",
-          "ru": "Так Белый Fang понял, что есть его боги, и есть другие боги."
+          "ru": "Так Белый Клык узнал, что есть его боги, и есть другие боги."
         },
         {
           "en": "His gods could hit him at any time, but other gods must not hit him when he was doing nothing wrong.",
-          "ru": "Его боги могли бить его в любое время, но другие боги не должны бить его, когда он ничего не делал плохого."
+          "ru": "Его боги могли ударить его в любой момент, но другие боги не должны бить его, если он не делает ничего плохого."
         }
       ]
     },
@@ -1065,99 +1153,99 @@
       "sentences": [
         {
           "en": "The Famine It was April when Grey Beaver finished his long journey and arrived at his home village.",
-          "ru": "Великий голод Апрельским месяцем Грей Бивер закончил свое долгое путешествие и прибыл в свой родной поселок."
+          "ru": "Голод В апреле Серый Бобер завершил свой долгий путь и прибыл в свою родную деревню."
         },
         {
           "en": "White Fang was now a year old.",
-          "ru": "Белый Fang уже был годиком."
+          "ru": "Белому Клыку исполнился год."
         },
         {
           "en": "His coat was a wolf-grey colour, and he looked like a wolf.",
-          "ru": "Его шерсть была серо-волчьей, и он выглядел как волк."
+          "ru": "Его шерсть была волчьего-серого цвета, и он был похож на волка."
         },
         {
           "en": "He was strong, and he could fight with the older dogs and win.",
-          "ru": "Он был сильным, и мог сражаться с более старыми собаками и выигрывать."
+          "ru": "Он был сильным, мог драться со старшими собаками и побеждать."
         },
         {
           "en": "When White Fang first came to live with Grey Beaver, one of the oldest dogs always chased him away.",
-          "ru": "Когда Белый Fang впервые пришел жить к Грей Биверу, одна из самых старых собак всегда гоняла его прочь."
+          "ru": "Когда Белый Клык впервые поселился у Серого Бобра, одна из старейших собак всегда его прогоняла."
         },
         {
           "en": "That dog’s name was Baseek.",
-          "ru": "Имя этой собаки было Басек."
+          "ru": "Эту собаку звали Басик."
         },
         {
           "en": "But things were changing now.",
-          "ru": "Но времена менялись."
+          "ru": "Но теперь все менялось."
         },
         {
           "en": "Baseek was getting older and weaker while White Fang was getting stronger every day.",
-          "ru": "Басек становился старше и слабее, в то время как Белый Fang становился сильнее с каждым днем."
+          "ru": "Басик становился старше и слабее, а Белый Клык становился сильнее с каждым днем."
         },
         {
           "en": "White Fang first came to know this when he was eating some moose meat alone, away from the other dogs.",
-          "ru": "Белый Fang впервые узнал об этом, когда ел немного оленьего мяса в одиночестве, вдали от других собак."
+          "ru": "Белый Клык впервые узнал об этом, когда ел лосиное мясо в одиночестве, вдали от других собак."
         },
         {
           "en": "It was a large piece of meat on the bone, and Baseek wanted He ran to take it from between White Fang’s paws.",
-          "ru": "Это была большая кусок мяса на кости, и Басек захотел. Он побежал, чтобы забрать его из-под лап Белого Fang."
+          "ru": "Это был большой кусок мяса на кости, и Басику хотелось, чтобы он побежал и выхватил его из лап Белого Клыка."
         },
         {
           "en": "Without thinking, the wolf cub jumped on Baseek and bit his neck.",
-          "ru": "Не думая, волчата прыгнул на Басека и укусил его в шею."
+          "ru": "Недолго думая, волчонок прыгнул на Басика и укусил его за шею."
         },
         {
           "en": "Baseek was surprised, but he growled at White Fang and suddenly saw fear in the young wolf cub’s eyes.",
-          "ru": "Басек был удивлен, но он зарычал на Белого Fang и вдруг увидел страх в глазах молодого волчонка."
+          "ru": "Басик удивился, но зарычал на Белого Клыка и внезапно увидел страх в глазах молодого волчонка."
         },
         {
           "en": "Braver now, Baseek walked across to the meat and started to eat it.",
-          "ru": "Теперь более смелый, Басек перешел к мясу и начал его есть."
+          "ru": "Осмелевший Басик подошел к мясу и начал его есть."
         },
         {
           "en": "The fear went from White Fang's eyes when he saw this.",
-          "ru": "Страх исчез из глаз Белого Fang, когда он это увидел."
+          "ru": "Страх исчез из глаз Белого Клыка, когда он увидел это."
         },
         {
           "en": "Now he was angry.",
-          "ru": "Теперь он был зол."
+          "ru": "Теперь он злился."
         },
         {
           "en": "It was his bone, not Baseek’s!",
-          "ru": "Это была его кость, а не Басека!"
+          "ru": "Это была его кость, а не Басика!"
         },
         {
           "en": "He jumped on the old dog and bit off his ear!",
-          "ru": "Он прыгнул на старую собаку и откусил у него ухо!"
+          "ru": "Он прыгнул на старого пса и откусил ему ухо!"
         },
         {
           "en": "Then he bit him in the neck, on the shoulder, and on the nose.",
-          "ru": "Затем он укусил его в шею, на плечо и на нос."
+          "ru": "Затем он укусил его в шею, в плечо и в нос."
         },
         {
           "en": "Baseek dropped the bone and walked away with his head down.",
-          "ru": "Басек уронил кость и ушел с опущенной головой."
+          "ru": "Басик уронил кость и ушел, опустив голову."
         },
         {
           "en": "The months went past and White Fang grew bigger and stronger.",
-          "ru": "Месяцы шли, и Белый Fang становился все больше и сильнее."
+          "ru": "Прошли месяцы, и Белый Клык стал больше и сильнее."
         },
         {
           "en": "But he was not like the other dogs.",
-          "ru": "Но он был не похож на других собак."
+          "ru": "Но он не был похож на других собак."
         },
         {
           "en": "The wolf in him made him very different and much more dangerous, and so the other dogs left him alone.",
-          "ru": "Волк в нем делал его очень другим и гораздо опаснее, поэтому другие собаки его избегали."
+          "ru": "Волк в нем сделал его совсем другим и гораздо более опасным, и поэтому другие собаки оставили его в покое."
         },
         {
           "en": "One thing made White Fang very angry.",
-          "ru": "Одна вещь очень злила Белого Пса."
+          "ru": "Одна вещь очень разозлила Белого Клыка."
         },
         {
           "en": "He did not like people to laugh at him.",
-          "ru": "Он не любил, когда люди смеялись над ним."
+          "ru": "Он не любил, когда над ним смеялись."
         },
         {
           "en": "They could laugh at other things, but not at him.",
@@ -1165,35 +1253,35 @@
         },
         {
           "en": "When they did, he became angry and very dangerous, and the other dogs ran away from him.",
-          "ru": "Когда они это делали, он становился злым и очень опасным, и другие собаки убегали от него."
+          "ru": "Когда они это сделали, он разозлился и стал очень опасен, а другие собаки убежали от него."
         },
         {
           "en": "There were no wild animals to kill, and no fish in the rivers or lakes.",
-          "ru": "Не было диких животных, чтобы убить, и в реках или озерах не было рыбы."
+          "ru": "Не было диких животных, которых можно было бы убить, и не было рыбы в реках и озерах."
         },
         {
           "en": "It was a terrible time, when only the strong survived.",
-          "ru": "Это был ужасный период, когда выживали только сильные."
+          "ru": "Это было ужасное время, когда выживали только сильные."
         },
         {
           "en": "The older and weaker Indians in the village began to die, and the children cried because they were hungry.",
-          "ru": "Пожилые и слабые индейцы в деревне начали умирать, и дети плакали от голода."
+          "ru": "Старшие и более слабые индейцы в деревне начали умирать, а дети плакали, потому что были голодны."
         },
         {
           "en": "The women left the little food there was for the men.",
-          "ru": "Женщины оставляли немного еды, которая была, для мужчин."
+          "ru": "Женщины оставили мужчинам немного еды."
         },
         {
           "en": "They went out to hunt, looking everywhere for animal trails, but they came home with little or no meat.",
-          "ru": "Они выходили на охоту, искали повсюду следы животных, но возвращались домой с немного или совсем без мяса."
+          "ru": "Они выходили на охоту, повсюду искали звериные следы, но возвращались домой с небольшим количеством мяса или вообще без него."
         },
         {
           "en": "Dogs began to eat other dogs, and the Indians started to eat their animals.",
-          "ru": "Собаки стали есть других собак, а индейцы начали есть своих животных."
+          "ru": "Собаки начали поедать других собак, а индейцы начали есть своих животных."
         },
         {
           "en": "White Fang lived in the woods.",
-          "ru": "Белый Пс жил в лесу."
+          "ru": "Белый Клык жил в лесу."
         },
         {
           "en": "He could run faster and was a better hunter than the other dogs.",
@@ -1201,27 +1289,27 @@
         },
         {
           "en": "He could catch the animals that were too small or too quick for the Indian hunters to.",
-          "ru": "Он мог ловить животных, которые были слишком малы или слишком быстры для индейских охотников."
+          "ru": "Он мог поймать животных, которые были слишком маленькими или слишком быстрыми для индейских охотников."
         },
         {
           "en": "Because of this, he did not die when others were dying.",
-          "ru": "Из-за этого он не умер, когда другие умирали."
+          "ru": "Благодаря этому он не умер, когда умирали другие."
         },
         {
           "en": "One day he saw a young wolf in the woods.",
-          "ru": "Однажды он увидел молодого волка в лесу."
+          "ru": "Однажды он увидел в лесу молодого волка."
         },
         {
           "en": "The wolf was thin and weak, but for a short time White Fang thought about going with him.",
-          "ru": "Волк был худым и слабым, но на короткое время Белый Пс подумал о том, чтобы пойти с ним."
+          "ru": "Волк был худ и слаб, но Белый Клык на короткое время подумывал пойти с ним."
         },
         {
           "en": "He thought about joining his wild brothers in the wolf pack.",
-          "ru": "Он подумал о том, чтобы присоединиться к своим диким братьям в волчьей стае."
+          "ru": "Он думал о том, чтобы присоединиться к своим диким братьям в волчьей стае."
         },
         {
           "en": "But his stomach was empty and he was too hungry to think for long.",
-          "ru": "Но его живот был пустым, и он был слишком голоден, чтобы долго думать."
+          "ru": "Но желудок его был пуст, и он был слишком голоден, чтобы долго думать."
         },
         {
           "en": "After a minute, he killed the young wolf and ate him.",
@@ -1229,87 +1317,87 @@
         },
         {
           "en": "Another day, ten or twelve wolves saw him and chased him.",
-          "ru": "В другой день десять или двенадцать волков увидели его и преследовали."
+          "ru": "В другой день десять или двенадцать волков увидели его и погнались за ним."
         },
         {
           "en": "But White Fang's luck was with him.",
-          "ru": "У Белого Пса повезло."
+          "ru": "Но удача была на его стороне."
         },
         {
           "en": "That morning he was feeling strong after killing and eating a lynx.",
-          "ru": "Той утром он чувствовал себя сильным после того, как убил и съел рысь."
+          "ru": "В то утро он почувствовал себя сильным после того, как убил и съел рысь."
         },
         {
           "en": "So he could run faster than the weak and hungry wolves, and he got away from them without any trouble.",
-          "ru": "Поэтому он мог бежать быстрее слабых и голодных волков, и ушел от них без проблем."
+          "ru": "Так что он мог бежать быстрее слабых и голодных волков и без труда уходил от них."
         },
         {
           "en": "In the last days of the famine, White Fang met Lip-lip.",
-          "ru": "В последние дни голода Белый Пс встретил Лип-липа."
+          "ru": "В последние дни голода Белый Клык встретил Лип-Липа."
         },
         {
           "en": "Each animal was surprised to see the other, and they both growled and got ready to attack.",
-          "ru": "Каждое животное было удивлено, увидев другого, и оба рычали и готовились напасть."
+          "ru": "Каждое животное удивилось, увидев другое, оба зарычали и приготовились напасть."
         },
         {
           "en": "Lip-lip was also living in the woods at that time.",
-          "ru": "Лип-лип также жил в лесу в то время."
+          "ru": "Лип-Лип тоже жил в то время в лесу."
         },
         {
           "en": "But he was not a good hunter like White Fang, so he was not as strong.",
-          "ru": "Но он не был таким хорошим охотником, как Белый Пс, поэтому он был не таким сильным."
+          "ru": "Но он не был таким хорошим охотником, как Белый Клык, поэтому не был таким сильным."
         },
         {
           "en": "Because of this, the fight didn’t last long.",
-          "ru": "Из-за этого бой не длился долго."
+          "ru": "Из-за этого бой длился недолго."
         },
         {
           "en": "White Fang attacked fast and hard.",
-          "ru": "Белый Пс напал быстро и сильно."
+          "ru": "Белый Клык атаковал быстро и сильно."
         },
         {
           "en": "He threw Lip-lip to the ground and began to bite into his neck.",
-          "ru": "Он бросил Лип-липа на землю и начал кусать его в шею."
+          "ru": "Он швырнул Лип-Липа на землю и начал кусать его в шею."
         },
         {
           "en": "Lip-lip was too weak to fight back, and he died quickly.",
-          "ru": "Лип-лип был слишком слаб, чтобы сражаться, и он быстро умер."
+          "ru": "Лип-Лип был слишком слаб, чтобы сопротивляться, и быстро умер."
         },
         {
           "en": "White Fang looked at him for a minute or two, then he walked away.",
-          "ru": "Белый Пс посмотрел на него минуту или две, а затем ушел."
+          "ru": "Белый Клык смотрел на него минуту или две, а затем ушел."
         },
         {
           "en": "One day, not long after this, White Fang looked out from the woods and saw a clearing.",
-          "ru": "Однажды, недолго спустя, Белый Пс выглянул из леса и увидел поляну."
+          "ru": "Однажды, вскоре после этого, Белый Клык выглянул из леса и увидел поляну."
         },
         {
           "en": "The clearing was near the Mackenzie River, and he saw the tepees and fires of an Indian village there.",
-          "ru": "Поляна находилась недалеко от реки Маккензи, и он увидел там юрты и костры индейского поселения."
+          "ru": "Поляна находилась недалеко от реки Маккензи, и он увидел там вигвамы и костры индейской деревни."
         },
         {
           "en": "White Fang looked down on After a time, he recognized some of the sounds, and some of the faces.",
-          "ru": "Белый Пс посмотрел вниз. Через некоторое время он узнал некоторые звуки и некоторые лица."
+          "ru": "Белый Клык посмотрел вниз. Через некоторое время он узнал некоторые звуки и некоторые лица."
         },
         {
           "en": "It was the old village, but was now in a new place.",
-          "ru": "Это было старое поселение, но теперь оно находилось в новом месте."
+          "ru": "Это была старая деревня, но теперь она находилась на новом месте."
         },
         {
           "en": "He also recognized the smell of fish cooking, so he knew that there was food to eat.",
-          "ru": "Он также узнал запах рыбы, готовящейся к еде, поэтому он знал, что есть еду."
+          "ru": "Он также узнал запах готовящейся рыбы, поэтому знал, что здесь есть еда."
         },
         {
           "en": "White Fang came out from the trees and trotted into the village.",
-          "ru": "Белый Пс вышел из деревьев и направился к деревне."
+          "ru": "Белый Клык вышел из-за деревьев и побежал в деревню."
         },
         {
           "en": "He soon found Grey Beaver’s tepee and went inside.",
-          "ru": "Вскоре он нашел юрту Грея Бивера и вошел внутрь."
+          "ru": "Вскоре он нашел вигвам Серого Бобра и вошел внутрь."
         },
         {
           "en": "Grey Beaver was not there, but Kloo-kooch was happy to see him and gave him some fish.",
-          "ru": "Грея Бивера там не было, но Клу-куч был рад его видеть и дал ему немного рыбы."
+          "ru": "Серого Бобра там не было, но Клу-Куч был рад его видеть и дал ему немного рыбы."
         }
       ]
     },
@@ -1318,31 +1406,31 @@
       "sentences": [
         {
           "en": "When White Fang was nearly five years old, Grey Beaver took him on another great journey.",
-          "ru": "Когда Белый Fang был почти пяти лет, Грей Бивер взял его в очередное большое путешествие."
+          "ru": "Когда Белому Клыку было почти пять лет, Серый Бобер взял его в очередное великое путешествие."
         },
         {
           "en": "They went down the Yukon River and Grey Beaver arrived at Fort Yukon in the summer of 1898.",
-          "ru": "Они спустились по реке Юкон, и Грей Бивер прибыл в Форт-Юкон летом 1898 года."
+          "ru": "Они спустились по реке Юкон, и летом 1898 года Серый Бобер прибыл в форт Юкон."
         },
         {
           "en": "At this time, thousands of men were going up the Yukon River to Dawson City and the Klondike to look for gold.",
-          "ru": "В это время тысячи мужчин поднимались по реке Юкон в город Дэйсон и в Клондайк, чтобы искать золото."
+          "ru": "В это время тысячи мужчин поднимались вверх по реке Юкон в Доусон-Сити и Клондайк в поисках золота."
         },
         {
           "en": "Grey Beaver knew about this.",
-          "ru": "Грей Бивер знал об этом."
+          "ru": "Серый Бобер знал об этом."
         },
         {
           "en": "He had clothes and shoes made from animal skins with him to sell to these people.",
-          "ru": "У него были одежда и обувь из шкур животных, которые он собирался продать этим людям."
+          "ru": "У него была с собой одежда и обувь из шкур животных, чтобы продать этим людям."
         },
         {
           "en": "In Fort Yukon, White Fang saw white men for the first time.",
-          "ru": "В Форт-Юкон Белый Fang впервые увидел белых людей."
+          "ru": "В Форт-Юконе Белый Клык впервые увидел белых людей."
         },
         {
           "en": "To begin with he did not go near these strange new gods.",
-          "ru": "Сначала он не подходил к этим странным новым богам."
+          "ru": "Во-первых, он не приближался к этим странным новым богам."
         },
         {
           "en": "But he felt sure that they were different.",
@@ -1350,83 +1438,83 @@
         },
         {
           "en": "They had more power than the Indians he knew.",
-          "ru": "У них была больше сила, чем у индейцев, которых он знал."
+          "ru": "У них было больше власти, чем у индейцев, которых он знал."
         },
         {
           "en": "They too were interested in him, and what was more they did not hurt him.",
-          "ru": "Они тоже интересовались им, и что еще более важно, они его не трогали."
+          "ru": "Они тоже интересовались им и, более того, не причиняли ему вреда."
         },
         {
           "en": "Only a few white men lived in Fort Yukon, but a steamer arrived every two or three days.",
-          "ru": "В Форт-Юкон жило только несколько белых мужчин, но пароход прибывал каждые два или три дня."
+          "ru": "В Форт-Юконе проживало всего несколько белых мужчин, но пароход приходил каждые два-три дня."
         },
         {
           "en": "It stopped for five or six hours, and then went away again.",
-          "ru": "Он останавливался на пять или шесть часов, а затем уходил снова."
+          "ru": "Оно прекратилось на пять или шесть часов, а затем снова исчезло."
         },
         {
           "en": "Many more white men came and went on the steamer.",
-          "ru": "На пароходе приезжали и уходили еще больше белых мужчин."
+          "ru": "На пароходе приходило и уходило еще много белых мужчин."
         },
         {
           "en": "There was no work for White Fang to do.",
-          "ru": "Для Белого Fang не было работы."
+          "ru": "Белому Клыку нечего было делать."
         },
         {
           "en": "Grey Beaver was busy selling things to the white men and getting rich.",
-          "ru": "Грей Бивер был занят продажей вещей белым людям и обогащением."
+          "ru": "Серый Бобер был занят продажей вещей белым людям и обогащением."
         },
         {
           "en": "So White Fang spent his time starting fights with the white men’s dogs.",
-          "ru": "Поэтому Белый Fang проводил свое время, затевая драки с собаками белых людей."
+          "ru": "Поэтому Белый Клык проводил время, устраивая драки с собаками белых людей."
         },
         {
           "en": "None of them could fight well.",
-          "ru": "Ни одна из них не умела хорошо драться."
+          "ru": "Никто из них не мог хорошо сражаться."
         },
         {
           "en": "They made a lot of noise and ran and jumped at White Fang, but he threw them off or bit them.",
-          "ru": "Они много шумели и бегали, прыгая на Белого Fang, но он сбрасывал их или кусал."
+          "ru": "Они сильно шумели, бегали и прыгали на Белого Клыка, но он их сбрасывал или кусал."
         },
         {
           "en": "Then he left them for the other Indian dogs to kill.",
-          "ru": "Затем он оставлял их для других индейских собак, чтобы те их убили."
+          "ru": "Затем он оставил их на убой другим индийским собакам."
         },
         {
           "en": "This was the right thing to do because the white gods were always angry when their dogs died in a fight.",
-          "ru": "Это было правильное дело, потому что белые боги всегда были злы, когда их собаки умирали в драке."
+          "ru": "Это было правильно, потому что белые боги всегда злились, когда их собаки умирали в драке."
         },
         {
           "en": "When it happened, the men chased the Indian dogs and hit them with heavy sticks while White Fang watched.",
-          "ru": "Когда это произошло, мужчины гоняли индейских собак и били их тяжелыми палками, наблюдая за этим Белый Fang."
+          "ru": "Когда это произошло, мужчины преследовали индийских собак и били их тяжелыми палками на глазах у Белого Клыка."
         },
         {
           "en": "He enjoyed the fights and they were easy to start.",
-          "ru": "Ему нравились драки, и их было легко разжечь."
+          "ru": "Ему нравились бои, и их было легко начинать."
         },
         {
           "en": "When the dogs came off the steamer and saw him, they immediately recognized a wild and dangerous animal.",
-          "ru": "Когда собаки вышли из парохода и увидели его, они сразу же узнали дикое и опасное животное."
+          "ru": "Когда собаки сошли с парохода и увидели его, они сразу узнали дикое и опасное животное."
         },
         {
           "en": "And because, soon after they were born, they learned to kill wild things, they attacked him.",
-          "ru": "И потому что, вскоре после рождения, они научились убивать диких зверей, они напали на него."
+          "ru": "А поскольку вскоре после рождения они научились убивать диких животных, они напали на него."
         },
         {
           "en": "The white men in Fort Yukon did not like the gold-hunters who came off the steamer, but they liked to take their money.",
-          "ru": "Белые мужчины в Форт-Юконе не любили золотоискателей, которые вышли из парохода, но им нравилось брать их деньги."
+          "ru": "Белым людям в Форт-Юконе не нравились охотники за золотом, сошедшие с парохода, но они любили брать у них деньги."
         },
         {
           "en": "And they were always happy to see the white men’s dogs chased and killed by the Indian dogs.",
-          "ru": "И они всегда были рады видеть, как собак белых мужчин гонят и убивают индейские собаки."
+          "ru": "И они всегда были рады видеть, как индийские собаки преследуют и убивают собак белых людей."
         },
         {
           "en": "One man liked the fights more than any of the others.",
-          "ru": "Один мужчина любил драки больше всех остальных."
+          "ru": "Одному мужчине драки нравились больше остальных."
         },
         {
           "en": "As soon as he heard a steamer coming, he ran down to the dock to meet him.",
-          "ru": "Как только он слышал, что подходит пароход, он бежал к причалу, чтобы встретить его."
+          "ru": "Как только он услышал приближение парохода, он побежал к причалу, чтобы встретить его."
         },
         {
           "en": "His name was Smith.",
@@ -1434,47 +1522,115 @@
         },
         {
           "en": "Nobody knew his first name, but the men in the town called him ‘Beauty’ because he was not beautiful.",
-          "ru": "Никто не знал его имени, но мужчины в городе называли его «Красавчик» потому что он не был красив."
+          "ru": "Никто не знал его имени, но мужчины в городе называли его «Красавчик», потому что он не был красивым."
         },
         {
           "en": "He was a small man with large yellow eyes and big yellow teeth like fangs.",
-          "ru": "Он был маленького роста с большими желтыми глазами и большими желтыми зубами, похожими на клыки."
+          "ru": "Это был маленький человек с большими желтыми глазами и большими желтыми зубами, похожими на клыки."
         },
         {
           "en": "He did the cooking and washed the dishes for the other men, but they did not like him.",
-          "ru": "Он готовил еду и мыл посуду для других мужчин, но они его не любили."
+          "ru": "Он готовил и мыл посуду для других мужчин, но он им не нравился."
         },
         {
           "en": "He was a coward, and like many cowards, he was a cruel man, too.",
-          "ru": "Он был трусом, и как многие трусы, он был также жестоким человеком."
+          "ru": "Он был трусом и, как многие трусы, жестоким человеком."
         },
         {
           "en": "Beauty Smith watched White Fang fighting, and he wanted to buy the wolf-dog.",
-          "ru": "Красавчик Смит наблюдал за тем, как Белый Fang дрался, и захотел купить волкособаку."
+          "ru": "Красавчик Смит наблюдал за боем Белого Клыка и захотел купить волчьего пса."
         },
         {
           "en": "He tried to make a friend of the animal, but White Fang did not like this man.",
-          "ru": "Он пытался подружиться с животным, но Белый Fang не любил этого человека."
+          "ru": "Он пытался подружить животное, но Белому Клыку этот человек не понравился."
         },
         {
           "en": "White Fang was in Grey Beaver’s camp when Beauty Smith first visited.",
-          "ru": "Белый Fang был в лагере Грея Бивера, когда Красавчик Смит впервые его посетил."
+          "ru": "Белый Клык был в лагере Серого Бобра, когда Красавчик Смит впервые посетил его."
         },
         {
           "en": "He watched the two men talking together for a long time.",
-          "ru": "Он наблюдал, как два мужчины долго разговаривают."
+          "ru": "Он долго наблюдал, как двое мужчин разговаривают друг с другом."
         },
         {
           "en": "The Indian did not want to sell White Fang.",
-          "ru": "Индеец не хотел продавать Белого Fang."
+          "ru": "Индеец не хотел продавать Белый Клык."
         },
         {
           "en": "He was rich and did not need the money.",
           "ru": "Он был богат и не нуждался в деньгах."
         },
         {
-          "en": "But Beauty Smith visited Grey Beaver's camp often, and there were always one or two bottles of whiskey under his coat. Grey Beaver liked the whiskey, and soon more and more of his money went on it. After a short time, he had no money left. Then Beauty Smith spoke to him again about White Fang, and persuaded Grey Beaver to sell the dog to him for more of the bottles. ‘You catch him,’ said the Indian, ‘and you can have him.’ After two days, Beauty Smith went back to Grey Beaver. ‘You catch him,” he said. White Fang trotted into the camp that evening and Grey Beaver tied a long thin piece of leather to him. The Indian sat down with a bottle of whiskey and drank for an hour before Beauty Smith arrived. The white man stood above White Fang and put out a hand to rub the animal’s head. White Fang tried to bite and Grey Beaver hit him on the head. Beauty Smith was angry and afraid. He went away and on the ground and the man took the leather and pulled Now White Fang followed him. At his home, Beauty Smith tied White Fang to a door with the leather and went to bed. White Fang waited an hour. Then he started to bite the leather. After a minute he was free, and he went back to Grey Beaver’s camp. In the morning, Grey Beaver took him back to Beauty Smith. The white man hit White Fang hard, then tied him with a thick rope.",
-          "ru": "Красавчик Смит часто навещал лагерь Грея Бивера, и у него всегда под курткой были одна или две бутылки виски. Грей Бивер любил виски, и вскоре все больше и больше его денег уходило на него. Через некоторое время у него не осталось ни гроша. Тогда Красавчик Смит снова поговорил с ним о Вайт Фанге и убедил Грея Бивера продать ему собаку за еще несколько бутылок. «Ты его поймай», - сказал индеец, «и он будет твой». Через два дня Красавчик Смит вернулся к Грей Биверу. «Ты его поймай», - сказал он. В тот вечер Вайт Фанг вошел в лагерь, и Грей Бивер привязал к нему длинную тонкую кожаную верёвку. Индеец сел с бутылкой виски и пил в течение часа, прежде чем Красавчик Смит появился. Белый человек встал над Вайт Фангом и протянул руку, чтобы погладить голову животного. Вайт Фанг попытался укусить, и Грей Бивер ударил его по голове. Красавчик Смит был зол и испуган. Он ушел, а на земле мужчина взял кожаную верёвку и потянул. Теперь Вайт Фанг последовал за ним. В своем доме Красавчик Смит привязал Вайт Фанга к двери кожаной верёвкой и пошёл спать. Вайт Фанг ждал час. Затем он начал грызть верёвку. Через минуту он был свободен, и вернулся в лагерь Грея Бивера. Утром Грей Бивер отвёл его обратно к Красавчику Смиту. Белый человек сильно ударил Вайт Фанга, а затем привязал его толстой верёвкой."
+          "en": "But Beauty Smith visited Grey Beaver's camp often, and there were always one or two bottles of whiskey under his coat.",
+          "ru": "Но Красавчик Смит часто бывал в лагере Серого Бобра, и под его пальто всегда находилась одна-две бутылки виски."
+        },
+        {
+          "en": "Grey Beaver liked the whiskey, and soon more and more of his money went on it.",
+          "ru": "Серому Бобру понравился виски, и вскоре на него ушло все больше и больше денег."
+        },
+        {
+          "en": "After a short time, he had no money left.",
+          "ru": "Через некоторое время у него не осталось денег."
+        },
+        {
+          "en": "Then Beauty Smith spoke to him again about White Fang, and persuaded Grey Beaver to sell the dog to him for more of the bottles.",
+          "ru": "Тогда Красавчик Смит снова заговорил с ним о Белом Клыке и убедил Серого Бобра продать ему собаку за еще несколько бутылок."
+        },
+        {
+          "en": "‘You catch him,’ said the Indian, ‘and you can have him.’ After two days, Beauty Smith went back to Grey Beaver.",
+          "ru": "«Ты поймаешь его, — сказал индеец, — и сможешь забрать его». Через два дня Красавчик Смит вернулся в Серый Бобёр."
+        },
+        {
+          "en": "‘You catch him,” he said.",
+          "ru": "«Вы его поймаете», — сказал он."
+        },
+        {
+          "en": "White Fang trotted into the camp that evening and Grey Beaver tied a long thin piece of leather to him.",
+          "ru": "В тот вечер Белый Клык прибежал в лагерь, и Серый Бобр привязал к нему длинный тонкий кусок кожи."
+        },
+        {
+          "en": "The Indian sat down with a bottle of whiskey and drank for an hour before Beauty Smith arrived.",
+          "ru": "Индеец сел с бутылкой виски и пил целый час, прежде чем пришел Красавчик Смит."
+        },
+        {
+          "en": "The white man stood above White Fang and put out a hand to rub the animal’s head.",
+          "ru": "Белый человек встал над Белым Клыком и протянул руку, чтобы потереть голову животного."
+        },
+        {
+          "en": "White Fang tried to bite and Grey Beaver hit him on the head.",
+          "ru": "Белый Клык попытался укусить, и Серый Бобр ударил его по голове."
+        },
+        {
+          "en": "Beauty Smith was angry and afraid.",
+          "ru": "Красавчик Смит был зол и напуган."
+        },
+        {
+          "en": "He went away and on the ground and the man took the leather and pulled Now White Fang followed him.",
+          "ru": "Он ушел и лег на землю, а мужчина взял кожу и потянул. Теперь Белый Клык последовал за ним."
+        },
+        {
+          "en": "At his home, Beauty Smith tied White Fang to a door with the leather and went to bed.",
+          "ru": "У себя дома Красавчик Смит привязал Белый Клык кожей к двери и лег спать."
+        },
+        {
+          "en": "White Fang waited an hour.",
+          "ru": "Белый Клык ждал час."
+        },
+        {
+          "en": "Then he started to bite the leather.",
+          "ru": "Потом он начал кусать кожу."
+        },
+        {
+          "en": "After a minute he was free, and he went back to Grey Beaver’s camp.",
+          "ru": "Через минуту он был свободен и вернулся в лагерь Серого Бобра."
+        },
+        {
+          "en": "In the morning, Grey Beaver took him back to Beauty Smith.",
+          "ru": "Утром Серый Бобер отвез его обратно к Красавчику Смиту."
+        },
+        {
+          "en": "The white man hit White Fang hard, then tied him with a thick rope.",
+          "ru": "Белый человек сильно ударил Белого Клыка, а затем связал его толстой веревкой."
         }
       ]
     },
@@ -1483,123 +1639,123 @@
       "sentences": [
         {
           "en": "Cherokee White Fang hated Beauty Smith more than anyone.",
-          "ru": "Чроки, Белый Fang ненавидел Красавчика Смита больше всех."
+          "ru": "Чероки Белый Клык ненавидел Красавчика Смита больше всех."
         },
         {
           "en": "The little man did everything he could think of to make White Fang angry.",
-          "ru": "Маленький человек делал все, что мог, чтобы разозлить Белого Фанга."
+          "ru": "Маленький человечек сделал все, что мог, чтобы разозлить Белого Клыка."
         },
         {
           "en": "He hurt him and he laughed at him.",
-          "ru": "Он его бил и смеялся над ним."
+          "ru": "Он причинил ему боль, и он смеялся над ним."
         },
         {
           "en": "He did this because he knew that angry dogs were the best fighters, and Smith wanted a good fighting dog.",
-          "ru": "Он делал это, потому что знал, что разъяренные собаки были лучшими бойцами, и Смит хотел хорошую боевую собаку."
+          "ru": "Он сделал это, потому что знал, что злые собаки — лучшие бойцы, а Смиту нужна была хорошая бойцовая собака."
         },
         {
           "en": "He kept White Fang in a pen, and one day, a group of men came to look at him.",
-          "ru": "Он держал Белого Фанга в вольере, и однажды группа мужчин пришла посмотреть на него."
+          "ru": "Он держал Белого Клыка в загоне, и однажды группа мужчин пришла посмотреть на него."
         },
         {
           "en": "White Fang ran round the inside of the pen, growling and jumping up at them.",
-          "ru": "Белый Фанг бегал по внутренней части вольера, рыча и прыгая на них."
+          "ru": "Белый Клык бегал по загону, рыча и прыгая на них."
         },
         {
           "en": "Then the door of the pen opened and Beauty Smith pushed a big dog inside.",
-          "ru": "Затем дверь вольера открылась, и Красавчик Смит толкнул большую собаку внутрь."
+          "ru": "Затем дверь загона открылась, и Красавчик Смит втолкнул внутрь большую собаку."
         },
         {
           "en": "White Fang immediately jumped on the dog and bit.",
-          "ru": "Белый Фанг сразу же прыгнул на собаку и укусил."
+          "ru": "Белый Клык тут же прыгнул на собаку и укусил."
         },
         {
           "en": "Blood came from the dog’s neck, but it growled and tried to catch White Fang.",
-          "ru": "Кровь вытекла из шеи собаки, но она зарычала и попыталась поймать Белого Фанга."
+          "ru": "Кровь хлынула из шеи собаки, но она зарычала и попыталась поймать Белого Клыка."
         },
         {
           "en": "The wolf was too fast for him.",
-          "ru": "Волк был слишком быстр для него."
+          "ru": "Волк был для него слишком быстр."
         },
         {
           "en": "He turned and jumped, and bit the dog’s ears and face.",
-          "ru": "Он повернулся и прыгнул, укусив уши и морду собаки."
+          "ru": "Он повернулся, подпрыгнул и укусил собаку за уши и морду."
         },
         {
           "en": "There was more and knocked White Fang away from the dead animal before pulling it outside.",
-          "ru": "Было больше, и оттолкнул Белого Фанга от мертвого животного, прежде чем вытащить его наружу."
+          "ru": "Было еще больше, и Белый Клык отбился от мертвого животного, прежде чем вытащить его наружу."
         },
         {
           "en": "Then the men began to pay him money for their bets.",
-          "ru": "Затем мужчины начали платить ему деньги за свои ставки."
+          "ru": "Тогда мужчины стали платить ему деньги за свои ставки."
         },
         {
           "en": "White Fang was a prisoner in his pen.",
-          "ru": "Белый Фанг был заключен в тюрьму в своем вольере."
+          "ru": "Белый Клык был пленником в своем загоне."
         },
         {
           "en": "He could not hunt or pull a sled, but he enjoyed the cruel and deadly fights.",
-          "ru": "Он не мог охотиться или тянуть сани, но он наслаждался жестокими и смертельными боями."
+          "ru": "Он не умел охотиться и тянуть сани, но наслаждался жестокими и смертельными боями."
         },
         {
           "en": "And Smith enjoyed taking money from the men who came to watch them.",
-          "ru": "И Смит получал удовольствие от того, что брал деньги у мужчин, которые приходили смотреть на них."
+          "ru": "А Смит любил брать деньги у мужчин, которые приходили их посмотреть."
         },
         {
           "en": "When the first of the snow fell, Beauty Smith took White Fang on a steamer up the Yukon River to Dawson City.",
-          "ru": "Когда выпал первый снег, Красавчик Смит взял Белого Фанга на пароход по реке Юкон в город Дэйсон."
+          "ru": "Когда выпал первый снег, Красавчик Смит взял Белого Клыка на пароходе вверх по реке Юкон в Доусон-Сити."
         },
         {
           "en": "There were always men round his cage on the steamer.",
-          "ru": "Вокруг его клетки на пароходе всегда были мужчины."
+          "ru": "На пароходе вокруг его клетки всегда были мужчины."
         },
         {
           "en": "They pushed sticks into the cage to make him growl and jump at them, then they laughed at him.",
-          "ru": "Они толкали палки в клетку, чтобы он рычал и прыгал на них, а затем смеялись над ним."
+          "ru": "Они засовывали в клетку палки, чтобы он рычал и прыгал на них, а потом над ним смеялись."
         },
         {
           "en": "This made him even angrier.",
-          "ru": "Это еще больше его злило."
+          "ru": "Это еще больше разозлило его."
         },
         {
           "en": "When the steamer arrived at Dawson, Smith kept White Fang in the cage.",
-          "ru": "Когда пароход прибыл в Дэйсон, Смит держал Белого Фанга в клетке."
+          "ru": "Когда пароход прибыл в Доусон, Смит держал Белого Клыка в клетке."
         },
         {
           "en": "Men paid half a dollar in gold to see ‘The Fighting Wolf’.",
-          "ru": "Мужчины платили полдоллара из золота, чтобы посмотреть на «Борца-Волка»."
+          "ru": "Мужчины платили полдоллара золотом, чтобы посмотреть «Боевого волка»."
         },
         {
           "en": "When White Fang tried to sleep, they pushed sticks into the cage to wake him up.",
-          "ru": "Когда пытался спать Белый Fang, они толкали палки в клетку, чтобы разбудить его."
+          "ru": "Когда Белый Клык пытался заснуть, они засовывали в клетку палки, чтобы разбудить его."
         },
         {
           "en": "Some nights, Beauty Smith took him into the woods outside the town.",
-          "ru": "Некоторые ночи Красавица Смит брала его в лес за городом."
+          "ru": "Иногда по ночам Красавчик Смит брал его в лес за городом."
         },
         {
           "en": "When morning came, a lot of men arrived.",
-          "ru": "Когда наступало утро, прибывало много мужчин."
+          "ru": "Когда наступило утро, прибыло много мужчин."
         },
         {
           "en": "Always, one or more of them came with dogs for White Fang to fight.",
-          "ru": "Всегда один или несколько из них приходили с собаками, чтобы Белый Fang дрался."
+          "ru": "Всегда один или несколько из них приходили с собаками на бой с Белым Клыком."
         },
         {
           "en": "Usually he killed the dogs, or he chased and bit them until they were too weak to fight any more.",
-          "ru": "Обычно он убивал собак, или гонял и кусал их, пока они не становились слишком слабыми, чтобы сражаться."
+          "ru": "Обычно он убивал собак или преследовал и кусал их, пока они не становились слишком слабыми, чтобы продолжать сражаться."
         },
         {
           "en": "He knew more about fighting than they did, and he was too fast and too clever for them.",
-          "ru": "Он знал больше о драках, чем они, и был слишком быстр и слишком хитёр для них."
+          "ru": "Он знал о боях больше, чем они, и был для них слишком быстрым и умным."
         },
         {
           "en": "Then there was a fight with a lynx, and White Fang nearly died.",
-          "ru": "Потом была драка с рысью, и Белый Fang чуть не умер."
+          "ru": "Потом произошла драка с рысью, и Белый Клык чуть не погиб."
         },
         {
           "en": "After the lynx, there were no more animals left who could fight him.",
-          "ru": "После рыси больше не осталось животных, которые могли бы сражаться с ним."
+          "ru": "После рыси уже не осталось животных, которые могли бы с ним бороться."
         },
         {
           "en": "Until the spring.",
@@ -1607,7 +1763,7 @@
         },
         {
           "en": "And a dog called Cherokee.",
-          "ru": "И собака по имени Чероки."
+          "ru": "И собака по кличке Чероки."
         },
         {
           "en": "Cherokee was a strange dog.",
@@ -1615,27 +1771,23 @@
         },
         {
           "en": "He was short and heavy, and he belonged to a man called Tim Keenan.",
-          "ru": "Он был низкорослым и толстым, и принадлежал мужчине по имени Тим Кинэн."
+          "ru": "Он был невысоким и тяжелым и принадлежал человеку по имени Тим Кинэн."
         },
         {
-          "en": "'Go to him, Cherokee!” the men shouted.",
-          "ru": "«Иди к нему, Чероки!» кричали мужчины."
+          "en": "‘Go to him, Cherokee!” the men shouted.",
+          "ru": "— Иди к нему, чероки! кричали мужчины."
         },
         {
-          "en": "'Eat the Fighting Wolf!’",
-          "ru": "«Съешь Борца-Волка!»"
-        },
-        {
-          "en": "Cherokee did not move.",
-          "ru": "Чероки не двигался."
+          "en": "‘Eat the Fighting Wolf!’ Cherokee did not move.",
+          "ru": "— Съешь Боевого Волка! Чероки не пошевелился."
         },
         {
           "en": "He was not afraid, he was lazy.",
-          "ru": "Он не был напуган, он был ленивым."
+          "ru": "Он не боялся, он был ленив."
         },
         {
           "en": "Then Tim Keenan put a hand on Cherokee’s back and began to rub him there.",
-          "ru": "Потом Тим Кинэн положил руку на спину Чероки и начал тереть его там."
+          "ru": "Затем Тим Кинан положил руку на спину Чероки и начал тереть его там."
         },
         {
           "en": "This made Cherokee angry, and he started to growl.",
@@ -1643,35 +1795,35 @@
         },
         {
           "en": "The growling got louder and louder, and it made White Fang growl.",
-          "ru": "Рычание становилось всё громче и громче, и это заставило рычать Белого Fang."
+          "ru": "Рычание становилось всё громче и громче, и это заставило Белый Клык зарычать."
         },
         {
           "en": "Keenan pushed Cherokee, and the dog began to run.",
-          "ru": "Кинэн толкнул Чероки, и собака начала бежать."
+          "ru": "Кинан толкнул Чероки, и собака побежала."
         },
         {
           "en": "Immediately, White Fang jumped on him and bit the back of his neck.",
-          "ru": "Немедленно Белый Fang прыгнул на него и укусил его за затылок."
+          "ru": "Белый Клык тут же прыгнул на него и укусил за шею."
         },
         {
           "en": "Blood came from behind Cherokee’s ear, but he made no sound.",
-          "ru": "Кровь вытекла из-за уха Чероки, но он не издавал ни звука."
+          "ru": "Кровь хлынула из-за уха Чероки, но он не издал ни звука."
         },
         {
           "en": "He turned and followed White Fang.",
-          "ru": "Он повернулся и последовал за Белым Fang."
+          "ru": "Он повернулся и последовал за Белым Клыком."
         },
         {
           "en": "Again and again White Fang jumped on Cherokee and bit him.",
-          "ru": "Снова и снова Белый Fang прыгал на Чероки и кусал его."
+          "ru": "Снова и снова Белый Клык нападал на Чероки и кусал его."
         },
         {
           "en": "Now there was blood on the dog’s face, but he did not cry out with pain.",
-          "ru": "На морде собаки была кровь, но он не вопил от боли."
+          "ru": "Теперь на морде собаки была кровь, но он не кричал от боли."
         },
         {
           "en": "Again and again Cherokee turned and followed the wolf.",
-          "ru": "Повторяя свои действия, Черроки поворачивался и следовал за волком."
+          "ru": "Снова и снова Чероки поворачивался и следовал за волком."
         },
         {
           "en": "He did not hurry.",
@@ -1679,79 +1831,79 @@
         },
         {
           "en": "White Fang tried to knock Cherokee to the ground, but Cherokee was too short and heavy.",
-          "ru": "Уайт Фанг пытался сбить Черроки с ног, но тот был слишком низкорослым и тяжелым."
+          "ru": "Белый Клык попытался повалить Чероки на землю, но тот был слишком низким и тяжелым."
         },
         {
           "en": "Then the dog turned his head to look at the men.",
-          "ru": "Затем собака повернула голову, чтобы посмотреть на мужчин."
+          "ru": "Затем собака повернула голову и посмотрела на мужчин."
         },
         {
           "en": "White Fang ran at him and tried to push him to the ground.",
-          "ru": "Уайт Фанг бросился на него и попытался сбросить с ног."
+          "ru": "Белый Клык подбежал к нему и попытался повалить на землю."
         },
         {
           "en": "But this time he moved too quickly and pushed too hard.",
-          "ru": "Но на этот раз он слишком быстро и сильно двинулся."
+          "ru": "Но на этот раз он двигался слишком быстро и давил слишком сильно."
         },
         {
           "en": "He went over Cherokee’s back and crashed to the ground, his paws in the air!",
-          "ru": "Он перелетел через спину Черроки и упал на землю, его лапы были в воздухе!"
+          "ru": "Он перелетел через спину Чероки и рухнул на землю, подняв лапы вверх!"
         },
         {
           "en": "He got back on his feet quickly, but Cherokee attacked!",
-          "ru": "Он быстро поднялся на ноги, но Черроки напал!"
+          "ru": "Он быстро поднялся на ноги, но Чероки напал!"
         },
         {
           "en": "He bit White Fang hard, and his teeth stayed in the wolf’s neck.",
-          "ru": "Он сильно укусил Уайт Фанга, и его зубы застряли в шее волка."
+          "ru": "Он сильно укусил Белого Клыка, и его зубы остались в шее волка."
         },
         {
           "en": "White Fang ran wildly round and round, but the dog’s teeth stayed in his neck and it was bleeding.",
-          "ru": "Уайт Фанг бегал бешено кругами, но зубы собаки остались в его шее, и он кровоточил."
+          "ru": "Белый Клык дико бегал по кругу, но зубы собаки оставались в его шее, и она кровоточила."
         },
         {
           "en": "White Fang stopped when he was too tired to run any more.",
-          "ru": "Уайт Фанг остановился, когда был слишком уставшим, чтобы бежать дальше."
+          "ru": "Белый Клык остановился, когда слишком устал, чтобы бежать дальше."
         },
         {
           "en": "At first he lay on his side, but Cherokee pushed him on to his back and sat on top of him.",
-          "ru": "Сначала он лежал на боку, но Черроки толкнул его на спину и сел на него."
+          "ru": "Сначала он лежал на боку, но Чероки толкнул его на спину и сел сверху."
         },
         {
           "en": "The dog’s teeth were still in White Fang’s neck, and the wolf was getting weaker and weaker from loss of blood.",
-          "ru": "Зубы собаки все еще были в шее Уайт Фанга, и волк становился все слабее и слабее от потери крови."
+          "ru": "Зубы собаки все еще были в шее Белого Клыка, а волк становился все слабее и слабее от потери крови."
         },
         {
           "en": "The men with bets on Cherokee cheered loudly.",
-          "ru": "Мужчины, которые поставили деньги на Черроки, громко зааплодировали."
+          "ru": "Мужчины, делавшие ставки на чероки, громко аплодировали."
         },
         {
           "en": "Then Beauty Smith pushed through them and started laughing at White Fang.",
-          "ru": "Затем Биути Смит пробился сквозь них и начал смеяться над Уайт Фангом."
+          "ru": "Тогда Красавчик Смит протиснулся сквозь них и начал смеяться над Белым Клыком."
         },
         {
           "en": "White Fang went wild with anger.",
-          "ru": "Уайт Фанг пришел в ярость."
+          "ru": "Белый Клык обезумел от гнева."
         },
         {
           "en": "He pulled himself up on to his feet and began to move round inside the circle of men.",
-          "ru": "Он поднялся на ноги и начал двигаться по кругу вокруг мужчин."
+          "ru": "Он поднялся на ноги и начал двигаться внутри круга мужчин."
         },
         {
           "en": "Round and round he went, falling and getting up on to his feet again.",
-          "ru": "Круг за кругом он ходил, падая и снова поднимаясь на ноги."
+          "ru": "Он ходил кругами, падал и снова вставал на ноги."
         },
         {
           "en": "But soon he was too weak to get up any more.",
-          "ru": "Но вскоре он был слишком слаб, чтобы подняться."
+          "ru": "Но вскоре он стал слишком слаб, чтобы больше вставать."
         },
         {
           "en": "Then Beauty Smith ran to White Fang and began to kick him.",
-          "ru": "Тогда Биути Смит бросился к Уайт Фангу и начал его бить."
+          "ru": "Тогда Красавчик Смит подбежал к Белому Клыку и стал его пинать."
         },
         {
           "en": "Suddenly, a tall young man pushed through the people ‘You coward!” he shouted, and then he punched Beauty Smith in the face.",
-          "ru": "Внезапно, высокий молодой человек прорвался сквозь толпу. «Ты трус!» — крикнул он и ударил Beauty Smith в лицо."
+          "ru": "Внезапно высокий молодой человек протолкнулся сквозь толпу: «Ты трус!» - крикнул он, а затем ударил Красавчика Смита по лицу."
         },
         {
           "en": "Smith fell to the ground.",
@@ -1759,103 +1911,115 @@
         },
         {
           "en": "Next, the young man turned and called to a friend, ‘Matt, come and help me.",
-          "ru": "Затем молодой человек повернулся и позвал друга: «Мэтт, подойди и помоги мне»"
+          "ru": "Затем молодой человек повернулся и позвал друга: «Мэтт, приди и помоги мне»."
         },
         {
           "en": "Another man came across, and they tried to pull Cherokee off White Fang.",
-          "ru": "Другой человек подошел, и они попытались оторвать Черроки от Уайт Фанга."
+          "ru": "Попался еще один мужчина, и они попытались оторвать чероки от Белого Клыка."
         },
         {
           "en": "But the dog’s teeth stayed in White Fang's neck.",
-          "ru": "Но зубы собаки застряли в шее Уайт Фанга."
+          "ru": "Но собачьи зубы остались в шее Белого Клыка."
         },
         {
           "en": "‘We've got to get his mouth open, Mr Scott,” Matt said.",
-          "ru": "«Нам нужно открыть его пасть, мистер Скотт», — сказал Мэтт."
+          "ru": "«Мы должны заставить его открыть рот, мистер Скотт», — сказал Мэтт."
         },
         {
           "en": "He took a gun from his coat and put it between the dog’’s teeth.",
-          "ru": "Он достал пистолет из куртки и положил его между зубов собаки."
+          "ru": "Он вынул из пальто пистолет и сунул его собаке между зубами."
         },
         {
           "en": "Using the gun as a lever, he opened Cherokee’s mouth.",
-          "ru": "Используя пистолет как рычаг, он открыл пасть Черроки."
+          "ru": "Используя пистолет как рычаг, он открыл рот Чероки."
         },
         {
           "en": "At the same time, Weedon Scott carefully pulled White Fang's neck out.",
-          "ru": "В то же время Уэдон Скотт осторожно вытащил шею Уайт Фанга."
+          "ru": "В то же время Уидон Скотт осторожно вытащил шею Белого Клыка."
         },
         {
-          "en": "‘Take your dog! Matt told Tim Keenan.",
-          "ru": "«Возьми свою собаку!» — сказал Мэтт Тиму Киннену."
+          "en": "‘Take your dog!",
+          "ru": "«Возьмите свою собаку!»"
+        },
+        {
+          "en": "Matt told Tim Keenan.",
+          "ru": "Мэтт рассказал Тиму Кинану."
         },
         {
           "en": "Keenan moved quickly to get his dog, and took him away.",
-          "ru": "Киннен быстро подошел, чтобы забрать свою собаку, и ушел с ней."
+          "ru": "Кинан быстро пошел за своей собакой и увел ее."
         },
         {
           "en": "White Fang tried to get up on his feet, but he was too weak.",
-          "ru": "Уайт Фанг попытался подняться на ноги, но был слишком слаб."
+          "ru": "Белый Клык попытался подняться на ноги, но был слишком слаб."
         },
         {
           "en": "He lay in the snow with his eyes half-shut.",
-          "ru": "Он лежал в снегу с полузакрытыми глазами."
+          "ru": "Он лежал на снегу с полузакрытыми глазами."
         },
         {
-          "en": "‘Matt, how much does a good sled-dog cost? Scott asked.",
-          "ru": "«Мэтт, сколько стоит хорошая ездовая собака?» — спросил Скотт."
+          "en": "‘Matt, how much does a good sled-dog cost?",
+          "ru": "«Мэт, сколько стоит хорошая ездовая собака?»"
+        },
+        {
+          "en": "Scott asked.",
+          "ru": "— спросил Скотт."
         },
         {
           "en": "‘Three hundred dollars,” Matt answered.",
           "ru": "«Триста долларов», — ответил Мэтт."
         },
         {
-          "en": "‘And how much for this one now, after the fight? Scott asked.",
-          "ru": "«А сколько стоит этот сейчас, после драки?» — спросил Скотт."
+          "en": "‘And how much for this one now, after the fight?",
+          "ru": "— А сколько за этот сейчас, после боя?"
+        },
+        {
+          "en": "Scott asked.",
+          "ru": "— спросил Скотт."
         },
         {
           "en": "‘Half of that,” Matt said.",
-          "ru": "«Половина от того», — сказал Мэтт."
+          "ru": "— Половина этого, — сказал Мэтт."
         },
         {
           "en": "Scott turned to Beauty Smith, who was on his feet again.",
-          "ru": "Скотт повернулся к Beauty Smith, который снова встал на ноги."
+          "ru": "Скотт повернулся к Красавчику Смиту, который снова был на ногах."
         },
         {
           "en": "‘Did you hear that?” he said.",
-          "ru": "«Ты слышал это?» — сказал он."
+          "ru": "— Ты это слышал? - сказал он."
         },
         {
-          "en": "‘I'm going to take your dog, and I'm going to give you a hundred and fifty dollars for him.’",
-          "ru": "«Я возьму твою собаку, и я дам тебе сто пятьдесят долларов за нее»"
+          "en": "‘I'm going to take your dog, and I'm going to give you a hundred and fifty dollars for him.’ ‘I'm not selling him,” Smith said.",
+          "ru": "«Я возьму вашу собаку и дам вам за нее сто пятьдесят долларов». «Я не продам его», — сказал Смит."
         },
         {
-          "en": "‘I'm not selling him,” Smith said.",
-          "ru": "«Я не продаю его», — сказал Смит."
+          "en": "‘Oh yes, you are!",
+          "ru": "«О да, это так!"
         },
         {
-          "en": "‘Oh yes, you are! Weedon Scott said.",
-          "ru": "«О да, ты продаешь!» — сказал Уэдон Скотт."
+          "en": "Weedon Scott said.",
+          "ru": "- сказал Уидон Скотт."
         },
         {
-          "en": "‘Here's the money. Take it, or punch you again.’",
-          "ru": "«Вот деньги. Возьми их, или я снова тебя ударю»"
+          "en": "‘Here's the money.",
+          "ru": "«Вот деньги."
         },
         {
-          "en": "After a minute, Scott finally persuaded Smith to take the money, and then he walked away.",
-          "ru": "Через минуту Скотт наконец убедил Смита взять деньги, и затем он ушел."
+          "en": "Take it, or punch you again.’ After a minute, Scott finally persuaded Smith to take the money, and then he walked away.",
+          "ru": "Возьми или ударь тебя снова». Через минуту Скотт наконец убедил Смита взять деньги, а затем ушел."
         },
         {
           "en": "When White Fang was strong again, there was no pen to keep him a prisoner.",
-          "ru": "Когда Уайт Фанг снова окреп, его уже ничто не могло удержать в плену."
+          "ru": "Когда Белый Клык снова стал сильным, не было загона, который мог бы держать его в плену."
         },
         {
           "en": "At first he was afraid of Weedon Scott and Matt.",
-          "ru": "Сначала он боялся Уэдона Скотта и Мэтта."
+          "ru": "Сначала он боялся Уидона Скотта и Мэтта."
         },
         {
           "en": "When Scott tried to be friendly, White Fang bit his hand, then waited for the man-god to hurt him.",
-          "ru": "Когда Скотт пытался быть дружелюбным, Уайт Фанг укусил его за руку, а затем ждал, когда этот божественный человек причинит ему боль."
+          "ru": "Когда Скотт попытался вести себя дружелюбно, Белый Клык укусил его за руку, а затем стал ждать, пока человеко-бог причинит ему боль."
         },
         {
           "en": "But nothing happened.",
@@ -1867,7 +2031,7 @@
         },
         {
           "en": "White Fang smelled the meat, but looked at Scott.",
-          "ru": "Уайт Фанг почувствовал запах мяса, но смотрел на Скотта."
+          "ru": "Белый Клык почуял запах мяса, но посмотрел на Скотта."
         },
         {
           "en": "After a minute he ate the meat.",
@@ -1875,19 +2039,19 @@
         },
         {
           "en": "The man-god talked to him in a quiet, kind voice.",
-          "ru": "Божественный человек говорил с ним тихим, добрым голосом."
+          "ru": "Человеко-бог разговаривал с ним тихим, добрым голосом."
         },
         {
           "en": "Then he put his hand on White Fang’s head and rubbed it.",
-          "ru": "Затем он положил руку на голову Уайт Фанга и погладил его."
+          "ru": "Затем он положил руку на голову Белого Клыка и потер ее."
         },
         {
           "en": "This was something new and strange to White Fang.",
-          "ru": "Это было что-то новое и странное для Уайт Фанга."
+          "ru": "Для Белого Клыка это было чем-то новым и странным."
         },
         {
           "en": "But he liked it, and it was the beginning of a new life for him.",
-          "ru": "Но он это любил, и это было началом новой жизни для него."
+          "ru": "Но ему это понравилось, и это стало для него началом новой жизни."
         },
         {
           "en": "In the spring, Scott went away.",
@@ -1895,35 +2059,35 @@
         },
         {
           "en": "White Fang waited all night did not come.",
-          "ru": "Уайт Фанг всю ночь ждал, но он не пришел."
+          "ru": "Белый Клык ждал всю ночь и не пришел."
         },
         {
           "en": "White Fang pined for the first time in his Matt wrote to Weedon Scott: The wolf won’t pull a sled and he won't eat.",
-          "ru": "Уайт Фанг впервые в своей жизни тосковал. Мэтт написал Уэдону Скотту: «Волк не тянет сани и не ест."
+          "ru": "Белый Клык впервые затосковал в своем письме Мэтта Уидону Скотту: «Волк не потянет сани и не будет есть."
         },
         {
           "en": "He wants to know where you are, but how can I tell him?",
-          "ru": "Он хочет знать, где ты, но как мне это ему сказать?"
+          "ru": "Он хочет знать, где ты, но как я могу ему сказать?"
         },
         {
           "en": "1 think he’s going to And then, one night, White Fang made a soft whining sound and looked up at the door.",
-          "ru": "Я думаю, он собирается…». И вот однажды ночью Уайт Фанг издал мягкий стон и посмотрел на дверь."
+          "ru": "Я думаю, он собирается. И вот однажды ночью Белый Клык издал тихий скулящий звук и посмотрел на дверь."
         },
         {
           "en": "Seconds later, the door opened and Scott came in.",
-          "ru": "Через несколько секунд дверь открылась, и вошел Скотт."
+          "ru": "Через несколько секунд дверь открылась и вошел Скотт."
         },
         {
           "en": "He saw White Fang and called him.",
-          "ru": "Он увидел Уайт Фанга и позвал его."
+          "ru": "Он увидел Белого Клыка и позвал его."
         },
         {
           "en": "The wolf came quickly, and there was a strange light in his eyes.",
-          "ru": "Волк быстро подошел, и в его глазах горел странный свет."
+          "ru": "Волк подошел быстро, и в глазах его появился странный свет."
         },
         {
           "en": "Scott rubbed White Fang’s head and ears.",
-          "ru": "Скотт погладил голову и уши Уайт Фанга."
+          "ru": "Скотт потер голову и уши Белого Клыка."
         },
         {
           "en": "The wolf growled happily.",
@@ -1931,11 +2095,11 @@
         },
         {
           "en": "For the first time in his life, he felt a very strong love for someone.",
-          "ru": "Впервые в своей жизни он почувствовал очень сильную любовь к кому-то."
+          "ru": "Впервые в жизни он почувствовал к кому-то очень сильную любовь."
         },
         {
           "en": "And when I went back to visit, the Wolf was in the house.",
-          "ru": "И когда я вернулся в гости, Волк был в доме."
+          "ru": "А когда я вернулся в гости, Волк был в доме."
         }
       ]
     },
@@ -1944,39 +2108,39 @@
       "sentences": [
         {
           "en": "The family were sitting outside the house when White Fang ran up to Judge Scott and began growling.",
-          "ru": "Семья сидела снаружи дома, когда Уайт Фанг подбежал к судье Скотту и начал рычать."
+          "ru": "Семья сидела возле дома, когда Белый Клык подбежал к судье Скотту и начал рычать."
         },
         {
           "en": "‘Go away and lie down!” the judge said.",
-          "ru": "«Уходи и ложись!» — сказал судья."
+          "ru": "— Уйди и ложись! сказал судья."
         },
         {
           "en": "White Fang grabbed her dress with his teeth.",
-          "ru": "Уайт Фанг схватил ее платье зубами."
+          "ru": "Белый Клык схватил ее платье зубами."
         },
         {
           "en": "‘Something’s happened to Weedon!’ she said.",
-          "ru": "«С Weedon что-то случилось!» — сказала она."
+          "ru": "— Что-то случилось с Уидоном! — сказала она."
         },
         {
           "en": "They all got up quickly and followed White Fang to help Scott.",
-          "ru": "Все быстро встали и последовали за Уайт Фангом, чтобы помочь Скотту."
+          "ru": "Они все быстро встали и последовали за Белым Клыком, чтобы помочь Скотту."
         },
         {
           "en": "After this, they all loved White Fang.",
-          "ru": "После этого они все полюбили Уайт Фанга."
+          "ru": "После этого они все полюбили Белый Клык."
         },
         {
           "en": "In the second winter at Sierra Vista, Collie became more friendly with White Fang.",
-          "ru": "Вторая зима в Сиерра-Висте Collie стал более дружелюбным с Уайт Фангом."
+          "ru": "Во вторую зиму в Сьерра-Висте Колли стал более дружен с Белым Клыком."
         },
         {
           "en": "One day they ran together in the woods like White Fang's mother Kiche and old One Eye all those years before.",
-          "ru": "Однажды они бегали вместе в лесу, как мать Уайт Фанга Кич и старый Один Глаз много лет назад."
+          "ru": "Однажды они вместе побежали в лес, как много лет назад Киче, мать Белого Клыка, и старый Одноглазый."
         },
         {
           "en": "Around about this time, a prisoner got out of San Quentin prison.",
-          "ru": "Примерно в это время из тюрьмы Сан-Квентин сбежал заключенный."
+          "ru": "Примерно в это же время из тюрьмы Сан-Квентин вышел заключенный."
         },
         {
           "en": "His name was Jim Hall, and he was dangerous.",
@@ -1984,39 +2148,35 @@
         },
         {
           "en": "For days the police tried to catch him, but he was too quick and too clever for them.",
-          "ru": "В течение нескольких дней полиция пыталась его поймать, но он был слишком быстр и слишком хитёр для них."
+          "ru": "Полиция несколько дней пыталась его поймать, но он был для них слишком быстр и умен."
         },
         {
           "en": "The women in the Scott family were afraid.",
-          "ru": "Женщины из семьи Скотта были напуганы."
+          "ru": "Женщины в семье Скоттов боялись."
         },
         {
           "en": "‘You sent Jim Hall to prison and he hates you for they said to Judge Scott.",
-          "ru": "«Ты посадил Джима Холла в тюрьму, и он ненавидит тебя за это», — сказали они судье Скотту."
+          "ru": "«Вы отправили Джима Холла в тюрьму, и он ненавидит вас за то, что они сказали судье Скотту."
         },
         {
-          "en": "‘Perhaps he’ll come here to attack you.’",
-          "ru": "«Возможно, он придёт сюда, чтобы напасть на тебя»."
-        },
-        {
-          "en": "The judge told them not to worry.",
-          "ru": "Судья сказал им не беспокоиться."
+          "en": "‘Perhaps he’ll come here to attack you.’ The judge told them not to worry.",
+          "ru": "«Возможно, он придет сюда, чтобы напасть на вас». Судья посоветовал им не волноваться."
         },
         {
           "en": "But the women were right and he was wrong.",
-          "ru": "Но женщины были правы, а он был неправ."
+          "ru": "Но женщины были правы, а он ошибался."
         },
         {
           "en": "One night, White Fang woke up and heard someone moving inside the house.",
-          "ru": "Однажды ночью Уайт Фанг проснулся и услышал, как кто-то двигается внутри дома."
+          "ru": "Однажды ночью Белый Клык проснулся и услышал, как кто-то двигается в доме."
         },
         {
           "en": "He smelled a strange god and the hairs on his neck bristled.",
-          "ru": "Он почувствовал странный запах, и волосы на его шее зашевелились."
+          "ru": "Он почувствовал запах странного бога, и волосы на его шее встали дыбом."
         },
         {
           "en": "The stranger walked softly, but White Fang followed him silently to the bottom of the stairs.",
-          "ru": "Незнакомец шел тихо, но Уайт Фанг следовал за ним молча к низу лестницы."
+          "ru": "Незнакомец шел тихо, но Белый Клык молча последовал за ним до подножия лестницы."
         },
         {
           "en": "The stranger stopped and listened.",
@@ -2024,47 +2184,47 @@
         },
         {
           "en": "White Fang knew that his master’s bedroom was at the top of the stairs, and he knew that he had to protect his master from this stranger.",
-          "ru": "Уайт Фанг знал, что спальня его хозяина находится наверху лестницы, и он знал, что должен защитить своего хозяина от этого незнакомца."
+          "ru": "Белый Клык знал, что спальня его хозяина находится наверху лестницы, и знал, что должен защитить своего хозяина от этого незнакомца."
         },
         {
           "en": "As soon as the man put a foot on the stairs, White Fang sprang!",
-          "ru": "Как только мужчина ступил на ступеньки, Уайт Фанг бросился!"
+          "ru": "Как только мужчина ступил на лестницу, Белый Клык прыгнул!"
         },
         {
           "en": "The two of them crashed to the floor, and White Fang bit the man’s neck.",
-          "ru": "Они оба рухнули на пол, и Уайт Фанг укусил мужчину за шею."
+          "ru": "Они оба рухнули на пол, и Белый Клык укусил мужчину за шею."
         },
         {
           "en": "The family woke up to the noise of crashing furniture.",
-          "ru": "Семья проснулась от грохота падающих предметов."
+          "ru": "Семья проснулась от шума рушащейся мебели."
         },
         {
           "en": "Soon after this there were sounds of gunshots, and a man’s scream.",
-          "ru": "Вскоре после этого раздались выстрелы, и крик мужчины."
+          "ru": "Вскоре после этого послышались выстрелы и мужской крик."
         },
         {
           "en": "Then everything went quiet.",
-          "ru": "Потом все затихло."
+          "ru": "Потом все стихло."
         },
         {
           "en": "Weedon Scott put on a light, then he and Judge Scott came downstairs with guns in their hands.",
-          "ru": "Уэдон Скотт включил свет, и он с судьей Скоттом спустились вниз с ружьями в руках."
+          "ru": "Уидон Скотт зажег свет, затем они с судьей Скоттом спустились вниз с пистолетами в руках."
         },
         {
           "en": "A dead man with a bleeding neck lay at the bottom of the stairs.",
-          "ru": "У подножия лестницы лежал мертвый мужчина с кровоточащей шеей."
+          "ru": "Внизу лестницы лежал мертвец с кровоточащей шеей."
         },
         {
           "en": "Judge Scott approached and looked at his face.",
-          "ru": "Судья Скотт подошел и посмотрел на его лицо."
+          "ru": "Судья Скотт подошел и посмотрел ему в лицо."
         },
         {
-          "en": "'It’s Jim Hall,” he said.",
-          "ru": "«Это Джим Холл», - сказал он."
+          "en": "‘It’s Jim Hall,” he said.",
+          "ru": "«Это Джим Холл», — сказал он."
         },
         {
           "en": "White Fang was lying next to the criminal with his eyes closed, and three gunshot wounds in his side.",
-          "ru": "Уайт Фанг лежал рядом с преступником с закрытыми глазами и тремя пулевыми ранениями в боку."
+          "ru": "Белый Клык лежал рядом с преступником с закрытыми глазами и тремя огнестрельными ранениями в боку."
         },
         {
           "en": "He was weak from loss of blood.",
@@ -2072,7 +2232,7 @@
         },
         {
           "en": "White Fang did not die.",
-          "ru": "Уайт Фанг не умер."
+          "ru": "Белый Клык не умер."
         },
         {
           "en": "He survived.",
@@ -2080,39 +2240,39 @@
         },
         {
           "en": "He slept for many long hours, for many weeks and his wounds closed.",
-          "ru": "Он спал много-много часов, много недель, и его раны зажили."
+          "ru": "Он спал долгие часы, многие недели, и его раны затянулись."
         },
         {
           "en": "At last after some months he got up and stood on his four legs.",
-          "ru": "Наконец, через несколько месяцев он встал на все четыре лапы."
+          "ru": "Наконец, через несколько месяцев он встал и встал на четыре ноги."
         },
         {
           "en": "All the family followed him outside and watched.",
-          "ru": "Вся семья последовали за ним наружу и наблюдали."
+          "ru": "Вся семья последовала за ним на улицу и наблюдала."
         },
         {
           "en": "Very slowly, White Fang walked to the stable.",
-          "ru": "Очень медленно Уайт Фанг направился к конюшне."
+          "ru": "Очень медленно Белый Клык подошел к конюшне."
         },
         {
           "en": "Collie lay near the stable door, and six fat puppies were crawling about and playing beside in a low voice and he did not go near them.",
-          "ru": "Колли лежала у двери конюшни, а шестеро толстых щенков ползали и играли рядом, тихонько, и он не подходил к ним."
+          "ru": "Колли лежала возле двери конюшни, а рядом ползали и играли шесть толстых щенков, и он не подошел к ним."
         },
         {
           "en": "One of the women put an arm round Collie to prevent her from moving, then Weedon Scott picked up one of the little dogs and put it down next to White Fang.",
-          "ru": "Одна из женщин обхватила Колли рукой, чтобы не дать ей двигаться, затем Уэдон Скотт поднял одного из маленьких щенков и положил его рядом с Уайт Фангом."
+          "ru": "Одна из женщин обняла Колли, чтобы она не могла двигаться, затем Уидон Скотт взял одну из собачек и положил ее рядом с Белым Клыком."
         },
         {
           "en": "Collie watched and growled again.",
-          "ru": "Колли смотрела и снова зарычала."
+          "ru": "Колли наблюдал и снова зарычал."
         },
         {
           "en": "Then White Fang put his nose next to the puppy’s nose.",
-          "ru": "Тогда Уайт Фанг приложил свой нос к носу щенка."
+          "ru": "Тогда Белый Клык прижал свой нос к носу щенка."
         },
         {
           "en": "Weedon Scott and the family laughed and cheered.",
-          "ru": "Уэдон Скотт и семья рассмеялись и зааплодировали."
+          "ru": "Уидон Скотт и вся семья смеялись и приветствовали."
         }
       ]
     }
@@ -2124,7 +2284,7 @@
       "gram": ""
     },
     "about": {
-      "tr": "около",
+      "tr": "о, около",
       "ipa": "/əˈbaʊt/",
       "gram": ""
     },
@@ -2134,7 +2294,7 @@
       "gram": ""
     },
     "across": {
-      "tr": "насквозь",
+      "tr": "через, поперёк",
       "ipa": "/əˈkrɔs/",
       "gram": ""
     },
@@ -2144,7 +2304,7 @@
       "gram": ""
     },
     "afftera": {
-      "tr": "none",
+      "tr": "после",
       "ipa": "",
       "gram": ""
     },
@@ -2184,12 +2344,12 @@
       "gram": ""
     },
     "alfred": {
-      "tr": "none",
+      "tr": "альфред",
       "ipa": "/ˈælfrɪd/",
       "gram": ""
     },
     "alion": {
-      "tr": "none",
+      "tr": "алион",
       "ipa": "",
       "gram": ""
     },
@@ -2384,7 +2544,7 @@
       "gram": ""
     },
     "awolf": {
-      "tr": "none",
+      "tr": "волк",
       "ipa": "",
       "gram": ""
     },
@@ -2399,7 +2559,7 @@
       "gram": ""
     },
     "back": {
-      "tr": "спина",
+      "tr": "назад, спина",
       "ipa": "/bæk/",
       "gram": ""
     },
@@ -2439,12 +2599,12 @@
       "gram": "от base"
     },
     "baseek": {
-      "tr": "none",
+      "tr": "басик",
       "ipa": "",
       "gram": ""
     },
     "baseek’s": {
-      "tr": "none",
+      "tr": "басек",
       "ipa": "",
       "gram": ""
     },
@@ -2779,7 +2939,7 @@
       "gram": "от buy"
     },
     "by": {
-      "tr": "рядом с",
+      "tr": "у, мимо, по",
       "ipa": "/baɪ/",
       "gram": ""
     },
@@ -2854,7 +3014,7 @@
       "gram": ""
     },
     "cefr": {
-      "tr": "cefr",
+      "tr": "цефр",
       "ipa": "",
       "gram": ""
     },
@@ -3124,7 +3284,7 @@
       "gram": ""
     },
     "dawson": {
-      "tr": "dawson",
+      "tr": "доусон",
       "ipa": "/ˈdɔsən/",
       "gram": ""
     },
@@ -3279,7 +3439,7 @@
       "gram": ""
     },
     "doo": {
-      "tr": "doo",
+      "tr": "ду",
       "ipa": "/du/",
       "gram": ""
     },
@@ -3349,7 +3509,7 @@
       "gram": ""
     },
     "early": {
-      "tr": "ранний",
+      "tr": "ранний, рано",
       "ipa": "/ˈərli/",
       "gram": ""
     },
@@ -3449,7 +3609,7 @@
       "gram": "от escape"
     },
     "even": {
-      "tr": "даже",
+      "tr": "даже, ровный",
       "ipa": "/ˈivɪn/",
       "gram": ""
     },
@@ -3554,7 +3714,7 @@
       "gram": ""
     },
     "fast": {
-      "tr": "быстрый",
+      "tr": "быстрый, быстро",
       "ipa": "/fæst/",
       "gram": ""
     },
@@ -4039,7 +4199,7 @@
       "gram": ""
     },
     "hard": {
-      "tr": "твёрдый",
+      "tr": "трудный, твёрдый",
       "ipa": "/hɑrd/",
       "gram": ""
     },
@@ -4294,7 +4454,7 @@
       "gram": ""
     },
     "ielts": {
-      "tr": "ielts",
+      "tr": "илтс",
       "ipa": "",
       "gram": ""
     },
@@ -4494,7 +4654,7 @@
       "gram": "от kill"
     },
     "kind": {
-      "tr": "добрый",
+      "tr": "добрый, вид",
       "ipa": "/kaɪnd/",
       "gram": ""
     },
@@ -4634,7 +4794,7 @@
       "gram": "от leave"
     },
     "left": {
-      "tr": "левый",
+      "tr": "левый, ушёл",
       "ipa": "/lɛft/",
       "gram": "от leave"
     },
@@ -4674,7 +4834,7 @@
       "gram": ""
     },
     "light": {
-      "tr": "свет",
+      "tr": "свет, лёгкий",
       "ipa": "/laɪt/",
       "gram": ""
     },
@@ -5214,12 +5374,12 @@
       "gram": ""
     },
     "ns": {
-      "tr": "none",
+      "tr": "нс",
       "ipa": "",
       "gram": ""
     },
     "odon": {
-      "tr": "none",
+      "tr": "одон",
       "ipa": "",
       "gram": ""
     },
@@ -5229,7 +5389,7 @@
       "gram": ""
     },
     "off": {
-      "tr": "от",
+      "tr": "с, от, прочь",
       "ipa": "/ɔf/",
       "gram": ""
     },
@@ -5239,7 +5399,7 @@
       "gram": ""
     },
     "ogo": {
-      "tr": "none",
+      "tr": "ого",
       "ipa": "",
       "gram": ""
     },
@@ -5314,7 +5474,7 @@
       "gram": ""
     },
     "out": {
-      "tr": "внешний",
+      "tr": "наружу, из",
       "ipa": "/aʊt/",
       "gram": ""
     },
@@ -5324,7 +5484,7 @@
       "gram": ""
     },
     "over": {
-      "tr": "над",
+      "tr": "над, через",
       "ipa": "/ˈoʊvər/",
       "gram": ""
     },
@@ -5379,7 +5539,7 @@
       "gram": ""
     },
     "past": {
-      "tr": "прошлое",
+      "tr": "мимо, прошлый",
       "ipa": "/pæst/",
       "gram": ""
     },
@@ -5429,7 +5589,7 @@
       "gram": "от persuade"
     },
     "phased": {
-      "tr": "none",
+      "tr": "поэтапный",
       "ipa": "/feɪzd/",
       "gram": "от phase"
     },
@@ -5459,7 +5619,7 @@
       "gram": ""
     },
     "pined": {
-      "tr": "none",
+      "tr": "тоскливый",
       "ipa": "/paɪnd/",
       "gram": "от pin"
     },
@@ -5489,7 +5649,7 @@
       "gram": "от play"
     },
     "pn": {
-      "tr": "none",
+      "tr": "пн",
       "ipa": "",
       "gram": ""
     },
@@ -5594,7 +5754,7 @@
       "gram": ""
     },
     "quentin": {
-      "tr": "none",
+      "tr": "квентин",
       "ipa": "/kˈwɛntɪn/",
       "gram": ""
     },
@@ -5689,7 +5849,7 @@
       "gram": "от rest"
     },
     "ret": {
-      "tr": "none",
+      "tr": "в отставку",
       "ipa": "/rɛt/",
       "gram": ""
     },
@@ -5699,7 +5859,7 @@
       "gram": ""
     },
     "right": {
-      "tr": "правильный",
+      "tr": "правильный, правый",
       "ipa": "/raɪt/",
       "gram": ""
     },
@@ -5734,7 +5894,7 @@
       "gram": ""
     },
     "round": {
-      "tr": "круглый",
+      "tr": "вокруг, круглый",
       "ipa": "/raʊnd/",
       "gram": ""
     },
@@ -5769,17 +5929,17 @@
       "gram": ""
     },
     "saf": {
-      "tr": "none",
+      "tr": "саф",
       "ipa": "",
       "gram": ""
     },
     "sah": {
-      "tr": "none",
+      "tr": "сэр",
       "ipa": "",
       "gram": ""
     },
     "sah’s": {
-      "tr": "none",
+      "tr": "сах",
       "ipa": "",
       "gram": ""
     },
@@ -5799,7 +5959,7 @@
       "gram": ""
     },
     "san": {
-      "tr": "none",
+      "tr": "сан",
       "ipa": "/sæn/",
       "gram": ""
     },
@@ -6134,7 +6294,7 @@
       "gram": ""
     },
     "sorry": {
-      "tr": "извини",
+      "tr": "извините, жаль",
       "ipa": "/ˈsɑri/",
       "gram": ""
     },
@@ -6159,7 +6319,7 @@
       "gram": ""
     },
     "spanker’s": {
-      "tr": "none",
+      "tr": "шлёпальщик",
       "ipa": "",
       "gram": ""
     },
@@ -6244,7 +6404,7 @@
       "gram": "от stick"
     },
     "still": {
-      "tr": "еще",
+      "tr": "всё ещё, тихий",
       "ipa": "/stɪl/",
       "gram": ""
     },
@@ -6374,7 +6534,7 @@
       "gram": "от swim"
     },
     "swe": {
-      "tr": "swe",
+      "tr": "шве",
       "ipa": "",
       "gram": ""
     },
@@ -6609,7 +6769,7 @@
       "gram": "от throw"
     },
     "through": {
-      "tr": "через",
+      "tr": "через, сквозь",
       "ipa": "/θru/",
       "gram": ""
     },
@@ -6624,7 +6784,7 @@
       "gram": "от tie"
     },
     "tim": {
-      "tr": "tim",
+      "tr": "тим",
       "ipa": "/tɪm/",
       "gram": ""
     },
@@ -6649,7 +6809,7 @@
       "gram": ""
     },
     "toeflibt": {
-      "tr": "toeflibt",
+      "tr": "палец на пальце ноги",
       "ipa": "",
       "gram": ""
     },
@@ -6709,7 +6869,7 @@
       "gram": "от travel"
     },
     "trayelledina": {
-      "tr": "trayelledina",
+      "tr": "трайелледина",
       "ipa": "",
       "gram": ""
     },
@@ -6874,7 +7034,7 @@
       "gram": ""
     },
     "wa": {
-      "tr": "wa",
+      "tr": "ва",
       "ipa": "/wɑ/",
       "gram": ""
     },
@@ -6944,7 +7104,7 @@
       "gram": "от wash"
     },
     "watch": {
-      "tr": "часы",
+      "tr": "смотреть, часы",
       "ipa": "/wɔʧ/",
       "gram": ""
     },
@@ -7009,7 +7169,7 @@
       "gram": ""
     },
     "well": {
-      "tr": "хорошо",
+      "tr": "хорошо, колодец",
       "ipa": "/wɛl/",
       "gram": ""
     },
@@ -7189,7 +7349,7 @@
       "gram": ""
     },
     "won’t": {
-      "tr": "won’t",
+      "tr": "не будет",
       "ipa": "",
       "gram": ""
     },
