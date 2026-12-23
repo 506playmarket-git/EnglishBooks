@@ -9,47 +9,87 @@
       "sentences": [
         {
           "en": "Teresa looked out of the window of the plane and saw the lights of London below her.",
-          "ru": "Терэза смотрела в окно самолета и видела огни Лондона внизу."
+          "ru": "Тереза ​​выглянула из окна самолета и увидела под собой огни Лондона."
         },
         {
-          "en": "'I can't believe it. I'm really going to Kenya. Goodbye, cold England, I'm going to the sun! Six months in Africa. I'm so excited.",
-          "ru": "'Не могу поверить. Я действительно еду в Кению. Прощай, холодная Англия, я иду к солнцу! Шесть месяцев в Африке. Я так рада.'"
+          "en": "'I can't believe it.",
+          "ru": "«Я не могу в это поверить."
+        },
+        {
+          "en": "I'm really going to Kenya.",
+          "ru": "Я действительно собираюсь в Кению."
+        },
+        {
+          "en": "Goodbye, cold England, I'm going to the sun!",
+          "ru": "Прощай, холодная Англия, я отправляюсь к солнцу!"
+        },
+        {
+          "en": "Six months in Africa.",
+          "ru": "Шесть месяцев в Африке."
+        },
+        {
+          "en": "I'm so excited.",
+          "ru": "Я так взволнован."
         },
         {
           "en": "The next day Teresa went to the hospital.",
-          "ru": "На следующий день Терэза ​​пошла в больницу."
+          "ru": "На следующий день Тереза ​​пошла в больницу."
         },
         {
           "en": "It was ten o'clock and it was already very hot.",
-          "ru": "Было уже десять часов, и было очень жарко."
+          "ru": "Было десять часов, и было уже очень жарко."
         },
         {
           "en": "She found Dr McCall's office on the second floor.",
-          "ru": "Она нашла кабинет доктора МакКалла на втором этаже."
+          "ru": "Она нашла кабинет доктора Макколла на втором этаже."
         },
         {
-          "en": "'Teresa? Hi! Welcome to Kenya.",
-          "ru": "'Терэза? Привет! Добро пожаловать в Кению."
+          "en": "'Teresa?",
+          "ru": "'Тереза?"
+        },
+        {
+          "en": "Hi!",
+          "ru": "Привет!"
+        },
+        {
+          "en": "Welcome to Kenya.",
+          "ru": "Добро пожаловать в Кению."
         },
         {
           "en": "A short, fat man with black hair and dark glasses stood up.",
-          "ru": "Коротышка, толстячок с черными волосами и темными очками встал."
+          "ru": "Невысокий толстый мужчина с черными волосами и темными очками встал."
         },
         {
-          "en": "'Come and sit down. You look hot. This is the hottest time of the year. Would you like a drink of water? Or a cup of tea?'",
-          "ru": "'Присаживайся. Ты выглядишь усталой. Это самое жаркое время года. Хочешь выпить воды? Или чашку чая?'"
+          "en": "'Come and sit down.",
+          "ru": "'Проходите и садитесь."
+        },
+        {
+          "en": "You look hot.",
+          "ru": "Ты выглядишь горячо."
+        },
+        {
+          "en": "This is the hottest time of the year.",
+          "ru": "Это самое жаркое время года."
+        },
+        {
+          "en": "Would you like a drink of water?",
+          "ru": "Хотите выпить воды?"
+        },
+        {
+          "en": "Or a cup of tea?'",
+          "ru": "Или чашка чая?"
         },
         {
           "en": "'Could I have some water, please?' said Teresa.",
-          "ru": "'Могу ли я взять немного воды, пожалуйста?' - сказала Терэза."
+          "ru": "— Можно мне немного воды, пожалуйста? - сказала Тереза."
         },
         {
           "en": "'Are you going to Kenya for a holiday?' asked the woman next to her.",
-          "ru": "'Ты едешь в Кению отдохнуть?' - спросила женщина, сидящая рядом."
+          "ru": "«Вы собираетесь в Кению на отдых?» — спросила женщина рядом с ней."
         },
         {
           "en": "She looked round the room.",
-          "ru": "Она огляделась по комнате."
+          "ru": "Она оглядела комнату."
         },
         {
           "en": "There were a lot of photographs on the walls.",
@@ -57,67 +97,71 @@
         },
         {
           "en": "They were all of Dr McCall.",
-          "ru": "Все они были доктора МакКалла."
+          "ru": "Все они были доктором Макколлом."
         },
         {
           "en": "One showed him with a gun.",
-          "ru": "Одна показала его с пистолетом."
+          "ru": "Один показал его с пистолетом."
         },
         {
           "en": "He was standing beside a dead animal.",
-          "ru": "Он стоял рядом с убитым животным."
+          "ru": "Он стоял рядом с мертвым животным."
         },
         {
           "en": "Another showed him with a group of Africans.",
-          "ru": "Другая - с группой африканцев."
+          "ru": "Другой показал его с группой африканцев."
         },
         {
-          "en": "Why did he have so many photographs of himself? What kind of man was he?",
-          "ru": "Почему у него было так много фотографий самого себя? Каким был этот человек?"
+          "en": "Why did he have so many photographs of himself?",
+          "ru": "Зачем ему так много его фотографий?"
+        },
+        {
+          "en": "What kind of man was he?",
+          "ru": "Что он был за человек?"
         },
         {
           "en": "'Don't forget.'",
-          "ru": "'Не забудь.'"
+          "ru": "— Не забывай."
         },
         {
           "en": "You must drink a lot of water here, or you'll become ill.",
-          "ru": "Ты должна много пить воды здесь, иначе ты заболеешь."
+          "ru": "Здесь вам придется пить много воды, иначе вы заболеете."
         },
         {
           "en": "Be careful,' said Teresa.",
-          "ru": "Будь осторожна, — сказала Тереза."
+          "ru": "Будьте осторожны, — сказала Тереза."
         },
         {
-          "en": "Wash all fruit before you eat it.",
-          "ru": "Мой тебе совет: перед едой тщательно мойте все фрукты."
+          "en": "'Wash all fruit before you eat it.",
+          "ru": "«Мойте все фрукты перед тем, как их съесть."
         },
         {
           "en": "What else must I tell you?",
-          "ru": "Что еще я должна тебе сказать?"
+          "ru": "Что еще я должен тебе сказать?"
         },
         {
           "en": "The doctor sat back in his chair and put his hands together.",
-          "ru": "Врач откинулся на стул и сложил руки."
+          "ru": "Доктор откинулся на спинку стула и сложил руки вместе."
         },
         {
-          "en": "Always wear a hat when you go out in the sun.",
-          "ru": "Всегда носите шляпу, когда выходите на солнце."
+          "en": "'Always wear a hat when you go out in the sun.",
+          "ru": "«Всегда надевайте шляпу, когда выходите на солнце."
         },
         {
           "en": "I don't want you to be ill.",
-          "ru": "Я не хочу, чтобы ты заболела."
+          "ru": "Я не хочу, чтобы ты заболел."
         },
         {
           "en": "Teresa felt that she was back at school.",
-          "ru": "Тереза почувствовала, что вернулась в школу."
+          "ru": "Тереза ​​почувствовала, что снова в школе."
         },
         {
           "en": "'Must, must not, be careful, do this, don't speak Nandi, one of the Kenyan languages.",
-          "ru": "«Надо, нельзя, будь осторожна, делай это, не говори на нанди, одном из кенийских языков."
+          "ru": "«Нужно, нельзя, будь осторожен, делай это, не говори на нанди, одном из кенийских языков."
         },
         {
           "en": "I was born in Kenya.",
-          "ru": "Я родилась в Кении."
+          "ru": "Я родился в Кении."
         },
         {
           "en": "We returned to England when I was three.",
@@ -125,7 +169,7 @@
         },
         {
           "en": "But my father always speaks Nandi to me.",
-          "ru": "Но мой отец всегда говорит на нанди со мной."
+          "ru": "Но мой отец всегда говорит со мной на языке нанди."
         },
         {
           "en": "He loves Africa.",
@@ -133,7 +177,7 @@
         },
         {
           "en": "He was born just outside Nairobi and lived there for thirty years.",
-          "ru": "Он родился недалеко от Найроби и провел там тридцать лет."
+          "ru": "Он родился недалеко от Найроби и прожил там тридцать лет."
         },
         {
           "en": "He loves the people and the country.",
@@ -141,7 +185,7 @@
         },
         {
           "en": "I think he can speak five African languages.",
-          "ru": "Я думаю, он говорит на пяти африканских языках."
+          "ru": "Я думаю, он может говорить на пяти африканских языках."
         },
         {
           "en": "Now she understood.",
@@ -149,27 +193,31 @@
         },
         {
           "en": "He was just worried about her.",
-          "ru": "Он просто беспокоился о ней."
+          "ru": "Он просто волновался за нее."
         },
         {
           "en": "But she was eighteen and old enough to look after herself.",
-          "ru": "Но ей было восемнадцать, и она была достаточно взрослой, чтобы заботиться о себе."
+          "ru": "Но ей было восемнадцать, и она была достаточно взрослой, чтобы позаботиться о себе."
         },
         {
           "en": "And she had read her father's books about Africa.",
-          "ru": "И она читала книги своего отца о Африке."
+          "ru": "И она читала книги своего отца об Африке."
         },
         {
           "en": "'What's his name?' she asked.",
-          "ru": "— Как его зовут? — спросила она."
+          "ru": "'Как его зовут?' — спросила она."
         },
         {
-          "en": "'Dunn. Thomas Dunn.'",
-          "ru": "— Данн. Томас Данн."
+          "en": "'Dunn.",
+          "ru": "— Данн."
+        },
+        {
+          "en": "Thomas Dunn.'",
+          "ru": "Томас Данн."
         },
         {
           "en": "And I'm Teresa Dunn.",
-          "ru": "И я — Тереза Данн."
+          "ru": "И я Тереза ​​Данн."
         },
         {
           "en": "Kenya.",
@@ -177,7 +225,7 @@
         },
         {
           "en": "She knew a lot.",
-          "ru": "Она много знала."
+          "ru": "Она знала очень многое."
         },
         {
           "en": "'Chamgei, Teresa.",
@@ -189,51 +237,59 @@
         },
         {
           "en": "'Tell me about your work, Dr McCall.",
-          "ru": "— Расскажите о своей работе, доктор Маккал."
+          "ru": "— Расскажите мне о своей работе, доктор Макколл."
         },
         {
-          "en": "'You speak Nandi, too! Mising, Anna!",
-          "ru": "— Вы говорите на нанди! Мисинга, Анна!"
+          "en": "'You speak Nandi, too!",
+          "ru": "— Ты тоже говоришь на нанди!"
+        },
+        {
+          "en": "Mising, Anna!",
+          "ru": "Мизинг, Анна!"
         },
         {
           "en": "He went to the door and looked outside.",
-          "ru": "Он подошел к двери, посмотрел наружу."
+          "ru": "Он подошел к двери и выглянул наружу."
         },
         {
           "en": "Then he locked it.",
-          "ru": "Потом запер ее."
+          "ru": "Затем он запер его."
         },
         {
           "en": "'Now, I'm going to tell you a secret.",
-          "ru": "— Теперь я вам расскажу секрет."
+          "ru": "— А теперь я открою тебе секрет."
         },
         {
           "en": "No one here in the hospital knows anything about it.",
-          "ru": "Никто здесь в больнице ничего об этом не знает."
+          "ru": "В больнице никто об этом ничего не знает."
         },
         {
           "en": "'Where do you live, Anna?' asked Teresa.",
-          "ru": "— Где вы живете, Анна? — спросила Тереза."
+          "ru": "— Где ты живешь, Анна? — спросила Тереза."
         },
         {
           "en": "'No one?",
-          "ru": "— Никто?"
+          "ru": "'Никто?"
         },
         {
           "en": "Teresa nearly laughed.",
-          "ru": "Тереза чуть не рассмеялась."
+          "ru": "Тереза ​​чуть не рассмеялась."
         },
         {
           "en": "This was just like a James Bond story.",
-          "ru": "Это было как история из фильмов про Джеймса Бонда."
+          "ru": "Это было похоже на историю о Джеймсе Бонде."
         },
         {
           "en": "'I live in the west,' said Anna.",
-          "ru": "— Я живу на западе, — сказала Анна."
+          "ru": "«Я живу на западе», — сказала Анна."
         },
         {
-          "en": "'I'll give you my address. Come and visit me.'",
-          "ru": "— Я дам вам мой адрес. Приходите в гости."
+          "en": "'I'll give you my address.",
+          "ru": "— Я дам вам свой адрес."
+        },
+        {
+          "en": "Come and visit me.'",
+          "ru": "Приходите ко мне в гости."
         },
         {
           "en": "He spoke quietly.",
@@ -241,15 +297,15 @@
         },
         {
           "en": "'I've discovered a medicine woman near Lake Victoria who can prevent a terrible sickness.",
-          "ru": "— Я нашел целительницу около озера Виктория, которая может предотвратить страшную болезнь."
+          "ru": "«У озера Виктория я нашел знахарку, которая может предотвратить ужасную болезнь."
         },
         {
           "en": "No one else knows about her.",
-          "ru": "Никто кроме меня об этом не знает."
+          "ru": "Больше никто о ней не знает."
         },
         {
           "en": "Only me.",
-          "ru": "Только меня."
+          "ru": "Только я."
         },
         {
           "en": "Thank you.",
@@ -257,23 +313,27 @@
         },
         {
           "en": "Do you often do this in Africa?",
-          "ru": "Вы часто так поступаете в Африке?"
+          "ru": "Вы часто делаете это в Африке?"
         },
         {
-          "en": "'What is the sickness?' asked Teresa.",
-          "ru": "— Какая это болезнь? — спросила Тереза."
+          "en": "'What is the sickness?",
+          "ru": "«Что за болезнь?"
+        },
+        {
+          "en": "Teresa asked.",
+          "ru": "— спросила Тереза."
         },
         {
           "en": "'What?",
-          "ru": "— Что?"
+          "ru": "'Что?"
         },
         {
-          "en": "It's river blindness.",
-          "ru": "Это слепота от речной личинки."
+          "en": "'It's river blindness.",
+          "ru": "«Это речная слепота."
         },
         {
           "en": "Many Africans catch it when they are babies.",
-          "ru": "Многие африканцы заражаются ею в младенчестве."
+          "ru": "Многие африканцы заражаются им еще в младенчестве."
         },
         {
           "en": "Slowly ... very slowly they go blind.",
@@ -281,31 +341,39 @@
         },
         {
           "en": "There are hundreds and thousands of men, women and children with the sickness.",
-          "ru": "Есть сотни и тысячи мужчин, женщин и детей с этой болезнью."
+          "ru": "Заболели сотни и тысячи мужчин, женщин и детей."
         },
         {
-          "en": "Think about it... Thousands of people cannot see.",
-          "ru": "Подумайте об этом... Тысячи людей не могут видеть."
+          "en": "Think about it...",
+          "ru": "Подумайте об этом..."
         },
         {
-          "en": "'How do they catch it?' Teresa felt sad.",
-          "ru": "— Как они заражаются? — Тереза ​​ощутила грусть."
+          "en": "Thousands of people cannot see.",
+          "ru": "Тысячи людей не видят."
+        },
+        {
+          "en": "'How do they catch it?",
+          "ru": "«Как они это ловят?»"
+        },
+        {
+          "en": "Teresa felt sad.",
+          "ru": "Терезе стало грустно."
         },
         {
           "en": "It sounded terrible.",
-          "ru": "Звучало ужасно."
+          "ru": "Это звучало ужасно."
         },
         {
           "en": "'A little fly that lives in rivers bites people.",
-          "ru": "— Маленькая муха, которая живет в реках, кусает людей."
+          "ru": "«Маленькая муха, живущая в реках, кусает людей."
         },
         {
           "en": "The fly leaves an egg in the bite, and this becomes a tiny Worm.",
-          "ru": "Муха откладывает яйцо в укусе, и это превращается в маленькую личинку."
+          "ru": "Муха оставляет в укусе яйцо, и оно становится крошечным червем."
         },
         {
           "en": "This worm gets into the blood and moves through the body...",
-          "ru": "Этот червь проникает в кровь и перемещается по телу..."
+          "ru": "Этот червь попадает в кровь и перемещается по организму..."
         },
         {
           "en": "Anna looked at her and smiled.",
@@ -313,43 +381,43 @@
         },
         {
           "en": "'I think you'll learn a lot in Kenya.",
-          "ru": "'Я думаю, ты многому научишься в Кении."
+          "ru": "«Я думаю, в Кении вы многому научитесь."
         },
         {
           "en": "Now to the feet, legs, head, everywhere.",
-          "ru": "Теперь к ногам, ногам, голове, везде."
+          "ru": "Теперь к ступням, ногам, голове, везде."
         },
         {
           "en": "It attacks the eyes and, very slowly, the person goes blind.",
-          "ru": "Он атакует глаза и, очень медленно, человек слепнет."
+          "ru": "Он поражает глаза и очень медленно человек слепнет."
         },
         {
           "en": "The eyes become red and tired, and under a microscope you can see silver lines in them.",
-          "ru": "Глаза становятся красными и уставшими, и под микроскопом можно увидеть серебряные линии в них."
+          "ru": "Глаза становятся красными и усталыми, и под микроскопом в них можно увидеть серебряные линии."
         },
         {
           "en": "The lines are the sign of river blindness.",
-          "ru": "Линии - это признак слепоты от речной личинки."
+          "ru": "Линии — признак речной слепоты."
         },
         {
           "en": "Teresa felt terrible.",
-          "ru": "Терэза ​​почувствовала себя ужасно."
+          "ru": "Тереза ​​чувствовала себя ужасно."
         },
         {
           "en": "This wasn't in the books she read.",
-          "ru": "Это не было в книгах, которые она читала."
+          "ru": "Этого не было в книгах, которые она читала."
         },
         {
           "en": "'How do the people live?'",
-          "ru": "'Как живут люди?'"
+          "ru": "«Как живут люди?»"
         },
         {
           "en": "'In many villages, nearly everyone is blind.",
-          "ru": "'Во многих деревнях почти все слепы."
+          "ru": "«Во многих деревнях почти все слепы."
         },
         {
           "en": "The young children can see.",
-          "ru": "Молодые дети видят."
+          "ru": "Маленькие дети видят."
         },
         {
           "en": "They have to hold the hands of the blind people.",
@@ -357,15 +425,15 @@
         },
         {
           "en": "'Do they work?' said Teresa.",
-          "ru": "'Они работают?' - спросила Терэза."
+          "ru": "— Они работают? - сказала Тереза."
         },
         {
           "en": "'They have to.",
-          "ru": "'Они должны."
+          "ru": "«Они должны."
         },
         {
           "en": "The children take them to the river or the forest.",
-          "ru": "Дети водят их к реке или в лес."
+          "ru": "Дети отвозят их на реку или в лес."
         },
         {
           "en": "They bring water or find wood for the fire.",
@@ -373,27 +441,27 @@
         },
         {
           "en": "That's a very difficult life.'",
-          "ru": "Это очень тяжелая жизнь.'"
+          "ru": "Это очень трудная жизнь»."
         },
         {
           "en": "Teresa pushed her hamburger away.",
-          "ru": "Терэза ​​оттолкнула свой гамбургер."
+          "ru": "Тереза ​​оттолкнула свой гамбургер."
         },
         {
           "en": "He laughed.",
-          "ru": "Он рассмеялся."
+          "ru": "Он засмеялся."
         },
         {
-          "en": "'Usually I write more interesting stories.'",
-          "ru": "'Обычно я пишу более интересные истории.'"
+          "en": "'Usually I write more interesting stories.",
+          "ru": "«Обычно я пишу более интересные истории."
         },
         {
           "en": "Dr McCall took off his glasses.",
-          "ru": "Доктор МакКалл снял очки."
+          "ru": "Доктор Макколл снял очки."
         },
         {
           "en": "His eyes looked strange, Teresa thought.",
-          "ru": "Его глаза выглядели странно, подумала Тереза."
+          "ru": "«Его глаза выглядели странно», — подумала Тереза."
         },
         {
           "en": "What was the matter with him?",
@@ -401,123 +469,151 @@
         },
         {
           "en": "'Can this medicine woman near Lake Victoria cure these blind people?' she asked.",
-          "ru": "'Может ли эта целительница около озера Виктория вылечить этих слепых?' - спросила она."
+          "ru": "«Может ли эта знахарка возле озера Виктория вылечить этих слепых?» — спросила она."
         },
         {
-          "en": "'No. She can't cure them.",
-          "ru": "'Нет. Она не может их вылечить."
+          "en": "'No.",
+          "ru": "'Нет."
+        },
+        {
+          "en": "She can't cure them.",
+          "ru": "Она не может их вылечить."
         },
         {
           "en": "When someone has river blindness, no doctor or medicine woman can cure it.",
-          "ru": "Когда у человека слепота от речной личинки, ни врач, ни целительница не могут ее вылечить."
+          "ru": "Когда у кого-то речная слепота, ни один врач или знахарка не может ее вылечить."
         },
         {
           "en": "That's impossible.'",
-          "ru": "Это невозможно.'"
+          "ru": "Это невозможно."
         },
         {
           "en": "He drank some coffee.",
           "ru": "Он выпил немного кофе."
         },
         {
-          "en": "'What are you doing here? Are you on holiday?'",
-          "ru": "'Что вы здесь делаете? Вы на отдыхе?'"
+          "en": "'What are you doing here?",
+          "ru": "'Что ты здесь делаешь?"
+        },
+        {
+          "en": "Are you on holiday?",
+          "ru": "Вы в отпуске?"
         },
         {
           "en": "Teresa knew she had to be careful.",
-          "ru": "Тереза знала, что должна быть осторожна."
+          "ru": "Тереза ​​знала, что ей нужно быть осторожной."
         },
         {
           "en": "She told him about the doctor, but she did not tell him about the medicine woman, the flower and the river blindness.",
-          "ru": "Она рассказала ему о докторе, но не говорила ему о целительнице, о цветке и о слепоте от речной личинки."
+          "ru": "Она рассказала ему о докторе, но не рассказала ему о знахарке, цветке и речной слепоте."
         },
         {
           "en": "'Dr McCall?' he said.",
-          "ru": "'Доктор МакКалл?' - сказал он."
+          "ru": "— Доктор Макколл? - сказал он."
         },
         {
-          "en": "'I know him. He's a clever man. He does a lot of work on African diseases, doesn't he?'",
-          "ru": "'Я его знаю. Он умный человек. Он много работает над африканскими болезнями, не так ли?"
+          "en": "'I know him.",
+          "ru": "— Я знаю его."
         },
         {
-          "en": "But he won't talk about his work. He won't tell anyone.",
-          "ru": "Но он не хочет говорить о своей работе. Он не расскажет никому."
+          "en": "He's a clever man.",
+          "ru": "Он умный человек."
+        },
+        {
+          "en": "He does a lot of work on African diseases, doesn't he?",
+          "ru": "Он много работает над африканскими болезнями, не так ли?"
+        },
+        {
+          "en": "But he won't talk about his work.",
+          "ru": "Но он не будет рассказывать о своей работе."
+        },
+        {
+          "en": "He won't tell anyone.",
+          "ru": "Он никому не расскажет."
         },
         {
           "en": "Teresa kept quiet.",
-          "ru": "Тереза ​​замолчала."
+          "ru": "Тереза ​​промолчала."
         },
         {
-          "en": "Some people say he's working on something very secret.",
-          "ru": "Некоторые говорят, что он работает над чем-то очень секретным."
+          "en": "Some people say he's working on something very secret.'",
+          "ru": "Некоторые говорят, что он работает над чем-то очень секретным»."
         },
         {
-          "en": "Teresa asked, 'But why me? Why don't you use a Kenyan?'",
-          "ru": "Терэза спросила: «Но почему меня? Почему бы не использовать кенийца?»"
+          "en": "Teresa asked, 'But why me?",
+          "ru": "Тереза ​​спросила: «Но почему я?»"
         },
         {
-          "en": "'Because I want it to be a secret. And you don't know anyone here.'",
-          "ru": "«Потому что я хочу, чтобы это было секретом. И ты никого здесь не знаешь»,"
+          "en": "Why don't you use a Kenyan?'",
+          "ru": "Почему бы тебе не воспользоваться кенийским?"
         },
         {
-          "en": "the doctor replied.",
-          "ru": "— ответил доктор."
+          "en": "'Because I want it to be a secret.",
+          "ru": "— Потому что я хочу, чтобы это было секретом."
         },
         {
-          "en": "'Don't you? Well, keep your eyes and ears open.",
-          "ru": "«Не правда ли? Ну, держи глаза и уши открытыми."
+          "en": "And you don't know anyone here.', the doctor replied.",
+          "ru": "И вы здесь никого не знаете», — ответил врач."
+        },
+        {
+          "en": "'Don't you?",
+          "ru": "— А ты?"
+        },
+        {
+          "en": "Well, keep your eyes and ears open.",
+          "ru": "Ну, держите глаза и уши открытыми."
         },
         {
           "en": "When you have a story, telephone me.",
-          "ru": "Когда у тебя будет история, позвони мне."
+          "ru": "Когда у вас появится история, позвоните мне."
         },
         {
           "en": "I know he's working on something.'",
-          "ru": "Я знаю, что он работает над чем-то»."
+          "ru": "Я знаю, что он над чем-то работает."
         },
         {
           "en": "He took out a card.",
-          "ru": "Он достал карточку."
+          "ru": "Он вынул карточку."
         },
         {
-          "en": "Teresa read:",
-          "ru": "Терэза прочитала:"
+          "en": "Teresa read: 'OK.",
+          "ru": "Тереза ​​прочитала: «Хорошо."
         },
         {
-          "en": "'OK. We'll leave on Monday.",
-          "ru": "«Хорошо. Мы уедем в понедельник,"
+          "en": "We'll leave on Monday.",
+          "ru": "Мы уедем в понедельник."
         },
         {
           "en": "Bring enough clothes for a few days.",
-          "ru": "Привези достаточно одежды на несколько дней,"
+          "ru": "Возьмите с собой достаточно одежды на несколько дней."
         },
         {
           "en": "Buy Christopher Mwale a hat... and a water-bottle.",
-          "ru": "Купи Кристоферу Мвале шляпу... и бутылку с водой,"
+          "ru": "Купите Кристоферу Мвейлу шляпу... и бутылку с водой."
         },
         {
           "en": "I'll bring everything else.",
-          "ru": "Я привезू всё остальное,"
+          "ru": "Я принесу все остальное."
         },
         {
           "en": "Now, goodbye, and I'll see you at eight o'clock on Monday.",
-          "ru": "Ну, пока, и я увижу тебя в понедельник в восемь часов,"
+          "ru": "А теперь до свидания, увидимся в понедельник в восемь часов."
         },
         {
           "en": "I must see someone from F.D.I.",
-          "ru": "Мне нужно повидаться с кем-то из Ф.Д.И."
+          "ru": "Мне нужно встретиться с кем-нибудь из F.D.I."
         },
         {
           "en": "The African Telegraph now.",
-          "ru": "«Африканский телеграф» сейчас,"
+          "ru": "Африканский телеграф сейчас."
         },
         {
-          "en": "P.O. Box 471 Nairobi Tel 8195226',",
-          "ru": "P.O. Box 471 Найроби Tel 8195226»,"
+          "en": "P.O.",
+          "ru": "П.О."
         },
         {
-          "en": "'F.D.I.?' said Teresa.",
-          "ru": "«Ф.Д.И.?» — спросила Терэза."
+          "en": "Box 471 Nairobi Tel 8195226', 'F.D.I.?' said Teresa.",
+          "ru": "Ячейка 471, Найроби, тел. 8195226, «ПИИ?» - сказала Тереза."
         },
         {
           "en": "She stood up and moved towards the door.",
@@ -525,63 +621,51 @@
         },
         {
           "en": "'It's an American drug company.",
-          "ru": "«Это американская фармацевтическая компания,"
+          "ru": "«Это американская фармацевтическая компания."
         },
         {
-          "en": "They're also interested in medicines for river blindness.'",
-          "ru": "Они также заинтересованы в лекарствах от слепоты от навозных червей»,"
-        },
-        {
-          "en": "he explained.",
-          "ru": "— объяснил он."
+          "en": "They're also interested in medicines for river blindness.', he explained.",
+          "ru": "Они также заинтересованы в лекарствах от речной слепоты», — пояснил он."
         },
         {
           "en": "He shook his finger at her.",
-          "ru": "Он покачал пальцем на неё."
+          "ru": "Он погрозил ей пальцем."
         },
         {
           "en": "'Now, remember, it's a secret.",
-          "ru": "«Теперь запомни, это секрет,"
+          "ru": "«Итак, помните, это секрет."
         },
         {
           "en": "Don't talk to anyone about it.'",
-          "ru": "Не говори никому об этом»."
+          "ru": "Не говори никому об этом."
         },
         {
-          "en": "'Well, I must go.'",
-          "ru": "«Ну, мне пора»,"
-        },
-        {
-          "en": "he said, finishing his coffee and standing up.",
-          "ru": "сказал он, допив кофе и поднявшись."
+          "en": "'Well, I must go.', he said, finishing his coffee and standing up.",
+          "ru": "«Ну, мне пора идти», — сказал он, допивая кофе и вставая."
         },
         {
           "en": "'Don't work too hard for the very old man.",
-          "ru": "«Не переусердствуй с очень старым человеком,"
+          "ru": "— Не работай слишком усердно для очень старика."
         },
         {
-          "en": "Goodbye now.'",
-          "ru": "Пока»,"
-        },
-        {
-          "en": "he smiled and left the restaurant.",
-          "ru": "улыбнулся он и вышел из ресторана."
+          "en": "Goodbye now.', he smiled and left the restaurant.",
+          "ru": "До свидания», — он улыбнулся и вышел из ресторана."
         },
         {
           "en": "Teresa had lunch in a restaurant in the middle of Nairobi.",
-          "ru": "Терэза ​​пообедала в ресторане в центре Найроби."
+          "ru": "Тереза ​​пообедала в ресторане в центре Найроби."
         },
         {
           "en": "It was very busy and nearly all the tables were full.",
-          "ru": "Там было очень шумно, и почти все столы были заняты."
+          "ru": "Было очень занято, и почти все столы были заняты."
         },
         {
           "en": "She sat and thought about river blindness, the medicine woman... and Dr McCall.",
-          "ru": "Она села и подумала о слепоте от навозных червей, о женщине-лекаре... и о докторе МакКалле."
+          "ru": "Она сидела и думала о речной слепоте, знахарке... и докторе Макколле."
         },
         {
           "en": "She picked up the Telegraph and looked at it.",
-          "ru": "Она подняла «Телеграф» и посмотрела на него."
+          "ru": "Она взяла «Телеграф» и посмотрела на него."
         },
         {
           "en": "She saw the words 'river blindness' and began to read.",
@@ -589,23 +673,35 @@
         },
         {
           "en": "'Is this seat free?' she thought.",
-          "ru": "«Это место свободно?» — подумала она."
+          "ru": "— Это место свободно? подумала она."
         },
         {
           "en": "A tall Kenyan was standing beside her.",
-          "ru": "Рядом с ней стоял высокий кенийский мужчина."
+          "ru": "Рядом с ней стоял высокий кениец."
         },
         {
-          "en": "'Oh yes. Please ... sit down.'",
-          "ru": "«Конечно, пожалуйста... садитесь»."
+          "en": "'Oh yes.",
+          "ru": "'О, да."
+        },
+        {
+          "en": "Please ... sit down.'",
+          "ru": "Пожалуйста... садитесь."
         },
         {
           "en": "'Coffee, please,' the young man said to the waiter.",
-          "ru": "«Кофе, пожалуйста», — сказал молодой человек официанту."
+          "ru": "— Кофе, пожалуйста, — сказал молодой человек официанту."
         },
         {
-          "en": "'A very strong one. Perhaps it will wake me up. I'm very tired.'",
-          "ru": "«Очень крепкий. Может быть, он меня разбудит. Я очень устал»."
+          "en": "'A very strong one.",
+          "ru": "«Очень сильный."
+        },
+        {
+          "en": "Perhaps it will wake me up.",
+          "ru": "Возможно, это меня разбудит."
+        },
+        {
+          "en": "I'm very tired.'",
+          "ru": "Я очень устал."
         },
         {
           "en": "He smiled at Teresa.",
@@ -617,15 +713,19 @@
         },
         {
           "en": "'Have you been working hard?' she asked.",
-          "ru": "«Вы много работали?» — спросила она."
+          "ru": "— Ты много работал? — спросила она."
         },
         {
-          "en": "'Yes, I'm a reporter. I was working until three o'clock last night.'",
-          "ru": "«Да, я репортер. Я работал до трех часов ночи»."
+          "en": "'Yes, I'm a reporter.",
+          "ru": "«Да, я репортер."
+        },
+        {
+          "en": "I was working until three o'clock last night.'",
+          "ru": "Вчера вечером я работал до трёх часов."
         },
         {
           "en": "At about five o'clock they arrived in the Nandi area.",
-          "ru": "Примерно в пять часов они приехали в район Нани."
+          "ru": "Около пяти часов они прибыли в район Нанди."
         },
         {
           "en": "They stopped near a village.",
@@ -633,7 +733,7 @@
         },
         {
           "en": "Dr McCall walked down to a small lake and sat down on a rock.",
-          "ru": "Доктор МакКалл спустился к маленькому озеру и сел на скалу."
+          "ru": "Доктор МакКолл подошел к небольшому озеру и сел на камень."
         },
         {
           "en": "He watched the birds.",
@@ -641,7 +741,7 @@
         },
         {
           "en": "Teresa helped Obediah.",
-          "ru": "Тереза ​​помогала Обидиа."
+          "ru": "Тереза ​​помогла Обедии."
         },
         {
           "en": "They put up the tents and cooked some food.",
@@ -653,99 +753,107 @@
         },
         {
           "en": "She was also angry with the doctor.",
-          "ru": "Она также была рассержена на доктора."
+          "ru": "Она также разозлилась на врача."
         },
         {
           "en": "'Why doesn't he help us?' she thought.",
-          "ru": "«Почему он не помогает нам?» — подумала она."
+          "ru": "— Почему он нам не помогает? подумала она."
         },
         {
-          "en": "'I don't like him. He doesn't want to help anybody.'",
-          "ru": "«Мне он не нравится. Он не хочет помогать никому»."
+          "en": "'I don't like him.",
+          "ru": "«Он мне не нравится."
+        },
+        {
+          "en": "He doesn't want to help anybody.'",
+          "ru": "Он не хочет никому помогать»."
         },
         {
           "en": "Dr Ndeti, the director of Village International, said today: 'Norway has promised Village International three million dollars when we find a medicine for river blindness.",
-          "ru": "Директор Village International, доктор Ндети, сказал сегодня: 'Норвегия пообещала Village International три миллиона долларов, когда мы найдем лекарство от слепоты от навозной личинки."
+          "ru": "Доктор Ндети, директор Village International, заявил сегодня: «Норвегия пообещала Village International три миллиона долларов, если мы найдем лекарство от речной слепоты."
         },
         {
           "en": "With this money we can give the medicine free to every child in every village in Kenya.",
-          "ru": "С этой суммой мы сможем бесплатно дать лекарство каждому ребенку во всех деревнях Кении."
+          "ru": "На эти деньги мы сможем бесплатно раздать лекарства каждому ребенку в каждой деревне Кении."
         },
         {
           "en": "Nobody in Kenya will go blind from river blindness again.",
-          "ru": "Никто в Кении больше не будет слепнуть от навозной личинки."
+          "ru": "Никто в Кении больше не ослепнет от речной слепоты."
         },
         {
           "en": "But we must find the right medicine quickly.",
-          "ru": "Но мы должны быстро найти правильное лекарство."
+          "ru": "Но мы должны быстро найти подходящее лекарство."
         },
         {
           "en": "If we don't find it, Norway will give the money to another charity.",
-          "ru": "Если мы не найдем его, Норвегия передаст деньги другой благотворительной организации."
+          "ru": "Если мы их не найдем, Норвегия передаст деньги другой благотворительной организации."
         },
         {
           "en": "Teresa felt very sad.",
-          "ru": "Терэза ​​очень расстроилась."
+          "ru": "Тереза ​​почувствовала себя очень грустной."
         },
         {
           "en": "'I will do anything to help these people,' she thought.",
-          "ru": "'Я сделаю все, чтобы помочь этим людям,' подумала она."
+          "ru": "«Я сделаю все, чтобы помочь этим людям», — подумала она."
         },
         {
           "en": "But F.D.I., the American drug company, are also looking for medicines for river blindness.",
-          "ru": "Но американская фармацевтическая компания F.D.I. также ищет лекарства от навозной личинки."
+          "ru": "Но американская фармацевтическая компания F.D.I. также ищет лекарства от речной слепоты."
         },
         {
           "en": "They have promised one million dollars to the person who finds the right medicine.",
-          "ru": "Они пообещали миллион долларов тому, кто найдет правильное лекарство."
+          "ru": "Тому, кто найдет подходящее лекарство, пообещали миллион долларов."
         },
         {
           "en": "Dr Ndeti says, 'F.D.I. will make the medicine and sell it to all African countries.",
-          "ru": "Доктор Ндети говорит: 'F.D.I. произведет лекарство и продаст его во всех африканских странах,"
+          "ru": "Доктор Ндети говорит: «ПИИ будет производить лекарство и продавать его во все африканские страны."
         },
         {
           "en": "But the poor people in our villages cannot buy expensive American medicine.'",
-          "ru": "Но бедные люди в наших деревнях не смогут купить дорогостоящее американское лекарство.'"
+          "ru": "Но бедняки в наших деревнях не могут купить дорогие американские лекарства»."
         },
         {
           "en": "The next day they all got up at four o'clock.",
-          "ru": "На следующий день они все встали в четыре часа утра."
+          "ru": "На следующий день все встали в четыре часа."
         },
         {
           "en": "The medicine woman lived several kilometres away in the forest.",
-          "ru": "Лекарь жила в нескольких километрах в лесу."
+          "ru": "Знахарка жила в нескольких километрах в лесу."
         },
         {
           "en": "There were no roads, and they had to walk.",
-          "ru": "Там не было дорог, и им пришлось идти пешком."
+          "ru": "Дорог не было, и приходилось идти пешком."
         },
         {
           "en": "Teresa ate her breakfast silently.",
-          "ru": "Терэза молча ела завтрак."
+          "ru": "Тереза ​​молча позавтракала."
         },
         {
           "en": "'I don't like him,' she thought.",
-          "ru": "'Мне он не нравится,' подумала она."
+          "ru": "«Он мне не нравится», — подумала она."
         },
         {
           "en": "'And he doesn't like me either.",
-          "ru": "'И он меня тоже не любит."
+          "ru": "— И я ему тоже не нравлюсь."
         },
         {
           "en": "He thinks I'm silly.",
-          "ru": "Он считает меня глупой."
+          "ru": "Он думает, что я глупый."
         },
         {
-          "en": "Well... I'm not.",
-          "ru": "Ну... я не глупая."
+          "en": "Well...",
+          "ru": "Ну..."
+        },
+        {
+          "en": "I'm not.",
+          "ru": "Я нет."
         },
         {
           "en": "On Monday morning Dr McCall, Teresa and Obediah the driver drove towards Lake Victoria on good roads.",
-          "ru": "В понедельник утром доктор МакКал, Терэза и Овидиа, водитель, поехали к озеру Виктория по хорошим дорогам."
+          "ru": "В понедельник утром доктор МакКолл, Тереза ​​и водитель Обедия поехали в сторону озера Виктория по хорошей дороге."
         },
         {
           "en": "Teresa loved the wide sky, the high valleys, the little villages.",
-          "ru": "Терэза любила просторное небо, высокие долины, маленькие деревни."
+          "ru": "Тереза ​​любила широкое небо, высокие долины, маленькие деревни."
         },
         {
           "en": "This was Africa!",
@@ -753,7 +861,7 @@
         },
         {
           "en": "The hills looked blue and far away.",
-          "ru": "Горы выглядели синими и далекими."
+          "ru": "Холмы казались голубыми и далекими."
         },
         {
           "en": "The country was green and beautiful.",
@@ -761,63 +869,87 @@
         },
         {
           "en": "Brightly coloured birds flew everywhere.",
-          "ru": "Яркие птицы летали повсюду."
+          "ru": "Повсюду летали яркие птицы."
         },
         {
           "en": "Women were walking along the road.",
-          "ru": "Женщины шли по дороге."
+          "ru": "По дороге шли женщины."
         },
         {
           "en": "They were carrying heavy bundles of wood on their backs.",
-          "ru": "Они несли тяжелые вязанки дров на своих спинах."
+          "ru": "Они несли на своих спинах тяжелые вязанки дров."
         },
         {
           "en": "Children were carrying water in large pots on their heads.",
-          "ru": "Дети носили воду в больших горшках на головах."
+          "ru": "Дети несли на головах воду в больших горшках."
         },
         {
           "en": "They saw nobody for hours, but then, suddenly, there was a village in front of them.",
-          "ru": "Они не видели никого в течение нескольких часов, но вдруг, прямо перед ними, появилась деревня."
+          "ru": "Несколько часов они никого не видели, но затем внезапно перед ними оказалась деревня."
         },
         {
           "en": "'Stop here for a minute, Teresa.",
-          "ru": "'Останься здесь на минуту, Терэза."
+          "ru": "— Остановись здесь на минутку, Тереза."
         },
         {
           "en": "'They're talking with their friends,' said Obediah.",
-          "ru": "'Они разговаривают с друзьями,' сказал Овидиа."
+          "ru": "— Они разговаривают со своими друзьями, — сказал Обедия."
         },
         {
           "en": "Don't ask so many questions.",
-          "ru": "Не задавай столько вопросов."
+          "ru": "Не задавай так много вопросов."
         },
         {
           "en": "But she must show you the flower.",
           "ru": "Но она должна показать тебе цветок."
         },
         {
-          "en": "I have to know... I... He stopped.",
-          "ru": "Мне нужно знать... Я... Он остановился."
+          "en": "I have to know...",
+          "ru": "Я должен знать..."
         },
         {
-          "en": "'Come on. Let's go.'",
-          "ru": "'Давай, пойдем.'"
+          "en": "I...",
+          "ru": "Я..."
         },
         {
-          "en": "'No! I don't want money! I will not tell him.",
-          "ru": "'Нет! Мне не нужны деньги! Я ему не скажу."
+          "en": "He stopped.",
+          "ru": "Он остановился."
         },
         {
-          "en": "I do not trust him. I will tell you.",
-          "ru": "Я ему не доверяю. Я тебе скажу."
+          "en": "'Come on.",
+          "ru": "'Ну давай же."
+        },
+        {
+          "en": "Let's go.",
+          "ru": "Пойдем."
+        },
+        {
+          "en": "'No!",
+          "ru": "'Нет!"
+        },
+        {
+          "en": "I don't want money!",
+          "ru": "Я не хочу денег!"
+        },
+        {
+          "en": "I will not tell him.",
+          "ru": "Я не скажу ему."
+        },
+        {
+          "en": "I do not trust him.",
+          "ru": "Я ему не доверяю."
+        },
+        {
+          "en": "I will tell you.",
+          "ru": "Я вам скажу."
         },
         {
           "en": "Teresa did not like this.",
-          "ru": "Терэзе это не понравилось."
+          "ru": "Терезе это не понравилось."
         },
         {
           "en": "It didn't feel right.",
-          "ru": "Это не казалось ей правильным."
+          "ru": "Это было неправильно."
         },
         {
           "en": "What money was he talking about?",
@@ -833,11 +965,11 @@
         },
         {
           "en": "He was beginning to look angry.",
-          "ru": "Он начинал злиться."
+          "ru": "Он начал выглядеть сердитым."
         },
         {
           "en": "'I will tell you ... or nobody.",
-          "ru": "'Я тебе скажу... или никому."
+          "ru": "— Я вам скажу… или никто."
         },
         {
           "en": "They walked into the village.",
@@ -845,35 +977,47 @@
         },
         {
           "en": "There were several huts and a lot of little children were playing outside them.",
-          "ru": "Там было несколько хижин, и много маленьких детей играли снаружи."
+          "ru": "Там было несколько хижин, и возле них играло множество маленьких детей."
         },
         {
           "en": "They ran up to Teresa and tried to touch her long hair.",
-          "ru": "Они подбежали к Терэзе и попытались потрогать ее длинные волосы."
+          "ru": "Они подбежали к Терезе и попытались дотронуться до ее длинных волос."
         },
         {
           "en": "She laughed and asked them their names.",
-          "ru": "Она рассмеялась и спросила их имена."
+          "ru": "Она засмеялась и спросила их имена."
         },
         {
           "en": "'There's Rose,' said the doctor, and pointed to an old woman standing by the door of a hut.",
-          "ru": "'Это Роуз,' сказал доктор, и указал на старуху, стоящую у двери хижины."
+          "ru": "— Вот Роза, — сказал доктор и указал на старуху, стоящую у двери хижины."
         },
         {
-          "en": "'Come on. Don't talk to those children. We have to work.'",
-          "ru": "'Давай, не разговаривай с этими детьми. Нам нужно работать.'"
+          "en": "'Come on.",
+          "ru": "'Ну давай же."
+        },
+        {
+          "en": "Don't talk to those children.",
+          "ru": "Не разговаривайте с этими детьми."
+        },
+        {
+          "en": "We have to work.'",
+          "ru": "Нам нужно работать»."
         },
         {
           "en": "Teresa walked over to Rose, and spoke to her in Nandi.",
-          "ru": "Терэза подошла к Роуз и поговорила с ней на нанди."
+          "ru": "Тереза ​​подошла к Роуз и заговорила с ней на нанди."
         },
         {
           "en": "Chamgei, 'I'm not lying,' Teresa shouted.",
-          "ru": "Чамгей, — крикнула Тереза, — я не лгу!"
+          "ru": "Чамгей: «Я не лгу!» — крикнула Тереза."
         },
         {
-          "en": "'And I do want to help them. Rose,' she said.",
-          "ru": "И я хочу им помочь. Роуз, — сказала она."
+          "en": "'And I do want to help them.",
+          "ru": "— И я хочу им помочь."
+        },
+        {
+          "en": "Rose,' she said.",
+          "ru": "Роза, — сказала она."
         },
         {
           "en": "Rose came and stood beside Teresa.",
@@ -881,131 +1025,187 @@
         },
         {
           "en": "She spoke quietly to her.",
-          "ru": "Она тихонько ей что-то сказала."
+          "ru": "Она тихо разговаривала с ней."
         },
         {
-          "en": "'He must go away now. You can stay here for a few hours. I will show you the flower.",
-          "ru": "'Ему нужно уйти. Сейчас. Вы можете остаться здесь на несколько часов. Я покажу вам цветок."
+          "en": "'He must go away now.",
+          "ru": "— Он должен уйти сейчас же."
+        },
+        {
+          "en": "You can stay here for a few hours.",
+          "ru": "Вы можете остаться здесь на несколько часов."
+        },
+        {
+          "en": "I will show you the flower.",
+          "ru": "Я покажу тебе цветок."
         },
         {
           "en": "Harriet, one of my grandchildren, will take you back to your camp later.",
-          "ru": "Харриет, одна из моих внучек, позже отведет вас обратно в лагерь."
+          "ru": "Гарриет, одна из моих внуков, позже отвезет тебя обратно в лагерь."
         },
         {
           "en": "Teresa told her she was from England, and Rose's old face smiled.",
-          "ru": "Тереза сказала ей, что она из Англии, и лицо Роуз расплылось в улыбке."
+          "ru": "Тереза ​​сказала ей, что она из Англии, и старое лицо Роуз улыбнулось."
         },
         {
           "en": "'Good, good,' she said.",
-          "ru": "'Хорошо, хорошо, — сказала она."
+          "ru": "— Хорошо, хорошо, — сказала она."
         },
         {
-          "en": "'And you? What are you going to do?'",
-          "ru": "'А вы? Что вы собираетесь делать?'"
+          "en": "'And you?",
+          "ru": "'А ты?"
         },
         {
-          "en": "'What are you talking about?' Dr McCall asked.",
-          "ru": "'О чем вы говорите?' — спросил доктор МакКал."
+          "en": "What are you going to do?",
+          "ru": "Чем ты планируешь заняться?"
         },
         {
-          "en": "'Rose wants me to stay here for a few hours. I'll come back later with her granddaughter.",
-          "ru": "'Роуз хочет, чтобы я осталась здесь на несколько часов. Я вернусь позже с ее внучкой."
+          "en": "'What are you talking about?'",
+          "ru": "'О чем ты говоришь?'"
         },
         {
-          "en": "'Well, hurry up. We haven't got all day.",
-          "ru": "'Ну, поторопитесь. У нас нет целого дня."
+          "en": "Dr McCall asked.",
+          "ru": "— спросил доктор МакКолл."
         },
         {
-          "en": "'OK, OK. You talk to Rose. I'll wait for you at the camp.",
-          "ru": "'Хорошо, хорошо. Вы разговаривайте с Роуз. Я подожду вас в лагере."
+          "en": "'Rose wants me to stay here for a few hours.",
+          "ru": "— Роуз хочет, чтобы я остался здесь на несколько часов."
+        },
+        {
+          "en": "I'll come back later with her granddaughter.",
+          "ru": "Я вернусь позже с ее внучкой."
+        },
+        {
+          "en": "'Well, hurry up.",
+          "ru": "— Ну, поторопись."
+        },
+        {
+          "en": "We haven't got all day.",
+          "ru": "У нас нет всего дня."
+        },
+        {
+          "en": "'OK, OK.",
+          "ru": "'Хорошо, хорошо."
+        },
+        {
+          "en": "You talk to Rose.",
+          "ru": "Вы поговорите с Роуз."
+        },
+        {
+          "en": "I'll wait for you at the camp.",
+          "ru": "Я буду ждать тебя в лагере."
         },
         {
           "en": "The doctor walked away into the forest.",
-          "ru": "Доктор удалился в лес."
+          "ru": "Доктор ушел в лес."
         },
         {
           "en": "Teresa told Rose that she was very sad because there were so many blind people in Kenya.",
-          "ru": "Тереза сказала Роуз, что она очень грустит, потому что в Кении так много слепых людей."
+          "ru": "Тереза ​​сказала Роуз, что ей очень грустно, потому что в Кении так много слепых."
         },
         {
           "en": "She wanted to help them.",
-          "ru": "Она хотела им помочь."
+          "ru": "Она хотела помочь им."
         },
         {
           "en": "'Now let's go and see the flowers,' said Rose.",
-          "ru": "'Теперь давайте пойдем посмотреть на цветы, — сказала Роуз."
+          "ru": "«Теперь пойдем посмотрим на цветы», — сказала Роуз."
         },
         {
           "en": "'But I help them,' said Rose.",
-          "ru": "'Но я им помогаю, — сказала Роуз."
+          "ru": "— Но я помогаю им, — сказала Роуз."
         },
         {
-          "en": "'Every day I go to the forest and cut some flowers. From these flowers I make the medicine.",
-          "ru": "'Каждый день я хожу в лес и собираю цветы. Из этих цветов я делаю лекарство."
+          "en": "'Every day I go to the forest and cut some flowers.",
+          "ru": "«Каждый день я иду в лес и срезаю цветы."
         },
         {
-          "en": "All the young people in my village can see. No one goes blind here.",
-          "ru": "Все молодые люди в моей деревне могут видеть. Здесь никто не слепнет."
+          "en": "From these flowers I make the medicine.",
+          "ru": "Из этих цветов я делаю лекарство."
+        },
+        {
+          "en": "All the young people in my village can see.",
+          "ru": "Все молодые люди в моей деревне видят."
+        },
+        {
+          "en": "No one goes blind here.",
+          "ru": "Здесь никто не слепнет."
         },
         {
           "en": "Teresa followed Rose and Harriet into the forest.",
-          "ru": "Тереза ​​последовала за Роуз и Харриет в лес."
+          "ru": "Тереза ​​последовала за Роуз и Гарриет в лес."
         },
         {
           "en": "It was very dark under the trees, and very hot.",
-          "ru": "Под деревьями было очень темно, и очень жарко."
+          "ru": "Под деревьями было очень темно и очень жарко."
         },
         {
           "en": "Teresa felt thirsty, but her water-bottle was empty.",
-          "ru": "Терэза ​​почувствовала жажду, но ее бутылка с водой была пуста."
+          "ru": "Тереза ​​почувствовала жажду, но ее фляга с водой была пуста."
         },
         {
           "en": "They walked for half an hour, then they crossed a river.",
-          "ru": "Они шли полчаса, затем перешли реку."
+          "ru": "Они шли полчаса, затем переправились через реку."
         },
         {
           "en": "Rose went to some tall trees beside the river.",
-          "ru": "Роуз подошла к высоким деревьям у реки."
+          "ru": "Роуз подошла к высоким деревьям на берегу реки."
         },
         {
           "en": "She cut off some leaves and showed them to Teresa.",
-          "ru": "Она отрезала несколько листьев и показала их Терэзе."
+          "ru": "Она отрезала несколько листьев и показала их Терезе."
         },
         {
           "en": "'This is it,' she said.",
-          "ru": "«Это оно», - сказала она."
+          "ru": "«Вот и все», — сказала она."
         },
         {
-          "en": "'I thought it was a flower.'",
-          "ru": "«Я думала, что это цветок»."
+          "en": "'I thought it was a flower.",
+          "ru": "«Я думал, что это цветок."
         },
         {
           "en": "Rose shook her head slowly.",
           "ru": "Роуз медленно покачала головой."
         },
         {
-          "en": "'I don't know... I don't know,' she said.",
-          "ru": "«Я не знаю... Я не знаю», - сказала она."
+          "en": "'I don't know...",
+          "ru": "'Я не знаю..."
+        },
+        {
+          "en": "I don't know,' she said.",
+          "ru": "Я не знаю», — сказала она."
         },
         {
           "en": "'I wanted to keep my secret.",
-          "ru": "«Я хотела сохранить свою тайну."
+          "ru": "«Я хотел сохранить свою тайну."
         },
         {
-          "en": "Look at the tree. Look carefully. You must remember it.",
-          "ru": "Посмотри на дерево. Внимательно посмотри. Ты должна запомнить его."
+          "en": "Look at the tree.",
+          "ru": "Посмотрите на дерево."
+        },
+        {
+          "en": "Look carefully.",
+          "ru": "Посмотрите внимательно."
+        },
+        {
+          "en": "You must remember it.",
+          "ru": "Вы должны помнить это."
         },
         {
           "en": "'What's the matter?' asked Dr McCall.",
-          "ru": "«Что случилось?» - спросил доктор МакКалл."
+          "ru": "— В чем дело? - спросил доктор МакКолл."
         },
         {
-          "en": "'Nothing. She's thinking.'",
-          "ru": "«Ничего. Она думает»."
+          "en": "'Nothing.",
+          "ru": "'Ничего."
+        },
+        {
+          "en": "She's thinking.'",
+          "ru": "Она думает."
         },
         {
           "en": "Teresa looked carefully.",
-          "ru": "Терэза ​​внимательно посмотрела."
+          "ru": "Тереза ​​внимательно посмотрела."
         },
         {
           "en": "The tree was tall and had small, yellow-green leaves.",
@@ -1013,7 +1213,7 @@
         },
         {
           "en": "Rose looked around the village.",
-          "ru": "Роуз огляделась по деревне."
+          "ru": "Роуз оглядела деревню."
         },
         {
           "en": "Her eyes were red and tired.",
@@ -1021,99 +1221,107 @@
         },
         {
           "en": "'Rose will go blind,' Teresa thought.",
-          "ru": "«Роуз ослепнет», - подумала Терэза."
+          "ru": "«Роза ослепнет», — подумала Тереза."
         },
         {
           "en": "Teresa saw there were yellow lines on the leaves.",
-          "ru": "Терэза ​​увидела на листьях желтые линии."
+          "ru": "Тереза ​​увидела желтые линии на листьях."
         },
         {
           "en": "She must not forget them.",
-          "ru": "Она не должна забывать их."
+          "ru": "Она не должна их забывать."
         },
         {
           "en": "Teresa woke up in her tent.",
-          "ru": "Терэза ​​проснулась в палатке."
+          "ru": "Тереза ​​проснулась в своей палатке."
         },
         {
           "en": "She felt sick.",
-          "ru": "Она почувствовала себя плохо."
+          "ru": "Ей стало плохо."
         },
         {
           "en": "'What happened?' she thought.",
-          "ru": "«Что случилось?» - подумала она."
+          "ru": "'Что случилось?' подумала она."
         },
         {
           "en": "Maybe she needed some water.",
-          "ru": "Может быть, ей нужна была вода."
+          "ru": "Возможно, ей нужно было немного воды."
         },
         {
           "en": "She felt very hot.",
-          "ru": "Она почувствовала себя очень жарко."
+          "ru": "Ей было очень жарко."
         },
         {
           "en": "'Dr McCall!' she shouted.",
-          "ru": "«Доктор МакКалл!» - крикнула она."
+          "ru": "— Доктор МакКолл! - крикнула она."
         },
         {
           "en": "There was no answer.",
-          "ru": "Ответа не было."
+          "ru": "Ответа не последовало."
         },
         {
           "en": "Teresa found some wood and they made a small fire.",
-          "ru": "Терэза ​​нашла немного дров, и они развели маленький костер."
+          "ru": "Тереза ​​нашла дрова, и они разожгли небольшой костер."
         },
         {
           "en": "Rose took a pot from under some sticks.",
-          "ru": "Роуз взяла кастрюлю из-под палок."
+          "ru": "Роуз достала горшок из-под палок."
         },
         {
           "en": "Harriet went to the river and got a little water.",
-          "ru": "Хериет пошла к реке и набрала немного воды."
+          "ru": "Гарриет пошла к реке и набрала немного воды."
         },
         {
           "en": "She opened her tent and looked outside.",
-          "ru": "Она открыла свой палатку и посмотрела наружу."
+          "ru": "Она открыла палатку и выглянула наружу."
         },
         {
           "en": "The tents were there, but there was no car, no Dr McCall and no Obediah.",
-          "ru": "Палатки стояли, но не было машины, доктора МакКалла и Обиди."
+          "ru": "Палатки были на месте, но не было ни машины, ни доктора Макколла, ни Обедии."
         },
         {
           "en": "'Where are they?' she thought.",
-          "ru": "'Куда они делись?' подумала она."
+          "ru": "'Где они?' подумала она."
         },
         {
-          "en": "'Have they left me here alone?'",
-          "ru": "'Не оставили ли они меня одну?'"
+          "en": "'Have they left me here alone?",
+          "ru": "— Они оставили меня здесь одного?"
         },
         {
           "en": "'We must boil the leaves three times,' said Rose.",
-          "ru": "'Нам нужно три раза прокипятить листья,' сказала Роуз."
+          "ru": "«Мы должны прокипятить листья три раза», — сказала Роуз."
         },
         {
           "en": "Then we wait for an hour.",
-          "ru": "Потом мы ждем час."
+          "ru": "Потом ждем час."
         },
         {
           "en": "When it's cold, you can use it.",
-          "ru": "Когда остынет, можно будет использовать."
+          "ru": "Когда холодно, вы можете использовать его."
         },
         {
           "en": "Teresa jumped.",
-          "ru": "Тереза вздрогнула."
+          "ru": "Тереза ​​подпрыгнула."
         },
         {
           "en": "Harriet, Rose's granddaughter, was standing in front of her.",
-          "ru": "В ее присутствии стояла Хериет, внучка Роуз."
+          "ru": "Перед ней стояла Гарриет, внучка Роуз."
         },
         {
-          "en": "'Miss Teresa! I saw you were sick. I stayed behind your tent.",
-          "ru": "'Мисс Тереза! Я видела, что вы больны. Я осталась позади вашей палатки."
+          "en": "'Miss Teresa!",
+          "ru": "«Мисс Тереза!"
+        },
+        {
+          "en": "I saw you were sick.",
+          "ru": "Я видел, что ты заболел."
+        },
+        {
+          "en": "I stayed behind your tent.",
+          "ru": "Я остался за твоей палаткой."
         },
         {
           "en": "The white man asked you questions, and you told him the secret.",
-          "ru": "Белый человек задавал вам вопросы, и вы ему рассказали секрет."
+          "ru": "Белый человек задал тебе вопросы, и ты рассказал ему секрет."
         },
         {
           "en": "You told him about the leaves.",
@@ -1132,84 +1340,100 @@
           "ru": "Она плакала."
         },
         {
-          "en": "'Oh no! The tea... I remember.",
-          "ru": "'Ах, нет! Чай... Я помню."
+          "en": "'Oh no!",
+          "ru": "'О, нет!"
+        },
+        {
+          "en": "The tea...",
+          "ru": "Чай..."
+        },
+        {
+          "en": "I remember.",
+          "ru": "Я помню."
         },
         {
           "en": "I think he put something in the tea.",
-          "ru": "Я думаю, он что-то положил в чай."
+          "ru": "Я думаю, он что-то подсыпал в чай."
         },
         {
           "en": "I talked because of the tea.",
-          "ru": "Я говорила из-за чая."
+          "ru": "Я разговаривал из-за чая."
         },
         {
           "en": "Teresa was very angry, with Dr McCall, with herself, with everybody.",
-          "ru": "Тереза была очень расстроена, с доктором МакКаллом, с собой, со всеми."
+          "ru": "Тереза ​​была очень зла на доктора Макколла, на себя, на всех."
         },
         {
-          "en": "'What can I do? I must get to Nairobi before the doctor.",
-          "ru": "'Что мне делать? Я должна добраться до Найроби, прежде чем доктор."
+          "en": "'What can I do?",
+          "ru": "'Что я могу сделать?"
+        },
+        {
+          "en": "I must get to Nairobi before the doctor.",
+          "ru": "Мне нужно приехать в Найроби раньше врача."
         },
         {
           "en": "He will sell the secret to burning and her head ached.",
-          "ru": "Он продаст секрет горения, и у нее заболела голова."
+          "ru": "Он продаст тайну горению и заболеет голова."
         },
         {
           "en": "'What am I going to say to Dr McCall?' she thought.",
-          "ru": "'Что я скажу доктору МакКаллу?' - подумала она."
+          "ru": "— Что я скажу доктору Макколлу? подумала она."
         },
         {
-          "en": "'I'm sure that's what he'll do. They'll give him lots of money.",
-          "ru": "'Я уверена, что он так и сделает. Они дадут ему много денег."
+          "en": "'I'm sure that's what he'll do.",
+          "ru": "— Я уверен, что он так и сделает."
+        },
+        {
+          "en": "They'll give him lots of money.",
+          "ru": "Они дадут ему много денег."
         },
         {
           "en": "He's a bad man, thought.",
-          "ru": "Он плохой человек, - подумала она."
+          "ru": "«Он плохой человек», — подумал я."
         },
         {
-          "en": "'And what is he going to say to me?'",
-          "ru": "- А что он скажет мне?"
+          "en": "'And what is he going to say to me?",
+          "ru": "— И что он мне скажет?"
         },
         {
           "en": "It was difficult to think I'm sure.",
-          "ru": "Было трудно думать. Я уверена."
+          "ru": "Мне было трудно думать, я уверен."
         },
         {
           "en": "I must find that reporter, Christopher Mwale.",
-          "ru": "Я должна найти этого репортера, Кристофера Мвале."
+          "ru": "Я должен найти этого репортера, Кристофера Мвейла."
         },
         {
           "en": "He will help me.",
-          "ru": "Он мне поможет."
+          "ru": "Он поможет мне."
         },
         {
           "en": "I must see clearly.",
-          "ru": "Я должна ясно видеть."
+          "ru": "Я должен ясно видеть."
         },
         {
           "en": "Village International and tell them.",
-          "ru": "Позвонить Village International и рассказать им."
+          "ru": "Village International и скажи им."
         },
         {
           "en": "I have to get to Nairobi... quickly!",
-          "ru": "Я должна добраться до Найроби... быстро!"
+          "ru": "Мне нужно добраться до Найроби... быстро!"
         },
         {
           "en": "She held her head in her hands.",
-          "ru": "Она прижала голову к рукам."
+          "ru": "Она держала голову руками."
         },
         {
           "en": "'Oh, my head aches.'",
-          "ru": "'Ой, у меня болит голова.'"
+          "ru": "«Ой, у меня болит голова»."
         },
         {
           "en": "Dr McCall came up to her and took her arm.",
-          "ru": "Доктор Маккалл подошел к ней и взял ее за руку."
+          "ru": "Доктор Макколл подошел к ней и взял ее за руку."
         },
         {
           "en": "'You must rest.",
-          "ru": "'Вам нужно отдохнуть."
+          "ru": "«Вы должны отдохнуть."
         },
         {
           "en": "His voice was kind.",
@@ -1217,15 +1441,15 @@
         },
         {
           "en": "Harriet looked at her with big, round eyes.",
-          "ru": "Харриет посмотрела на нее большими, круглыми глазами."
+          "ru": "Гарриет посмотрела на нее большими круглыми глазами."
         },
         {
           "en": "'I will take you to the big house.",
-          "ru": "'Я отвезу вас в большой дом."
+          "ru": "— Я отведу тебя в большой дом."
         },
         {
           "en": "They will help you.'",
-          "ru": "Вам помогут.'"
+          "ru": "Они тебе помогут."
         },
         {
           "en": "Teresa was surprised.",
@@ -1233,31 +1457,39 @@
         },
         {
           "en": "Maybe everything was all right.",
-          "ru": "Может быть, все было хорошо."
+          "ru": "Возможно, все было в порядке."
         },
         {
           "en": "Maybe she was wrong about the doctor.",
-          "ru": "Может быть, она ошибалась насчет доктора."
+          "ru": "Возможно, она ошиблась насчет врача."
         },
         {
-          "en": "'How far is it?'",
-          "ru": "'Как далеко?'"
+          "en": "'How far is it?",
+          "ru": "«Как далеко это?»"
         },
         {
           "en": "'I've made you some special Kenyan tea.",
-          "ru": "'Я приготовил для вас специальный кенийский чай."
+          "ru": "— Я приготовил тебе особенный кенийский чай."
         },
         {
           "en": "You'll feel better soon.",
-          "ru": "Вы скоро почувствуете себя лучше."
+          "ru": "Скоро ты почувствуешь себя лучше."
         },
         {
           "en": "He looked at her carefully.",
           "ru": "Он внимательно посмотрел на нее."
         },
         {
-          "en": "'Did Rose ... No ... You must rest first.",
-          "ru": "'Роза... Нет... Вам нужно сначала отдохнуть."
+          "en": "'Did Rose ...",
+          "ru": "«Роуз…"
+        },
+        {
+          "en": "No ...",
+          "ru": "Нет..."
+        },
+        {
+          "en": "You must rest first.",
+          "ru": "Сначала ты должен отдохнуть."
         },
         {
           "en": "There isn't time.",
@@ -1265,15 +1497,15 @@
         },
         {
           "en": "I must get to Nairobi.",
-          "ru": "Я должен добраться до Найроби."
+          "ru": "Мне нужно попасть в Найроби."
         },
         {
-          "en": "Let's go!'",
-          "ru": "Давай пойдем!'"
+          "en": "Let's go!",
+          "ru": "Пойдем!"
         },
         {
           "en": "Teresa sat down and drank the tea quickly.",
-          "ru": "Тереза ​​присела и быстро выпила чай."
+          "ru": "Тереза ​​села и быстро выпила чай."
         },
         {
           "en": "Thanks very much, doctor.",
@@ -1285,31 +1517,35 @@
         },
         {
           "en": "Her legs, her head, her eyes.",
-          "ru": "Ноги, голова, глаза."
+          "ru": "Ее ноги, ее голова, ее глаза."
         },
         {
           "en": "But she walked and walked and thought of the doctor.",
-          "ru": "Но она шла и шла, думая о докторе."
+          "ru": "Но она шла и шла и думала о докторе."
         },
         {
-          "en": "I must stop him... I must stop him.",
-          "ru": "Я должен остановить его... Я должен остановить его."
+          "en": "I must stop him...",
+          "ru": "Я должен остановить его..."
+        },
+        {
+          "en": "I must stop him.'",
+          "ru": "Я должен остановить его."
         },
         {
           "en": "Her head felt very light.",
-          "ru": "Голова кружилась."
+          "ru": "Голова казалась очень легкой."
         },
         {
           "en": "She felt sick.",
-          "ru": "Она чувствовала себя плохо."
+          "ru": "Ей стало плохо."
         },
         {
           "en": "She couldn't move her hands or feet.",
-          "ru": "Она не могла пошевелить руками или ногами."
+          "ru": "Она не могла пошевелить ни руками, ни ногами."
         },
         {
           "en": "'Was Dr McCall...?",
-          "ru": "«Где доктор МакКал...?"
+          "ru": "— Доктор МакКолл…?"
         },
         {
           "en": "Rose didn't trust him.",
@@ -1325,7 +1561,7 @@
         },
         {
           "en": "Was there something in it?",
-          "ru": "Было ли что-то в нем?"
+          "ru": "Было ли в этом что-то?"
         },
         {
           "en": "His face came towards her.",
@@ -1333,7 +1569,7 @@
         },
         {
           "en": "'Walk along here for twenty minutes and you will see the house.",
-          "ru": "«Пройдись по этой дороге двадцать минут, и ты увидишь дом."
+          "ru": "— Пройдись здесь двадцать минут, и ты увидишь дом."
         },
         {
           "en": "An English woman lives there.",
@@ -1341,15 +1577,15 @@
         },
         {
           "en": "She will help you.",
-          "ru": "Она тебе поможет."
+          "ru": "Она поможет вам."
         },
         {
           "en": "Goodbye, Miss Teresa.'",
-          "ru": "Прощай, мисс Тереза»."
+          "ru": "До свидания, мисс Тереза»."
         },
         {
           "en": "'Feeling tired, Teresa?",
-          "ru": "«Ты устала, Тереза?"
+          "ru": "— Чувствуешь усталость, Тереза?"
         },
         {
           "en": "Are you hot?",
@@ -1357,23 +1593,23 @@
         },
         {
           "en": "Is your head feeling strange?'",
-          "ru": "Голова болит?»"
+          "ru": "У тебя странное ощущение в голове?"
         },
         {
           "en": "'Goodbye, Harriet, and thank you.'",
-          "ru": "«Прощай, Хэриет, и спасибо»."
+          "ru": "— До свидания, Гарриет, и спасибо."
         },
         {
           "en": "'Questions, questions,' thought Teresa.",
-          "ru": "«Вопросы, вопросы», подумала Тереза."
+          "ru": "«Вопросы, вопросы», — подумала Тереза."
         },
         {
           "en": "'Leave me alone,' she said.",
-          "ru": "«Оставьте меня в покое», - сказала она."
+          "ru": "«Оставьте меня в покое», — сказала она."
         },
         {
           "en": "'I want to sleep.'",
-          "ru": "«Я хочу спать»."
+          "ru": "'Я хочу спать.'"
         },
         {
           "en": "She pushed him away.",
@@ -1381,11 +1617,11 @@
         },
         {
           "en": "'What was in that tea?",
-          "ru": "«Что было в этом чае?"
+          "ru": "— Что было в этом чае?"
         },
         {
           "en": "What did you put in it?",
-          "ru": "Что ты положил в него?"
+          "ru": "Что ты туда положил?"
         },
         {
           "en": "What is happening to me?",
@@ -1393,15 +1629,15 @@
         },
         {
           "en": "You're going to sell the secret...'",
-          "ru": "Ты собираешься продать секрет...»"
+          "ru": "Ты собираешься продать секрет..."
         },
         {
           "en": "Teresa ran, then walked along the road.",
-          "ru": "Тереза побежала, а потом шла по дороге."
+          "ru": "Тереза побежала, затем пошла по дороге."
         },
         {
           "en": "Her head felt strange and her eyes were burning again.",
-          "ru": "Голова ее болела, а глаза горели."
+          "ru": "В голове у нее было странное ощущение, а глаза снова горели."
         },
         {
           "en": "Suddenly she came to a big house with a large garden.",
@@ -1409,55 +1645,91 @@
         },
         {
           "en": "A white-haired woman was sitting in a chair outside the door.",
-          "ru": "Белокурая женщина сидела на стуле у двери."
+          "ru": "За дверью в кресле сидела седовласая женщина."
         },
         {
           "en": "'Hello!' called Teresa.",
-          "ru": "«Привет!» - крикнула Тереза."
+          "ru": "'Привет!' позвонила Терезе."
         },
         {
-          "en": "'Please help me. I'm in trouble.'",
-          "ru": "«Пожалуйста, помогите мне. Я в беде»."
+          "en": "'Please help me.",
+          "ru": "'Пожалуйста, помогите мне."
+        },
+        {
+          "en": "I'm in trouble.'",
+          "ru": "У меня проблемы."
         },
         {
           "en": "The woman stood up.",
-          "ru": "Женщина поднялась."
+          "ru": "Женщина встала."
         },
         {
           "en": "It was Anna Holmes.",
           "ru": "Это была Анна Холмс."
         },
         {
-          "en": "'Well, it's Teresa Dunn! What are you doing here?'",
-          "ru": "«Ну, это Тереза Данн! Что ты здесь делаешь?»"
+          "en": "'Well, it's Teresa Dunn!",
+          "ru": "«Ну, это Тереза ​​Данн!»"
+        },
+        {
+          "en": "What are you doing here?'",
+          "ru": "Что ты здесь делаешь?'"
         },
         {
           "en": "Teresa went over to the woman.",
-          "ru": "Терэза подошла к женщине."
+          "ru": "Тереза ​​подошла к женщине."
         },
         {
-          "en": "'Excuse me, but this is very one million dollars for it. They'll make the medicine and the people here important. I must speak to the director of Village International. I must see him now.'",
-          "ru": "'Извините, но это очень сто миллионов долларов за это. Они сделают лекарство и люди здесь станут важными. Мне нужно поговорить с директором Village International. Мне нужно его сейчас видеть.'"
+          "en": "'Excuse me, but this is very one million dollars for it.",
+          "ru": "«Извините, но это очень дорогой миллион долларов."
+        },
+        {
+          "en": "They'll make the medicine and the people here important.",
+          "ru": "Они сделают медицину и людей здесь важными."
+        },
+        {
+          "en": "I must speak to the director of Village International.",
+          "ru": "Мне нужно поговорить с директором Village International."
+        },
+        {
+          "en": "I must see him now.'",
+          "ru": "Я должен увидеть его сейчас."
         },
         {
           "en": "The woman was surprised.",
           "ru": "Женщина была удивлена."
         },
         {
-          "en": "'Dr Ndeti? He's very busy at the moment. His office is next door. I'll ask...'",
-          "ru": "'Доктор Ндети? Он сейчас очень занят. Его офис находится в соседней комнате. Я спрошу...'"
+          "en": "'Dr Ndeti?",
+          "ru": "— Доктор Ндети?"
+        },
+        {
+          "en": "He's very busy at the moment.",
+          "ru": "Он очень занят в данный момент."
+        },
+        {
+          "en": "His office is next door.",
+          "ru": "Его офис находится по соседству."
+        },
+        {
+          "en": "I'll ask...",
+          "ru": "Я спрошу..."
         },
         {
           "en": "Then Teresa told Anna everything — about Village International, about Rose and Harriet, about Dr McCall's strange tea, about her terrifying dream.",
-          "ru": "Затем Терэза рассказала Анне все — о Village International, о Роуз и Харриет, о странном чае доктора МакКалла, о своем страшном сне."
+          "ru": "Тогда Тереза рассказала Анне все — о «Виллидж Интернэшнл», о Роуз и Гарриет, о странном чае доктора Макколла, о своем ужасающем сне."
         },
         {
-          "en": "'And Harriet heard me. I told him the secret while I was sleeping.'",
-          "ru": "'И Харриет меня услышала. Я рассказала ему секрет, когда спала.'"
+          "en": "'And Harriet heard me.",
+          "ru": "— И Гарриет услышала меня."
+        },
+        {
+          "en": "I told him the secret while I was sleeping.'",
+          "ru": "Я рассказал ему секрет, пока спал."
         },
         {
           "en": "But Teresa was already at the door.",
-          "ru": "Но Терэза уже была у двери."
+          "ru": "Но Тереза ​​уже была у двери."
         },
         {
           "en": "She opened it and walked in.",
@@ -1468,28 +1740,40 @@
           "ru": "Кристофер последовал за ней."
         },
         {
-          "en": "'Hey! You can't just go in...' the woman called.",
-          "ru": "'Эй! Вы не можете просто зайти...' - женщина крикнула."
+          "en": "'Hey!",
+          "ru": "'Привет!"
+        },
+        {
+          "en": "You can't just go in...' the woman called.",
+          "ru": "Вы не можете просто войти... — позвала женщина."
         },
         {
           "en": "Anna jumped up.",
           "ru": "Анна вскочила."
         },
         {
-          "en": "'OK. Don't worry. I'll telephone the Flying Doctor now.",
-          "ru": "'Хорошо. Не волнуйтесь. Я позвоню лечащему врачу."
+          "en": "'OK.",
+          "ru": "'ХОРОШО."
+        },
+        {
+          "en": "Don't worry.",
+          "ru": "Не волнуйся."
+        },
+        {
+          "en": "I'll telephone the Flying Doctor now.",
+          "ru": "Я сейчас позвоню Летающему Доктору."
         },
         {
           "en": "Teresa lay on the ground.",
-          "ru": "Терэза лежала на земле."
+          "ru": "Тереза ​​лежала на земле."
         },
         {
           "en": "'Will I get to Nairobi in time?' she thought.",
-          "ru": "'Я успею добраться до Найроби вовремя?' - подумала она."
+          "ru": "— Доберусь ли я до Найроби вовремя? подумала она."
         },
         {
           "en": "She'll take you to Nairobi in her plane.",
-          "ru": "Она отведет тебя в Найроби на своем самолете."
+          "ru": "Она отвезет тебя в Найроби на своем самолете."
         },
         {
           "en": "Then you can tell your secret to everyone.",
@@ -1500,16 +1784,124 @@
           "ru": "Доктор Ндети встал."
         },
         {
-          "en": "He began, 'Who are you? What.. .' But Teresa hurried on. Teresa sat up. 'That's wonderful! Thank you, Anna. But what is the 'Please listen,' she said. 'You see, I know a secret medicine. It can prevent river blindness. Rose, this medicine woman, told me. She lives in the forest near Lake Victoria and all the young people in her village can see. She uses the leaves of a special tree. But Dr McCall wants to sell the secret to F.D.I. He wants the million dollars. He doesn't want to help Village International... Two hours later Teresa was in Nairobi. She was sitting in Christopher Mwale's office. She told him everything. His eyes shone. This was a big story. 'Dr McCall! But... Teresa's eyes were wide with surprise. 'But... you left me alone in the camp. You gave me tea that made me sick ... I told you the secret. You're... You're...",
-          "ru": "Он начал: «Кто ты? Что... ». Но Тереза поторопилась. Тереза ​​встала. «Это замечательно! Спасибо, Анна. Но что такое «Пожалуйста, послушай», - сказала она. «Ты видишь, я знаю секретное лекарство. Оно может предотвратить слепоту от речной лихорадки. Роуз, эта знахарка, рассказала мне. Она живет в лесу у озера Виктория, и все молодые люди в ее деревне могут видеть. Она использует листья особенного дерева. Но доктор МакКал хочет продать секрет F.DI. Он хочет миллион долларов. Он не хочет помогать Village International... Через два часа Тереза ​​была в Найроби. Она сидела в кабинете Кристофера Мвале. Она рассказала ему все. Его глаза заблестели. Это была большая история. «Доктор МакКал! Но... Глаза Терезы расширились от удивления. «Но... ты оставил меня в лагере в одиночестве. Ты дал мне чай, который меня стошнило... Я тебе рассказала секрет. Ты... Ты..."
+          "en": "He began, 'Who are you?",
+          "ru": "Он начал: «Кто ты?»"
+        },
+        {
+          "en": "What.. .'",
+          "ru": "Что.. .'"
+        },
+        {
+          "en": "But Teresa hurried on.",
+          "ru": "Но Тереза ​​поспешила дальше."
+        },
+        {
+          "en": "Teresa sat up.",
+          "ru": "Тереза ​​села."
+        },
+        {
+          "en": "'That's wonderful!",
+          "ru": "«Это чудесно!"
+        },
+        {
+          "en": "Thank you, Anna.",
+          "ru": "Спасибо, Анна."
+        },
+        {
+          "en": "But what is the 'Please listen,' she said.",
+          "ru": "Но что такое «Пожалуйста, послушайте», сказала она."
+        },
+        {
+          "en": "'You see, I know a secret medicine.",
+          "ru": "— Видите ли, я знаю секретное лекарство."
+        },
+        {
+          "en": "It can prevent river blindness.",
+          "ru": "Это может предотвратить речную слепоту."
+        },
+        {
+          "en": "Rose, this medicine woman, told me.",
+          "ru": "Роза, эта знахарка, рассказала мне."
+        },
+        {
+          "en": "She lives in the forest near Lake Victoria and all the young people in her village can see.",
+          "ru": "Она живет в лесу недалеко от озера Виктория, и ее видит вся молодежь ее деревни."
+        },
+        {
+          "en": "She uses the leaves of a special tree.",
+          "ru": "Она использует листья особого дерева."
+        },
+        {
+          "en": "But Dr McCall wants to sell the secret to F.D.I.",
+          "ru": "Но доктор МакКолл хочет продать секрет F.D.I."
+        },
+        {
+          "en": "He wants the million dollars.",
+          "ru": "Он хочет миллион долларов."
+        },
+        {
+          "en": "He doesn't want to help Village International...",
+          "ru": "Он не хочет помогать Village International..."
+        },
+        {
+          "en": "Two hours later Teresa was in Nairobi.",
+          "ru": "Два часа спустя Тереза была в Найроби."
+        },
+        {
+          "en": "She was sitting in Christopher Mwale's office.",
+          "ru": "Она сидела в офисе Кристофера Мвейла."
+        },
+        {
+          "en": "She told him everything.",
+          "ru": "Она рассказала ему все."
+        },
+        {
+          "en": "His eyes shone.",
+          "ru": "Его глаза блестели."
+        },
+        {
+          "en": "This was a big story.",
+          "ru": "Это была большая история."
+        },
+        {
+          "en": "'Dr McCall!",
+          "ru": "«Доктор МакКолл!"
+        },
+        {
+          "en": "But...",
+          "ru": "Но..."
+        },
+        {
+          "en": "Teresa's eyes were wide with surprise.",
+          "ru": "Глаза Терезы расширились от удивления."
+        },
+        {
+          "en": "'But... you left me alone in the camp.",
+          "ru": "— Но… ты оставил меня одного в лагере."
+        },
+        {
+          "en": "You gave me tea that made me sick ...",
+          "ru": "Ты дал мне чай, от которого мне стало плохо..."
+        },
+        {
+          "en": "I told you the secret.",
+          "ru": "Я рассказал тебе секрет."
+        },
+        {
+          "en": "You're...",
+          "ru": "Ты..."
+        },
+        {
+          "en": "You're...",
+          "ru": "Ты..."
         },
         {
           "en": "Teresa's eyes were aching again, and her head was going round.",
-          "ru": "Глаза Терезы снова болели, и голова кружилась."
+          "ru": "Глаза Терезы снова заболели, а голова пошла кругом."
         },
         {
           "en": "He'll get a million dollars from F.D.I. and Village International won't get the money from Norway.",
-          "ru": "Он получит миллион долларов от F.D.I., а Village International не получит денег из Норвегии."
+          "ru": "Он получит миллион долларов от F.D.I. и Village International не получит денег из Норвегии."
         },
         {
           "en": "Then they won't be able to give the medicine to every child in Kenya.",
@@ -1517,11 +1909,11 @@
         },
         {
           "en": "And F.D.I. will make the medicine, but the poor people won't be able to buy it.",
-          "ru": "А F.D.I. сделает лекарство, но бедные люди не смогут его купить."
+          "ru": "И ПИИ. изготовит лекарство, но бедняки не смогут его купить."
         },
         {
           "en": "Why don't you know all this?",
-          "ru": "Почему ты не знаешь этого?"
+          "ru": "Почему ты не знаешь всего этого?"
         },
         {
           "en": "It was in your newspaper.",
@@ -1529,11 +1921,11 @@
         },
         {
           "en": "Dr McCall smiled sadly.",
-          "ru": "Доктор МакКалл грустно улыбнулся."
+          "ru": "Доктор МакКолл грустно улыбнулся."
         },
         {
           "en": "'Teresa, come here,' he said.",
-          "ru": "'Тереза, подойди ко мне,' - сказал он."
+          "ru": "— Тереза, иди сюда, — сказал он."
         },
         {
           "en": "She went slowly towards him.",
@@ -1541,19 +1933,19 @@
         },
         {
           "en": "'Look into my eyes,' he said.",
-          "ru": "'Посмотри мне в глаза,' - сказал он."
+          "ru": "«Посмотри мне в глаза», — сказал он."
         },
         {
           "en": "Teresa felt afraid.",
-          "ru": "Тереза испугалась."
+          "ru": "Тереза ​​почувствовала страх."
         },
         {
           "en": "'He is a strange man,' she thought.",
-          "ru": "'Это странный человек,' - подумала она."
+          "ru": "«Он странный человек», — подумала она."
         },
         {
           "en": "'What shall I do?'",
-          "ru": "'Что мне делать?'"
+          "ru": "— Что мне делать?"
         },
         {
           "en": "She looked at Dr Ndeti.",
@@ -1561,19 +1953,23 @@
         },
         {
           "en": "Ndeti again.",
-          "ru": "Ндети снова."
+          "ru": "Ндети еще раз."
         },
         {
           "en": "He was very angry with me.",
-          "ru": "Он был очень сердит на меня."
+          "ru": "Он был очень зол на меня."
         },
         {
           "en": "'Yes, look into his eyes,' he said.",
-          "ru": "'Да, посмотри мне в глаза,' - сказал он."
+          "ru": "— Да, посмотри ему в глаза, — сказал он."
         },
         {
-          "en": "'Oh, Teresa! Well, Village International will help all the people with that medicine now.",
-          "ru": "'О, Тереза! Ну, Village International поможет всем людям с этим лекарством теперь."
+          "en": "'Oh, Teresa!",
+          "ru": "«О, Тереза!"
+        },
+        {
+          "en": "Well, Village International will help all the people with that medicine now.",
+          "ru": "Что ж, теперь Village International поможет всем людям с этим лекарством."
         },
         {
           "en": "They'll get the money from Norway and every child in Kenya will have the medicine.",
@@ -1581,91 +1977,111 @@
         },
         {
           "en": "Be happy!'",
-          "ru": "Будь счастлива!"
+          "ru": "Будь счастлив!'"
         },
         {
           "en": "But Rose was going blind...",
-          "ru": "Но Роуз начинала терять зрение..."
+          "ru": "Но Роуз слепла..."
         },
         {
-          "en": "'I am. Oh, I am.",
-          "ru": "'Я теряю. Да, я теряю."
+          "en": "'I am.",
+          "ru": "«Я."
+        },
+        {
+          "en": "Oh, I am.",
+          "ru": "О, я."
         },
         {
           "en": "'Do you need a microscope?' the doctor asked quietly.",
-          "ru": "— Вам нужен микроскоп? — спросил доктор тихо."
+          "ru": "— Вам нужен микроскоп? — тихо спросил доктор."
         },
         {
           "en": "'A million dollars 'What are you going to do now?",
-          "ru": "— Миллион долларов... Что вы будете делать теперь?"
+          "ru": "«Миллион долларов». Что ты собираешься делать теперь?"
         },
         {
           "en": "Christopher looked at Teresa.",
-          "ru": "— спросил Кристофер, глядя на Терезу."
+          "ru": "Кристофер посмотрел на Терезу."
         },
         {
-          "en": "'Are you going won't help me much, will it?'",
-          "ru": "— Вы собираетесь вернуться в Англию?"
+          "en": "'Are you going won't help me much, will it?' back to England?",
+          "ru": "— Ты мне не сильно поможешь, не так ли? обратно в Англию?"
         },
         {
           "en": "Or do you want to learn more about Africa?",
           "ru": "Или вы хотите узнать больше об Африке?"
         },
         {
-          "en": "'Oh no! I didn't know . . . I'm sorry, I'm sorry . . .",
-          "ru": "— О нет! Я не знала... Простите, простите..."
+          "en": "'Oh no!",
+          "ru": "'О, нет!"
         },
         {
-          "en": "Teresa's head went 'round and round, and suddenly everything went black.",
-          "ru": "Голова Терезы кружилась, и вдруг все потемнело."
+          "en": "I didn't know . . .",
+          "ru": "Я не знал. . ."
         },
         {
-          "en": "'Oh yes! I love it here. I love the space, the sky, the flowers, the birds.",
-          "ru": "— Да! Я люблю это место. Я люблю пространство, небо, цветы, птиц."
+          "en": "I'm sorry, I'm sorry . . .",
+          "ru": "Мне очень жаль, мне очень жаль. . ."
         },
         {
-          "en": "She laughed happily.",
-          "ru": "— Она весело рассмеялась."
+          "en": "Teresa's head went 'Oh yes!",
+          "ru": "В голове Терезы пронеслось: «О да!»"
         },
         {
-          "en": "'In the mornings I'm going to help Dr McCall in his hospital... and 0 0 0 0 you could give me a job as a reporter! I'm good at writing stories.",
-          "ru": "— Утром я буду помогать доктору МакКаллу в его больнице... и 0 0 0 0 вы могли бы дать мне работу репортером! Я хорошо пишу истории."
+          "en": "I love it here.",
+          "ru": "Мне здесь нравится."
+        },
+        {
+          "en": "I love the space, the sky, the flowers, the birds.",
+          "ru": "Я люблю космос, небо, цветы, птиц."
+        },
+        {
+          "en": "She round and round, and suddenly everything went black. laughed happily.",
+          "ru": "Она кружилась и кружилась, и вдруг все потемнело. счастливо рассмеялся."
+        },
+        {
+          "en": "'In the mornings I'm going to help Dr McCall in his hospital... and 0 0 0 0 you could give me a job as a reporter!",
+          "ru": "«По утрам я буду помогать доктору Макколлу в его больнице... и 0 0 0 0 вы могли бы дать мне работу репортера!»"
+        },
+        {
+          "en": "I'm good at writing stories.",
+          "ru": "Я хорошо пишу истории."
         },
         {
           "en": "'You're certainly good at inventing them!' smiled Christopher.",
-          "ru": "— Вы определенно хорошо их выдумываете! — улыбнулся Кристофер."
+          "ru": "— У тебя определенно хорошо получается их изобретать! улыбнулся Кристофер."
         },
         {
           "en": "'Let's drink to that.",
-          "ru": "— Давайте выпьем за это."
+          "ru": "«Давайте выпьем за это."
         },
         {
           "en": "A few days later Teresa and Christopher were having lunch together in a restaurant.",
-          "ru": "Через несколько дней Тереза и Кристофер обедали вместе в ресторане."
+          "ru": "Несколько дней спустя Тереза ​​и Кристофер вместе обедали в ресторане."
         },
         {
           "en": "'What happened that day, when I fainted in Dr Ndeti's office?' asked Teresa.",
-          "ru": "— Что случилось в тот день, когда я потеряла сознание в кабинете доктора Ндети? — спросила Тереза."
+          "ru": "— Что произошло в тот день, когда я потерял сознание в кабинете доктора Ндети? — спросила Тереза."
         },
         {
           "en": "And Dr McCall was helping you, and saying, \"Poor girl, poor girl, she's got heatstroke.",
-          "ru": "И доктор МакКал помогал тебе и говорил: «Бедная девочка, бедная девочка, у тебя солнечный удар."
+          "ru": "И доктор Макколл помогал вам и говорил: «Бедная девочка, бедная девочка, у нее тепловой удар."
         },
         {
           "en": "I thought you were sick when you came to my office, but you didn't want to listen to me.",
-          "ru": "Я думал, ты больна, когда пришла ко мне в кабинет, но ты не хотела меня слушать."
+          "ru": "Я думал, что ты заболел, когда ты пришел ко мне в офис, но ты не захотел меня слушать."
         },
         {
           "en": "'No,' said Teresa.",
-          "ru": "«Нет», — сказала Тереза."
+          "ru": "— Нет, — сказала Тереза."
         },
         {
           "en": "'I didn't know I had heatstroke.",
-          "ru": "«Я не знала, что у меня солнечный удар."
+          "ru": "«Я не знал, что у меня тепловой удар."
         },
         {
           "en": "I was in Dr McCall's hospital for three days.",
-          "ru": "Я три дня пролежала в больнице доктора МакКала."
+          "ru": "Я пролежал в больнице доктора Макколла три дня."
         },
         {
           "en": "He was very kind to me.",
@@ -1677,7 +2093,7 @@
         },
         {
           "en": "'I felt very silly.",
-          "ru": "«Я чувствовала себя очень глупо."
+          "ru": "«Я чувствовал себя очень глупо."
         },
         {
           "en": "I didn't know about his eyes.",
@@ -1685,39 +2101,43 @@
         },
         {
           "en": "I didn't like him because he didn't help at the camp, and he shouted at me.",
-          "ru": "Мне не нравился он, потому что он не помогал на лагере, и кричал на меня."
+          "ru": "Он мне не понравился, потому что он не помогал в лагере и кричал на меня."
         },
         {
           "en": "I thought he didn't want to help anybody.",
-          "ru": "Я думала, что он не хочет помогать никому."
+          "ru": "Я думал, он не хочет никому помогать."
         },
         {
-          "en": "I was afraid of him, and when he gave me that tea, and I felt so sick, I thought... But I was wrong.",
-          "ru": "Я боялась его, и когда он дал мне этот чай, и я так заболела, я подумала... Но я ошибалась."
+          "en": "I was afraid of him, and when he gave me that tea, and I felt so sick, I thought...",
+          "ru": "Я боялась его, и когда он дал мне этот чай, и мне стало так плохо, я подумала..."
+        },
+        {
+          "en": "But I was wrong.",
+          "ru": "Но я ошибался."
         },
         {
           "en": "He knew I had heatstroke.",
-          "ru": "Он знал, что у меня солнечный удар."
+          "ru": "Он знал, что у меня тепловой удар."
         },
         {
           "en": "I was wrong about everything.",
-          "ru": "Я ошибалась во всем."
+          "ru": "Я ошибался во всем."
         },
         {
           "en": "'But why did he suddenly go to Nairobi and leave you alone?",
-          "ru": "«Но почему он вдруг уехал в Найроби и оставил тебя одну?"
+          "ru": "— Но почему он вдруг поехал в Найроби и оставил тебя одного?"
         },
         {
           "en": "Christopher asked.",
-          "ru": "— спросил Кристофер."
+          "ru": "– спросил Кристофер."
         },
         {
           "en": "'He left me a letter.'",
-          "ru": "«Он оставил мне письмо.»"
+          "ru": "— Он оставил мне письмо."
         },
         {
           "en": "He wanted to fly to Nairobi immediately with the good news for Village International.",
-          "ru": "Он хотел немедленно полететь в Найроби с хорошими новостями для Village International."
+          "ru": "Он хотел немедленно вылететь в Найроби и сообщить хорошие новости для Village International."
         },
         {
           "en": "He wanted them to get the money from Norway.",
@@ -1729,7 +2149,7 @@
         },
         {
           "en": "He didn't want the money from F.D.I.",
-          "ru": "Он не хотел денег от F.D.I."
+          "ru": "Ему не нужны были деньги от F.D.I."
         },
         {
           "en": "Teresa smiled.",
@@ -1750,7 +2170,7 @@
       "gram": ""
     },
     "about": {
-      "tr": "около",
+      "tr": "о, около",
       "ipa": "/əˈbaʊt/",
       "gram": ""
     },
@@ -1960,7 +2380,7 @@
       "gram": "от baby"
     },
     "back": {
-      "tr": "спина",
+      "tr": "назад, спина",
       "ipa": "/bæk/",
       "gram": ""
     },
@@ -2165,7 +2585,7 @@
       "gram": ""
     },
     "by": {
-      "tr": "по",
+      "tr": "у, мимо, по",
       "ipa": "/baɪ/",
       "gram": ""
     },
@@ -2925,7 +3345,7 @@
       "gram": ""
     },
     "hard": {
-      "tr": "жесткий",
+      "tr": "трудный, твёрдый",
       "ipa": "/hɑrd/",
       "gram": ""
     },
@@ -3265,7 +3685,7 @@
       "gram": "от jump"
     },
     "just": {
-      "tr": "только",
+      "tr": "только что, просто",
       "ipa": "/ʤɪst/",
       "gram": ""
     },
@@ -3300,7 +3720,7 @@
       "gram": ""
     },
     "kind": {
-      "tr": "добрый",
+      "tr": "добрый, вид",
       "ipa": "/kaɪnd/",
       "gram": ""
     },
@@ -3370,7 +3790,7 @@
       "gram": "от leave"
     },
     "left": {
-      "tr": "оставил",
+      "tr": "левый, ушёл",
       "ipa": "/lɛft/",
       "gram": "от leave"
     },
@@ -3395,7 +3815,7 @@
       "gram": ""
     },
     "light": {
-      "tr": "свет",
+      "tr": "свет, лёгкий",
       "ipa": "/laɪt/",
       "gram": ""
     },
@@ -3590,12 +4010,12 @@
       "gram": ""
     },
     "mising": {
-      "tr": "mising",
+      "tr": "пропал без вести",
       "ipa": "",
       "gram": ""
     },
     "miss": {
-      "tr": "пропустить",
+      "tr": "скучать, пропустить",
       "ipa": "/mɪs/",
       "gram": ""
     },
@@ -3795,7 +4215,7 @@
       "gram": ""
     },
     "off": {
-      "tr": "от",
+      "tr": "с, от, прочь",
       "ipa": "/ɔf/",
       "gram": ""
     },
@@ -3860,7 +4280,7 @@
       "gram": ""
     },
     "out": {
-      "tr": "внешний",
+      "tr": "наружу, из",
       "ipa": "/aʊt/",
       "gram": ""
     },
@@ -3870,7 +4290,7 @@
       "gram": ""
     },
     "over": {
-      "tr": "над",
+      "tr": "над, через",
       "ipa": "/ˈoʊvər/",
       "gram": ""
     },
@@ -4035,7 +4455,7 @@
       "gram": "от return"
     },
     "right": {
-      "tr": "правильный",
+      "tr": "правильный, правый",
       "ipa": "/raɪt/",
       "gram": ""
     },
@@ -4080,7 +4500,7 @@
       "gram": ""
     },
     "round": {
-      "tr": "круглый",
+      "tr": "вокруг, круглый",
       "ipa": "/raʊnd/",
       "gram": ""
     },
@@ -4310,7 +4730,7 @@
       "gram": ""
     },
     "sorry": {
-      "tr": "извините",
+      "tr": "извините, жаль",
       "ipa": "/ˈsɑri/",
       "gram": ""
     },
@@ -4640,7 +5060,7 @@
       "gram": ""
     },
     "through": {
-      "tr": "через",
+      "tr": "через, сквозь",
       "ipa": "/θru/",
       "gram": ""
     },
@@ -4910,7 +5330,7 @@
       "gram": ""
     },
     "well": {
-      "tr": "хорошо",
+      "tr": "хорошо, колодец",
       "ipa": "/wɛl/",
       "gram": ""
     },
