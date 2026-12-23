@@ -8,44 +8,60 @@
       "title": "Chapter 1",
       "sentences": [
         {
-          "en": "Give me the money",
-          "ru": "Дайте мне деньги"
-        },
-        {
-          "en": "says the robber to the Los Angeles security guard.",
-          "ru": "говорит разбойник охраннику в Лос-Анджелесе"
+          "en": "Give me the money’ says the robber to the Los Angeles security guard.",
+          "ru": "Дайте мне деньги», — говорит грабитель охраннику Лос-Анджелеса."
         },
         {
           "en": "The guard looks at the gun and hands over “the money.",
-          "ru": "Охранник смотрит на пистолет и отдает деньги."
+          "ru": "Охранник смотрит на пистолет и передает «деньги»."
         },
         {
           "en": "The robber has long blond hair and rides a motorcycle — and a girl with long blond hair arrives at Kenny’s motel — on a motorcyle.",
-          "ru": "Разбойник имеет длинные светлые волосы и ездит на мотоцикле, — и девушка с длинными светлыми волосами приезжает в мотель Кенни — на мотоцикле"
+          "ru": "У грабителя длинные светлые волосы, и он ездит на мотоцикле — а в мотель Кенни приезжает девушка с длинными светлыми волосами — на мотоцикле."
         },
         {
           "en": "Is she the robber?",
-          "ru": "Это она, разбойница?"
+          "ru": "Она грабительница?"
         },
         {
-          "en": "Kenny is going across America by bus. One evening in summer, his bus arrives in a little town in California.  ‘I want to stop here tonight,” says Kenny to the bus driver. ‘Is there a motel, do you know?’  “Yes,” says the bus driver. “There’s a nice motel across the river. It’s not expensive.’  ‘Is there a bus to San Francisco tomorrow?’ asks Kenny.",
-          "ru": "Кенни путешествует по Америке на автобусе. Однажды летом его автобус прибывает в маленький городок в Калифорнии.  — Я хочу остановиться здесь сегодня вечером, — говорит Кенни водителю автобуса. — Есть здесь мотель, не знаете ли? — Да, — говорит водитель автобуса. — Есть хороший мотель через реку. Недорогой. — А завтра есть автобус в Сан-Франциско? — спрашивает Кенни."
+          "en": "Kenny is going across America by bus.",
+          "ru": "Кенни едет через Америку на автобусе."
+        },
+        {
+          "en": "One evening in summer, his bus arrives in a little town in California.",
+          "ru": "Однажды летним вечером его автобус приезжает в маленький городок в Калифорнии."
+        },
+        {
+          "en": "‘I want to stop here tonight,” says Kenny to the bus driver.",
+          "ru": "«Я хочу остановиться здесь сегодня вечером», — говорит Кенни водителю автобуса."
+        },
+        {
+          "en": "‘Is there a motel, do you know?’ “Yes,” says the bus driver.",
+          "ru": "«Вы не знаете, есть ли здесь мотель?» «Да», — говорит водитель автобуса."
+        },
+        {
+          "en": "“There’s a nice motel across the river.",
+          "ru": "«За рекой есть хороший мотель."
+        },
+        {
+          "en": "It’s not expensive.’ ‘Is there a bus to San Francisco tomorrow?’ asks Kenny.",
+          "ru": "Это недорого. — Завтра есть автобус до Сан-Франциско? — спрашивает Кенни."
         },
         {
           "en": "Kenny sees a girl on a motorcycle.",
-          "ru": "Kenny видит девушку на мотоцикле."
+          "ru": "Кенни видит девушку на мотоцикле."
         },
         {
           "en": "He thinks she might be involved in a robbery he saw on TV.",
-          "ru": "Он думает, что она может быть причастна к ограблению, которое он видел по телевизору."
+          "ru": "Он думает, что она могла быть замешана в ограблении, которое он видел по телевизору."
         },
         {
           "en": "He asks his friend Ned if he thinks it's the same girl.",
-          "ru": "Он спрашивает своего друга Неда, не думает ли он, что это та же девушка."
+          "ru": "Он спрашивает своего друга Неда, думает ли он, что это та же самая девушка."
         },
         {
           "en": "Kenny wants to call the police, but Ned says no.",
-          "ru": "Kenny хочет позвонить в полицию, но Нед говорит, что нет."
+          "ru": "Кенни хочет позвонить в полицию, но Нед отказывается."
         },
         {
           "en": "Ned is afraid she might have a gun.",
@@ -53,7 +69,7 @@
         },
         {
           "en": "Kenny asks a woman at the motel to open his room, room seventeen, because his key is in the car.",
-          "ru": "Kenny просит женщину в мотеле открыть его номер, номер семнадцать, потому что его ключ в машине."
+          "ru": "Кенни просит женщину в мотеле открыть его номер, номер семнадцать, потому что его ключ находится в машине."
         },
         {
           "en": "He searches the room but doesn't find any money.",
@@ -61,19 +77,27 @@
         },
         {
           "en": "Then he hears Mel opening the door with a key.",
-          "ru": "Затем он слышит, как Мел открывает дверь ключом."
+          "ru": "Затем он слышит, как Мэл открывает дверь ключом."
         },
         {
           "en": "Kenny runs into the bathroom.",
-          "ru": "Kenny убегает в ванную."
+          "ru": "Кенни бежит в ванную."
         },
         {
           "en": "J ‘Hi, Fran,’ says Mel.",
-          "ru": "— Привет, Фрэн, — говорит Мел."
+          "ru": "J – Привет, Фрэн, – говорит Мэл."
         },
         {
-          "en": "‘No, I’m at the motel ... No, I’m leaving in an hour. .. Yes, OK ...",
-          "ru": "— Нет, я в мотеле... Нет, я уезжаю через час... Да, хорошо..."
+          "en": "‘No, I’m at the motel ...",
+          "ru": "— Нет, я в мотеле…"
+        },
+        {
+          "en": "No, I’m leaving in an hour. ..",
+          "ru": "Нет, я ухожу через час. .."
+        },
+        {
+          "en": "Yes, OK ...",
+          "ru": "Да, ок..."
         },
         {
           "en": "Kenny looks out carefully from the bathroom.",
@@ -81,31 +105,31 @@
         },
         {
           "en": "He cannot get to the door, but he can get to the window.",
-          "ru": "Он не может добраться до двери, но может дойти до окна."
+          "ru": "Он не может добраться до двери, но может добраться до окна."
         },
         {
           "en": "He moves quickly.",
-          "ru": "Он быстро двигается."
+          "ru": "Он движется быстро."
         },
         {
           "en": "Mel puts down the phone.",
-          "ru": "Мел кладет трубку."
+          "ru": "Мэл кладет трубку."
         },
         {
           "en": "Kenny watches her through the window.",
-          "ru": "Кенни наблюдает за ней из окна."
+          "ru": "Кенни наблюдает за ней через окно."
         },
         {
           "en": "‘I must get away from here!” he thinks.",
-          "ru": "— Мне нужно уйти отсюда! — думает он."
+          "ru": "«Я должен уйти отсюда!» он думает."
         },
         {
           "en": "Kenny cannot go back into room seventeen, but he can open the window to room eighteen.",
-          "ru": "Кенни не может вернуться в номер семнадцать, но может открыть окно в номер восемнадцать."
+          "ru": "Кенни не может вернуться в комнату семнадцать, но может открыть окно в комнату восемнадцать."
         },
         {
           "en": "Kenny climbs into room eighteen.",
-          "ru": "Кенни забирается в номер восемнадцать."
+          "ru": "Кенни забирается в восемнадцатую комнату."
         },
         {
           "en": "There is nobody there.",
@@ -113,19 +137,27 @@
         },
         {
           "en": "He goes across to the door.",
-          "ru": "Он подходит к двери."
+          "ru": "Он идет к двери."
         },
         {
           "en": "But then he sees something.",
-          "ru": "Но потом он видит что-то."
+          "ru": "Но затем он что-то видит."
         },
         {
           "en": "“What’s that?’ he thinks.",
-          "ru": "— Что это? — думает он."
+          "ru": "«Что это?» — думает он."
         },
         {
-          "en": "‘Is it a wig? It is. It’s a blond wig in the room, but he cannot.",
-          "ru": "— Это парик? Да, это парик. Это рыжий парик в комнате, но он не может..."
+          "en": "‘Is it a wig?",
+          "ru": "«Это парик?»"
+        },
+        {
+          "en": "It is.",
+          "ru": "Это так."
+        },
+        {
+          "en": "It’s a blond wig in the room, but he cannot.",
+          "ru": "В комнате светлый парик, но он не может."
         },
         {
           "en": "Ned comes into the room.",
@@ -141,7 +173,7 @@
         },
         {
           "en": "Then he sees the blond wig and the money.",
-          "ru": "Потом он видит рыжий парик и деньги."
+          "ru": "Затем он видит светлый парик и деньги."
         },
         {
           "en": "He looks at Kenny again.",
@@ -149,7 +181,7 @@
         },
         {
           "en": "“You know!” says Ned.",
-          "ru": "— Ты знаешь! — говорит Нед."
+          "ru": "«Знаешь!» — говорит Нед."
         },
         {
           "en": "Kenny searches the room.",
@@ -157,23 +189,19 @@
         },
         {
           "en": "‘Here’s a black motorcycle coat,” he says to himself.",
-          "ru": "— Вот черный мотоциклетный плащ, — говорит он сам себе."
+          "ru": "«Вот черное мотоциклетное пальто», — говорит он себе."
         },
         {
           "en": "“Yes, I know!” says Kenny.",
-          "ru": "— Да, я знаю! — говорит Кенни."
+          "ru": "\"Да, я знаю!\" говорит Кенни."
         },
         {
-          "en": "‘“You’re the Los Angeles supermarket robber!’",
-          "ru": "— Ты грабитель супермаркета Лос-Анджелеса!"
+          "en": "‘“You’re the Los Angeles supermarket robber!’ ‘And what’s this in this bag?",
+          "ru": "«Вы грабитель супермаркета из Лос-Анджелеса!» «А что это в этой сумке?»"
         },
         {
-          "en": "‘And what’s this in this bag? The money from the robbery!’",
-          "ru": "— А что это в этом мешке? Деньги с ограбления!"
-        },
-        {
-          "en": "A minute later, Mel is looking across at the river from her room.",
-          "ru": "Через минуту Мел смотрит на реку из своей комнаты."
+          "en": "The money from the robbery!’ A minute later, Mel is looking across at the river from her room.",
+          "ru": "Деньги от ограбления! Минуту спустя Мэл смотрит на реку из своей комнаты."
         },
         {
           "en": "Suddenly, she sees a man running.",
@@ -181,43 +209,139 @@
         },
         {
           "en": "‘What’s the matter with him?’ she thinks.",
-          "ru": "— Что с ним? — думает она."
+          "ru": "«Что с ним?» — думает она."
         },
         {
-          "en": "“Why is he running?’",
-          "ru": "— Почему он бежит?"
-        },
-        {
-          "en": "Then she sees Kenny come out of the next room.",
-          "ru": "Потом она видит, как Кенни выходит из соседней комнаты."
+          "en": "“Why is he running?’ Then she sees Kenny come out of the next room.",
+          "ru": "«Почему он убегает?» Затем она видит, как Кенни выходит из соседней комнаты."
         },
         {
           "en": "‘Th — that man!” says Kenny.",
-          "ru": "— Э — этот мужчина! — говорит Кенни."
+          "ru": "— Э… этот человек! говорит Кенни."
         },
         {
           "en": "‘He’s the Los Angeles supermarket robber!’",
-          "ru": "— Он грабитель супермаркета Лос-Анджелеса!"
+          "ru": "«Он грабитель супермаркетов из Лос-Анджелеса!»"
         },
         {
-          "en": "Stop him, somebody!’ Ned hears him and looks up. Then he gets on his ‘Don’t move!” he says. And he takes the bag from Kenny. “You can’t get away,’ says Kenny. “Yes, I can,’ says Ned. He hits Kenny on the head, then he locks him in room eighteen.  ‘I can stop him!” says Mel. When she gets to the river, she jumps across the river on the motorcycle, and stops in front of Ned. He cannot stop, and his motorcycle goes into the river. ‘Help! Help! he cries. ‘I can’t swim?!’ She climbs down from her room. She runs around the motel, gets on her motorcycle and goes after Ned.  Some people help Ned out of the water. More people are coming from the motel. Kenny runs across to Mel. ‘Are you OK?” he asks her. “Yes, ’'m OK,’ she says. ‘Are you all right?’ “Yes,” says Kenny. ‘’m all right.’ Soon after, the police arrive and take Ned away. Kenny tells apoliceman his story. Then Mel tells the policewoman her story. ‘Do I know your face?’ the policewoman asks Mel. ‘Are you famous?’ Mel laughs. ‘Perhaps you do,” she says. ‘I'm on TV sometimes.’ ‘Now I remember you,” Kenny says to Mel. ‘You’re Mel AE TIMETTES Palmer, the famous Stunt Girl!",
-          "ru": "«Остановить его! — крикнул кто-то. — Нед услышал и поднял голову. Потом он сел на свой мотоцикл. — Не двигайся! — сказал он. — И он отнял у Кенни сумку. — Ты не отделаешься, — сказал Кенни. — Да, я могу, — ответил Нед. Он ударил Кенни по голове, а потом запер его в комнате восемнадцатой. — Я могу остановить его! — сказала Мел. Когда она добралась до реки, она перепрыгнула через нее на мотоцикле и остановилась перед Недом. Он не смог остановиться, и его мотоцикл ушел под воду. — Помогите! Помогите! — кричал он. — Я не умею плавать! — Она спрыгнула с мотоцикла. Она побежала вокруг мотеля, села на свой мотоцикл и погналась за Недом. Некоторые люди вытащили Неда из воды. К мотелю подходили все больше людей. Кенни побежал к Мел. — Ты в порядке? — спросил он ее. — Да, я в порядке, — ответила она. — А ты? — Да, я в порядке. — Вскоре приехали полицейские и увезли Неда. Кенни рассказал полицейскому свою историю. Затем Мел рассказала полицейской свою историю. — Знакома ли мне твоя внешность? — спросила полицейская у Мел. — Ты знаменита? — Мел рассмеялась. — Возможно, да, — сказала она. — Я иногда появляюсь по телевизору. — Теперь я тебя узнаю, — сказал Кенни Мел. — Ты Мел Эй Тиммитс Палмер, знаменитая каскадерша!"
+          "en": "Stop him, somebody!’ Ned hears him and looks up.",
+          "ru": "Остановите его, кто-нибудь! Нед слышит его и поднимает глаза."
+        },
+        {
+          "en": "Then he gets on his ‘Don’t move!” he says.",
+          "ru": "Затем он начинает говорить: «Не двигайся!» он говорит."
+        },
+        {
+          "en": "And he takes the bag from Kenny.",
+          "ru": "И он забирает сумку у Кенни."
+        },
+        {
+          "en": "“You can’t get away,’ says Kenny.",
+          "ru": "«Тебе не уйти», — говорит Кенни."
+        },
+        {
+          "en": "“Yes, I can,’ says Ned.",
+          "ru": "«Да, могу», — говорит Нед."
+        },
+        {
+          "en": "He hits Kenny on the head, then he locks him in room eighteen.",
+          "ru": "Он бьет Кенни по голове, а затем запирает его в восемнадцатой комнате."
+        },
+        {
+          "en": "‘I can stop him!” says Mel.",
+          "ru": "— Я могу остановить его! — говорит Мэл."
+        },
+        {
+          "en": "When she gets to the river, she jumps across the river on the motorcycle, and stops in front of Ned.",
+          "ru": "Добравшись до реки, она перепрыгивает реку на мотоцикле и останавливается перед Недом."
+        },
+        {
+          "en": "He cannot stop, and his motorcycle goes into the river.",
+          "ru": "Он не может остановиться, и его мотоцикл съезжает в реку."
+        },
+        {
+          "en": "‘Help!",
+          "ru": "«Помогите!»"
+        },
+        {
+          "en": "Help! he cries.",
+          "ru": "Помощь! он плачет."
+        },
+        {
+          "en": "‘I can’t swim?!’ She climbs down from her room.",
+          "ru": "«Я не умею плавать?!» Она спускается из своей комнаты."
+        },
+        {
+          "en": "She runs around the motel, gets on her motorcycle and goes after Ned.",
+          "ru": "Она бегает по мотелю, садится на мотоцикл и преследует Неда."
+        },
+        {
+          "en": "Some people help Ned out of the water.",
+          "ru": "Некоторые люди помогают Неду выбраться из воды."
+        },
+        {
+          "en": "More people are coming from the motel.",
+          "ru": "Из мотеля выходит все больше людей."
+        },
+        {
+          "en": "Kenny runs across to Mel.",
+          "ru": "Кенни подбегает к Мелу."
+        },
+        {
+          "en": "‘Are you OK?” he asks her.",
+          "ru": "'Ты в порядке?\" — спрашивает он ее."
+        },
+        {
+          "en": "“Yes, ’'m OK,’ she says.",
+          "ru": "«Да, все в порядке», — говорит она."
+        },
+        {
+          "en": "‘Are you all right?’ “Yes,” says Kenny.",
+          "ru": "— С тобой все в порядке? — Да, — говорит Кенни."
+        },
+        {
+          "en": "‘’m all right.’ Soon after, the police arrive and take Ned away.",
+          "ru": "«Все в порядке». Вскоре после этого приезжает полиция и забирает Неда."
+        },
+        {
+          "en": "Kenny tells apoliceman his story.",
+          "ru": "Кенни рассказывает полицейскому свою историю."
+        },
+        {
+          "en": "Then Mel tells the policewoman her story.",
+          "ru": "Затем Мел рассказывает женщине-полицейскому свою историю."
+        },
+        {
+          "en": "‘Do I know your face?’ the policewoman asks Mel.",
+          "ru": "«Я знаю твое лицо?» — спрашивает Мела женщина-полицейский."
+        },
+        {
+          "en": "‘Are you famous?’ Mel laughs.",
+          "ru": "«Вы знамениты?» — смеется Мэл."
+        },
+        {
+          "en": "‘Perhaps you do,” she says.",
+          "ru": "«Возможно, да», — говорит она."
+        },
+        {
+          "en": "‘I'm on TV sometimes.’ ‘Now I remember you,” Kenny says to Mel.",
+          "ru": "«Иногда меня показывают по телевизору». «Теперь я тебя вспомнил», — говорит Кенни Мэлу."
+        },
+        {
+          "en": "‘You’re Mel AE TIMETTES Palmer, the famous Stunt Girl!",
+          "ru": "«Вы Мел Э. ТИМЕТТС Палмер, знаменитая каскадерша!»"
         },
         {
           "en": "Mel smiles.",
-          "ru": "Мел улыбается."
+          "ru": "Мэл улыбается."
         },
         {
           "en": "‘Yes, that’s me,’ she says.",
-          "ru": "«Да, это я», - говорит она."
+          "ru": "«Да, это я», — говорит она."
         },
         {
-          "en": "‘Now, do you want to come to San Francisco on my motorcycle, or do you want to go on the bus?’",
-          "ru": "«Теперь ты хочешь приехать со мной в Сан-Франциско на моей мотоцикле, или ты хочешь поехать на автобусе?»"
-        },
-        {
-          "en": "‘I’m coming with you!” says Kenny, laughing.",
-          "ru": "«Я поеду с тобой!» - восклицает Кенни, смеясь."
+          "en": "‘Now, do you want to come to San Francisco on my motorcycle, or do you want to go on the bus?’ ‘I’m coming with you!” says Kenny, laughing.",
+          "ru": "«Теперь ты хочешь поехать в Сан-Франциско на моем мотоцикле или поехать на автобусе?» «Я поеду с тобой!» - говорит Кенни, смеясь."
         }
       ]
     }
@@ -229,7 +353,7 @@
       "gram": ""
     },
     "across": {
-      "tr": "насквозь",
+      "tr": "через, поперёк",
       "ipa": "/əˈkrɔs/",
       "gram": ""
     },
@@ -324,7 +448,7 @@
       "gram": ""
     },
     "back": {
-      "tr": "назад",
+      "tr": "назад, спина",
       "ipa": "/bæk/",
       "gram": ""
     },
@@ -369,7 +493,7 @@
       "gram": ""
     },
     "by": {
-      "tr": "рядом с",
+      "tr": "у, мимо, по",
       "ipa": "/baɪ/",
       "gram": ""
     },
@@ -939,12 +1063,12 @@
       "gram": ""
     },
     "out": {
-      "tr": "внешний",
+      "tr": "наружу, из",
       "ipa": "/aʊt/",
       "gram": ""
     },
     "over": {
-      "tr": "над",
+      "tr": "над, через",
       "ipa": "/ˈoʊvər/",
       "gram": ""
     },
@@ -999,7 +1123,7 @@
       "gram": "от rid"
     },
     "right": {
-      "tr": "правильный",
+      "tr": "правильный, правый",
       "ipa": "/raɪt/",
       "gram": ""
     },
@@ -1164,7 +1288,7 @@
       "gram": "от tell"
     },
     "th": {
-      "tr": "th",
+      "tr": "й",
       "ipa": "/ˈtiˈeɪʧ/",
       "gram": ""
     },
@@ -1209,7 +1333,7 @@
       "gram": ""
     },
     "through": {
-      "tr": "через",
+      "tr": "через, сквозь",
       "ipa": "/θru/",
       "gram": ""
     },
