@@ -9,15 +9,15 @@
       "sentences": [
         {
           "en": "One day we started to try to look for treasure.",
-          "ru": "Однажды мы решили поискать сокровища."
+          "ru": "Однажды мы начали искать сокровища."
         },
         {
           "en": "You will see that we tried very hard to find it.",
-          "ru": "Вы увидите, что мы очень старались их найти."
+          "ru": "Вы увидите, что мы очень старались его найти."
         },
         {
           "en": "There are six children in our family, and then there is Father.",
-          "ru": "В нашей семье шестеро детей, и еще есть Отец."
+          "ru": "В нашей семье шестеро детей, и еще есть отец."
         },
         {
           "en": "Our mother is dead.",
@@ -25,39 +25,39 @@
         },
         {
           "en": "I will not talk about her.",
-          "ru": "Я не буду говорить о ней."
+          "ru": "Я не буду о ней говорить."
         },
         {
           "en": "We all loved her, so it is difficult to talk about her.",
-          "ru": "Мы все ее любили, поэтому говорить о ней трудно."
+          "ru": "Мы все ее любили, поэтому о ней сложно говорить."
         },
         {
           "en": "We live in Lewisham Road in London.",
-          "ru": "Мы живем на улице Левиsham Road в Лондоне."
+          "ru": "Мы живем на Льюишам-роуд в Лондоне."
         },
         {
           "en": "We are the Bastables.",
-          "ru": "Мы — Бастэбли."
+          "ru": "Мы Бастейблы."
         },
         {
           "en": "Dora is the oldest, then there is Oswald — that’s me.",
-          "ru": "Дора — самая старшая, потом есть Освальд — это я."
+          "ru": "Дора — самая старшая, потом Освальд — это я."
         },
         {
           "en": "Then Dicky is next, then Alice and Noel, who were born at the same time.",
-          "ru": "Затем идет Дики, потом Алиса и Ноэль, которые родились одновременно."
+          "ru": "Следующими идут Дикки, затем Алиса и Ноэль, родившиеся в одно и то же время."
         },
         {
           "en": "After them comes Horace Octavius, who is my youngest brother.",
-          "ru": "После них идет Гораций Октавиус, мой младший брат."
+          "ru": "За ними идет Гораций Октавий, мой младший брат."
         },
         {
           "en": "Everybody calls him H.O.",
-          "ru": "Все зовут его О.О."
+          "ru": "Все зовут его Х.О."
         },
         {
           "en": "We have a problem.",
-          "ru": "У нас есть проблема."
+          "ru": "У нас проблема."
         },
         {
           "en": "Father lost all his money.",
@@ -65,67 +65,123 @@
         },
         {
           "en": "His business went wrong.",
-          "ru": "Его бизнес пошел наперекосяк."
+          "ru": "Его дела пошли не так."
         },
         {
           "en": "We weren’t always poor, but now we are poor.",
-          "ru": "Мы не всегда были бедными, но теперь мы бедные."
+          "ru": "Мы не всегда были бедными, но сейчас мы бедны."
         },
         {
           "en": "Now we do not have nice things, and Father does not give us money, and all the chairs and plates and things in the house are old.",
-          "ru": "Теперь у нас нет хороших вещей, отец не дает нам денег, и все стулья, тарелки и вещи в доме старые."
+          "ru": "Теперь у нас нет хороших вещей, и отец не дает нам денег, и все стулья, тарелки и другие вещи в доме старые."
         },
         {
           "en": "And we do not go to school now.",
-          "ru": "И мы больше не ходим в школу."
+          "ru": "И мы сейчас не ходим в школу."
         },
         {
-          "en": "'Father never tells us that we are poor,' Dora said one day.",
-          "ru": "'Отец никогда не говорит нам, что мы бедные', — сказала однажды Дора."
+          "en": "‘Father never tells us that we are poor,” Dora said one day.",
+          "ru": "«Отец никогда не говорит нам, что мы бедные», — сказала однажды Дора."
         },
         {
-          "en": "'But we all know.'",
-          "ru": "'Но мы все знаем'."
+          "en": "‘But we all know.’ “We must do something,’ said Alice.",
+          "ru": "— Но мы все знаем. — Мы должны что-то сделать, — сказала Алиса."
         },
         {
-          "en": "'We must do something,' said Alice.",
-          "ru": "'Мы должны что-то сделать', — сказала Алиса."
+          "en": "“Yes — but what can we do?’ asked Dicky.",
+          "ru": "— Да, но что мы можем сделать? — спросил Дикки."
         },
         {
-          "en": "'Yes — but what can we do?' asked Dicky.",
-          "ru": "'Да — но что же мы можем сделать?' — спросил Дики."
+          "en": "‘Let’s read all our books again,’ said Noel.",
+          "ru": "«Давайте еще раз прочитаем все наши книги», — сказал Ноэль."
         },
         {
-          "en": "'Let’s read all our books again,' said Noel.",
-          "ru": "'Давайте перечитаем все наши книги', — сказал Ноэль."
-        },
-        {
-          "en": "'We’ll get a lot of ideas out of them.",
-          "ru": "Мы получим много идей из них."
+          "en": "“We’ll get a lot of ideas out of them.",
+          "ru": "«Мы почерпнем из них много идей."
         },
         {
           "en": "Noel wrote poems, and always read books.",
           "ru": "Ноэль писал стихи и всегда читал книги."
         },
         {
-          "en": "Then Dicky said, 'Let’s be quiet for ten minutes. How can we find treasure? We must each think about that. Then we’ll try all our ideas, one after the other.'",
-          "ru": "Затем Дики сказал: «Давай на десять минут помолчим. Как мы можем найти сокровища? Мы должны каждый об этом подумать. А потом мы попробуем все наши идеи по очереди»."
+          "en": "Then Dicky said, ‘Let’s be quiet for ten minutes.",
+          "ru": "Тогда Дикки сказал: «Давайте помолчим минут десять»."
         },
         {
-          "en": "After ten minutes, we all started to talk at the same time, but Dora told us to be quiet.",
-          "ru": "Через десять минут мы все начали говорить одновременно, но Дора велела нам замолчать."
+          "en": "How can we find treasure?",
+          "ru": "Как нам найти сокровища?"
+        },
+        {
+          "en": "We must each think about that.",
+          "ru": "Каждый из нас должен подумать об этом."
+        },
+        {
+          "en": "Then we’ll try all our ideas, one after the other.’ After ten minutes, we all started to talk at the same time, but Dora told us to be quiet.",
+          "ru": "Потом мы опробуем все наши идеи одну за другой». Через десять минут мы все начали говорить одновременно, но Дора велела нам молчать."
         },
         {
           "en": "I spoke first.",
-          "ru": "Я первым сказал:"
+          "ru": "Я заговорил первым."
         },
         {
-          "en": "'We must save someone from danger.'",
-          "ru": "'Мы должны спасти кого-то из опасности.'"
+          "en": "“We must save someone from danger.",
+          "ru": "«Мы должны спасти кого-то от опасности."
         },
         {
-          "en": "He’ll give us a lot of money, because he’ll be very happy with us.’ ‘But there’s no danger near here,’ said Dora. “What do you think, Alice?’ ‘Noel must find a princess and marry her,’ said Alice. e ‘I don’t want to marry a princess,” said Noel. ‘I want to put my poems in a book. People will buy the book, and then we’ll be rich.’ ‘That’s a bad idea,’ said Dicky. “Who’s going to buy your poems? We must start a business, I think. We start with a little money. We izt buy some things and sell them for more money. It’s easy. We’ll soon be rich.’ ‘But we have no money to buy the things,” Noel said. H.O.said, ‘Let’s be robbers and take money from people.’ “That’s a bad thing to do,” said Dora, ‘but in books people always find money in the ground. Some people hide their money in the ground, and other people find it. So we must dig for money. Let’s do it now, because I'm the oldest.’",
-          "ru": "Он даст нам много денег, потому что будет очень рад нам.’ ‘Но здесь нет никакой опасности,’ сказала Дора. “Что ты думаешь, Алиса?” ‘Ноэлу нужно найти принцессу и жениться на ней,’ сказала Алиса. ‘Я не хочу жениться на принцессе,” сказал Ноэль. ‘Я хочу положить свои стихи в книгу. Люди купят книгу, и тогда мы станем богатыми.’ ‘Это плохая идея,’ сказал Дикки. “Кто купит твои стихи? Нам нужно начать бизнес, я думаю. Мы начинаем с немного денег. Мы купим кое-что и продадим его за больше денег. Это просто. Мы скоро станем богатыми.’ ‘Но у нас нет денег, чтобы купить вещи,” сказал Ноэль. Х.О. сказал: ‘Давайте будем разбойниками и будем брать деньги у людей.’ “Это плохое дело,” сказала Дора, ‘но в книгах люди всегда находят деньги в земле. Некоторые люди прячут свои деньги в земле, а другие находят их. Так что нам нужно копать за деньги. Давайте сделаем это сейчас, потому что я самый старший.’"
+          "en": "He’ll give us a lot of money, because he’ll be very happy with us.’ ‘But there’s no danger near here,’ said Dora.",
+          "ru": "Он даст нам много денег, потому что будет очень доволен нами. — Но здесь никакой опасности нет, — сказала Дора."
+        },
+        {
+          "en": "“What do you think, Alice?’ ‘Noel must find a princess and marry her,’ said Alice. e ‘I don’t want to marry a princess,” said Noel.",
+          "ru": "\"Что ты думаешь, Алиса?\" \"Ноэль должен найти принцессу и жениться на ней, - сказала Алиса. - Я не хочу жениться на принцессе\", - сказал Ноэль."
+        },
+        {
+          "en": "‘I want to put my poems in a book.",
+          "ru": "«Я хочу поместить свои стихи в книгу."
+        },
+        {
+          "en": "People will buy the book, and then we’ll be rich.’ ‘That’s a bad idea,’ said Dicky.",
+          "ru": "Люди купят книгу, и тогда мы разбогатеем. — Это плохая идея, — сказал Дикки."
+        },
+        {
+          "en": "“Who’s going to buy your poems?",
+          "ru": "«Кто будет покупать ваши стихи?"
+        },
+        {
+          "en": "We must start a business, I think.",
+          "ru": "Я думаю, нам нужно начать бизнес."
+        },
+        {
+          "en": "We start with a little money.",
+          "ru": "Начнем с небольших денег."
+        },
+        {
+          "en": "We izt buy some things and sell them for more money.",
+          "ru": "Мы покупаем некоторые вещи и продаем их за большие деньги."
+        },
+        {
+          "en": "It’s easy.",
+          "ru": "Это легко."
+        },
+        {
+          "en": "We’ll soon be rich.’ ‘But we have no money to buy the things,” Noel said.",
+          "ru": "Мы скоро разбогатеем. — Но у нас нет денег, чтобы покупать эти вещи, — сказал Ноэль."
+        },
+        {
+          "en": "H.O.said, ‘Let’s be robbers and take money from people.’ “That’s a bad thing to do,” said Dora, ‘but in books people always find money in the ground.",
+          "ru": "Х. О. сказал: «Давайте будем грабителями и отбирать деньги у людей». «Это плохой поступок, — сказала Дора, — но в книгах люди всегда находят деньги в земле."
+        },
+        {
+          "en": "Some people hide their money in the ground, and other people find it.",
+          "ru": "Некоторые люди прячут свои деньги в землю, а другие их находят."
+        },
+        {
+          "en": "So we must dig for money.",
+          "ru": "Значит, надо копать деньги."
+        },
+        {
+          "en": "Let’s do it now, because I'm the oldest.’",
+          "ru": "Давай сделаем это сейчас, потому что я самый старший»."
         }
       ]
     },
@@ -133,44 +189,160 @@
       "title": "Chapter 2 Albert in Trouble",
       "sentences": [
         {
-          "en": "We started to dig in the garden. It was hard work, because the ground was very hard. We dug and dug and dug, but we found nothing. Soon Albert came from the next house. We like his uncle who lives there, but we do not like Albert very much. But his father is dead, so we are sorry for him, and we try to be friendly. Albert’s uncle writes books, and when he talks children can understand him. “What are you doing?” Albert asked. “We’re digging for treasure,” said Alice. “You can help us.” Albert laughed and said, “You won’t find any treasure in your garden.” Albert is not very good at games. He does not read many books, so he does not have many ideas. But I said, ‘Come and dig. You can have some of the treasure when we find it.’ ‘I don’t want to dig,’ said Albert. ‘I want to go and have my tea.’ But Alice asked him nicely, and then he came and started digging. We all worked too. Pincher, our dog, tried to dig near us. Then Albert fell in the hole and the ground fell on him. We could see only his head. We tried to get him out, but we could not. He cried and cried. Dicky went to get Albert’s uncle from the next house. ‘Why are you crying?’ Albert’s uncle asked when he came. ‘I can’t get out,” Albert said. ‘Stop crying, please,’ said his uncle. “We're trying to find treasure,” Alice said. ‘I think we were close.’ Albert’s uncle started digging Albert out of the ground.",
-          "ru": "Мы начали копать в саду. Работа была тяжелой, потому что земля была очень твердой. Мы копали и копали и копали, но ничего не нашли. Вскоре пришел Альберт из соседнего дома. Мы любим его дядю, который там живет, но Альберта мы очень не любим. Но его отец умер, поэтому мы сожалеем о нем и стараемся быть дружелюбными. Дядя Альберта пишет книги, и когда он разговаривает, дети могут его понять. — Что вы делаете? — спросил Альберт. — Мы копаем сокровища, — сказала Алиса. — Вы можете помочь нам. Альберт рассмеялся и сказал: — Вы не найдете никаких сокровищ в своем саду. Альберт не очень хорош в играх. Он не читает много книг, поэтому у него не так много идей. Но я сказал: — Приходи и копай. Ты сможешь получить часть сокровищ, когда мы их найдем. — Я не хочу копать, — сказал Альберт. — Я хочу пойти и попить чаю. Но Алиса вежливо попросила его, и тогда он пришел и начал копать. Мы все работали. Наш пес Пинчер пытался копать рядом с нами. Затем Альберт упал в яму, и земля обрушилась на него. Мы могли видеть только его голову. Мы пытались вытащить его, но не смогли. Он плакал и плакал. Дикки пошел за дядей Альберта из соседнего дома. — Почему ты плачешь? — спросил дядя Альберта, когда он пришел. — Я не могу выбраться, — сказал Альберт. — Перестань плакать, пожалуйста, — сказал его дядя. — Мы пытаемся найти сокровища, — сказала Алиса. — Я думаю, мы были близко. Дядя Альберта начал копать Альберта из земли."
+          "en": "We started to dig in the garden.",
+          "ru": "Мы начали копать в саду."
+        },
+        {
+          "en": "It was hard work, because the ground was very hard.",
+          "ru": "Это была тяжелая работа, потому что земля была очень твердой."
+        },
+        {
+          "en": "We dug and dug and dug, but we found nothing.",
+          "ru": "Мы копали, копали и копали, но ничего не нашли."
+        },
+        {
+          "en": "Soon Albert came from the next house.",
+          "ru": "Вскоре Альберт пришел из соседнего дома."
+        },
+        {
+          "en": "We like his uncle who lives there, but we do not like Albert very much.",
+          "ru": "Нам нравится его дядя, который там живет, но Альберт нам не очень нравится."
+        },
+        {
+          "en": "But his father is dead, so we are sorry for him, and we try to be friendly.",
+          "ru": "Но его отец умер, поэтому нам его жаль и мы стараемся быть дружелюбными."
+        },
+        {
+          "en": "Albert’s uncle writes books, and when he talks children can understand him.",
+          "ru": "Дядя Альберта пишет книги, и когда он говорит, дети его понимают."
+        },
+        {
+          "en": "“What are you doing?”",
+          "ru": "\"Что ты делаешь?\""
+        },
+        {
+          "en": "Albert asked.",
+          "ru": "— спросил Альберт."
+        },
+        {
+          "en": "“We’re digging for treasure,” said Alice.",
+          "ru": "«Мы ищем сокровища», — сказала Алиса."
+        },
+        {
+          "en": "“You can help us.”",
+          "ru": "«Вы можете нам помочь»."
+        },
+        {
+          "en": "Albert laughed and said, “You won’t find any treasure in your garden.”",
+          "ru": "Альберт засмеялся и сказал: «Вы не найдете сокровищ в своем саду»."
+        },
+        {
+          "en": "Albert is not very good at games.",
+          "ru": "Альберт не очень хорош в играх."
+        },
+        {
+          "en": "He does not read many books, so he does not have many ideas.",
+          "ru": "Он не читает много книг, поэтому у него не так много идей."
+        },
+        {
+          "en": "But I said, ‘Come and dig.",
+          "ru": "Но я сказал: «Приходите и копайте»."
+        },
+        {
+          "en": "You can have some of the treasure when we find it.’ ‘I don’t want to dig,’ said Albert.",
+          "ru": "Ты получишь часть сокровищ, когда мы их найдем. — Я не хочу копать, — сказал Альберт."
+        },
+        {
+          "en": "‘I want to go and have my tea.’ But Alice asked him nicely, and then he came and started digging.",
+          "ru": "«Я хочу пойти попить чаю». Но Алиса любезно попросила его, и тогда он пришел и начал копать."
+        },
+        {
+          "en": "We all worked too.",
+          "ru": "Мы тоже все работали."
+        },
+        {
+          "en": "Pincher, our dog, tried to dig near us.",
+          "ru": "Пинчер, наш пес, пытался копать рядом с нами."
+        },
+        {
+          "en": "Then Albert fell in the hole and the ground fell on him.",
+          "ru": "Затем Альберт упал в яму, и на него упала земля."
+        },
+        {
+          "en": "We could see only his head.",
+          "ru": "Мы могли видеть только его голову."
+        },
+        {
+          "en": "We tried to get him out, but we could not.",
+          "ru": "Мы пытались его вытащить, но не смогли."
+        },
+        {
+          "en": "He cried and cried.",
+          "ru": "Он плакал и плакал."
+        },
+        {
+          "en": "Dicky went to get Albert’s uncle from the next house.",
+          "ru": "Дикки пошел за дядей Альберта из соседнего дома."
+        },
+        {
+          "en": "‘Why are you crying?’ Albert’s uncle asked when he came.",
+          "ru": "«Почему ты плачешь?» — спросил дядя Альберта, когда тот пришел."
+        },
+        {
+          "en": "‘I can’t get out,” Albert said.",
+          "ru": "«Я не могу выбраться», — сказал Альберт."
+        },
+        {
+          "en": "‘Stop crying, please,’ said his uncle.",
+          "ru": "«Перестань плакать, пожалуйста», — сказал его дядя."
+        },
+        {
+          "en": "“We're trying to find treasure,” Alice said.",
+          "ru": "«Мы пытаемся найти сокровище», — сказала Алиса."
+        },
+        {
+          "en": "‘I think we were close.’ Albert’s uncle started digging Albert out of the ground.",
+          "ru": "«Думаю, мы были близки», — дядя Альберта начал выкапывать Альберта из земли."
         },
         {
           "en": "When he pulled him out, he was all dirty.",
-          "ru": "Когда он его вытащил, тот был весь в грязи."
+          "ru": "Когда он его вытащил, он был весь грязный."
         },
         {
           "en": "‘Look, look!” said Albert’s uncle.",
           "ru": "«Смотри, смотри!» — сказал дядя Альберта."
         },
         {
-          "en": "“You were right! You were close to some treasure! There it is in the hole!’",
-          "ru": "«Ты был прав! Ты был близко к сокровищу! Вот оно в яме!»"
+          "en": "“You were right!",
+          "ru": "«Ты был прав!"
         },
         {
-          "en": "He sat down and took something out of the hole.",
-          "ru": "Он сел и достал что-то из ямы."
+          "en": "You were close to some treasure!",
+          "ru": "Вы были близки к сокровищу!"
+        },
+        {
+          "en": "There it is in the hole!’ He sat down and took something out of the hole.",
+          "ru": "Вот оно, в норе!» Он сел и вынул что-то из норы."
         },
         {
           "en": "We all ran and looked.",
-          "ru": "Мы все побежали и посмотрели."
+          "ru": "Мы все бегали и смотрели."
         },
         {
           "en": "And there, in his hand, was one pound.",
-          "ru": "И вот, в его руке, лежал один фунт."
+          "ru": "И там, в его руке, был один фунт."
         },
         {
           "en": "“There was no money in the hole before,” Dora said, and looked at Albert’s uncle.",
-          "ru": "«В яме раньше не было денег», — сказала Дора и посмотрела на дядю Альберта."
+          "ru": "— Раньше в яме не было денег, — сказала Дора и посмотрела на дядю Альберта."
         },
         {
           "en": "“You are lucky,’ said Albert’s uncle.",
-          "ru": "«Ты везунчик», — сказал дядя Альберта."
+          "ru": "«Тебе повезло», — сказал дядя Альберта."
         },
         {
           "en": "“The first time you look for treasure, you find some!’",
-          "ru": "«В первый раз, когда ищешь сокровища, ты находишь их!»"
+          "ru": "«В первый раз, когда вы ищете сокровище, вы его находите!»"
         }
       ]
     },
@@ -178,80 +350,200 @@
       "title": "Chapter 3 Noel Sells His Poems",
       "sentences": [
         {
-          "en": "Your father will tell you what you must do.’ We said goodbye and left the train. All the newspapers have their offices on Fleet Street, so we went there. We walked into the first newspaper office in the street. “What do you two boys want?’ asked a man. ‘We want your newspaper to buy Noel’s poems,’ I said. ‘Wait here,’” said the man. We sat down on chairs near the front door. The man went away. We waited a long time. Then a different man came and smiled at us. He had a moustache. “The boss of the newspaper can’t see you now,” he said. “Why are you here?’ Noel was quite angry. ‘Tell him that 'm a friend of Mrs Leslie,” he said. ‘I write poems too, and I want him to buy my poems.’ The man with the moustache went away again. Soon he came back. ‘He’ll see you now,” he said. He smiled again. We went with him up into the office. We came to a big room, and there was the boss. “You're friends of Mrs Leslie?” he said. “Yes,’ I said. ‘She gave us some money, so we must be friends.’ ‘Do you write the poems?” he asked me. ‘No. This is my brother Noel. He writes the poems. Why did he think it was me? I am strong, not weak, because I play outside and do not stay inside and read books. Noel gave him the poems. The newspaper boss started to read them. He read one of them, and then he turned his head away. We could not see his face.",
-          "ru": "«Твой отец расскажет тебе, что тебе нужно делать», — сказали мы прощай и покинули поезд. Все газеты имеют свои редакции на Флит-стрит, поэтому мы туда пошли. Мы вошли в первый редакционный офис на улице. «Что вы, двое мальчишек, хотите?» — спросил мужчина. «Мы хотим, чтобы ваша газета купила стихи Ноэля», — сказал я. «Подождите здесь», — сказал мужчина. Мы сели на стулья у входа. Мужчина ушел. Мы долго ждали. Потом подошел другой мужчина и улыбнулся нам. У него была борода. «Шеф газеты сейчас не может вас принять», — сказал он. «Почему вы здесь?» Ноэль был очень рассержен. «Скажите ему, что я друг миссис Лесли», — сказал он. «Я тоже пишу стихи, и я хочу, чтобы он купил мои стихи». Мужчина с бородой снова ушел. Вскоре он вернулся. «Он вас примет», — сказал он. Он снова улыбнулся. Мы пошли за ним наверх в офис. Мы пришли в большую комнату, и там был шеф. «Вы друзья миссис Лесли?» — спросил он. «Да», — сказал я. «Она дала нам денег, так что мы должны быть друзьями». «Вы пишете стихи?» — спросил он меня. «Нет. Это мой брат Ноэль. Он пишет стихи. Почему он думал, что это я? Я сильный, а не слабый, потому что играю на улице и не сижу дома и не читаю книги». Ноэль протянул ему стихи. Шеф газеты начал читать их. Он прочитал один из них, и потом отвернулся. Мы не могли видеть его лицо."
+          "en": "Your father will tell you what you must do.’ We said goodbye and left the train.",
+          "ru": "Твой отец скажет тебе, что тебе следует делать». Мы попрощались и вышли из поезда."
         },
         {
-          "en": "That evening Noel said, “The man thought my poems were sad, I think, and he didn’t want us to see him sad.’",
-          "ru": "Ноэли вечером сказал: «Я думаю, этот человек считал мои стихи грустными, и он не хотел, чтобы мы видели его грустным»."
+          "en": "All the newspapers have their offices on Fleet Street, so we went there.",
+          "ru": "Редакции всех газет находятся на Флит-стрит, поэтому мы пошли туда."
         },
         {
-          "en": "He read all the poems, and then he said, ‘I like your poems very much, young man. How much do you want me to pay for them?’",
-          "ru": "Он прочитал все стихи, а потом сказал: «Мне очень нравятся ваши стихи, молодой человек. Сколько вы хотите, чтобы я заплатил за них?»"
+          "en": "We walked into the first newspaper office in the street.",
+          "ru": "Мы вошли в первую редакцию газеты на улице."
         },
         {
-          "en": "Noel was very happy.",
-          "ru": "Ноэль был очень рад."
+          "en": "“What do you two boys want?’ asked a man.",
+          "ru": "«Чего вы, мальчики, хотите?» — спросил мужчина."
         },
         {
-          "en": "'Please give me a lot,” he said.",
-          "ru": "«Пожалуйста, дайте мне много», - сказал он."
+          "en": "‘We want your newspaper to buy Noel’s poems,’ I said.",
+          "ru": "«Мы хотим, чтобы ваша газета купила стихи Ноэля», — сказал я."
         },
         {
-          "en": "‘It’s important. Our father is poor now, and we’re trying to get a lot of money for him and our family.’",
-          "ru": "«Это важно. Отец беден, и мы стараемся заработать много денег для него и нашей семьи»."
+          "en": "‘Wait here,’” said the man.",
+          "ru": "«Жди здесь», — сказал мужчина."
         },
         {
-          "en": "“That’s a very good thing to do,” the man said.",
-          "ru": "«Это очень хорошо», - сказал мужчина."
+          "en": "We sat down on chairs near the front door.",
+          "ru": "Мы сели на стулья возле входной двери."
         },
         {
-          "en": "‘But first, do you want some tea?’",
-          "ru": "«Но сначала, вы хотите чаю?»"
+          "en": "The man went away.",
+          "ru": "Мужчина ушел."
         },
         {
-          "en": "We sat and drank a cup of tea with the newspaper man, and then he gave Noel a pound for his poems.",
-          "ru": "Мы сели и выпили чашку чая с газетным корреспондентом, а затем он дал Ноэлю фунт за стихи."
+          "en": "We waited a long time.",
+          "ru": "Мы долго ждали."
+        },
+        {
+          "en": "Then a different man came and smiled at us.",
+          "ru": "Затем подошел другой мужчина и улыбнулся нам."
+        },
+        {
+          "en": "He had a moustache.",
+          "ru": "У него были усы."
+        },
+        {
+          "en": "“The boss of the newspaper can’t see you now,” he said.",
+          "ru": "«Руководитель газеты не может вас сейчас видеть», — сказал он."
+        },
+        {
+          "en": "“Why are you here?’ Noel was quite angry.",
+          "ru": "«Почему ты здесь?» Ноэль был очень зол."
+        },
+        {
+          "en": "‘Tell him that 'm a friend of Mrs Leslie,” he said.",
+          "ru": "«Скажите ему, что я друг миссис Лесли», — сказал он."
+        },
+        {
+          "en": "‘I write poems too, and I want him to buy my poems.’ The man with the moustache went away again.",
+          "ru": "— Я тоже пишу стихи и хочу, чтобы он купил мои стихи. Усатый снова ушел."
+        },
+        {
+          "en": "Soon he came back.",
+          "ru": "Вскоре он вернулся."
+        },
+        {
+          "en": "‘He’ll see you now,” he said.",
+          "ru": "«Он сейчас тебя увидит», — сказал он."
+        },
+        {
+          "en": "He smiled again.",
+          "ru": "Он снова улыбнулся."
+        },
+        {
+          "en": "We went with him up into the office.",
+          "ru": "Мы пошли с ним в кабинет."
+        },
+        {
+          "en": "We came to a big room, and there was the boss.",
+          "ru": "Мы пришли в большую комнату, и там был босс."
+        },
+        {
+          "en": "“You're friends of Mrs Leslie?” he said.",
+          "ru": "— Вы друзья миссис Лесли? - сказал он."
+        },
+        {
+          "en": "“Yes,’ I said.",
+          "ru": "«Да», — сказал я."
+        },
+        {
+          "en": "‘She gave us some money, so we must be friends.’ ‘Do you write the poems?” he asked me.",
+          "ru": "«Она дала нам немного денег, так что мы должны быть друзьями». «Ты пишешь стихи?» — спросил он меня."
+        },
+        {
+          "en": "‘No.",
+          "ru": "«Нет."
+        },
+        {
+          "en": "This is my brother Noel.",
+          "ru": "Это мой брат Ноэль."
+        },
+        {
+          "en": "He writes the poems.",
+          "ru": "Он пишет стихи."
+        },
+        {
+          "en": "Why did he think it was me?",
+          "ru": "Почему он решил, что это я?"
+        },
+        {
+          "en": "I am strong, not weak, because I play outside and do not stay inside and read books.",
+          "ru": "Я сильный, а не слабый, потому что я играю снаружи, а не сижу внутри и читаю книги."
+        },
+        {
+          "en": "Noel gave him the poems.",
+          "ru": "Ноэль подарил ему стихи."
+        },
+        {
+          "en": "The newspaper boss started to read them.",
+          "ru": "Босс газеты начал их читать."
+        },
+        {
+          "en": "He read one of them, and then he turned his head away.",
+          "ru": "Он прочитал одно из них, а затем отвернулся."
+        },
+        {
+          "en": "We could not see his face.",
+          "ru": "Мы не могли видеть его лица."
+        },
+        {
+          "en": "That evening Noel said, “The man thought my poems were sad, I think, and he didn’t want us to see him sad.’ He read all the poems, and then he said, ‘I like your poems very much, young man.",
+          "ru": "В тот вечер Ноэль сказал: «Я думаю, этот человек подумал, что мои стихи грустные, и он не хотел, чтобы мы видели его грустным». Он прочитал все стихи, а затем сказал: «Мне очень нравятся ваши стихи, молодой человек."
+        },
+        {
+          "en": "How much do you want me to pay for them?’ Noel was very happy.",
+          "ru": "Сколько вы хотите, чтобы я заплатил за них?» Ноэль был очень счастлив."
+        },
+        {
+          "en": "‘Please give me a lot,” he said.",
+          "ru": "«Пожалуйста, дайте мне много», — сказал он."
+        },
+        {
+          "en": "‘It’s important.",
+          "ru": "«Это важно."
+        },
+        {
+          "en": "Our father is poor now, and we’re trying to get a lot of money for him and our family.’ “That’s a very good thing to do,” the man said.",
+          "ru": "Наш отец сейчас беден, и мы пытаемся добыть много денег для него и нашей семьи». «Это очень хороший поступок», — сказал мужчина."
+        },
+        {
+          "en": "‘But first, do you want some tea?’ We sat and drank a cup of tea with the newspaper man, and then he gave Noel a pound for his poems.",
+          "ru": "— Но сначала хочешь чаю? Мы сели и выпили по чашке чая с газетчиком, а потом он дал Ноэлю фунт за его стихи."
         },
         {
           "en": "Noel went red and then white.",
-          "ru": "Ноэль покраснел, а потом побелел."
+          "ru": "Ноэль покраснел, а затем побелел."
         },
         {
-          "en": "He could not say anything, so I said, “Thank you very much. You're very good.’",
-          "ru": "Он не мог ничего сказать, поэтому я сказал: «Спасибо большое. Вы очень добры»."
+          "en": "He could not say anything, so I said, “Thank you very much.",
+          "ru": "Он не мог ничего сказать, поэтому я сказал: «Большое спасибо."
         },
         {
-          "en": "‘Go home now,” the man said, ‘and bring me some more poems in about ten years. ’m only taking these poems now because I like them, but this newspaper doesn’t usually buy poems.’",
-          "ru": "«Идите домой», - сказал мужчина, - «и принесите мне еще стихи через десять лет. Я беру эти стихи сейчас только потому, что мне они нравятся, но эта газета обычно не покупает стихи»."
-        },
-        {
-          "en": "“What do you put in your newspaper?’ I asked.",
-          "ru": "«Что вы печатаете в своей газете?» - спросил я."
+          "en": "You're very good.’ ‘Go home now,” the man said, ‘and bring me some more poems in about ten years. ’m only taking these poems now because I like them, but this newspaper doesn’t usually buy poems.’ “What do you put in your newspaper?’ I asked.",
+          "ru": "Ты очень хороший. — А теперь иди домой, — сказал мужчина, — и принеси мне еще несколько стихов лет через десять. Сейчас я беру эти стихи только потому, что они мне нравятся, но эта газета обычно не покупает стихи». «Что вы помещаете в свою газету?» — спросил я."
         },
         {
           "en": "‘Oh, stories about famous people,” he answered.",
-          "ru": "«О, истории о знаменитых людях», - ответил он."
+          "ru": "«О, истории об известных людях», — ответил он."
         },
         {
-          "en": "‘Do you know any?’",
-          "ru": "«Вы знаете кого-нибудь?»"
+          "en": "‘Do you know any?’ ‘“We often see Lord Tottenham in the park,’ I said.",
+          "ru": "— Вы знаете кого-нибудь? — Мы часто видим лорда Тоттенхэма в парке, — сказал я."
         },
         {
-          "en": "‘“We often see Lord Tottenham in the park,’ I said. ‘He talks when there’s nobody there. Do you want to put that in your newspaper?’",
-          "ru": "«Мы часто видим лорда Топтенхэма в парке», - сказал я. «Он разговаривает, когда никого нет. Хотите опубликовать это в своей газете?»"
+          "en": "‘He talks when there’s nobody there.",
+          "ru": "«Он разговаривает, когда рядом никого нет."
         },
         {
-          "en": "“Yes, that’s very good,” the man said. ‘Thank you. I'll give you some more money for that. Here you are.’",
-          "ru": "«Да, это очень хорошо», - сказал мужчина. «Спасибо. Я дам вам еще денег за это. Вот»."
+          "en": "Do you want to put that in your newspaper?’ “Yes, that’s very good,” the man said.",
+          "ru": "Хотите опубликовать это в своей газете? — Да, это очень хорошо, — сказал мужчина."
         },
         {
-          "en": "Noel quickly wrote a poem about the newspaper man and gave it to him.",
-          "ru": "Ноэль быстро написал стихотворение о газетном корреспонденте и подарил ему его."
+          "en": "‘Thank you.",
+          "ru": "«Спасибо."
+        },
+        {
+          "en": "I'll give you some more money for that.",
+          "ru": "Я дам тебе за это еще немного денег."
+        },
+        {
+          "en": "Here you are.’ Noel quickly wrote a poem about the newspaper man and gave it to him.",
+          "ru": "Вот и вы. Ноэль быстро написал стихотворение о газетчике и передал ему."
         },
         {
           "en": "He liked it a lot.",
-          "ru": "Ему очень понравилось."
+          "ru": "Ему это очень понравилось."
         },
         {
           "en": "Then we all said goodbye.",
@@ -259,27 +551,27 @@
         },
         {
           "en": "And home we went with more than a pound!",
-          "ru": "И мы вернулись домой с более чем фунтом!"
+          "ru": "И домой мы пошли с более чем фунтом!"
         },
         {
           "en": "But the man never put Noel’s poems in his newspaper.",
-          "ru": "Но мужчина никогда не публиковал стихи Ноэля в своей газете."
+          "ru": "Но этот человек никогда не помещал стихи Ноэля в свою газету."
         },
         {
           "en": "Much later we saw a story in a different newspaper, and Noel’s poems were in the story.",
-          "ru": "Много позже мы увидели статью в другой газете, и стихи Ноэля были в этой статье."
+          "ru": "Много позже мы увидели статью в другой газете, и в ней были стихи Ноэля."
         },
         {
           "en": "The story was about two boys.",
-          "ru": "Статья была о двух мальчиках."
+          "ru": "История была о двух мальчиках."
         },
         {
           "en": "They wanted to sell poems to a newspaper.",
-          "ru": "Они хотели продать стихи газете."
+          "ru": "Они хотели продать стихи в газету."
         },
         {
           "en": "‘The writer of the story is laughing at the boys,” I said, but Noel was happy.",
-          "ru": "«Автор этой статьи смеется над мальчиками», — сказал я, но Ноэль был счастлив."
+          "ru": "«Автор рассказа смеется над мальчиками», — сказал я, но Ноэль был счастлив."
         },
         {
           "en": "His poems were in a newspaper.",
@@ -292,7 +584,7 @@
       "sentences": [
         {
           "en": "We did not look for the princess, but we found her.",
-          "ru": "Мы не искали принцессу, но нашли ее."
+          "ru": "Мы не искали принцессу, но мы ее нашли."
         },
         {
           "en": "And Noel did marry her!",
@@ -300,39 +592,35 @@
         },
         {
           "en": "But we did not get any treasure from it.",
-          "ru": "Но мы не получили от этого никакого сокровища."
+          "ru": "Но никакого сокровища мы от этого не получили."
         },
         {
           "en": "We often played in Greenwich Park.",
-          "ru": "Мы часто играли в Гринвичском парке."
+          "ru": "Мы часто играли в Гринвич-парке."
         },
         {
           "en": "The park is very big and there are always new things to see.",
-          "ru": "Парк очень большой, и там всегда есть что-то новое."
+          "ru": "Парк очень большой и всегда есть что посмотреть."
         },
         {
-          "en": "One day in the park Alice said, ‘Let’s play that we’re hungry people in the old days and we’re looking for an animal to eat.’",
-          "ru": "Однажды в парке Алиса сказала: «Давай поиграем, что мы голодные люди из старых времен и ищем животное, чтобы съесть»."
-        },
-        {
-          "en": "‘I’ll be the animal,” said Noel.",
-          "ru": "«Я буду животным», - сказал Ноэль."
+          "en": "One day in the park Alice said, ‘Let’s play that we’re hungry people in the old days and we’re looking for an animal to eat.’ ‘I’ll be the animal,” Noel said.",
+          "ru": "Однажды в парке Алиса сказала: «Давайте поиграем в то, что мы были голодными людьми в старые времена и ищем животное, которое можно было бы съесть». «Я буду животным», — сказал Ноэль."
         },
         {
           "en": "Noel hid in the trees, and we followed him and tried to find him.",
-          "ru": "Ноэль спрятался на деревьях, и мы его нашли и попытались найти."
+          "ru": "Ноэль спрятался за деревьями, а мы последовали за ним и попытались его найти."
         },
         {
           "en": "‘Look!” said Dora.",
-          "ru": "«Смотри!» - сказала Дора."
+          "ru": "'Смотреть!\" - сказала Дора."
         },
         {
-          "en": "‘This is a new place. There’s a door over there.’",
-          "ru": "«Это новое место. Там дверь»."
+          "en": "‘This is a new place.",
+          "ru": "«Это новое место."
         },
         {
-          "en": "The door was open.",
-          "ru": "Дверь была открыта."
+          "en": "There’s a door over there.’ The door was open.",
+          "ru": "Там есть дверь. Дверь была открыта."
         },
         {
           "en": "Noel was inside, in a garden.",
@@ -344,19 +632,19 @@
         },
         {
           "en": "“Who are you?” said the little girl.",
-          "ru": "«Кто вы?» - спросила маленькая девочка."
+          "ru": "«Кто ты?» сказала маленькая девочка."
         },
         {
           "en": "‘I’m a famous fighter,” said Noel.",
-          "ru": "«Я знаменитый боец», - сказал Ноэль."
+          "ru": "«Я известный боец», — сказал Ноэль."
         },
         {
           "en": "He forgot that he was an animal.",
-          "ru": "Он забыл, что был животным."
+          "ru": "Он забыл, что он животное."
         },
         {
           "en": "‘And I’m a princess,’ said the little girl.",
-          "ru": "«И я принцесса», - сказала маленькая девочка."
+          "ru": "«А я принцесса», — сказала маленькая девочка."
         },
         {
           "en": "We liked her a lot.",
@@ -368,127 +656,107 @@
         },
         {
           "en": "‘Are you all famous fighters too?” she asked us.",
-          "ru": "«Вы все знаменитые бойцы?» - спросила она у нас."
+          "ru": "«Вы тоже все известные бойцы?» она спросила нас."
         },
         {
           "en": "She spoke English, but she was not from England.",
-          "ru": "Она говорила по-английски, но она не была из Англии."
+          "ru": "Она говорила по-английски, но была не из Англии."
         },
         {
           "en": "“Yes,” we said.",
-          "ru": "«Да», - сказали мы."
+          "ru": "«Да», — сказали мы."
         },
         {
           "en": "‘Where is your coach?’ asked the girl.",
-          "ru": "«Где ваш тренер?» - спросила девочка."
+          "ru": "«Где ваш тренер?» — спросила девушка."
         },
         {
-          "en": "‘How did you come here?’",
-          "ru": "«Как вы сюда попали?»"
-        },
-        {
-          "en": "Back home we had bread and butter for tea.",
-          "ru": "Дома у нас на чай было хлеб с маслом."
+          "en": "‘How did you come here?’ Back home we had bread and butter for tea.",
+          "ru": "«Как вы сюда попали?» Дома у нас к чаю был хлеб с маслом."
         },
         {
           "en": "‘I want to give her some,” Noel said.",
-          "ru": "«Я хочу дать ей немного», - сказал Ноэль."
+          "ru": "«Я хочу дать ей немного», — сказал Ноэль."
         },
         {
-          "en": "‘It’s very good, and she’s as beautiful as the day.’",
-          "ru": "«Это очень вкусно, и она такая же прекрасна, как и день»."
-        },
-        {
-          "en": "She started to tell us her name, and when she started, it was a long time before she stopped.",
-          "ru": "Она начала рассказывать нам свое имя, и когда она начала, прошло очень долго, прежде чем она остановилась."
+          "en": "‘It’s very good, and she’s as beautiful as the day.’ She started to tell us her name, and when she started, it was a long time before she stopped.",
+          "ru": "«Очень хорошо, и она прекрасна, как день». Она начала называть нам свое имя, а когда начала, прошло много времени, прежде чем она остановилась."
         },
         {
           "en": "The first names were Pauline, Alexandra and Alice; Mary was in there, and Victoria was too — we all heard Victoria.",
-          "ru": "Первыми были Полин, Александра и Алиса; там была и Мэри, и Виктория — мы все слышали Викторию."
+          "ru": "Первые имена были Полина, Александра и Алиса; Там была Мэри, и Виктория тоже — мы все слышали Викторию."
         },
         {
           "en": "The last names were Hildegarde Cunigonde or something, Princess of some place.",
-          "ru": "Фамилии были Гильдегард Кунигунде или что-то вроде того, принцесса из какого-то места."
+          "ru": "Фамилии были Хильдегарда Кунигонда или что-то в этом роде, принцесса какого-то места."
         },
         {
           "en": "We used nearly all the money from Noel’s poems on things for Father’s birthday, so we could not start a business, and soon we were poor again.",
-          "ru": "Мы потратили почти все деньги от стихов Ноэля на подарки к дню рождения отца, поэтому мы не смогли начать бизнес, и скоро снова оказались бедные."
+          "ru": "Почти все деньги, полученные от стихов Ноэля, мы потратили на подарки ко дню рождения отца, поэтому не смогли начать бизнес и вскоре снова обеднели."
         },
         {
           "en": "But then Dora went away to stay with our uncle in Stroud for a holiday.",
-          "ru": "Но потом Дора уехала к нашему дяде в Струд на каникулы."
+          "ru": "Но потом Дора уехала на каникулы к нашему дяде в Страуд."
         },
         {
           "en": "‘Why are you here in England?’ Dora asked.",
-          "ru": "— «Почему вы здесь, в Англии?» — спросила Дора."
+          "ru": "— Почему ты здесь, в Англии? — спросила Дора."
         },
         {
           "en": "‘We’re visiting Queen Victoria,’ said the little girl.",
-          "ru": "— «Мы посещаем королеву Викторию», — сказала маленькая девочка."
+          "ru": "«Мы в гостях у королевы Виктории», — сказала маленькая девочка."
         },
         {
           "en": "She was very good at games.",
-          "ru": "Она очень хорошо играла в игры."
+          "ru": "Она очень хорошо играла."
         },
         {
           "en": "‘Now we can be robbers,” said H.O.",
-          "ru": "— «Теперь мы можем быть разбойниками», — сказал Х.О."
+          "ru": "«Теперь мы можем быть грабителями», — сказал Х.О."
         },
         {
-          "en": "‘Dora says it’s wrong to be robbers, but now she isn’t here.’",
-          "ru": "— «Дора говорит, что быть разбойниками неправильно, но теперь она не здесь»."
+          "en": "‘Dora says it’s wrong to be robbers, but now she isn’t here.’ ‘I mustn’t go into the park,” she said sadly.",
+          "ru": "— Дора говорит, что быть грабителями — это неправильно, но теперь ее здесь нет. — Мне нельзя идти в парк, — сказала она грустно."
         },
         {
-          "en": "‘I mustn’t go into the park,” she said sadly.",
-          "ru": "— «Я не могу идти в парк», — сказала она с грустью."
-        },
-        {
-          "en": "‘I want to climb trees but I mustn’t get dirty and they say it’s dangerous for a princess.’",
-          "ru": "— «Я хочу залезть на деревья, но мне нельзя пачкаться, и говорят, что это опасно для принцессы»."
-        },
-        {
-          "en": "So we went into the park to be robbers.",
-          "ru": "Так что мы пошли в парк, чтобы быть разбойниками."
+          "en": "‘I want to climb trees but I mustn’t get dirty and they say it’s dangerous for a princess.’ So we went into the park to be robbers.",
+          "ru": "«Я хочу лазить по деревьям, но нельзя пачкаться, а говорят, что это опасно для принцессы». И мы пошли в парк грабителями."
         },
         {
           "en": "We hid behind some trees and waited for someone to come.",
-          "ru": "Мы спрятались за деревьями и ждали, пока кто-нибудь подойдет."
+          "ru": "Мы спрятались за деревьями и ждали, пока кто-нибудь придет."
         },
         {
           "en": "We waited a long time, but nobody came.",
           "ru": "Мы долго ждали, но никто не пришел."
         },
         {
-          "en": "“We must go home soon,” Noel said, ‘so let’s marry now.’",
-          "ru": "— «Нам пора домой», — сказал Ноэль, — «так что давай поженимся»."
-        },
-        {
-          "en": "The little girl did not understand, but then she did, and Noel married her.",
-          "ru": "Маленькая девочка не поняла, но потом поняла, и Ноэль женился на ней."
+          "en": "“We must go home soon,” Noel said, ‘so let’s marry now.’ The little girl did not understand, but then she did, and Noel married her.",
+          "ru": "«Нам скоро пора домой», — сказал Ноэль, — «так что давай поженимся прямо сейчас». Маленькая девочка не поняла, но потом поняла, и Ноэль женился на ней."
         },
         {
           "en": "Then we played some other games.",
-          "ru": "Потом мы поиграли в другие игры."
+          "ru": "Потом мы играли в другие игры."
         },
         {
           "en": "She liked to play ‘Catch’.",
-          "ru": "Она любила играть в «Догонялки»."
+          "ru": "Ей нравилось играть в «Поймай»."
         },
         {
           "en": "She ran after Dicky, but then she suddenly stopped.",
-          "ru": "Она побежала за Дики, но потом внезапно остановилась."
+          "ru": "Она побежала за Дикки, но вдруг остановилась."
         },
         {
           "en": "Her face was sad.",
-          "ru": "Ее лицо было печальным."
+          "ru": "Лицо ее было грустным."
         },
         {
           "en": "We hid carefully and then jumped out when the walker was close.",
-          "ru": "Мы спрятались осторожно и выскочили, когда прохожий подошел близко."
+          "ru": "Мы тщательно спрятались, а затем выпрыгнули, когда ходун был уже близко."
         },
         {
           "en": "It was only Albert from the house next to us.",
-          "ru": "Это был только Альберт из дома рядом с нашим."
+          "ru": "Это был всего лишь Альберт из соседнего дома."
         },
         {
           "en": "He was very afraid when we jumped out from behind the trees.",
@@ -496,87 +764,183 @@
         },
         {
           "en": "‘Pauline!’ said one of the women.",
-          "ru": "«Паулина!» - сказала одна из женщин."
+          "ru": "— Полина! — сказала одна из женщин."
         },
         {
-          "en": "“Who are these children?’",
-          "ru": "«Кто эти дети?»"
-        },
-        {
-          "en": "‘They’re famous fighters,’ said the little girl.",
-          "ru": "«Они знаменитые бойцы», - сказала маленькая девочка."
+          "en": "“Who are these children?’ ‘They’re famous fighters,’ said the little girl.",
+          "ru": "«Кто эти дети?» «Они известные бойцы», — сказала маленькая девочка."
         },
         {
           "en": "‘No, they’re not,’ said the woman.",
-          "ru": "«Нет, они не знаменитые бойцы», - сказала женщина."
+          "ru": "«Нет, это не так», — сказала женщина."
         },
         {
-          "en": "‘They’re only children.’",
-          "ru": "«Они просто дети»."
+          "en": "‘They’re only children.’ “We’re dangerous robbers,” said H.O.",
+          "ru": "«Они всего лишь дети». «Мы опасные грабители», — сказал Х.О."
         },
         {
-          "en": "“We’re dangerous robbers,” said H.O.",
-          "ru": "«Мы опасные разбойники», - сказал Х.О."
+          "en": "‘You can go home only when your family gives us some money.",
+          "ru": "«Вы сможете вернуться домой только тогда, когда ваша семья даст нам немного денег."
         },
         {
-          "en": "“You can go home only when your family gives us some money. You're our prisoner.”",
-          "ru": "«Вы можете вернуться домой только тогда, когда ваша семья заплатит нам деньги. Вы наш пленник»."
-        },
-        {
-          "en": "‘But I'm happy to play with them,’ said the little girl, and she ran to us.",
-          "ru": "«Но я с удовольствием поиграю с ними», - сказала маленькая девочка, и она побежала к нам."
+          "en": "You're our prisoner.’ ‘But I'm happy to play with them,’ said the little girl, and she ran to us.",
+          "ru": "Ты наш пленник. — Но я рада с ними поиграть, — сказала девочка и побежала к нам."
         },
         {
           "en": "‘But you can have some of our tea,’ I said.",
-          "ru": "«Но вы можете выпить чаю с нами», - сказала я."
+          "ru": "— Но ты можешь выпить немного нашего чая, — сказал я."
         },
         {
           "en": "And when we had our tea, we gave the prisoner some too.",
-          "ru": "И когда мы пили чай, мы дали немного чаю и пленнику."
+          "ru": "А когда мы попили чаю, мы дали и пленнику."
         },
         {
           "en": "But first we made a prison out of chairs and boxes and things.",
-          "ru": "Но сначала мы сделали тюрьму из стульев, ящиков и всяких вещей."
+          "ru": "Но сначала мы сделали тюрьму из стульев, коробок и прочего."
         },
         {
           "en": "After tea we got some paper and wrote a letter to Albert’s family.",
           "ru": "После чая мы взяли бумагу и написали письмо семье Альберта."
         },
         {
-          "en": "The letter said: ‘Albert Morrison is a prisoner of some robbers.’",
-          "ru": "В письме говорилось: «Альберт Моррисон - пленник некоторых разбойников»."
-        },
-        {
-          "en": "So we went back to the park.",
-          "ru": "Так что мы вернулись в парк."
+          "en": "The letter said: ‘Albert Morrison is a prisoner of some robbers.’ So we went back to the park.",
+          "ru": "В письме говорилось: «Альберт Моррисон — пленник каких-то грабителей». Итак, мы вернулись в парк."
         },
         {
           "en": "‘She was a princess!’",
           "ru": "«Она была принцессой!»"
         },
         {
-          "en": "Dora said, 'You can have him back when you pay us three thousand pounds.' H.O. took the letter to Mrs Morrison. Soon he came back with Albert’s uncle. 'Oh, no!' said Albert’s uncle. “‘What’s this? You're a prisoner of dangerous robbers! Oh, what can I do?’ I didn’t want to play,” Albert said, ‘but they put me in this prison.’ ‘It’s a very nice prison,” Albert’s uncle said. ‘Perhaps I'll leave you there.’ Albert began to cry. ‘Don’t cry, boy,” said Albert’s uncle. ‘But I don’t have three thousand pounds. It’s a lot of money.’ “What do you have?’ I asked. ‘Only eight pence, I’m afraid,” he said. ‘Will you take that?’ “Yes,” I said. “Thank you very much,’ said Alice, when he gave her the money. ‘But it was only a game. Do you want to give us the money?’ “Yes, I do,” said Albert’s uncle. So we opened the prison and Albert went home. Then Albert’s uncle sat down in a chair near the fire. “You know, children,” he said, ‘it’s good to play games, and I like Albert to play with you too. It’s good for him. But you must be careful. Did you think about Albert’s mother? When Albert is away from home for a long time, perhaps she’ll think that something bad is happening to him. Today it was OK, but you must be careful. Do you understand?’ He wasn't very angry, but he wanted to say these things. Nobody said anything. Then Alice spoke. Girls often say things when we can’t say them.",
-          "ru": "Дора сказала: «Вы можете забрать его, когда заплатите нам три тысячи фунтов». Х.О. отнёс письмо госпоже Моррисон. Вскоре он вернулся с дядей Альберта. «О нет!» - воскликнул дядя Альберта. «Что это? Ты prisoner опасных разбойников! Что же мне делать?» «Я не хотел играть», - сказал Альберт, «но они посадили меня в этот плен». «Это очень хороший плен», - сказал дядя Альберта. «Может быть, я останусь с тобой». Альберт заплакал. «Не плачь, мальчик», - сказал дядя Альберта. «Но у меня нет трёх тысяч фунтов. Это много денег». «Что у тебя есть?» - спросил я. «Только восемь пенсов, боюсь», - сказал он. «Ты возьмёшь это?» «Да», - сказал я. «Спасибо вам очень», - сказала Алиса, когда он дал ей деньги. «Но это была всего лишь игра. Вы хотите нам дать деньги?» «Да, я хочу», - сказал дядя Альберта. Так мы открыли тюрьму, и Альберт пошёл домой. Затем дядя Альберта сел в кресло возле камина. «Вы знаете, дети», - сказал он, «хорошо играть в игры, и мне нравится, чтобы Альберт играл с вами. Это хорошо для него. Но вы должны быть осторожны. Вы подумали о матери Альберта? Когда Альберт долгое время не дома, она может подумать, что с ним что-то плохое случилось. Сегодня всё было в порядке, но вы должны быть осторожны. Вы понимаете?» Он не был очень сердит, но он хотел сказать эти вещи. Никто ничего не сказал. Потом заговорила Алиса. Девушки часто говорят вещи, когда мы не можем их сказать."
+          "en": "Dora said, 'You can have him back when you pay us three thousand pounds.'",
+          "ru": "Дора сказала: «Вы сможете вернуть его, если заплатите нам три тысячи фунтов»."
+        },
+        {
+          "en": "H.O. took the letter to Mrs Morrison.",
+          "ru": "Х.О. отнес письмо миссис Моррисон."
+        },
+        {
+          "en": "Soon he came back with Albert’s uncle.",
+          "ru": "Вскоре он вернулся с дядей Альберта."
+        },
+        {
+          "en": "'Oh, no!' said Albert’s uncle.",
+          "ru": "— О, нет! — сказал дядя Альберта."
+        },
+        {
+          "en": "“‘What’s this?",
+          "ru": "«Что это?"
+        },
+        {
+          "en": "You're a prisoner of dangerous robbers!",
+          "ru": "Вы пленник опасных грабителей!"
+        },
+        {
+          "en": "Oh, what can I do?’ I didn’t want to play,” Albert said, ‘but they put me in this prison.’ ‘It’s a very nice prison,” Albert’s uncle said.",
+          "ru": "Ой, что я могу сделать?» Я не хотел играть, — сказал Альберт, — но они посадили меня в эту тюрьму. «Это очень хорошая тюрьма», — сказал дядя Альберта."
+        },
+        {
+          "en": "‘Perhaps I'll leave you there.’ Albert began to cry.",
+          "ru": "— Возможно, я оставлю тебя там. Альберт заплакал."
+        },
+        {
+          "en": "‘Don’t cry, boy,” said Albert’s uncle.",
+          "ru": "«Не плачь, мальчик», — сказал дядя Альберта."
+        },
+        {
+          "en": "‘But I don’t have three thousand pounds.",
+          "ru": "— Но у меня нет трех тысяч фунтов."
+        },
+        {
+          "en": "It’s a lot of money.’ “What do you have?’ I asked.",
+          "ru": "Это большие деньги. — Что у тебя есть? — спросил я."
+        },
+        {
+          "en": "‘Only eight pence, I’m afraid,” he said.",
+          "ru": "— Боюсь, всего восемь пенсов, — сказал он."
+        },
+        {
+          "en": "‘Will you take that?’ “Yes,” I said.",
+          "ru": "— Вы возьмете это? — Да, — сказал я."
+        },
+        {
+          "en": "“Thank you very much,’ said Alice, when he gave her the money.",
+          "ru": "«Большое спасибо», — сказала Алиса, когда он дал ей деньги."
+        },
+        {
+          "en": "‘But it was only a game.",
+          "ru": "«Но это была всего лишь игра."
+        },
+        {
+          "en": "Do you want to give us the money?’ “Yes, I do,” said Albert’s uncle.",
+          "ru": "Вы хотите дать нам деньги? — Да, хочу, — сказал дядя Альберта."
+        },
+        {
+          "en": "So we opened the prison and Albert went home.",
+          "ru": "Итак, мы открыли тюрьму, и Альберт отправился домой."
+        },
+        {
+          "en": "Then Albert’s uncle sat down in a chair near the fire.",
+          "ru": "Тогда дядя Альберта сел в кресло возле огня."
+        },
+        {
+          "en": "“You know, children,” he said, ‘it’s good to play games, and I like Albert to play with you too.",
+          "ru": "«Знаете, дети, — сказал он, — хорошо играть в игры, и мне нравится, когда Альберт играет с вами."
+        },
+        {
+          "en": "It’s good for him.",
+          "ru": "Для него это хорошо."
+        },
+        {
+          "en": "But you must be careful.",
+          "ru": "Но вы должны быть осторожны."
+        },
+        {
+          "en": "Did you think about Albert’s mother?",
+          "ru": "Вы думали о матери Альберта?"
+        },
+        {
+          "en": "When Albert is away from home for a long time, perhaps she’ll think that something bad is happening to him.",
+          "ru": "Когда Альберта надолго нет дома, возможно, она подумает, что с ним происходит что-то плохое."
+        },
+        {
+          "en": "Today it was OK, but you must be careful.",
+          "ru": "Сегодня все было в порядке, но ты должен быть осторожен."
+        },
+        {
+          "en": "Do you understand?’ He wasn't very angry, but he wanted to say these things.",
+          "ru": "Вы понимаете?» Он не очень рассердился, но ему хотелось сказать эти вещи."
+        },
+        {
+          "en": "Nobody said anything.",
+          "ru": "Никто ничего не сказал."
+        },
+        {
+          "en": "Then Alice spoke.",
+          "ru": "Затем Алиса заговорила."
+        },
+        {
+          "en": "Girls often say things when we can’t say them.",
+          "ru": "Девочки часто говорят вещи, которые мы не можем сказать."
         },
         {
           "en": "She put her hand on Albert’s uncle’s hand and said, ‘We're very, very sorry.",
-          "ru": "Она положила руку на руку дяди Альберта и сказала: «Мы очень, очень сожалеем."
+          "ru": "Она положила руку на руку дяди Альберта и сказала: «Нам очень, очень жаль."
         },
         {
           "en": "We didn’t think about his mother.",
-          "ru": "Мы не подумали о его матери."
+          "ru": "Мы не думали о его матери."
         },
         {
           "en": "We try hard not to think about other people’s mothers because . ..",
-          "ru": "Мы стараемся не думать о матерях других людей, потому что..."
+          "ru": "Мы изо всех сил стараемся не думать о чужих матерях, потому что… .."
         },
         {
           "en": "We hid carefully and then jumped out when the walker was close.",
-          "ru": "Мы осторожно спрятались и выскочили, когда прохожий подошел."
+          "ru": "Мы тщательно спрятались, а затем выпрыгнули, когда ходун был уже близко."
         },
         {
           "en": "Then we heard Father’s key in the door.",
-          "ru": "Потом мы услышали ключ отца в двери."
+          "ru": "Затем мы услышали звук Отцовского ключа в двери."
         },
         {
           "en": "Albert’s uncle smiled.",
@@ -584,11 +948,11 @@
         },
         {
           "en": "It was only Albert from the house next to us.",
-          "ru": "Это был только Альберт из дома напротив."
+          "ru": "Это был всего лишь Альберт из соседнего дома."
         },
         {
           "en": "We all ran down to meet Father.",
-          "ru": "Мы все побежали вниз, чтобы встретить отца."
+          "ru": "Мы все побежали навстречу Отцу."
         }
       ]
     },
@@ -596,28 +960,20 @@
       "title": "Chapter 6 Saving Lord Tottenham",
       "sentences": [
         {
-          "en": "Then we’ll be rich and famous, and Father will never be poor again.",
-          "ru": "Тогда мы будем богаты и знамениты, и отец больше никогда не будет бедным."
+          "en": "Then we’ll be rich and famous, and Father will never be poor again.’ So we went to the park and waited near the road.",
+          "ru": "Тогда мы будем богатыми и знаменитыми, и отец никогда больше не будет бедным». Итак, мы пошли в парк и стали ждать возле дороги."
         },
         {
-          "en": "So we went to the park and waited near the road.",
-          "ru": "Мы пошли в парк и подождали у дороги."
+          "en": "‘There’s Lord Tottenham,’ Dicky said after about twenty minutes.",
+          "ru": "— Вот лорд Тоттенхэм, — сказал Дикки минут через двадцать."
         },
         {
-          "en": "'There’s Lord Tottenham,' Dicky said after about twenty minutes.",
-          "ru": "'Вот лорд Тоттенхэм', — сказал Дикки через двадцать минут."
+          "en": "‘Quickly,’ I said to Alice and H.O.",
+          "ru": "«Быстро», — сказал я Алисе и Х.О."
         },
         {
-          "en": "'Quickly,’ I said to Alice and H.O.",
-          "ru": "'Быстро', — сказал я Алисе и Х.О."
-        },
-        {
-          "en": "'Go and hide.'",
-          "ru": "Спрячьтесь'."
-        },
-        {
-          "en": "They hid behind the trees with Pincher.",
-          "ru": "Они спрятались за деревьями с Пинчером."
+          "en": "‘Go and hide.’ They hid behind the trees with Pincher.",
+          "ru": "— Иди и спрячься. Они с Пинчером спрятались за деревьями."
         },
         {
           "en": "Noel, Dicky and I waited behind some other trees.",
@@ -625,19 +981,23 @@
         },
         {
           "en": "When Lord Tottenham walked close to Alice and H.O., suddenly Pincher ran out.",
-          "ru": "Когда лорд Тоттенхэм подошел к Алисе и Х.О., вдруг Пинчер выскочил."
+          "ru": "Когда лорд Тоттенхэм подошел близко к Алисе и Х. О, внезапно выбежал Пинчер."
         },
         {
-          "en": "'Look out!’ I called, but Pincher took Lord Tottenham’s trousers in his teeth.",
-          "ru": "'Осторожно!,' — крикнул я, но Пинчер схватил штаны лорда Тоттенхэма зубами."
+          "en": "‘Look out!’ I called, but Pincher took Lord Tottenham’s trousers in his teeth.",
+          "ru": "— Берегитесь! — крикнул я, но Пинчер схватил зубами брюки лорда Тоттенхэма."
         },
         {
           "en": "Lord Tottenham jumped up and down.",
-          "ru": "Лорд Тоттенхэм прыгал вверх и вниз."
+          "ru": "Лорд Тоттенхэм подпрыгнул."
         },
         {
-          "en": "'Help! Help!” he said.",
-          "ru": "'Помогите! Помогите!,' — крикнул он."
+          "en": "‘Help!",
+          "ru": "'Помощь!"
+        },
+        {
+          "en": "Help!” he said.",
+          "ru": "Помощь!\" - сказал он."
         },
         {
           "en": "But Pincher’s teeth were strong.",
@@ -645,159 +1005,243 @@
         },
         {
           "en": "We ran over to him.",
-          "ru": "Мы побежали к нему."
+          "ru": "Мы подбежали к нему."
         },
         {
-          "en": "When we got there I stopped and said, ‘Dicky, we must save this good old man.’",
-          "ru": "Когда мы подошли, я остановился и сказал: «Дикки, мы должны спасти этого доброго старика»."
+          "en": "When we got there I stopped and said, ‘Dicky, we must save this good old man.’ ““Good old man”?’ said Lord Tottenham.",
+          "ru": "Когда мы добрались туда, я остановился и сказал: «Дикки, мы должны спасти этого доброго старика». «Добрый старик»? — сказал лорд Тоттенхэм."
         },
         {
-          "en": "\"“Good old man”?’ said Lord Tottenham.",
-          "ru": "\"«Добрый старик?»\", — сказал лорд Тоттенхэм."
+          "en": "‘Get this dog off me!’ ‘It’s a dangerous job,” I said, ‘but we must do it.”",
+          "ru": "«Уберите от меня эту собаку!» «Это опасная работа, — сказал я, — но мы должны ее сделать»."
         },
         {
-          "en": "'Get this dog off me!’",
-          "ru": "'Снимите с меня эту собаку!'"
+          "en": "‘Quick!” said Noel.",
+          "ru": "'Быстрый!\" - сказал Ноэль."
         },
         {
-          "en": "'It’s a dangerous job,” I said, ‘but we must do it.”",
-          "ru": "'Это опасная работа', — сказал я, «но мы должны это сделать»."
+          "en": "‘You must save the old man from danger now!’ ‘Stop jumping, old man!",
+          "ru": "— Ты должен спасти старика от опасности прямо сейчас! — Хватит прыгать, старик!"
         },
         {
-          "en": "'Quick!” said Noel.",
-          "ru": "'Быстро!,' — сказал Ноэль."
+          "en": "I said.",
+          "ru": "Я сказал."
         },
         {
-          "en": "'You must save the old man from danger now!’",
-          "ru": "'Вы должны спасти старика от опасности!'"
+          "en": "Tl try to help.’ Then I quietly said to Pincher, ‘Open your mouth, Pincher.’ Pincher opened his mouth and Lord Tottenham moved away.",
+          "ru": "Я попытаюсь помочь». Затем я тихо сказал Пинчеру: «Открой рот, Пинчер». Пинчер открыл рот, и лорд Тоттенхэм отошел."
         },
         {
-          "en": "'Stop jumping, old man! I said. Tl try to help.’",
-          "ru": "'Перестань прыгать, старик!,' — сказал я. 'Я постараюсь помочь'."
+          "en": "“Thank you very much,” he said.",
+          "ru": "«Большое спасибо», — сказал он."
         },
         {
-          "en": "Then I quietly said to Pincher, ‘Open your mouth, Pincher.’",
-          "ru": "Потом я тихо сказал Пинчеру: 'Открой рот, Пинчер'."
+          "en": "‘Here’s something for you.",
+          "ru": "«Вот кое-что для тебя."
         },
         {
-          "en": "Pincher opened his mouth and Lord Tottenham moved away.",
-          "ru": "Пинчер открыл рот, и лорд Тоттенхэм отошел."
+          "en": "And he got a pound out of his coat.",
+          "ru": "И он вытащил фунт из своего пальто."
         },
         {
-          "en": "\"Thank you very much,” he said.",
-          "ru": "\"Спасибо вам очень\", — сказал он."
+          "en": "‘I was right!",
+          "ru": "«Я был прав!»"
         },
         {
-          "en": "'Here’s something for you. And he got a pound out of his coat.",
-          "ru": "'Вот вам что-нибудь'. И он достал фунт из своего пальто."
+          "en": "I thought.",
+          "ru": "Я подумал."
         },
         {
-          "en": "'I was right! I thought.",
-          "ru": "'Я был прав!,' — подумал я."
+          "en": "‘We’ll be rich!",
+          "ru": "«Мы будем богаты!»"
         },
         {
-          "en": "'We’ll be rich! But then I thought: ‘No, the old man was afraid. It was wrong. I won’t take his money.’",
-          "ru": "'Мы будем богаты!,' Но потом я подумал: 'Нет, старик был испуган. Это было неправильно. Я не возьму его денег'."
+          "en": "But then I thought: ‘No, the old man was afraid.",
+          "ru": "Но потом я подумал: «Нет, старик испугался."
         },
         {
-          "en": "Then Pincher jumped up at me. He was happy to see me.",
-          "ru": "Потом Пинчер прыгнул на меня. Он был рад меня видеть."
+          "en": "It was wrong.",
+          "ru": "Это было неправильно."
         },
         {
-          "en": "Lord Tottenham opened his eyes and said, “The dog knows you!’",
-          "ru": "Лорд Тоттенхэм открыл глаза и сказал: «Собака вас знает!»"
+          "en": "I won’t take his money.’ Then Pincher jumped up at me.",
+          "ru": "Я не возьму у него денег. Тогда Пинчер прыгнул на меня."
         },
         {
-          "en": "I turned and started to walk away quickly, but Lord Tottenham caught Noel and said, ‘No, you don’t. What’s happening here?’",
-          "ru": "Я повернулся и быстро начал уходить, но Лорд Тоттенхэм схватил Ноэля и сказал: «Нет, вы не правы. Что здесь происходит?»"
+          "en": "He was happy to see me.",
+          "ru": "Он был рад меня видеть."
         },
         {
-          "en": "Alice loves Noel more than anyone, and when she saw him in Lord Tottenham’s hands, she ran out from behind the tree.",
-          "ru": "Алиса любит Ноэля больше всех, и когда она увидела его в руках Лорда Тоттенхэма, она выбежала из-за дерева."
+          "en": "Lord Tottenham opened his eyes and said, “The dog knows you!’ I turned and started to walk away quickly, but Lord Tottenham caught Noel and said, ‘No, you don’t.",
+          "ru": "Лорд Тоттенхэм открыл глаза и сказал: «Собака тебя знает!» Я повернулся и хотел быстро уйти, но лорд Тоттенхэм поймал Ноэля и сказал: «Нет, ты не знаешь»."
+        },
+        {
+          "en": "What’s happening here?’ Alice loves Noel more than anyone, and when she saw him in Lord Tottenham’s hands, she ran out from behind the tree.",
+          "ru": "Что здесь происходит?» Алиса любит Ноэля больше всех, и когда она увидела его в руках лорда Тоттенхэма, она выбежала из-за дерева."
         },
         {
           "en": "‘So there are more of you?’ Lord Tottenham said.",
-          "ru": "«Так значит, вас больше?» — сказал Лорд Тоттенхэм."
+          "ru": "— Так вас еще? — спросил лорд Тоттенхэм."
         },
         {
           "en": "Then H.O. came out too.",
-          "ru": "Тогда вышел и Х.О."
+          "ru": "Затем Х.О. тоже вышел."
         },
         {
           "en": "‘Is that all?’ asked Lord Tottenham.",
-          "ru": "«Это все?» — спросил Лорд Тоттенхэм."
+          "ru": "— И это все? — спросил лорд Тоттенхэм."
         },
         {
-          "en": "“Yes,” H.O. said. ‘There are only five of us today.’",
-          "ru": "«Да», — сказал Х.О. «Сегодня нас только пять»."
+          "en": "“Yes,” H.O. said.",
+          "ru": "«Да», Х.О. сказал."
         },
         {
-          "en": "Lord Tottenham turned and began to walk away.",
-          "ru": "Лорд Тоттенхэм повернулся и начал уходить."
+          "en": "‘There are only five of us today.’ Lord Tottenham turned and began to walk away.",
+          "ru": "— Нас сегодня только пятеро. Лорд Тоттенхэм повернулся и пошел прочь."
         },
         {
           "en": "“Where are you going?’ I asked.",
-          "ru": "«Куда вы идете?» — спросил я."
+          "ru": "«Куда ты идешь?» — спросил я."
         },
         {
           "en": "“To the police!” he said.",
-          "ru": "«В полицию!» — сказал он."
+          "ru": "«В полицию!» - сказал он."
         },
         {
           "en": "‘Oh, but don’t take Noel,” said Dicky.",
-          "ru": "«О, но не берите Ноэля», — сказал Дикки."
+          "ru": "— О, но не бери Ноэля, — сказал Дикки."
         },
         {
-          "en": "‘He’s not strong.’",
-          "ru": "«Он не сильный»."
+          "en": "‘He’s not strong.’ Lord Tottenham jumped up and down.",
+          "ru": "— Он не силен, — лорд Тоттенхэм подпрыгнул."
         },
         {
-          "en": "Lord Tottenham jumped up and down.",
-          "ru": "Лорд Тоттенхэм прыгал вверх и вниз."
+          "en": "‘Help!",
+          "ru": "'Помощь!"
         },
         {
-          "en": "‘Help! Help!’ he said.",
-          "ru": "«Помогите! Помогите!» — кричал он."
+          "en": "Help!’ he said.",
+          "ru": "Помогите! — сказал он."
         },
         {
-          "en": "Lord Tottenham looked at Noel. Noel’s face was all white.",
-          "ru": "Лорд Тоттенхэм посмотрел на Ноэля. Лицо Ноэля было белым как смерть."
+          "en": "Lord Tottenham looked at Noel.",
+          "ru": "Лорд Тоттенхэм посмотрел на Ноэля."
+        },
+        {
+          "en": "Noel’s face was all white.",
+          "ru": "Лицо Ноэля было белым."
         },
         {
           "en": "He stopped walking and we all sat down.",
-          "ru": "Он остановился и мы все сели."
+          "ru": "Он остановился, и мы все сели."
         },
         {
           "en": "“You're bad children,’ he said.",
           "ru": "«Вы плохие дети», — сказал он."
         },
         {
-          "en": "“You nearly took one pound from me.’",
-          "ru": "«Вы почти украли у меня одну фунту»."
+          "en": "“You nearly took one pound from me.’ “Yes,’ I said, ‘I know now that we were wrong.",
+          "ru": "«Ты почти забрал у меня один фунт». «Да, — сказал я, — теперь я знаю, что мы были неправы."
         },
         {
-          "en": "“Yes,’ I said, ‘I know now that we were wrong. I didn’t want your money.’",
-          "ru": "«Да», — сказал я, «я теперь понимаю, что мы были не правы. Я не хотел твоих денег»."
+          "en": "I didn’t want your money.’ “Why did you do it?’ asked Lord Tottenham.",
+          "ru": "Мне не нужны были ваши деньги. — Почему вы это сделали? — спросил лорд Тоттенхэм."
         },
         {
-          "en": "“Why did you do it?’ asked Lord Tottenham.",
-          "ru": "«Почему вы это сделали?» — спросил Лорд Тоттенхэм."
+          "en": "‘We wanted money for our family,” I said.",
+          "ru": "«Нам нужны были деньги для нашей семьи», — сказал я."
         },
         {
-          "en": "‘We wanted money for our family,” I said. ‘Our father’s business went wrong and we want to help him.",
-          "ru": "«Мы хотели денег для нашей семьи», — сказал я. «Дело нашего отца пошло не так, и мы хотим ему помочь."
+          "en": "‘Our father’s business went wrong and we want to help him.",
+          "ru": "«Дела нашего отца пошли не так, и мы хотим ему помочь."
         },
         {
-          "en": "All the books say that when you save an old man from danger, he’ll want you to be his son, or he’ll give you money or start a business for you. But there was no danger here, so we used Pincher.’",
-          "ru": "Все книги говорят, что когда вы спасаете старика из опасности, он захочет, чтобы вы стали его сыном, или он даст вам деньги или начнет для вас бизнес. Но здесь не было опасности, поэтому мы использовали Пинчера»."
+          "en": "All the books say that when you save an old man from danger, he’ll want you to be his son, or he’ll give you money or start a business for you.",
+          "ru": "Во всех книгах говорится, что когда ты спасаешь старика от опасности, он захочет, чтобы ты стал его сыном, или даст тебе денег, или откроет для тебя бизнес."
         },
         {
-          "en": "‘But some people are weak and are afraid of dogs,” said Lord Tottenham.",
-          "ru": "«Но некоторые люди слабы и боятся собак», — сказал Лорд Тоттенхэм."
+          "en": "But there was no danger here, so we used Pincher.’ ‘But some people are weak and are afraid of dogs,” said Lord Tottenham.",
+          "ru": "Но здесь не было никакой опасности, поэтому мы использовали Пинчера. — Но некоторые люди слабы и боятся собак, — сказал лорд Тоттенхэм."
         },
         {
-          "en": "“You can kill people.’ We all started to cry. ‘I can see that you're all sorry,” he said. ‘Perhaps this will be a lesson to you. We’ll say no more about it. I'm an old man now, but I was young before.’ Then Alice moved close to him and put her hand on his arm. ‘I think you’re very good,” she said. ‘“We’re very, very sorry. When children do things in books, it’s always OK. It isn’t the same for us. And I know Oswald didn’t want to take the money.I thought it was bad, and he did too.’ Lord Tottenham stood up and said, ‘Always remember: never do wrong!’ “We’ll remember,” we said. Then he took off his hat to us,and we took off ours, and he went away, and we went home. Dora said, ‘I told you!’ We didn’t go to the park for a week after that, but then we went and waited for Lord Tottenham. When he came, Alice said, ‘Please, Lord Tottenham, here are some things for you. And Noel gave him a poem, H.O. and I gave him our best knife, Alice gave him some flowers, and Dicky gave him a book. Lord Tottenham liked the things. ‘Thank you very much,” he said. Now, when we meet him in the park, he takes off his hat to us ‘I think it’s a cat,’ I said. “ Let’s go down and see.’ and smiles, so I think we are friends. The girls were happy at the idea that it was a cat, but they did not want to go down and see. But Dicky said, ‘I’ll come with you.’ H.O.said, ‘Is it a cat?’",
-          "ru": "“Ты можешь убить людей.” Мы все заплакали. “Я вижу, что вы все сожалеете,” - сказал он. “Возможно, это будет уроком для вас. Мы больше об этом не будем говорить. Я теперь старый, но раньше был молодым.” Затем Алиса подошла к нему и положила руку на его руку. “Я думаю, что ты очень хорош,” - сказала она. “Мы очень, очень сожалеем. Когда дети делают вещи в книгах, это всегда нормально. Для нас это не так. И я знаю, что Освальд не хотел брать деньги. Я думала, что это плохо, и он тоже.” Лорд Тоттенхэм встал и сказал: “Всегда помните: никогда не делайте плохого!” “Мы будем помнить,” - сказали мы. Затем он снял шляпу перед нами, мы сняли свои, и он ушел, а мы пошли домой. Дора сказала: “Я же говорила!” Мы не ходили в парк неделю, а потом пошли и ждали лорда Тоттенхэма. Когда он пришел, Алиса сказала: “Пожалуйста, лорд Тоттенхэм, вот вам кое-что. И Ноэль подарил ему стихотворение, а я с Х.О. подарили ему наш лучший нож, Алиса подарила ему цветы, а Дикки подарил ему книгу. Лорд Тоттенхэм понравился подарок. “Спасибо вам очень,” - сказал он. Теперь, когда мы встречаем его в парке, он снимает шляпу перед нами “Я думаю, это кошка,” - сказал я. “Давай спустимся и посмотрим.” и улыбается, так что я думаю, мы друзья. Девочки были рады идее, что это кошка, но они не хотели спускаться и смотреть. Но Дикки сказал: “Я пойду с тобой.” Х.О. сказал: “Это кошка?”"
+          "en": "“You can kill people.’ We all started to cry.",
+          "ru": "«Вы можете убивать людей». Мы все начали плакать."
+        },
+        {
+          "en": "‘I can see that you're all sorry,” he said.",
+          "ru": "«Я вижу, что вы все сожалеете», — сказал он."
+        },
+        {
+          "en": "‘Perhaps this will be a lesson to you.",
+          "ru": "— Возможно, это будет для тебя уроком."
+        },
+        {
+          "en": "We’ll say no more about it.",
+          "ru": "Больше об этом не скажем."
+        },
+        {
+          "en": "I'm an old man now, but I was young before.’ Then Alice moved close to him and put her hand on his arm.",
+          "ru": "Сейчас я старик, но раньше я был молод». Затем Алиса подошла к нему и положила руку ему на плечо."
+        },
+        {
+          "en": "‘I think you’re very good,” she said.",
+          "ru": "«Я думаю, ты очень хорош», — сказала она."
+        },
+        {
+          "en": "‘“We’re very, very sorry.",
+          "ru": "«Нам очень, очень жаль."
+        },
+        {
+          "en": "When children do things in books, it’s always OK.",
+          "ru": "Когда дети делают что-то из книг, это всегда нормально."
+        },
+        {
+          "en": "It isn’t the same for us.",
+          "ru": "Для нас это не то же самое."
+        },
+        {
+          "en": "And I know Oswald didn’t want to take the money.I thought it was bad, and he did too.’ Lord Tottenham stood up and said, ‘Always remember: never do wrong!’ “We’ll remember,” we said.",
+          "ru": "И я знаю, что Освальд не хотел брать деньги. Я думал, что это плохо, и он тоже». Лорд Тоттенхэм встал и сказал: «Всегда помните: никогда не поступайте неправильно!» «Мы будем помнить», — сказали мы."
+        },
+        {
+          "en": "Then he took off his hat to us,and we took off ours, and he went away, and we went home.",
+          "ru": "Потом он снял перед нами шапку, и мы сняли свою, и он ушел, а мы пошли домой."
+        },
+        {
+          "en": "Dora said, ‘I told you!’ We didn’t go to the park for a week after that, but then we went and waited for Lord Tottenham.",
+          "ru": "Дора сказала: «Я же тебе говорила!» После этого мы неделю не ходили в парк, а потом пошли и стали ждать лорда Тоттенхэма."
+        },
+        {
+          "en": "When he came, Alice said, ‘Please, Lord Tottenham, here are some things for you.",
+          "ru": "Когда он пришел, Алиса сказала: «Пожалуйста, лорд Тоттенхэм, вот вам кое-что»."
+        },
+        {
+          "en": "And Noel gave him a poem, H.O. and I gave him our best knife, Alice gave him some flowers, and Dicky gave him a book.",
+          "ru": "И Ноэль подарил ему стихотворение Х.О. и я подарил ему наш лучший нож, Алиса подарила ему цветы, а Дикки подарил ему книгу."
+        },
+        {
+          "en": "Lord Tottenham liked the things.",
+          "ru": "Лорду Тоттенхэму все понравилось."
+        },
+        {
+          "en": "‘Thank you very much,” he said.",
+          "ru": "«Большое вам спасибо», — сказал он."
+        },
+        {
+          "en": "Now, when we meet him in the park, he takes off his hat to us ‘I think it’s a cat,’ I said.",
+          "ru": "Теперь, когда мы встречаем его в парке, он снимает перед нами шляпу. «Я думаю, это кот», — сказал я."
+        },
+        {
+          "en": "“ Let’s go down and see.’ and smiles, so I think we are friends.",
+          "ru": "«Давай спустимся и посмотрим», и улыбается, так что я думаю, что мы друзья."
+        },
+        {
+          "en": "The girls were happy at the idea that it was a cat, but they did not want to go down and see.",
+          "ru": "Девочки обрадовались мысли, что это кот, но спускаться и смотреть им не хотелось."
+        },
+        {
+          "en": "But Dicky said, ‘I’ll come with you.’ H.O.said, ‘Is it a cat?’",
+          "ru": "Но Дикки сказал: «Я пойду с тобой». Х. О. сказал: «Это кот?»"
         }
       ]
     },
@@ -805,48 +1249,84 @@
       "title": "Chapter 7 The Night of the Robbers",
       "sentences": [
         {
-          "en": "One Saturday we were all up in Noel’s bedroom in the evening, after dinner. It was cold outside, and there was a warm fire in the room.  ‘Listen,’ I said. ‘I heard the front door.’  ‘Do you think it is a cat?’ Dicky asked. ‘No,’ I said. I was afraid, but I went slowly down with Dicky. Alice and H.O. followed us. We saw light under the door to Father’s room. I was happy. ‘Robbers only like the dark,” I thought. “This isn’t a robber.’ But I wanted the others to think there was a robber, so with the gun in my hand I said, ‘Come on, Dicky!  And there was a robber!",
-          "ru": "Однажды вечером, после ужина, мы все были в спальне Ноэля. На улице было холодно, а в комнате горел тёплый огонь. — Слушай, — сказал я. — Я услышал, как открылась входная дверь. — Думаешь, это кошка? — спросил Дикки. — Нет, — сказал я. Я был напуган, но медленно спустился вниз вместе с Дикки. Алиса и Х.О. последовали за нами. Мы увидели свет под дверью в комнату отца. Я был счастлив. «Разбойники любят только темноту, — подумал я. — Это не разбойник». Но я хотел, чтобы другие думали, что там разбойник, поэтому, держа в руке пистолет, сказал: «Давай, Дикки! И там был разбойник!"
+          "en": "One Saturday we were all up in Noel’s bedroom in the evening, after dinner.",
+          "ru": "Однажды в субботу вечером, после ужина, мы все собрались в спальне Ноэля."
+        },
+        {
+          "en": "It was cold outside, and there was a warm fire in the room.",
+          "ru": "На улице было холодно, а в комнате горел теплый огонь."
+        },
+        {
+          "en": "‘Listen,’ I said.",
+          "ru": "— Слушай, — сказал я."
+        },
+        {
+          "en": "‘I heard the front door.’ ‘Do you think it is a cat?’ Dicky asked.",
+          "ru": "— Я слышал входную дверь. — Думаешь, это кот? — спросил Дикки."
+        },
+        {
+          "en": "‘No,’ I said.",
+          "ru": "«Нет», — сказал я."
+        },
+        {
+          "en": "I was afraid, but I went slowly down with Dicky.",
+          "ru": "Я боялся, но медленно спускался вместе с Дикки."
+        },
+        {
+          "en": "Alice and H.O. followed us.",
+          "ru": "Алиса и Х.О. последовал за нами."
+        },
+        {
+          "en": "We saw light under the door to Father’s room.",
+          "ru": "Мы увидели свет под дверью в комнату отца."
+        },
+        {
+          "en": "I was happy.",
+          "ru": "Я был счастлив."
+        },
+        {
+          "en": "‘Robbers only like the dark,” I thought.",
+          "ru": "«Грабители любят только темноту», — подумал я."
+        },
+        {
+          "en": "“This isn’t a robber.’ But I wanted the others to think there was a robber, so with the gun in my hand I said, ‘Come on, Dicky!",
+          "ru": "«Это не грабитель». Но я хотел, чтобы остальные подумали, что грабитель был, поэтому с пистолетом в руке я сказал: «Давай, Дикки!»"
+        },
+        {
+          "en": "And there was a robber!",
+          "ru": "И был грабитель!"
         },
         {
           "en": "There was no mistake.",
-          "ru": "Не было ошибки."
+          "ru": "Ошибки не было."
         },
         {
           "en": "He stood near the door of the cupboard, and the cupboard was open.",
-          "ru": "Он стоял у двери шкафа, и шкаф был открыт."
+          "ru": "Он стоял возле двери шкафа, а шкаф был открыт."
         },
         {
           "en": "There was nothing expensive in the cupboard, but a robber doesn’t know these things.",
-          "ru": "В шкафу не было ничего ценного, но вор не знает этих вещей."
+          "ru": "В шкафу не было ничего дорогого, но грабитель этих вещей не знает."
         },
         {
           "en": "‘Perhaps there’s a robber in the house now,’ said Alice.",
-          "ru": "«Может быть, сейчас в доме вор», - сказала Алиса."
+          "ru": "«Возможно, в доме сейчас грабитель», — сказала Алиса."
         },
         {
-          "en": "“What will you do to him?’",
-          "ru": "«Что ты с ним сделаешь?»"
-        },
-        {
-          "en": "The robber put his hands up.",
-          "ru": "Вор поднял руки."
+          "en": "“What will you do to him?’ The robber put his hands up.",
+          "ru": "«Что ты с ним сделаешь?» Грабитель поднял руки вверх."
         },
         {
           "en": "‘Don’t use your gun,” he said.",
-          "ru": "«Не стреляй», - сказал он."
+          "ru": "«Не пользуйтесь пистолетом», — сказал он."
         },
         {
-          "en": "‘How many of you are there?’",
-          "ru": "«Сколько вас здесь?»"
-        },
-        {
-          "en": "Before Noel stopped talking, we all heard a noise.",
-          "ru": "Прежде чем Ноэль закончил говорить, мы все услышали шум."
+          "en": "‘How many of you are there?’ Before Noel stopped talking, we all heard a noise.",
+          "ru": "— Сколько вас? Прежде чем Ноэль замолчал, мы все услышали шум."
         },
         {
           "en": "We did not think it; there was a noise.",
-          "ru": "Мы не подумали об этом; был шум."
+          "ru": "Мы так не думали; был шум."
         },
         {
           "en": "Someone moved a chair in the house.",
@@ -854,11 +1334,11 @@
         },
         {
           "en": "But there was nobody in the house, only us!",
-          "ru": "Но в доме никого не было, кроме нас!"
+          "ru": "Но в доме никого не было, только мы!"
         },
         {
           "en": "The robber wore a good jacket and trousers.",
-          "ru": "Вор носил хороший пиджак и брюки."
+          "ru": "Грабитель был одет в хорошую куртку и брюки."
         },
         {
           "en": "He had a thin face and blue eyes.",
@@ -866,167 +1346,155 @@
         },
         {
           "en": "He was clean, and as old as our father.",
-          "ru": "Он был чист и был так же стар, как наш отец."
+          "ru": "Он был чистым и таким же старым, как наш отец."
         },
         {
           "en": "H.O.and Alice and Dora looked at Dicky and me.",
-          "ru": "H.O. и Алиса и Дора смотрели на Дики и меня."
+          "ru": "Х.О., Элис и Дора посмотрели на нас с Дикки."
         },
         {
           "en": "Everyone was quite white.",
-          "ru": "Все были очень бледными."
+          "ru": "Все были совершенно белыми."
         },
         {
           "en": "‘What are you going to do?’ Dora asked quietly.",
-          "ru": "«Что вы собираетесь делать?» - тихо спросила Дора."
+          "ru": "— Что ты собираешься делать? — тихо спросила Дора."
         },
         {
           "en": "‘Now I'm your prisoner,” he said.",
-          "ru": "«Теперь я ваш пленник», - сказал он."
+          "ru": "«Теперь я твой пленник», — сказал он."
         },
         {
-          "en": "‘What are you going to do with me? Will you take me to the police?’",
-          "ru": "«Что вы собираетесь со мной делать? Вы доверите меня полиции?»"
+          "en": "‘What are you going to do with me?",
+          "ru": "«Что ты собираешься со мной делать?"
         },
         {
-          "en": "“What are we going to do?”",
-          "ru": "«Что мы будем делать?»"
+          "en": "Will you take me to the police?’ “What are we going to do?”",
+          "ru": "Вы отвезете меня в полицию? — Что будем делать?"
         },
         {
           "en": "Where’s Father?’ Dora said.",
-          "ru": "— Где отец? — спросила Дора."
+          "ru": "Где отец? — спросила Дора."
         },
         {
           "en": "Alice and the others were in the room too by now.",
-          "ru": "Алиса и другие тоже вошли в комнату."
+          "ru": "Алиса и остальные тоже были в комнате."
         },
         {
           "en": "They looked at the robber with open mouths.",
-          "ru": "Они смотрели на вора с широко раскрытыми ртами."
+          "ru": "Они смотрели на грабителя с открытыми ртами."
         },
         {
           "en": "‘Perhaps we can open the window and call the police,” Alice said.",
-          "ru": "— Может быть, мы откроем окно и позвоним в полицию, — сказала Алиса."
+          "ru": "«Возможно, мы сможем открыть окно и вызвать полицию», — сказала Алиса."
         },
         {
           "en": "‘Will you try to run away?’ Alice asked.",
-          "ru": "— Ты попытаешься убежать? — спросила Алиса."
+          "ru": "— Ты попытаешься сбежать? — спросила Алиса."
         },
         {
           "en": "‘No,’ said the robber.",
-          "ru": "— Нет, — сказал вор."
+          "ru": "«Нет», — сказал грабитель."
         },
         {
           "en": "‘Then we won’t call the police,” she said.",
-          "ru": "— Тогда мы не позвоним в полицию, — сказала она."
+          "ru": "«Тогда мы не будем вызывать полицию», — сказала она."
         },
         {
-          "en": "“We’ll wait for our Father.’",
-          "ru": "— Мы будем ждать нашего отца."
-        },
-        {
-          "en": "The robber sat down in a chair.",
-          "ru": "Вор сел на стул."
+          "en": "“We’ll wait for our Father.’ The robber sat down in a chair.",
+          "ru": "«Мы подождем нашего Отца». Разбойник сел в кресло."
         },
         {
           "en": "‘I wasn’t always a robber,’ he said.",
-          "ru": "— Я не всегда был вором, — сказал он."
+          "ru": "«Я не всегда был грабителем», — сказал он."
         },
         {
           "en": "‘I had a better job before.",
-          "ru": "— У меня была лучшая работа раньше."
+          "ru": "«Раньше у меня была работа получше."
         },
         {
-          "en": "I don’t want to be a prisoner, but you're very clever so I'm sorry to be your prisoner. How did you know I was in the house?’",
-          "ru": "Я не хочу быть заключенным, но вы очень умны, поэтому мне жаль, что я ваш пленник. Как вы узнали, что я в доме?"
+          "en": "I don’t want to be a prisoner, but you're very clever so I'm sorry to be your prisoner.",
+          "ru": "Я не хочу быть пленником, но ты очень умный, поэтому мне жаль быть твоим пленником."
         },
         {
-          "en": "We told him, and then we talked for a long time.",
-          "ru": "Мы рассказали ему, и потом мы долго разговаривали."
+          "en": "How did you know I was in the house?’ We told him, and then we talked for a long time.",
+          "ru": "Откуда ты узнал, что я был в доме?» Мы рассказали ему и потом долго разговаривали."
         },
         {
           "en": "He told us about his years at sea, on ships.",
-          "ru": "Он рассказал нам о своих годах на море, на кораблях."
+          "ru": "Он рассказал нам о своих годах в море, на кораблях."
         },
         {
           "en": "It was very exciting.",
-          "ru": "Это было очень захватывающе."
+          "ru": "Это было очень интересно."
         },
         {
           "en": "‘It’s not always nice and exciting,” he said.",
-          "ru": "— Не всегда это приятно и захватывающе, — сказал он."
+          "ru": "«Это не всегда приятно и увлекательно», — сказал он."
         },
         {
-          "en": "“‘When the weather’s bad, it’s not good at sea. But usually it’s good. You see the world, you hear different languages and you meet many interesting people.’",
-          "ru": "— Когда погода плохая, на море нехорошо. Но обычно хорошо. Ты видишь мир, слышишь разные языки и встречаешь много интересных людей."
+          "en": "“‘When the weather’s bad, it’s not good at sea.",
+          "ru": "«Когда погода плохая, на море нехорошо."
         },
         {
-          "en": "‘But before you were at sea, what did you do?” asked Dora.",
-          "ru": "— А что ты делал до того, как пошел на море? — спросила Дора."
+          "en": "But usually it’s good.",
+          "ru": "Но обычно это хорошо."
         },
         {
-          "en": "‘Did you have a different job?’",
-          "ru": "— У тебя была другая работа?"
+          "en": "You see the world, you hear different languages and you meet many interesting people.’ ‘But before you were at sea, what did you do?” asked Dora.",
+          "ru": "Ты видишь мир, слышишь разные языки и встречаешь много интересных людей». «Но чем ты занимался до того, как оказался в море?» — спросила Дора."
         },
         {
-          "en": "‘No,” he said.",
-          "ru": "— Нет, — сказал он."
+          "en": "‘Did you have a different job?’ ‘No,” he said.",
+          "ru": "— У тебя была другая работа? — Нет, — сказал он."
         },
         {
-          "en": "‘I went to a good school — Eton.’",
-          "ru": "— Я учился в хорошей школе — Итон."
-        },
-        {
-          "en": "‘That was my father’s school,” H.O. began to say, but Dicky said, “We tried to be robbers too, but our only prisoner was Albert from the house next to us.’",
-          "ru": "— Это была школа моего отца, — начал говорить Х.О., но Дикки сказал: — Мы тоже пытались быть ворами, но нашим единственным пленником был Альберт из дома напротив."
-        },
-        {
-          "en": "Then suddenly our robber put up his hand and told us to be quiet.",
-          "ru": "Затем вдруг наш вор поднял руку и велел нам замолчать."
+          "en": "‘I went to a good school — Eton.’ ‘That was my father’s school,” H.O. began to say, but Dicky said, “We tried to be robbers too, but our only prisoner was Albert from the house next to us.’ Then suddenly our robber put up his hand and told us to be quiet.",
+          "ru": "«Я ходил в хорошую школу — Итон». «Это была школа моего отца», — Х.О. — начал было говорить, но Дикки сказал: «Мы тоже пытались быть грабителями, но нашим единственным пленником был Альберт из соседнего дома». И вдруг наш грабитель поднял руку и велел нам замолчать."
         },
         {
           "en": "“What’s that noise?” he said.",
-          "ru": "— Что это за шум? — сказал он."
+          "ru": "«Что это за шум?» - сказал он."
         },
         {
           "en": "We listened and we heard a noise from the kitchen.",
-          "ru": "Мы послушали и услышали шум из кухни."
+          "ru": "Мы прислушались и услышали шум из кухни."
         },
         {
           "en": "‘Someone is trying to open the window,” he said.",
-          "ru": "— Кто-то пытается открыть окно, — сказал он."
+          "ru": "«Кто-то пытается открыть окно», — сказал он."
         },
         {
           "en": "‘Give me that gun.’",
-          "ru": "— Дай мне эту ручку."
+          "ru": "«Дай мне этот пистолет»."
         },
         {
           "en": "There is a robber now, and no mistake about it.”",
-          "ru": "Сейчас есть грабитель, и в этом нет никаких сомнений."
+          "ru": "Теперь здесь грабитель, и в этом нет никакой ошибки."
         },
         {
           "en": "‘The gun is only for games,’ I said, when I gave it to him.",
-          "ru": "«Оружие только для игр», — сказал я, когда дал ему его."
+          "ru": "«Пистолет только для игр», — сказал я, отдавая его ему."
         },
         {
           "en": "Then we heard a different noise.",
-          "ru": "Потом мы услышали другой шум."
+          "ru": "Затем мы услышали другой шум."
         },
         {
           "en": "‘Now he’s opening the window and climbing inside,” said the robber quietly.",
-          "ru": "«Теперь он открывает окно и забирается внутрь», — тихо сказал грабитель."
+          "ru": "— Сейчас он откроет окно и залезет внутрь, — тихо сказал грабитель."
         },
         {
-          "en": "“You must stay here, children. I'll go down and catch the robber.’",
-          "ru": "«Вам нужно оставаться здесь, дети. Я спускаюсь и ловлю грабителя»."
+          "en": "“You must stay here, children.",
+          "ru": "«Вы должны остаться здесь, дети."
         },
         {
-          "en": "But Dicky and I wanted to go with him.",
-          "ru": "Но Дикки и я хотели пойти с ним."
+          "en": "I'll go down and catch the robber.’ But Dicky and I wanted to go with him.",
+          "ru": "Я спущусь и поймаю грабителя». Но мы с Дикки хотели пойти с ним."
         },
         {
           "en": "We waited outside the kitchen door, with the others behind us.",
-          "ru": "Мы ждали у двери кухни, остальные стояли за нами."
+          "ru": "Мы ждали за кухонной дверью, остальные следовали за нами."
         },
         {
           "en": "We were all very excited.",
@@ -1034,19 +1502,19 @@
         },
         {
           "en": "‘Do you think our robber is going to climb out of the window and run home?’ I asked Dicky.",
-          "ru": "«Думаете, наш грабитель вылезет из окна и убежит домой?» — спросила я Дикки."
+          "ru": "— Думаешь, наш грабитель вылезет из окна и побежит домой? — спросил я Дикки."
         },
         {
           "en": "‘No,’” said Dicky.",
           "ru": "«Нет», — сказал Дикки."
         },
         {
-          "en": "‘He’s friendly. I like him.’",
-          "ru": "«Он дружелюбный. Мне он нравится»."
+          "en": "‘He’s friendly.",
+          "ru": "«Он дружелюбный."
         },
         {
-          "en": "‘I do too,’ I said.",
-          "ru": "«И мне тоже», — сказала я."
+          "en": "I like him.’ ‘I do too,’ I said.",
+          "ru": "Он мне нравится. — Мне тоже, — сказал я."
         },
         {
           "en": "And we were right.",
@@ -1054,31 +1522,27 @@
         },
         {
           "en": "Our robber pushed the kitchen door open suddenly and ran in with the gun.",
-          "ru": "Наш грабитель внезапно открыл дверь кухни и ворвался внутрь с пистолетом."
+          "ru": "Наш грабитель внезапно толкнул кухонную дверь и вбежал с пистолетом."
         },
         {
           "en": "‘Stop!” he called.",
-          "ru": "«Стоять!» — крикнул он."
+          "ru": "«Стоп!» он позвонил."
         },
         {
-          "en": "‘Put up your hands!’",
-          "ru": "«Поднимите руки!»"
-        },
-        {
-          "en": "We looked round the door.",
-          "ru": "Мы оглянулись в сторону двери."
+          "en": "‘Put up your hands!’ We looked round the door.",
+          "ru": "«Поднимите руки!» Мы выглянули из-за двери."
         },
         {
           "en": "There was a man in the kitchen.",
-          "ru": "В кухне стоял мужчина."
+          "ru": "На кухне был мужчина."
         },
         {
           "en": "He was quite different from our robber.",
-          "ru": "Он был совсем не похож на нашего грабителя."
+          "ru": "Он совсем отличался от нашего грабителя."
         },
         {
           "en": "He had dark hair and a dirty face, and his coat and trousers had holes in them.",
-          "ru": "У него были темные волосы и грязное лицо, а на его куртке и брюках были дыры."
+          "ru": "У него были темные волосы и грязное лицо, а на его пальто и брюках были дырки."
         },
         {
           "en": "He was poor.",
@@ -1090,39 +1554,279 @@
         },
         {
           "en": "‘OK, OK, boss!” he said.",
-          "ru": "«Хорошо, хорошо, босс!» — сказал он."
+          "ru": "«Хорошо, хорошо, босс!» - сказал он."
         },
         {
-          "en": "‘Don’t use that gun! I'll be good.’",
-          "ru": "«Не стреляй! Я буду хорошим»."
+          "en": "‘Don’t use that gun!",
+          "ru": "«Не пользуйся этим пистолетом!»"
         },
         {
-          "en": "‘Oswald,’ our robber said to me, ‘we must call the police.’",
-          "ru": "«Oswald», — сказал наш грабитель мне, — «нам нужно вызвать полицию»."
+          "en": "I'll be good.’ ‘Oswald,’ our robber said to me, ‘we must call the police.’ ‘No,” said the poor robber, ‘don’t do that!",
+          "ru": "Я буду в порядке. — Освальд, — сказал мне наш грабитель, — мы должны вызвать полицию. — Нет, — сказал бедный грабитель, — не делай этого!"
         },
         {
-          "en": "‘No,” said the poor robber, ‘don’t do that! I don’t always rob houses, but I have no money and my children at home are very hungry.",
-          "ru": "«Нет», — сказал бедный грабитель, — «не делайте этого! Я не всегда граблю дома, но у меня нет денег, и мои дети дома очень голодные,"
+          "en": "I don’t always rob houses, but I have no money and my children at home are very hungry.",
+          "ru": "Я не всегда граблю дома, но у меня нет денег, а мои дети дома очень голодны."
         },
         {
-          "en": "I have two children, a boy and a girl. What can I do? I can’t find a job. But I'll stop being a robber. I'm not very good at it.’",
-          "ru": "У меня двое детей, мальчик и девочка. Что мне делать? Я не могу найти работу. Но я перестану быть грабителем. Я не очень хорош в этом»."
+          "en": "I have two children, a boy and a girl.",
+          "ru": "У меня двое детей, мальчик и девочка."
         },
         {
-          "en": "‘No, you’re not,” said our robber.",
-          "ru": "«Нет, ты не очень хорош», — сказал наш грабитель."
+          "en": "What can I do?",
+          "ru": "Что я могу сделать?"
         },
         {
-          "en": "“We heard a lot of noise.’ ‘Oh, don’t call the police,” said Alice. ‘He has a daughter at home. What will she do without her father, when he’s in prison?’ ‘No,’ said our robber, ‘he must go to prison.I don’t think he has a daughter at home.’ ‘Ask your father to be nice, little girl,” said the robber to Alice. ‘Then he won’t call the police.’ “You must never come back here again,’ said Alice. ‘I won’t,” said the man. ‘And you must not rob again,” said Alice. ‘I never will again,” he said. Then Alice said to our robber, ‘I think he’ll be good now. Don’t call the police, please.’ ‘No,” said our robber. ‘That’s wrong. We must wait for your father, and then he or I will call the police.’ ‘But you’re a robber too,” said H.O. ‘It isn’t right. Why will you call the police for him, when we didn’t call the police for you?’ ‘Ha! So you’re a robber too,” said the poor robber. He jumped at our robber and pushed the gun out of his hand. Then he ran over to the window and climbed out of it, before anybody could do anything. When he was outside, he turned and said to Alice, ‘I’ll give your love to my wife and children, little girl” Then he ran away into the night. Father says that Noel’s shoes make a noise on the floor. ‘Your uncle We closed the window and went back up to Father’s room.",
-          "ru": "— Мы слышали много шума. — Не звони в полицию, — сказала Алиса. — У него дома есть дочь. Что она будет делать без отца, когда он будет в тюрьме? — Нет, — сказал наш грабитель. — Его нужно посадить в тюрьму. Я не думаю, что у него дома есть дочь. — Попроси своего отца быть хорошим, маленькая девочка, — сказал грабитель Алисе. — Тогда он не будет звонить в полицию. — Ты больше никогда сюда не вернешься, — сказала Алиса. — Не буду, — сказал мужчина. — И ты больше не должен грабить, — сказала Алиса. — Я больше никогда не буду, — сказал он. Тогда Алиса сказала нашему грабителю: — Я думаю, что он теперь будет хорошим. Пожалуйста, не звони в полицию. — Нет, — сказал наш грабитель. — Это неправильно. Мы должны дождаться твоего отца, и тогда он или я позвоню в полицию. — Но ты тоже грабитель, — сказал Х.О. — Это неправильно. Зачем ты будешь звонить в полицию за него, когда мы не звонили в полицию за тобой? — Ха! Так ты тоже грабитель, — сказал бедный грабитель. Он бросился на нашего грабителя и вытолкнул пистолет из его руки. Затем он побежал к окну и вылез из него, прежде чем кто-либо мог что-либо сделать. Когда он был снаружи, он обернулся и сказал Алисе: — Я передать привет твоей семье, маленькая девочка. Затем он убежал в ночь. Отец говорит, что ботинки Ноэла шумят по полу. — Твой дядя... Мы закрыли окно и вернулись в комнату отца."
+          "en": "I can’t find a job.",
+          "ru": "Я не могу найти работу."
         },
         {
-          "en": "“This from India is coming to visit me tonight, children,” he said. ‘I want is a very interesting night,’ said our robber. you to be very quiet. He and I must talk about some business. So ‘Yes,” said Dicky. “We never had a more exciting time. we took Noel’s shoes off, but there were other noises in the house. Then we heard a noise. It was Father’s key in the front door. Eliza, our cook, makes a lot of noise in the kitchen. ‘There I was,’ ‘Quick! Hide!” said Alice. ‘“You’re a nice man. I don’t want Father she told us later. ‘I'm making dinner, and trying to be quick, and I to call the police. I don’t want you to go to prison!’ break two plates!’ But Father was in the house by now. “Where are you, Foulkes?’ ‘Listen to all that noise!’ the Indian Uncle said when he arrived. he called. ‘I’ve got the . . . Then he stopped when he saw us. “What are you doing, children?’ ‘Indians are dark. He’s brown from the sun, that’s all. He had a white moustache too. Then Father said, ‘Foulkes, were the children bad?’ I don’t think the dinner was very nice. Our cook is not very good. We sat on the floor near our bedrooms and watched. The prisoner of these children. They’re very good.",
-          "ru": "«Этот человек из Индии придёт к нам сегодня вечером, дети», - сказал он. ‘Я хочу, чтобы это была очень интересная ночь’, - сказал наш вор. ‘Вы должны быть очень тихими. Мне нужно поговорить с ним по некоторым делам. Так ‘Да’, - сказал Дикки. «Мы никогда не имели такого захватывающего времени. Мы сняли ботинки Ноэла, но в доме были другие звуки. Потом мы услышали шум. Это был ключ отца в передней двери. Эли, наша повар, очень шумная на кухне. ‘Вот я и был’, - сказала она нам позже. ‘Я готовлю ужин и стараюсь быть быстрой, и я разбил две тарелки!’ Но отец уже был в доме. «Где вы, Фолкс?» - спросил он. ‘Слушай, какой шум!’ - сказал индийский дядя, когда он приехал. он позвал. ‘У меня есть…’. Потом он остановился, когда увидел нас. «Что вы делаете, дети?» ‘Индусы темные. Он загорел на солнце, вот и все. У него была белая борода. Потом отец сказал: ‘Фолк, были ли дети плохими?’ Я не думаю, что ужин был очень хорошим. Наша повар не очень хороша. Мы сидели на полу у наших спален и смотрели.  Я не Фолкс. Я - вор. Я - заключенный этих детей. Они очень хорошие."
+          "en": "But I'll stop being a robber.",
+          "ru": "Но я перестану быть грабителем."
         },
         {
-          "en": "They tried to save Indian Uncle came out of Father’s room and got something from your house when you were out.’ his coat. It was a box of cigars. ‘That food wasn’t very good!” he Then we began to understand. “You're playing a game,” Dora said. said. We didn’t try to hear, but we did hear him, because he did not Then our robber said to us, ‘I'm not a robber. I'm an old friend of talk quietly. We heard him and Father from inside the room too. your father. I came after dinner, and your father went out to get a ‘It’s a good business,” Father said. ‘With a little more money, it letter for me from some people. My son is ill, and with this letter I will be a very good business.’ can go and see a good doctor. This doctor will help my son. I waited “You're wrong,” said the uncle. “What does the business want? in your father’s room. I wanted to get the letter from your father New men, not more money.’ when he came back.’ ‘It’s difficult for me to talk about it,” Father said sadly. ‘Let’s not talk about it again.’ After that they talked about other things, and we went to our playroom. Then he went and got some food from the kitchen, and we ate it there in his room with our fingers, which was most unusual.",
-          "ru": "Они пытались спасти. Индийский дядя вышел из комнаты отца и взял что-то из вашего дома, когда вы были вне дома.  Это была коробка сигар. «Еда была не очень вкусной!» - сказал он. Тогда мы начали понимать. «Ты играешь в игру», - сказала Дора. Мы не пытались слушать, но мы всё же услышали его, потому что он не говорил тихо. Мы услышали его и отца из комнаты. «Это хороший бизнес», - сказал отец. «С немного больше денег, это будет очень хороший бизнес». «Ты не прав», - сказал дядя. «Что хочет бизнес? Новых людей, а не больше денег». «Мне трудно об этом говорить», - грустно сказал отец. «Давай не будем об этом говорить». После этого они говорили о других вещах, и мы пошли в нашу игровую комнату. Затем он пошёл и взял еду из кухни, и мы съели её там в его комнате, руками, что было очень необычно."
+          "en": "I'm not very good at it.’ ‘No, you’re not,” said our robber.",
+          "ru": "У меня это не очень хорошо получается. — Нет, ты не умеешь, — сказал наш грабитель."
+        },
+        {
+          "en": "“We heard a lot of noise.’ ‘Oh, don’t call the police,” said Alice.",
+          "ru": "«Мы слышали много шума». «О, не звоните в полицию», — сказала Алиса."
+        },
+        {
+          "en": "‘He has a daughter at home.",
+          "ru": "«У него дома дочь."
+        },
+        {
+          "en": "What will she do without her father, when he’s in prison?’ ‘No,’ said our robber, ‘he must go to prison.I don’t think he has a daughter at home.’ ‘Ask your father to be nice, little girl,” said the robber to Alice.",
+          "ru": "Что она будет делать без отца, когда он будет в тюрьме? — Нет, — сказал наш грабитель, — он должен пойти в тюрьму. Я не думаю, что у него дома есть дочь. — Попроси отца быть хорошим, маленькая девочка, — сказал грабитель Алисе."
+        },
+        {
+          "en": "‘Then he won’t call the police.’ “You must never come back here again,’ said Alice.",
+          "ru": "— Тогда он не вызовет полицию. — Никогда больше сюда не возвращайся, — сказала Алиса."
+        },
+        {
+          "en": "‘I won’t,” said the man.",
+          "ru": "«Я не буду», — сказал мужчина."
+        },
+        {
+          "en": "‘And you must not rob again,” said Alice.",
+          "ru": "«И ты больше не должен грабить», — сказала Алиса."
+        },
+        {
+          "en": "‘I never will again,” he said.",
+          "ru": "«Я никогда больше не буду», — сказал он."
+        },
+        {
+          "en": "Then Alice said to our robber, ‘I think he’ll be good now.",
+          "ru": "Тогда Алиса сказала нашему грабителю: «Думаю, теперь с ним все будет хорошо»."
+        },
+        {
+          "en": "Don’t call the police, please.’ ‘No,” said our robber.",
+          "ru": "Не вызывайте полицию, пожалуйста. — Нет, — сказал наш грабитель."
+        },
+        {
+          "en": "‘That’s wrong.",
+          "ru": "«Это неправильно."
+        },
+        {
+          "en": "We must wait for your father, and then he or I will call the police.’ ‘But you’re a robber too,” said H.O.",
+          "ru": "Нам надо дождаться твоего отца, а потом он или я вызовем полицию. — Но ты тоже грабитель, — сказал Х.О."
+        },
+        {
+          "en": "‘It isn’t right.",
+          "ru": "«Это неправильно."
+        },
+        {
+          "en": "Why will you call the police for him, when we didn’t call the police for you?’ ‘Ha!",
+          "ru": "Почему вы вызываете полицию для него, если мы не вызывали полицию для вас? — Ха!"
+        },
+        {
+          "en": "So you’re a robber too,” said the poor robber.",
+          "ru": "Значит, ты тоже грабитель, — сказал бедный грабитель."
+        },
+        {
+          "en": "He jumped at our robber and pushed the gun out of his hand.",
+          "ru": "Он прыгнул на нашего грабителя и выбил у него пистолет из рук."
+        },
+        {
+          "en": "Then he ran over to the window and climbed out of it, before anybody could do anything.",
+          "ru": "Затем он подбежал к окну и вылез из него, прежде чем кто-либо успел что-либо сделать."
+        },
+        {
+          "en": "When he was outside, he turned and said to Alice, ‘I’ll give your love to my wife and children, little girl” Then he ran away into the night.",
+          "ru": "Выйдя на улицу, он повернулся и сказал Алисе: «Я подарю твою любовь моей жене и детям, маленькая девочка». Затем он убежал в ночь."
+        },
+        {
+          "en": "Father says that Noel’s shoes make a noise on the floor.",
+          "ru": "Отец говорит, что туфли Ноэля шумят по полу."
+        },
+        {
+          "en": "‘Your uncle We closed the window and went back up to Father’s room.",
+          "ru": "«Твой дядя. Мы закрыли окно и вернулись в комнату отца."
+        },
+        {
+          "en": "“This from India is coming to visit me tonight, children,” he said.",
+          "ru": "«Это из Индии приедет ко мне сегодня вечером, дети», — сказал он."
+        },
+        {
+          "en": "‘I want is a very interesting night,’ said our robber. you to be very quiet.",
+          "ru": "«Я хочу очень интересную ночь», — сказал наш грабитель. тебе следует вести себя очень тихо."
+        },
+        {
+          "en": "He and I must talk about some business.",
+          "ru": "Нам с ним нужно поговорить о каком-то деле."
+        },
+        {
+          "en": "So ‘Yes,” said Dicky.",
+          "ru": "Так что «да», — сказал Дикки."
+        },
+        {
+          "en": "“We never had a more exciting time. we took Noel’s shoes off, but there were other noises in the house.",
+          "ru": "«У нас никогда не было более захватывающего времени. мы сняли с Ноэля обувь, но в доме были и другие звуки."
+        },
+        {
+          "en": "Then we heard a noise.",
+          "ru": "Затем мы услышали шум."
+        },
+        {
+          "en": "It was Father’s key in the front door.",
+          "ru": "Это был ключ отца от входной двери."
+        },
+        {
+          "en": "Eliza, our cook, makes a lot of noise in the kitchen.",
+          "ru": "Элиза, наша кухарка, сильно шумит на кухне."
+        },
+        {
+          "en": "‘There I was,’ ‘Quick!",
+          "ru": "«Вот я и был», «Быстро!»"
+        },
+        {
+          "en": "Hide!” said Alice.",
+          "ru": "Скрывать!\" сказала Алиса."
+        },
+        {
+          "en": "‘“You’re a nice man.",
+          "ru": "«Ты хороший человек."
+        },
+        {
+          "en": "I don’t want Father she told us later.",
+          "ru": "«Я не хочу, отец», — сказала она нам позже."
+        },
+        {
+          "en": "‘I'm making dinner, and trying to be quick, and I to call the police.",
+          "ru": "«Я готовлю ужин, стараюсь поторопиться и звоню в полицию."
+        },
+        {
+          "en": "I don’t want you to go to prison!’ break two plates!’ But Father was in the house by now.",
+          "ru": "Я не хочу, чтобы ты попал в тюрьму! Разбей две тарелки!» Но отец уже был в доме."
+        },
+        {
+          "en": "“Where are you, Foulkes?’ ‘Listen to all that noise!’ the Indian Uncle said when he arrived. he called.",
+          "ru": "«Где ты, Фоулкс?» «Слушай весь этот шум!» — сказал дядя-индеец, когда пришел и позвонил."
+        },
+        {
+          "en": "‘I’ve got the . . .",
+          "ru": "«У меня есть. . ."
+        },
+        {
+          "en": "Then he stopped when he saw us.",
+          "ru": "Затем он остановился, увидев нас."
+        },
+        {
+          "en": "“What are you doing, children?’ ‘Indians are dark.",
+          "ru": "«Что вы делаете, дети?» «Индейцы темные."
+        },
+        {
+          "en": "He’s brown from the sun, that’s all.",
+          "ru": "Он загорел от солнца, вот и все."
+        },
+        {
+          "en": "He had a white moustache too.",
+          "ru": "У него тоже были белые усы."
+        },
+        {
+          "en": "Then Father said, ‘Foulkes, were the children bad?’ I don’t think the dinner was very nice.",
+          "ru": "Тогда отец спросил: «Фоулкс, а дети были плохими?» Я не думаю, что ужин был очень приятным."
+        },
+        {
+          "en": "Our cook is not very good.",
+          "ru": "Наш повар не очень хороший."
+        },
+        {
+          "en": "We sat on the floor near our bedrooms and watched.",
+          "ru": "Мы сидели на полу возле наших спален и смотрели."
+        },
+        {
+          "en": "The prisoner of these children.",
+          "ru": "Узник этих детей."
+        },
+        {
+          "en": "They’re very good.",
+          "ru": "Они очень хороши."
+        },
+        {
+          "en": "They tried to save Indian Uncle came out of Father’s room and got something from your house when you were out.’ his coat.",
+          "ru": "Они пытались спасти индейца. Дядя вышел из комнаты отца и взял что-то из твоего дома, пока тебя не было."
+        },
+        {
+          "en": "It was a box of cigars.",
+          "ru": "Это была коробка сигар."
+        },
+        {
+          "en": "‘That food wasn’t very good!” he Then we began to understand.",
+          "ru": "«Эта еда была не очень хорошей!» Тогда мы начали понимать."
+        },
+        {
+          "en": "“You're playing a game,” Dora said. said.",
+          "ru": "— Ты играешь в игру, — сказала Дора. сказал."
+        },
+        {
+          "en": "We didn’t try to hear, but we did hear him, because he did not Then our robber said to us, ‘I'm not a robber.",
+          "ru": "Мы не пытались услышать, но мы услышали его, потому что он не слышал. Тогда наш разбойник сказал нам: «Я не грабитель»."
+        },
+        {
+          "en": "I'm an old friend of talk quietly.",
+          "ru": "Я старый друг, поговорим тихо."
+        },
+        {
+          "en": "We heard him and Father from inside the room too. your father.",
+          "ru": "Мы тоже слышали его и отца из комнаты. твой отец."
+        },
+        {
+          "en": "I came after dinner, and your father went out to get a ‘It’s a good business,” Father said.",
+          "ru": "Я пришел после ужина, и твой отец пошел узнать: «Это хороший бизнес», — сказал отец."
+        },
+        {
+          "en": "‘With a little more money, it letter for me from some people.",
+          "ru": "«Еще немного денег, и это письмо для меня от каких-то людей."
+        },
+        {
+          "en": "My son is ill, and with this letter I will be a very good business.’ can go and see a good doctor.",
+          "ru": "Мой сын болен, и с этим письмом я буду иметь очень хорошее дело». можете пойти к хорошему врачу."
+        },
+        {
+          "en": "This doctor will help my son.",
+          "ru": "Этот врач поможет моему сыну."
+        },
+        {
+          "en": "I waited “You're wrong,” said the uncle.",
+          "ru": "Я ждал. — Ты ошибаешься, — сказал дядя."
+        },
+        {
+          "en": "“What does the business want? in your father’s room.",
+          "ru": "«Чего хочет бизнес? в комнате твоего отца."
+        },
+        {
+          "en": "I wanted to get the letter from your father New men, not more money.’ when he came back.’ ‘It’s difficult for me to talk about it,” Father said sadly.",
+          "ru": "Я хотел получить письмо от твоего отца. Новые люди, а не больше денег». Когда он вернется. — Мне трудно об этом говорить, — грустно сказал отец."
+        },
+        {
+          "en": "‘Let’s not talk about it again.’ After that they talked about other things, and we went to our playroom.",
+          "ru": "«Давай больше не будем об этом говорить». После этого они поговорили о других вещах, и мы пошли в нашу игровую комнату."
+        },
+        {
+          "en": "Then he went and got some food from the kitchen, and we ate it there in his room with our fingers, which was most unusual.",
+          "ru": "Затем он пошел и взял на кухне немного еды, и мы ели ее пальцами там, в его комнате, что было очень необычно."
         },
         {
           "en": "Father invited Uncle to dinner because he’s poor.",
@@ -1134,87 +1838,79 @@
         },
         {
           "en": "I was very happy.",
-          "ru": "Я был очень рад."
+          "ru": "Я был очень счастлив."
         },
         {
-          "en": "“When was Father last happy?” I thought.",
-          "ru": "“Когда отец в последний раз был счастлив?” - подумал я."
+          "en": "“When was Father last happy?”",
+          "ru": "«Когда отец в последний раз был счастлив?»"
+        },
+        {
+          "en": "I thought.",
+          "ru": "Я подумал."
         },
         {
           "en": "“When will he be happy again?”",
-          "ru": "“Когда он снова будет счастлив?”"
+          "ru": "«Когда он снова будет счастлив?»"
         },
         {
           "en": "Alice said, “Yes, so Father didn’t want us to come to dinner because the Indian Uncle is poor.",
-          "ru": "Алиса сказала: “Да, поэтому отец не хотел, чтобы мы пришли на ужин, потому что индийский дядя беден."
+          "ru": "Алиса сказала: «Да, поэтому отец не хотел, чтобы мы приходили на ужин, потому что дядя-индеец беден."
         },
         {
           "en": "He doesn’t like other people to know that he’s poor.",
-          "ru": "Он не хочет, чтобы другие люди знали, что он беден."
+          "ru": "Ему не нравится, когда другие люди знают, что он беден."
         },
         {
           "en": "‘I’m sorry that the dinner was bad,’ said Dora.",
-          "ru": "‘Мне жаль, что ужин был плохим,’ - сказала Дора."
+          "ru": "«Мне жаль, что ужин был плохим», — сказала Дора."
         },
         {
           "en": "“Yes,” I said.",
-          "ru": "“Да,” - сказал я."
+          "ru": "«Да», — сказал я."
         },
         {
           "en": "‘Perhaps the poor Indian doesn’t eat meat every day.",
-          "ru": "“Возможно, бедный индиец не ест мясо каждый день."
+          "ru": "«Возможно, бедный индеец не ест мясо каждый день."
         },
         {
-          "en": "Then he comes to our house for dinner and Eliza cooks the meat badly.’",
-          "ru": "Потом он приходит к нам на ужин, и Элис плохо готовит мясо.”"
-        },
-        {
-          "en": "‘Let’s ask the poor Indian to come to lunch with us tomorrow,’ Alice said.",
-          "ru": "“Давай попросим бедного индейца прийти с нами на обед завтра,” - сказала Алиса."
+          "en": "Then he comes to our house for dinner and Eliza cooks the meat badly.’ ‘Let’s ask the poor Indian to come to lunch with us tomorrow,’ Alice said.",
+          "ru": "Потом он приходит к нам домой на ужин, и Элиза плохо готовит мясо. — Давай пригласим бедного индейца завтра с нами пообедать, — сказала Алиса."
         },
         {
           "en": "‘That’s a good idea,” we all said.",
-          "ru": "“Это хорошая идея,” - сказали мы все."
+          "ru": "«Это хорошая идея», — сказали мы все."
         },
         {
           "en": "“You younger children must go to bed,” I said.",
-          "ru": "“Вам, младшим детям, нужно ложиться спать,” - сказал я."
+          "ru": "— Вам, младшим детям, пора идти спать, — сказал я."
         },
         {
           "en": "“We’ll wait and talk to the poor Indian.",
-          "ru": "“Мы подождем и поговорим с бедным индейцем."
+          "ru": "«Мы подождем и поговорим с бедным индейцем."
         },
         {
-          "en": "We'll tell you all about it tomorrow.’",
-          "ru": "Мы расскажем вам обо всем завтра.”"
-        },
-        {
-          "en": "I waited by the back door.",
-          "ru": "Я ждал у задней двери."
+          "en": "We'll tell you all about it tomorrow.’ I waited by the back door.",
+          "ru": "Завтра мы вам все расскажем. Я ждал у задней двери."
         },
         {
           "en": "Dicky waited up by our bedrooms.",
-          "ru": "Дикки ждал у наших спален."
+          "ru": "Дикки ждал у нашей спальни."
         },
         {
           "en": "“‘When the uncle is going to leave,’ I said, ‘you must make a noise.",
-          "ru": "“Когда дядя собирается уходить,” - сказал я, “вы должны сделать шум."
+          "ru": "«Когда дядя собирается уходить, — сказал я, — ты должен пошуметь."
         },
         {
           "en": "Then I'll go round the outside of the house.",
-          "ru": "Тогда я пройду вокруг дома."
+          "ru": "Потом я обойду дом снаружи."
         },
         {
-          "en": "I'll meet him by the front door and talk to him.’",
-          "ru": "Я встречусь с ним у передней двери и поговорю с ним.”"
-        },
-        {
-          "en": "So when the poor Indian left, I met him at the front of the house.",
-          "ru": "Так что когда бедный индиец ушел, я встретил его у входа в дом."
+          "en": "I'll meet him by the front door and talk to him.’ So when the poor Indian left, I met him at the front of the house.",
+          "ru": "Я встречу его у входной двери и поговорю с ним». Поэтому, когда бедный индеец ушел, я встретил его перед домом."
         },
         {
           "en": "‘Good evening, Uncle,’ I said.",
-          "ru": "“Добрый вечер, дядя,” - сказал я."
+          "ru": "— Добрый вечер, дядя, — сказал я."
         },
         {
           "en": "He looked at me.",
@@ -1226,75 +1922,67 @@
         },
         {
           "en": "‘Perhaps boys are not always nice to poor people,” I thought.",
-          "ru": "“Возможно, мальчики не всегда добры к бедным людям,” - подумал я."
+          "ru": "«Наверное, мальчики не всегда хорошо относятся к бедным людям», — подумал я."
         },
         {
           "en": "‘Good evening, Uncle,’ I said again.",
-          "ru": "“Добрый вечер, дядя,” - сказал я снова."
+          "ru": "— Добрый вечер, дядя, — повторил я."
         },
         {
           "en": "‘It’s late, young man,” he said.",
-          "ru": "“Поздно, молодой человек,” - сказал он."
+          "ru": "— Уже поздно, молодой человек, — сказал он."
         },
         {
-          "en": "“Why are you out of bed?”",
-          "ru": "“Почему ты не в постели?”"
+          "en": "“Why are you out of bed?’ ‘You had dinner with my father,” I said.",
+          "ru": "— Почему ты встал с постели? — Ты ужинал с моим отцом, — сказал я."
         },
         {
-          "en": "‘You had dinner with my father,” I said.",
-          "ru": "“Ты ужинал с моим отцом,” - сказал я."
-        },
-        {
-          "en": "‘I know the dinner wasn’t good, and I'm sorry, because you’re poor and you want a good dinner.”",
-          "ru": "“Я знаю, что ужин был плохим, и мне жаль, потому что ты бедный и хочешь хорошего ужина.”"
+          "en": "‘I know the dinner wasn’t good, and I'm sorry, because you’re poor and you want a good dinner.",
+          "ru": "«Я знаю, что ужин был не очень хорош, и мне очень жаль, потому что ты беден и хочешь хорошо поужинать."
         },
         {
           "en": "Nobody will say anything.",
           "ru": "Никто ничего не скажет."
         },
         {
-          "en": "Then Alice said, ‘Do you want a play-lunch, Uncle?’",
-          "ru": "Тогда Алиса сказала: «Хочешь пообедать в игре, дядя?»"
+          "en": "Then Alice said, ‘Do you want a play-lunch, Uncle?’ And he said, ‘Play-lunch?",
+          "ru": "Тогда Алиса спросила: «Хочешь игровой обед, дядя?» И он сказал: «Игровой обед?»"
         },
         {
-          "en": "And he said, ‘Play-lunch? Yes, let’s have a play-lunch.’",
-          "ru": "А он ответил: «Поиграть в обед? Да, давай пообедаем в игру»."
-        },
-        {
-          "en": "We were happy.",
-          "ru": "Мы были счастливы."
+          "en": "Yes, let’s have a play-lunch.’ We were happy.",
+          "ru": "Да, давай поиграем». Мы были счастливы."
         },
         {
           "en": "‘It’s going to be OK,’ I thought.",
-          "ru": "«Всё будет хорошо», — подумал я."
+          "ru": "«Все будет хорошо», — подумал я."
         },
         {
           "en": "‘How do we play?’ the Uncle asked.",
-          "ru": "«Как мы играем?», — спросил дядя."
+          "ru": "«Как мы будем играть?» — спросил дядя."
         },
         {
           "en": "We showed him.",
-          "ru": "Мы показали ему."
+          "ru": "Мы ему показали."
         },
         {
           "en": "‘We’re fighters in Africa,” Alice said.",
-          "ru": "«Мы — бойцы в Африке», — сказала Алиса."
+          "ru": "«Мы бойцы в Африке», — сказала Алиса."
         },
         {
-          "en": "‘“The meat is an animal. We kill the animal and then we eat it.’",
-          "ru": "«Мясо — это животное. Мы убиваем животное, а потом едим его»."
+          "en": "‘“The meat is an animal.",
+          "ru": "«Мясо – это животное."
         },
         {
-          "en": "So we all killed the meat with our knives and things.",
-          "ru": "Так мы все убили мясо нашими ножами и прочими вещами."
+          "en": "We kill the animal and then we eat it.’ So we all killed the meat with our knives and things.",
+          "ru": "Мы убиваем животное, а затем едим его». Итак, мы все убили мясо ножами и прочими вещами."
         },
         {
           "en": "We cut the meat and cooked it some more on the fire.",
-          "ru": "Мы нарезали мясо и ещё немного приготовили его на огне."
+          "ru": "Мы нарезали мясо и еще немного приготовили его на огне."
         },
         {
           "en": "“This meat is very good,’ said the Indian Uncle.",
-          "ru": "«Это мясо очень вкусное», — сказал индийский дядя."
+          "ru": "«Это мясо очень хорошее», — сказал дядя-индеец."
         },
         {
           "en": "But his meat was a little black from the fire.",
@@ -1302,43 +1990,43 @@
         },
         {
           "en": "After the meat we had fruit.",
-          "ru": "После мяса мы ели фрукты."
+          "ru": "После мяса у нас были фрукты."
         },
         {
           "en": "“‘What do we do with this?” asked the uncle.",
-          "ru": "«Что мы с ними делаем?», — спросил дядя."
+          "ru": "«Что нам с этим делать?» — спросил дядя."
         },
         {
-          "en": "“We get it from the trees,” Noel said, ‘before we can eat it. The Indian Uncle climbed on to a chair and got the fruit from a tree.",
-          "ru": "«Мы берем их с деревьев», — сказал Ноэль, «перед тем, как их съесть». Индийский дядя забрался на стул и взял фрукты с дерева."
+          "en": "“We get it from the trees,” Noel said, ‘before we can eat it.",
+          "ru": "«Мы получаем его с деревьев, — сказал Ноэль, — прежде чем сможем его съесть."
+        },
+        {
+          "en": "The Indian Uncle climbed on to a chair and got the fruit from a tree.",
+          "ru": "Индийский дядя забрался на стул и взял плод с дерева."
         },
         {
           "en": "Then he robbed some more food from a ship.",
-          "ru": "Потом он украл ещё еды из корабля."
+          "ru": "Затем он украл еще немного еды с корабля."
         },
         {
-          "en": "After lunch, I asked him, ‘Was that good? Was it better than last night?’",
-          "ru": "После обеда я спросил его: «Было вкусно? Лучше, чем вчера?»"
+          "en": "After lunch, I asked him, ‘Was that good?",
+          "ru": "После обеда я спросил его: «Это было хорошо?»"
         },
         {
-          "en": "And the Indian Uncle said, ‘I never had a better lunch.’",
-          "ru": "А индийский дядя сказал: «Я никогда не ел лучшего обеда»."
-        },
-        {
-          "en": "He smoked a cigar and told us about all the animals in India.",
-          "ru": "Он закурил сигару и рассказал нам обо всех животных в Индии."
+          "en": "Was it better than last night?’ And the Indian Uncle said, ‘I never had a better lunch.’ He smoked a cigar and told us about all the animals in India.",
+          "ru": "Было ли лучше, чем вчера вечером?» И дядя-индеец сказал: «Я никогда не обедал лучше». Он выкурил сигару и рассказал нам обо всех животных в Индии."
         },
         {
           "en": "We liked him very much.",
-          "ru": "Нам очень понравился этот дядя."
+          "ru": "Нам он очень понравился."
         },
         {
           "en": "‘Now I must go,” he said.",
-          "ru": "«Теперь мне пора уходить», — сказал он."
+          "ru": "«Теперь мне пора идти», — сказал он."
         },
         {
           "en": "Alice kicked me under the table.",
-          "ru": "Алиса толкнула меня под стол."
+          "ru": "Алиса пнула меня под столом."
         },
         {
           "en": "I remembered.",
@@ -1346,23 +2034,39 @@
         },
         {
           "en": "“Whit,” I said.",
-          "ru": "«Что», — сказал я."
+          "ru": "— Уит, — сказал я."
         },
         {
-          "en": "“You're poor. We have a little money. Please, will you take this money? And I showed him a sixpence and a threepence.",
-          "ru": "«Ты бедный. У нас немного денег. Пожалуйста, возьми эти деньги?» И я показал ему шестипенс и трёхпенс."
+          "en": "“You're poor.",
+          "ru": "«Ты бедный."
+        },
+        {
+          "en": "We have a little money.",
+          "ru": "У нас есть немного денег."
+        },
+        {
+          "en": "Please, will you take this money?",
+          "ru": "Пожалуйста, вы возьмете эти деньги?"
+        },
+        {
+          "en": "And I showed him a sixpence and a threepence.",
+          "ru": "И я показал ему шестипенсовик и трехпенсовик."
         },
         {
           "en": "‘I'll take the threepence,” he said.",
-          "ru": "«Я возьму трёхпенс», — сказал он."
+          "ru": "«Я возьму три пенса», — сказал он."
         },
         {
-          "en": "“Where did you get the money for the lunch? Does your father give you money?’",
-          "ru": "«Где вы взяли деньги на обед? Отец вам их даёт?»"
+          "en": "“Where did you get the money for the lunch?",
+          "ru": "«Откуда ты взял деньги на обед?"
         },
         {
-          "en": "‘No,” we said. ‘Father doesn’t give us money now.’",
-          "ru": "«Нет», — сказали мы. «Отец нам сейчас не даёт денег.»"
+          "en": "Does your father give you money?’ ‘No,” we said.",
+          "ru": "Твой отец дает тебе деньги? — Нет, — сказали мы."
+        },
+        {
+          "en": "‘Father doesn’t give us money now.’",
+          "ru": "«Отец сейчас не дает нам денег»."
         },
         {
           "en": "We're treasure-seekers.",
@@ -1374,87 +2078,263 @@
         },
         {
           "en": "Father is poor, you see, so we try to help him.",
-          "ru": "Отец беден, понимаете, поэтому мы стараемся ему помочь."
+          "ru": "Видите ли, отец беден, поэтому мы стараемся ему помочь."
         },
         {
           "en": "We told the Indian Uncle about Mrs Leslie and Noel’s poems, and the treasure in the hole in the garden, and Lord Tottenham, and the princess.",
-          "ru": "Мы рассказали Индийскому дяде о миссис Лесли и стихах Ноэля, о сокровищах в яме в саду, о лорде Топтенхэме и принцессе."
+          "ru": "Мы рассказали индийскому дяде о стихах миссис Лесли и Ноэля, о сокровище в яме в саду, о лорде Тоттенхэме и принцессе."
         },
         {
           "en": "He asked a lot of questions.",
           "ru": "Он задал много вопросов."
         },
         {
-          "en": "When he went away he said, ‘Children, thank you very much. I had a very good time. Perhaps one day the poor Indian will ask all of you to dinner.’",
-          "ru": "Когда он ушел, он сказал: «Дети, спасибо вам очень. Мне очень понравилось. Возможно, однажды бедный индиец пригласит вас всех на ужин»."
+          "en": "When he went away he said, ‘Children, thank you very much.",
+          "ru": "Когда он ушел, он сказал: «Дети, спасибо вам большое."
         },
         {
-          "en": "‘Thank you,’ I said, ‘and you can buy cheap food for our dinner. We don’t always have expensive food.’",
-          "ru": "«Спасибо», - сказала я, - «и вы можете купить дешевую еду для нашего ужина. Мы не всегда едим дорогую еду»."
+          "en": "I had a very good time.",
+          "ru": "Я очень хорошо провел время."
         },
         {
-          "en": "I said this because he was poor.",
-          "ru": "Я сказала это, потому что он был беден."
+          "en": "Perhaps one day the poor Indian will ask all of you to dinner.’ ‘Thank you,’ I said, ‘and you can buy cheap food for our dinner.",
+          "ru": "Возможно, однажды бедный индеец пригласит вас всех на ужин». «Спасибо, — сказал я, — и вы сможете купить нам на ужин дешевую еду."
+        },
+        {
+          "en": "We don’t always have expensive food.’ I said this because he was poor.",
+          "ru": "У нас не всегда дорогая еда». Я сказал это, потому что он был беден."
         },
         {
           "en": "The next day a large coach drove down the road outside our house.",
-          "ru": "На следующий день большая карета проехала по дороге перед нашим домом."
+          "ru": "На следующий день по дороге возле нашего дома проехал большой автобус."
         },
         {
           "en": "‘Do you think it will stop here?’ I said.",
-          "ru": "«Думаете, она остановится у нас?» - спросила я."
+          "ru": "— Думаешь, здесь все закончится? — спросил я."
         },
         {
-          "en": "‘No, nobody stops here.’",
-          "ru": "«Нет, никто здесь не останавливается»."
-        },
-        {
-          "en": "But the coach did stop at our house!",
-          "ru": "Но карета остановилась у нашего дома!"
+          "en": "‘No, nobody stops here.’ But the coach did stop at our house!",
+          "ru": "«Нет, здесь никто не останавливается». Но карета все-таки остановилась у нашего дома!"
         },
         {
           "en": "There were a lot of boxes on top, and the driver started to get the boxes down and to bring them into the house.",
-          "ru": "На ней было много ящиков, и кучер начал выгружать их и заносить в дом."
+          "ru": "Наверху было много коробок, и водитель начал снимать коробки и заносить их в дом."
         },
         {
           "en": "Then somebody’s foot and leg began to come out of the coach.",
-          "ru": "Затем из кареты показалась нога и нога."
+          "ru": "Потом из кареты стала вылезать чья-то ступня и нога."
         },
         {
           "en": "‘It’s the poor Indian!” said Noel.",
-          "ru": "«Это бедный индиец!» - сказал Ноэль."
+          "ru": "«Это бедный индеец!» - сказал Ноэль."
         },
         {
           "en": "“Yes, it is!” said Dora.",
-          "ru": "«Да, это он!» - сказала Дора."
+          "ru": "«Да, это так!» - сказала Дора."
         },
         {
           "en": "Eliza opened the front door.",
-          "ru": "Элис открыла переднюю дверь."
+          "ru": "Элиза открыла входную дверь."
         },
         {
-          "en": "Then the poor Indian said to Father, ‘Dick, I had lunch with your children yesterday. They’re nice children. When I look at Dora, I remember your wife, Jane. And young Oswald . . .’",
-          "ru": "Затем бедный индиец сказал отцу: «Дик, я вчера обедал с вашими детьми. Они хорошие дети. Когда я смотрю на Дору, я вспоминаю вашу жену, Джейн. И молодой Освальд...»"
+          "en": "Then the poor Indian said to Father, ‘Dick, I had lunch with your children yesterday.",
+          "ru": "Тогда бедный индеец сказал отцу: «Дик, я вчера обедал с твоими детьми»."
         },
         {
-          "en": "But the coach did stop at our house! There were a lot of boxes on top.",
-          "ru": "Но карета остановилась у нашего дома! На ней было много ящиков."
+          "en": "They’re nice children.",
+          "ru": "Они хорошие дети."
+        },
+        {
+          "en": "When I look at Dora, I remember your wife, Jane.",
+          "ru": "Когда я смотрю на Дору, я вспоминаю твою жену Джейн."
+        },
+        {
+          "en": "And young Oswald . . .’ But the coach did stop at our house!",
+          "ru": "И молодой Освальд. . .’ Но карета все-таки остановилась у нашего дома!"
+        },
+        {
+          "en": "There were a lot of boxes on top.",
+          "ru": "Сверху было много коробок."
         },
         {
           "en": "Then he and Father went into Father’s room, and we couldn’t hear anything more.",
-          "ru": "Затем он и отец пошли в комнату отца, и мы больше ничего не слышали."
+          "ru": "Потом они с отцом вошли в комнату отца, и больше мы ничего не слышали."
         },
         {
           "en": "So we went down and looked at the boxes.",
-          "ru": "Поэтому мы спустились и посмотрели на ящики."
+          "ru": "Итак, мы спустились и осмотрели коробки."
         },
         {
-          "en": "There were big ones and small ones. ‘Perhaps the Indian Uncle is coming to stay with us,” said Dicky. When they came out of Father’s room, we asked him, ‘Are these boxes yours?’ ‘No,” he said, ‘they are for you. I told a — what can I say? —a friend about you, and he gave me a lot of things. Some of them are from India. You can have them all.’ We took the boxes up to our playroom. Father and the Indian Uncle came too. We opened all the boxes. There was a train for Dicky and me, a lot of books, games, pictures and fruit. Every box had beautiful things in it. Father looked at everything. The uncle said, ‘My . . .er. . .friend gave you these, Dick. And he gave Father a paper-knife and a box of cigars. So we found some treasure; these boxes were treasure. The Indian Uncle often visited us after that, and he always brought something from his friend. One day he said, ‘Do you remember that [ wanted you to have dinner with me? You can all come on Christmas Day. Will you come?’ “Yes,” we said. ‘Can we go, Father?’ “Yes,” he said. ‘I'm coming too.’ Father was always happy now. Perhaps Uncle’s friend gave him some money for his business, because we usually had a little money now. On Christmas Day we took two coaches to the Indian Uncle’s house. “Where does he live? Alice asked. ‘In one of these poor houses?’ We went past the poor houses and drove to a very big house near the park.",
-          "ru": "Были большие и маленькие. «Может быть, индийский дядя собирается жить с нами», — сказал Дики. Когда мы вышли из комнаты отца, мы спросили его: «Это ваши коробки?» «Нет, — сказал он, — они для вас. Я рассказал одному — что я могу сказать? — другу о вас, и он подарил мне много вещей. Некоторые из них из Индии. Вы можете взять все.» Мы подняли коробки в нашу игровую комнату. Отец и индийский дядя тоже пришли. Мы открыли все коробки. В одной была поездка для Дики и меня, много книг, игр, картинок и фруктов. В каждой коробке были красивые вещи. Отец посмотрел на все. Дядя сказал: «Мой... э... друг подарил вам это, Дик. И он подарил отцу нож для бумаги и коробку сигар. Так что мы нашли сокровище; эти коробки были сокровищем. Индийский дядя часто навещал нас после этого, и он всегда приносил что-нибудь от своего друга. Однажды он сказал: «Вы помните, что я хотел, чтобы вы поужинали со мной? Вы можете все прийти в Рождество. Придете ли вы?» «Да», — сказали мы. «Можем ли мы пойти, папа?» «Да», — сказал он. «Я тоже иду.» Отец всегда был счастлив. Возможно, друг дяди дал ему денег для его бизнеса, потому что теперь у нас обычно было немного денег. В Рождество мы поехали на двух экипажах в дом индийского дяди. «Где он живет? — спросила Алиса. «В одном из этих бедных домов?» Мы проехали мимо бедных домов и подъехали к очень большому дому возле парка."
+          "en": "There were big ones and small ones.",
+          "ru": "Были большие и маленькие."
         },
         {
-          "en": "The coaches stopped there. ‘Perhaps he works here,” I thought. But no — the house was his. He lived there. He was not a poor Indian; he was very rich. For Christmas he gave each of us a watch. After lunch, Uncle said, ‘Some friends are coming to visit us this afternoon. And in came Lord Tottenham, Mrs Leslie, Albert’s uncle — and Albert — and best of all Mr Foulkes, our robber, and his two children. Before you read Then Uncle looked at Father, and Father said, ‘You tell them.’  So Uncle stood up and said, ‘Children, this is important. Please listen. I'm going to live in this house. It’s very big — too big for me. I asked your father and he says that you can all come and live with me. Do you want to do that? I think it will be a happy home for all of us.’ So we all went and lived with our Indian Uncle. Father’s business is better now. Our friends Mrs Leslie and the robber often come to visit. ‘We were the treasure-seekers,” Noel said.",
-          "ru": "Поезда остановились там. «Может быть, он здесь работает», — подумал я. Но нет — дом был его. Он там жил. Он не был бедным индийцем; он был очень богат. На Рождество он подарил каждому из нас часы. После обеда дядя сказал: «Сегодня к нам придут гости». И вошли лорд Тоттенхэм, миссис Лесли, дядя Альберта — и Альберт — и, что лучше всего, мистер Фолкс, наш грабитель, и его двое детей. Затем дядя посмотрел на отца, и отец сказал: «Ты им расскажешь». Так дядя встал и сказал: «Дети, это важно. Пожалуйста, слушайте. Я собираюсь жить в этом доме. Он очень большой — слишком большой для меня. Я спросил вашего отца, и он говорит, что вы все можете приехать и жить со мной. Хотите ли вы этого? Я думаю, что это будет счастливый дом для всех нас». Так мы все переехали и стали жить с нашим индийским дядей. Дело отца стало лучше. Наши друзья миссис Лесли и грабитель часто навещают нас. «Мы были искателями сокровищ», — сказал Ноэль."
+          "en": "‘Perhaps the Indian Uncle is coming to stay with us,” said Dicky.",
+          "ru": "«Может быть, к нам приедет дядя-индеец», — сказал Дикки."
+        },
+        {
+          "en": "When they came out of Father’s room, we asked him, ‘Are these boxes yours?’ ‘No,” he said, ‘they are for you.",
+          "ru": "Когда они вышли из комнаты отца, мы спросили его: «Эти коробки твои?» «Нет, — сказал он, — они для тебя."
+        },
+        {
+          "en": "I told a — what can I say? —a friend about you, and he gave me a lot of things.",
+          "ru": "Я сказал — что я могу сказать? — друг о тебе, и он дал мне много вещей."
+        },
+        {
+          "en": "Some of them are from India.",
+          "ru": "Некоторые из них из Индии."
+        },
+        {
+          "en": "You can have them all.’ We took the boxes up to our playroom.",
+          "ru": "Вы можете получить их все». Мы отнесли коробки в нашу игровую комнату."
+        },
+        {
+          "en": "Father and the Indian Uncle came too.",
+          "ru": "Пришли и отец, и дядя-индеец."
+        },
+        {
+          "en": "We opened all the boxes.",
+          "ru": "Мы открыли все коробки."
+        },
+        {
+          "en": "There was a train for Dicky and me, a lot of books, games, pictures and fruit.",
+          "ru": "Для нас с Дикки был поезд, много книг, игр, картинок и фруктов."
+        },
+        {
+          "en": "Every box had beautiful things in it.",
+          "ru": "В каждой коробке были красивые вещи."
+        },
+        {
+          "en": "Father looked at everything.",
+          "ru": "Отец все рассмотрел."
+        },
+        {
+          "en": "The uncle said, ‘My . . .er. . .friend gave you these, Dick.",
+          "ru": "Дядя сказал: «Мой. . .э. . Друг дал тебе это, Дик."
+        },
+        {
+          "en": "And he gave Father a paper-knife and a box of cigars.",
+          "ru": "И он подарил отцу нож для бумаги и коробку сигар."
+        },
+        {
+          "en": "So we found some treasure; these boxes were treasure.",
+          "ru": "Итак, мы нашли сокровище; эти коробки были сокровищем."
+        },
+        {
+          "en": "The Indian Uncle often visited us after that, and he always brought something from his friend.",
+          "ru": "После этого к нам часто приходил дядя-индеец и всегда привозил что-нибудь от своего друга."
+        },
+        {
+          "en": "One day he said, ‘Do you remember that [ wanted you to have dinner with me?",
+          "ru": "Однажды он сказал: «Ты помнишь, что [хотел, чтобы ты поужинал со мной?»"
+        },
+        {
+          "en": "You can all come on Christmas Day.",
+          "ru": "Вы все можете прийти на Рождество."
+        },
+        {
+          "en": "Will you come?’ “Yes,” we said.",
+          "ru": "Вы приедете? — Да, — сказали мы."
+        },
+        {
+          "en": "‘Can we go, Father?’ “Yes,” he said.",
+          "ru": "— Мы можем пойти, отец? — Да, — сказал он."
+        },
+        {
+          "en": "‘I'm coming too.’ Father was always happy now.",
+          "ru": "— Я тоже приду. Отец теперь всегда был счастлив."
+        },
+        {
+          "en": "Perhaps Uncle’s friend gave him some money for his business, because we usually had a little money now.",
+          "ru": "Возможно, друг дяди дал ему немного денег на его бизнес, потому что у нас обычно теперь было немного денег."
+        },
+        {
+          "en": "On Christmas Day we took two coaches to the Indian Uncle’s house.",
+          "ru": "На Рождество мы на двух каретах поехали к дому индийского дяди."
+        },
+        {
+          "en": "“Where does he live?",
+          "ru": "«Где он живет?"
+        },
+        {
+          "en": "Alice asked.",
+          "ru": "— спросила Алиса."
+        },
+        {
+          "en": "‘In one of these poor houses?’ We went past the poor houses and drove to a very big house near the park.",
+          "ru": "«В одном из этих бедных домов?» Мы проехали мимо бедных домов и подъехали к очень большому дому возле парка."
+        },
+        {
+          "en": "The coaches stopped there.",
+          "ru": "Тренеры там остановились."
+        },
+        {
+          "en": "‘Perhaps he works here,” I thought.",
+          "ru": "«Наверное, он здесь работает», — подумал я."
+        },
+        {
+          "en": "But no — the house was his.",
+          "ru": "Но нет — дом принадлежал ему."
+        },
+        {
+          "en": "He lived there.",
+          "ru": "Он жил там."
+        },
+        {
+          "en": "He was not a poor Indian; he was very rich.",
+          "ru": "Он не был бедным индейцем; он был очень богат."
+        },
+        {
+          "en": "For Christmas he gave each of us a watch.",
+          "ru": "На Рождество он подарил каждому из нас часы."
+        },
+        {
+          "en": "After lunch, Uncle said, ‘Some friends are coming to visit us this afternoon.",
+          "ru": "После обеда дядя сказал: «Сегодня днем ​​к нам придут друзья."
+        },
+        {
+          "en": "And in came Lord Tottenham, Mrs Leslie, Albert’s uncle — and Albert — and best of all Mr Foulkes, our robber, and his two children.",
+          "ru": "И вошли лорд Тоттенхэм, миссис Лесли, дядя Альберта — и Альберт — и, что самое главное, мистер Фоулкс, наш грабитель, и двое его детей."
+        },
+        {
+          "en": "Before you read Then Uncle looked at Father, and Father said, ‘You tell them.’ So Uncle stood up and said, ‘Children, this is important.",
+          "ru": "Прежде чем вы прочитали, тогда дядя посмотрел на отца, и отец сказал: «Скажи им». Тогда дядя встал и сказал: «Дети, это важно."
+        },
+        {
+          "en": "Please listen.",
+          "ru": "Пожалуйста, послушайте."
+        },
+        {
+          "en": "I'm going to live in this house.",
+          "ru": "Я буду жить в этом доме."
+        },
+        {
+          "en": "It’s very big — too big for me.",
+          "ru": "Он очень большой — слишком большой для меня."
+        },
+        {
+          "en": "I asked your father and he says that you can all come and live with me.",
+          "ru": "Я спросил твоего отца, и он сказал, что вы все можете приехать и жить со мной."
+        },
+        {
+          "en": "Do you want to do that?",
+          "ru": "Вы хотите это сделать?"
+        },
+        {
+          "en": "I think it will be a happy home for all of us.’ So we all went and lived with our Indian Uncle.",
+          "ru": "Я думаю, что это будет счастливый дом для всех нас». Итак, мы все пошли и жили у нашего индийского дяди."
+        },
+        {
+          "en": "Father’s business is better now.",
+          "ru": "Дела отца теперь идут лучше."
+        },
+        {
+          "en": "Our friends Mrs Leslie and the robber often come to visit.",
+          "ru": "Наши друзья миссис Лесли и грабитель часто приходят в гости."
+        },
+        {
+          "en": "‘We were the treasure-seekers,” Noel said.",
+          "ru": "«Мы были искателями сокровищ», — сказал Ноэль."
         }
       ]
     }
@@ -1466,7 +2346,7 @@
       "gram": ""
     },
     "about": {
-      "tr": "около",
+      "tr": "о, около",
       "ipa": "/əˈbaʊt/",
       "gram": ""
     },
@@ -1626,7 +2506,7 @@
       "gram": ""
     },
     "back": {
-      "tr": "назад",
+      "tr": "назад, спина",
       "ipa": "/bæk/",
       "gram": ""
     },
@@ -1821,7 +2701,7 @@
       "gram": ""
     },
     "by": {
-      "tr": "рядом с",
+      "tr": "у, мимо, по",
       "ipa": "/baɪ/",
       "gram": ""
     },
@@ -2571,7 +3451,7 @@
       "gram": ""
     },
     "hard": {
-      "tr": "твёрдый",
+      "tr": "трудный, твёрдый",
       "ipa": "/hɑrd/",
       "gram": ""
     },
@@ -2911,7 +3791,7 @@
       "gram": ""
     },
     "late": {
-      "tr": "поздний",
+      "tr": "поздний, поздно",
       "ipa": "/leɪt/",
       "gram": ""
     },
@@ -2936,7 +3816,7 @@
       "gram": ""
     },
     "left": {
-      "tr": "ушел",
+      "tr": "левый, ушёл",
       "ipa": "/lɛft/",
       "gram": "от leave"
     },
@@ -2971,7 +3851,7 @@
       "gram": ""
     },
     "light": {
-      "tr": "свет",
+      "tr": "свет, лёгкий",
       "ipa": "/laɪt/",
       "gram": ""
     },
@@ -3321,7 +4201,7 @@
       "gram": ""
     },
     "noel’s": {
-      "tr": "noel’s",
+      "tr": "ноэля",
       "ipa": "",
       "gram": ""
     },
@@ -3361,7 +4241,7 @@
       "gram": ""
     },
     "off": {
-      "tr": "от",
+      "tr": "с, от, прочь",
       "ipa": "/ɔf/",
       "gram": ""
     },
@@ -3466,7 +4346,7 @@
       "gram": ""
     },
     "out": {
-      "tr": "внешний",
+      "tr": "наружу, из",
       "ipa": "/aʊt/",
       "gram": ""
     },
@@ -3476,7 +4356,7 @@
       "gram": ""
     },
     "over": {
-      "tr": "над",
+      "tr": "над, через",
       "ipa": "/ˈoʊvər/",
       "gram": ""
     },
@@ -3491,12 +4371,12 @@
       "gram": ""
     },
     "past": {
-      "tr": "прошлое",
+      "tr": "мимо, прошлый",
       "ipa": "/pæst/",
       "gram": ""
     },
     "pauline": {
-      "tr": "pauline",
+      "tr": "полина",
       "ipa": "/pɔˈlin/",
       "gram": ""
     },
@@ -3711,7 +4591,7 @@
       "gram": ""
     },
     "right": {
-      "tr": "правильный",
+      "tr": "правильный, правый",
       "ipa": "/raɪt/",
       "gram": ""
     },
@@ -3746,7 +4626,7 @@
       "gram": ""
     },
     "round": {
-      "tr": "круглый",
+      "tr": "вокруг, круглый",
       "ipa": "/raʊnd/",
       "gram": ""
     },
@@ -3941,7 +4821,7 @@
       "gram": ""
     },
     "sorry": {
-      "tr": "извините",
+      "tr": "извините, жаль",
       "ipa": "/ˈsɑri/",
       "gram": ""
     },
@@ -4246,7 +5126,7 @@
       "gram": ""
     },
     "tottenham": {
-      "tr": "tottenham",
+      "tr": "тоттенхэм",
       "ipa": "/ˈtɑtənˌhæm/",
       "gram": ""
     },
@@ -4446,7 +5326,7 @@
       "gram": ""
     },
     "watch": {
-      "tr": "часы",
+      "tr": "смотреть, часы",
       "ipa": "/wɔʧ/",
       "gram": ""
     },
