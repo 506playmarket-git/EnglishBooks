@@ -8,36 +8,176 @@
       "title": "Chapter 1",
       "sentences": [
         {
-          "en": "Hi, Steve! Listen, there’s a new girl in town! A new girl? Tell me more. She’s tall, with red hair and a nice smile, and... what?.. Yes, I think her name is Marietta ... Where can I find this girl? Come on, Joe: tell me. I’m your best friend. Who knows? Listen, I must go now. We’re going away for two or three days and my father’s waiting in the car. I hope she’s here when I come back! Steve’s father, Ned Reit, is editor of the weekly newspaper, the Cado Star. Ted Seymour is ill. He can’t work this week. Oh dear! And he’s your only reporter. Maybe you can find something interesting for this week’s newspaper. Maybe you can find something for me, Steve. What? Oh, yes, maybe.  Where can I get some good photographs? Something I can sell to a newspaper, maybe. I don’t like this. My jeans are all wet! I need some gas. Can I take some pictures? Yes, that’s OK! Maybe you can sell them to the Cado Star. What’s the Cado Star? It’s Cado’s weekly newspaper. There she is! What’s she doing? That’s interesting. That makes a good picture!",
-          "ru": "Привет, Стив! Слушай, в городе появилась новая девушка! Новая девушка? Расскажи мне больше. Она высокая, с рыжими волосами и милой улыбкой, и... что?.. Да, я думаю, ее зовут Мариетта... Где я могу найти эту девушку? Ну же, Джо: расскажи мне. Я твой лучший друг. Кто знает? Слушай, мне пора идти. Мы уезжаем на два или три дня, и мой отец ждет меня в машине. Надеюсь, она будет здесь, когда я вернусь! Отец Стива, Нед Райт, является редактором еженедельной газеты «Cado Star». Тед Сеймур болен. Он не может работать на этой неделе. Ой, как жаль! И он твой единственный репортер. Может быть, ты найдешь что-нибудь интересное для газеты на этой неделе. Может быть, ты найдешь что-нибудь для меня, Стив. Что? О, да, может быть. Где я могу найти хорошие фотографии? Что-нибудь, что я могу продать газете, может быть. Мне это не нравится. Мои джинсы все мокрые! Мне нужна бензина. Могу ли я сделать несколько снимков? Да, это нормально! Может быть, ты сможешь продать их «Cado Star». Что такое «Cado Star»? Это еженедельная газета «Cado». Вот она! Что она делает? Это интересно. Это хорошая фотография!"
+          "en": "Hi, Steve!",
+          "ru": "Привет, Стив!"
+        },
+        {
+          "en": "Listen, there’s a new girl in town!",
+          "ru": "Слушай, в городе новая девушка!"
+        },
+        {
+          "en": "A new girl?",
+          "ru": "Новая девушка?"
+        },
+        {
+          "en": "Tell me more.",
+          "ru": "Расскажи мне больше."
+        },
+        {
+          "en": "She’s tall, with red hair and a nice smile, and... what?..",
+          "ru": "Она высокая, с рыжими волосами и милой улыбкой, и... что?.."
+        },
+        {
+          "en": "Yes, I think her name is Marietta ...",
+          "ru": "Да, я думаю, ее зовут Мариетта..."
+        },
+        {
+          "en": "Where can I find this girl?",
+          "ru": "Где мне найти эту девушку?"
+        },
+        {
+          "en": "Come on, Joe: tell me.",
+          "ru": "Да ладно, Джо: скажи мне."
+        },
+        {
+          "en": "I’m your best friend.",
+          "ru": "Я твой лучший друг."
+        },
+        {
+          "en": "Who knows?",
+          "ru": "Кто знает?"
+        },
+        {
+          "en": "Listen, I must go now.",
+          "ru": "Слушай, мне пора идти."
+        },
+        {
+          "en": "We’re going away for two or three days and my father’s waiting in the car.",
+          "ru": "Мы уезжаем на два-три дня, а мой отец ждет в машине."
+        },
+        {
+          "en": "I hope she’s here when I come back!",
+          "ru": "Надеюсь, она будет здесь, когда я вернусь!"
+        },
+        {
+          "en": "Steve’s father, Ned Reit, is editor of the weekly newspaper, the Cado Star.",
+          "ru": "Отец Стива, Нед Рейт, является редактором еженедельной газеты Cado Star."
+        },
+        {
+          "en": "Ted Seymour is ill.",
+          "ru": "Тед Сеймур болен."
+        },
+        {
+          "en": "He can’t work this week.",
+          "ru": "Он не сможет работать на этой неделе."
+        },
+        {
+          "en": "Oh dear!",
+          "ru": "О, Боже!"
+        },
+        {
+          "en": "And he’s your only reporter.",
+          "ru": "И он ваш единственный репортер."
+        },
+        {
+          "en": "Maybe you can find something interesting for this week’s newspaper.",
+          "ru": "Возможно, вы найдете что-то интересное для газеты на этой неделе."
+        },
+        {
+          "en": "Maybe you can find something for me, Steve.",
+          "ru": "Может быть, ты сможешь найти что-нибудь для меня, Стив."
+        },
+        {
+          "en": "What?",
+          "ru": "Что?"
+        },
+        {
+          "en": "Oh, yes, maybe.",
+          "ru": "О да, возможно."
+        },
+        {
+          "en": "Where can I get some good photographs?",
+          "ru": "Где взять хорошие фотографии?"
+        },
+        {
+          "en": "Something I can sell to a newspaper, maybe.",
+          "ru": "Может быть, я смогу продать что-нибудь газете."
+        },
+        {
+          "en": "I don’t like this.",
+          "ru": "Мне это не нравится."
+        },
+        {
+          "en": "My jeans are all wet!",
+          "ru": "Мои джинсы все мокрые!"
+        },
+        {
+          "en": "I need some gas.",
+          "ru": "Мне нужно немного газа."
+        },
+        {
+          "en": "Can I take some pictures?",
+          "ru": "Могу ли я сделать несколько фотографий?"
+        },
+        {
+          "en": "Yes, that’s OK!",
+          "ru": "Да, это нормально!"
+        },
+        {
+          "en": "Maybe you can sell them to the Cado Star.",
+          "ru": "Может быть, ты сможешь продать их «Кадо Стар»."
+        },
+        {
+          "en": "What’s the Cado Star?",
+          "ru": "Что такое Звезда Кадо?"
+        },
+        {
+          "en": "It’s Cado’s weekly newspaper.",
+          "ru": "Это еженедельная газета Кадо."
+        },
+        {
+          "en": "There she is!",
+          "ru": "Вот она!"
+        },
+        {
+          "en": "What’s she doing?",
+          "ru": "Что она делает?"
+        },
+        {
+          "en": "That’s interesting.",
+          "ru": "Это интересно."
+        },
+        {
+          "en": "That makes a good picture!",
+          "ru": "Получается хорошая картинка!"
         },
         {
           "en": "Now, where can I get a drink?",
-          "ru": "Теперь, где я могу взять напиток?"
+          "ru": "Где я могу выпить?"
         },
         {
           "en": "There’s a cafe across the street.",
-          "ru": "В переулке есть кафе."
+          "ru": "Через дорогу есть кафе."
         },
         {
           "en": "I can get a drink there.",
-          "ru": "Я могу взять там напиток."
+          "ru": "Я могу выпить там."
         },
         {
           "en": "How can I get to the Cado Star offices?",
-          "ru": "Как мне добраться до офисов Cado Star?"
+          "ru": "Как мне добраться до офиса Cado Star?"
         },
         {
           "en": "Are they far away?",
-          "ru": "Далеко ли они?"
+          "ru": "Они далеко?"
         },
         {
           "en": "They’re in the next street.",
-          "ru": "Они находятся в следующем переулке."
+          "ru": "Они на следующей улице."
         },
         {
           "en": "About five minutes’ walk.",
-          "ru": "Пять минут ходьбы."
+          "ru": "Около пяти минут ходьбы."
         },
         {
           "en": "Good morning.",
@@ -45,7 +185,7 @@
         },
         {
           "en": "Can I help you?",
-          "ru": "Могу я чем-нибудь помочь?"
+          "ru": "Я могу вам помочь?"
         },
         {
           "en": "Do you buy photographs for the newspaper?",
@@ -61,11 +201,11 @@
         },
         {
           "en": "Do you have some?",
-          "ru": "У вас есть какие-нибудь?"
+          "ru": "У вас есть?"
         },
         {
           "en": "When do you need them for this week’s newspaper?",
-          "ru": "Когда вам нужны фотографии для газеты этой недели?"
+          "ru": "Когда они вам понадобятся для газеты на этой неделе?"
         },
         {
           "en": "She’s coming out of Dad’s office!",
@@ -73,7 +213,7 @@
         },
         {
           "en": "Read this about my old school friend, Bud Ritchie.",
-          "ru": "Почитайте об моем старом школьном друге, Баде Ричи."
+          "ru": "Прочитайте это о моем старом школьном друге Баде Ричи."
         },
         {
           "en": "He’s a writer.",
@@ -85,7 +225,7 @@
         },
         {
           "en": "He’s living in the old Potter house.",
-          "ru": "Он живет в старом доме Поттера."
+          "ru": "Он живет в старом доме Поттеров."
         },
         {
           "en": "I want to phone him later.",
@@ -93,15 +233,15 @@
         },
         {
           "en": "Maybe he can come and tell me all about his time away.",
-          "ru": "Может быть, он сможет рассказать мне обо всем, что происходило в его отсутствие."
+          "ru": "Может быть, он сможет прийти и рассказать мне все о своем пребывании в отъезде."
         },
         {
           "en": "Maybe I can write about Bud Ritchie’s return.",
-          "ru": "Может быть, я могу написать о возвращении Бада Ричи."
+          "ru": "Возможно, я смогу написать о возвращении Бада Ричи."
         },
         {
           "en": "I must try and make Dad happy.",
-          "ru": "Я должен постараться обрадовать папу."
+          "ru": "Я должен попытаться сделать папу счастливым."
         },
         {
           "en": "Oh, that’s interesting!",
@@ -113,11 +253,11 @@
         },
         {
           "en": "And now I’m back in dear old Cado again.",
-          "ru": "И теперь я снова в дорогом старом Кадо."
+          "ru": "И вот я снова вернулся в старый добрый Кадо."
         },
         {
           "en": "Excuse me, are you Mr Ritchie?",
-          "ru": "Извините, вы господин Ричи?"
+          "ru": "Простите, вы мистер Ричи?"
         },
         {
           "en": "Yes, of course.",
@@ -125,35 +265,35 @@
         },
         {
           "en": "What are you?",
-          "ru": "Что вы?"
+          "ru": "Что ты?"
         },
         {
           "en": "Steve asks Mr Ritchie for paper and pen, and then Mr Ritchie begins to tell him about his time away.",
-          "ru": "Стив просит у мистера Ричи бумагу и ручку, а затем мистер Ричи начинает рассказывать ему о своем путешествии."
+          "ru": "Стив просит у мистера Ричи бумагу и ручку, а затем мистер Ричи начинает рассказывать ему о своем отсутствии."
         },
         {
           "en": "Across the street, a cat is climbing up a tree.",
-          "ru": "Напротив улицы кошка забирается на дерево."
+          "ru": "Через дорогу кот взбирается на дерево."
         },
         {
           "en": "Excuse me, Mr Ritchie, but there’s a cat in that tree.",
-          "ru": "— Извините, мистер Ричи, но кошка застряла на дереве."
+          "ru": "Простите, мистер Ричи, но на том дереве сидит кот."
         },
         {
           "en": "It can’t get down.",
-          "ru": "Она не может спуститься."
+          "ru": "Оно не может спуститься."
         },
         {
           "en": "It’s OK, I can get it down.",
-          "ru": "— Не волнуйтесь, я ее спущу."
+          "ru": "Все в порядке, я могу это снять."
         },
         {
           "en": "Be careful!",
-          "ru": "Будьте осторожны!"
+          "ru": "Будь осторожен!"
         },
         {
           "en": "Oh no!",
-          "ru": "О нет!"
+          "ru": "О, нет!"
         },
         {
           "en": "I’m falling!",
@@ -169,12 +309,12 @@
       "gram": ""
     },
     "about": {
-      "tr": "около",
+      "tr": "о, около",
       "ipa": "/əˈbaʊt/",
       "gram": ""
     },
     "across": {
-      "tr": "насквозь",
+      "tr": "через, поперёк",
       "ipa": "/əˈkrɔs/",
       "gram": ""
     },
@@ -209,7 +349,7 @@
       "gram": ""
     },
     "back": {
-      "tr": "назад",
+      "tr": "назад, спина",
       "ipa": "/bæk/",
       "gram": ""
     },
@@ -719,7 +859,7 @@
       "gram": ""
     },
     "out": {
-      "tr": "внешний",
+      "tr": "наружу, из",
       "ipa": "/aʊt/",
       "gram": ""
     },
@@ -774,7 +914,7 @@
       "gram": ""
     },
     "reit": {
-      "tr": "none",
+      "tr": "рейт",
       "ipa": "/raɪt/",
       "gram": ""
     },
