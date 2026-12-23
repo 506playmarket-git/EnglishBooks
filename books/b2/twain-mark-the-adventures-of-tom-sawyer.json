@@ -9,7 +9,7 @@
       "sentences": [
         {
           "en": "Tom was hiding from his Aunt Polly.",
-          "ru": "Том прятался от тети Полли."
+          "ru": "Том прятался от своей тети Полли."
         },
         {
           "en": "She was looking for him because she knew he had stolen an apple.",
@@ -17,15 +17,15 @@
         },
         {
           "en": "Tom tricked her by telling her to look behind her, and then he ran away.",
-          "ru": "Том обманул ее, сказав ей посмотреть за собой, а потом убежал."
+          "ru": "Том обманул ее, сказав, чтобы она оглянулась, а затем убежал."
         },
         {
           "en": "Aunt Polly knew that Tom was a mischievous boy, but she loved him anyway.",
-          "ru": "Тетя Полли знала, что Том был непоседливым мальчиком, но все равно любила его."
+          "ru": "Тетя Полли знала, что Том озорной мальчик, но все равно любила его."
         },
         {
           "en": "She decided that even though it was Saturday and there was no school, Tom would have to work.",
-          "ru": "Она решила, что даже потому что суббота и нет школы, Том должен будет работать."
+          "ru": "Она решила, что, хотя сегодня суббота и школы нет, Тому придется работать."
         },
         {
           "en": "Tom was the unhappiest boy in the village.",
@@ -37,35 +37,35 @@
         },
         {
           "en": "He looked at the fence; it was three metres high and thirty metres long.",
-          "ru": "Он посмотрел на забор; он был три метра высотой и тридцать метров длиной."
+          "ru": "Он посмотрел на забор; он был три метра в высоту и тридцать метров в длину."
         },
         {
           "en": "He put his brush in the paint and painted some of the fence.",
-          "ru": "Он опустил кисть в краску и покрасил часть забора."
+          "ru": "Он обмакнул кисть в краску и покрасил часть забора."
         },
         {
           "en": "He did it again.",
-          "ru": "Он снова сделал это."
+          "ru": "Он сделал это снова."
         },
         {
           "en": "Then he stopped and looked at the fence, put down his brush and sat down.",
-          "ru": "Потом он остановился, посмотрел на забор, положил кисть и сел."
+          "ru": "Потом он остановился и посмотрел на забор, отложил кисть и сел."
         },
         {
           "en": "There were hours of work in front of him and he was the unhappiest boy in the village.",
-          "ru": "Перед ним были часы работы, и он был самым несчастным мальчиком в деревне."
+          "ru": "Ему предстояли часы работы, и он был самым несчастным мальчиком в деревне."
         },
         {
           "en": "After ten minutes Tom had an idea, a wonderful idea.",
-          "ru": "Через десять минут у Тома появилась идея, чудесная идея."
+          "ru": "Через десять минут Тому пришла в голову идея, замечательная идея."
         },
         {
           "en": "He took up the brush again and began work.",
-          "ru": "Он снова взял кисть и начал работать."
+          "ru": "Он снова взял кисть и начал работу."
         },
         {
           "en": "He saw his friend Joe Harper in the street, but he didn’t look at him.",
-          "ru": "Он увидел своего друга Джо Харпера на улице, но не посмотрел на него."
+          "ru": "Он увидел на улице своего друга Джо Харпера, но не взглянул на него."
         },
         {
           "en": "Joe had an apple in his hand.",
@@ -76,100 +76,88 @@
           "ru": "Он подошел к Тому и посмотрел на забор."
         },
         {
-          "en": "'I am sorry, Tom,' said Joe.",
-          "ru": "«Мне жаль, Том», — сказал Джо."
+          "en": "‘I am sorry, Tom,’ said Joe.",
+          "ru": "«Мне очень жаль, Том», — сказал Джо."
         },
         {
           "en": "Tom said nothing.",
-          "ru": "Том ничего не ответил."
+          "ru": "Том ничего не сказал."
         },
         {
           "en": "The paint brush moved up and down.",
           "ru": "Кисть двигалась вверх и вниз."
         },
         {
-          "en": "'Working for your aunt?' said Joe.",
-          "ru": "«Работаешь для твоей тёти?» — спросил Джо."
+          "en": "‘Working for your aunt?’ said Joe.",
+          "ru": "— Работаешь на свою тетю? — спросил Джо."
         },
         {
-          "en": "'I’m going down to the river. I’m sorry you can’t come with me.'",
-          "ru": "«Я иду к реке. Мне жаль, что ты не можешь со мной пойти», — сказал Джо."
+          "en": "‘I’m going down to the river.",
+          "ru": "«Я спускаюсь к реке."
         },
         {
-          "en": "Tom put down his brush.",
-          "ru": "Том положил кисть."
+          "en": "I’m sorry you can’t come with me.’ Tom put down his brush.",
+          "ru": "Мне жаль, что ты не можешь пойти со мной. Том отложил кисть."
         },
         {
-          "en": "'You call this work?' he said.",
-          "ru": "«Ты называешь это работой?» — сказал он."
+          "en": "‘You call this work?’ he said.",
+          "ru": "«Вы называете это работой?» — спросил он."
         },
         {
-          "en": "'Painting a fence?' said Joe.",
-          "ru": "«Покраска забора?» — спросил Джо."
+          "en": "‘Painting a fence?’ said Joe.",
+          "ru": "— Красишь забор? — спросил Джо."
         },
         {
-          "en": "'Of course it’s work!'",
-          "ru": "«Конечно, это работа!»"
+          "en": "‘Of course it’s work!’ ‘Perhaps it is and perhaps it isn’t.",
+          "ru": "«Конечно, это работа!» «Может быть, это так, а может быть, и нет."
         },
         {
-          "en": "'Perhaps it is and perhaps it isn’t. But I like it,' said Tom.",
-          "ru": "«Может быть, это так, а может быть, нет. Но мне это нравится», — сказал Том."
+          "en": "But I like it,’ said Tom.",
+          "ru": "Но мне это нравится, — сказал Том."
         },
         {
-          "en": "'I can go to the river any day. I can’t paint a fence very often.'",
-          "ru": "«Я могу пойти к реке в любой день. Я не могу часто красить забор»."
+          "en": "‘I can go to the river any day.",
+          "ru": "«Я могу пойти на реку в любой день."
         },
         {
-          "en": "Joe watched Tom for about five minutes.",
-          "ru": "Джо смотрел на Тома около пяти минут."
+          "en": "I can’t paint a fence very often.’ Joe watched Tom for about five minutes.",
+          "ru": "Я не могу часто красить забор. Джо минут пять наблюдал за Томом."
         },
         {
           "en": "Tom painted very slowly and carefully.",
-          "ru": "Том красил очень медленно и аккуратно."
+          "ru": "Том рисовал очень медленно и тщательно."
         },
         {
           "en": "He often stopped, moved back from the fence and looked at his work with a smile.",
           "ru": "Он часто останавливался, отходил от забора и с улыбкой смотрел на свою работу."
         },
         {
-          "en": "Joe began to get very interested, and said: ‘Tom, can I paint a little?’",
-          "ru": "Джо заинтересовался и сказал: «Том, могу я немного порисовать?»"
+          "en": "Joe began to get very interested, and said: ‘Tom, can I paint a little?’ Tom thought for a second.",
+          "ru": "Джо начал очень интересоваться и сказал: «Том, можно мне немного порисовать?» Том на секунду задумался."
         },
         {
-          "en": "Tom thought for a second.",
-          "ru": "Том подумал на секунду."
+          "en": "‘I’m sorry, Joe.",
+          "ru": "«Мне очень жаль, Джо."
         },
         {
-          "en": "‘I’m sorry, Joe. You see, my aunt wants me to do it because I’m good at painting.",
-          "ru": "«Извини, Джо. Видишь, моя тётя хочет, чтобы я это делал, потому что я хорошо рисую,"
+          "en": "You see, my aunt wants me to do it because I’m good at painting.",
+          "ru": "Видите ли, моя тетя хочет, чтобы я это сделал, потому что я хорошо рисую."
         },
         {
-          "en": "My brother Sid wanted to paint, too, but she said no.’",
-          "ru": "мой брат Сид тоже хотел рисовать, но она сказала нет.»"
+          "en": "My brother Sid wanted to paint, too, but she said no.’ ‘Oh, please, Tom, just a little.",
+          "ru": "Мой брат Сид тоже хотел рисовать, но она сказала «нет». «О, пожалуйста, Том, немного."
         },
         {
-          "en": "‘Oh, please, Tom, just a little. I’m good at painting, too.",
-          "ru": "«Пожалуйста, Том, всего лишь немного. Я тоже хорошо рисую,"
+          "en": "I’m good at painting, too.",
+          "ru": "Я тоже хорошо рисую."
         },
         {
-          "en": "Hey, do you want some of my apple?’",
-          "ru": "Эй, хочешь часть моего яблока?»"
-        },
-        {
-          "en": "‘No, Joe, I can’t—’",
-          "ru": "«Нет, Джо, я не могу —»"
-        },
-        {
-          "en": "‘OK, you can have all my apple!’",
-          "ru": "«Ладно, ты можешь взять всё моё яблоко!»"
-        },
-        {
-          "en": "Tom gave Joe the brush.",
-          "ru": "Том дал Джо кисть."
+          "en": "Hey, do you want some of my apple?’ ‘No, Joe, I can’t—’ ‘OK, you can have all my apple!’ Tom gave Joe the brush.",
+          "ru": "Эй, хочешь немного моего яблока? — Нет, Джо, я не могу… — Хорошо, ты можешь получить все мое яблоко! — Том дал Джо кисть."
         },
         {
           "en": "He did not smile, but for the first time that day he was a very happy boy.",
-          "ru": "Он не улыбнулся, но в этот раз он был очень счастлив."
+          "ru": "Он не улыбался, но впервые за этот день он был очень счастливым мальчиком."
         },
         {
           "en": "He sat down and ate Joe’s apple.",
@@ -177,147 +165,131 @@
         },
         {
           "en": "More friends came to laugh at Tom, but soon they all wanted to paint, too.",
-          "ru": "Пришли ещё друзья, чтобы посмеяться над Томом, но вскоре все они тоже захотели рисовать."
+          "ru": "Посмеяться над Томом пришло еще больше друзей, но вскоре им всем тоже захотелось рисовать."
         },
         {
           "en": "By the afternoon Tom had three balls, an old knife, a cat with one eye, an old blue bottle, and a lot of other exciting things.",
-          "ru": "К обеду у Тома было три мяча, старый нож, кошка с одним глазом, старая синяя бутылка и много других интересных вещей."
+          "ru": "К полудню у Тома было три мяча, старый нож, одноглазый кот, старая синяя бутылка и много других интересных вещей."
         },
         {
           "en": "He was the richest boy in St Petersburg, and the fence - all thirty metres of it - was a beautiful white.",
-          "ru": "Он был самым богатым мальчиком в Санкт-Петербурге, и забор — все тридцать метров его — был красивым белым."
+          "ru": "Он был самым богатым мальчиком в Петербурге, и забор — все тридцать метров — был прекрасного белого цвета."
         },
         {
           "en": "He went back to the house.",
-          "ru": "Он вернулся домой."
+          "ru": "Он вернулся в дом."
         },
         {
-          "en": "‘Aunt Polly! Can I go and play now?’",
-          "ru": "«Тётя Полли! Можно мне поиграть?»"
+          "en": "‘Aunt Polly!",
+          "ru": "«Тетя Полли!"
         },
         {
-          "en": "Aunt Polly came out of the house to look.",
-          "ru": "Тётя Полли вышла из дома посмотреть."
+          "en": "Can I go and play now?’ Aunt Polly came out of the house to look.",
+          "ru": "Могу я пойти поиграть сейчас? Тетя Полли вышла из дома посмотреть."
         },
         {
           "en": "When she saw the beautiful white fence, she was very pleased.",
-          "ru": "Увидев красивый белый забор, она была очень довольна."
+          "ru": "Когда она увидела красивый белый забор, она очень обрадовалась."
         },
         {
           "en": "She took Tom into the house and gave him an apple.",
           "ru": "Она взяла Тома в дом и дала ему яблоко."
         },
         {
-          "en": "‘Well, you can go and play. But don’t come home late.’",
-          "ru": "«Ну, ты можешь поиграть. Но не возвращайся домой слишком поздно.»"
+          "en": "‘Well, you can go and play.",
+          "ru": "— Что ж, можешь пойти поиграть."
         },
         {
-          "en": "Tom quickly took a second apple and ran off.",
-          "ru": "Том быстро взял ещё одно яблоко и побежал."
+          "en": "But don’t come home late.’ Tom quickly took a second apple and ran off.",
+          "ru": "Но не приходи домой поздно. Том быстро взял второе яблоко и убежал."
         },
         {
           "en": "In the street near the school he met his friend Huckleberry Finn.",
-          "ru": "Встретившись на улице возле школы с другом, Хэ́кльбери́ Финном, Том узнал,"
+          "ru": "На улице возле школы он встретил своего друга Гекльберри Финна."
         },
         {
           "en": "Huck had no mother, and his father drank whiskey all the time, so Huck lived in the streets.",
-          "ru": "что у Хэ́кльбери́ нет матери, а отец пьет виски постоянно, поэтому Хэ́кльбери́ живет на улице."
+          "ru": "У Гека не было матери, а его отец все время пил виски, поэтому Гек жил на улице."
         },
         {
           "en": "He didn’t go to school, he was always dirty, and he never had a new shirt.",
-          "ru": "Он не ходит в школу, всегда грязный и никогда не носит новую рубашку."
+          "ru": "Он не ходил в школу, всегда был грязным и у него никогда не было новой рубашки."
         },
         {
           "en": "But he was happy.",
-          "ru": "Но он счастлив."
+          "ru": "Но он был счастлив."
         },
         {
           "en": "The mothers of St Petersburg didn’t like Huck, but Tom and his friends did.",
-          "ru": "Матери из Сент-Питерсбурга не любят Хэ́кльбери́, но Том и его друзья — да."
+          "ru": "Матерям Санкт-Петербурга Гек не нравился, но Тому и его друзьям нравился."
         },
         {
           "en": "‘Hello, Huck!’ said Tom.",
-          "ru": "«Привет, Хэ́кльбери́!» — сказал Том."
+          "ru": "— Привет, Гек! — сказал Том."
         },
         {
-          "en": "‘What have you got there?’",
-          "ru": "— «Что у тебя там?»"
-        },
-        {
-          "en": "‘A dead cat.’",
-          "ru": "— «Мертвая кошка»."
-        },
-        {
-          "en": "‘What’re you going to do with it?’ asked Tom.",
-          "ru": "— «Что ты с ней будешь делать?» — спросил Том."
+          "en": "‘What have you got there?’ ‘A dead cat.’ ‘What’re you going to do with it?’ asked Tom.",
+          "ru": "— Что у тебя там? — Дохлый кот. — Что ты собираешься с ним делать? — спросил Том."
         },
         {
           "en": "‘I’m going to take it to the graveyard tonight,’ Huck said.",
-          "ru": "— «Я возьму ее в кладбище сегодня ночью», — сказал Хэ́кльбери́."
+          "ru": "«Сегодня вечером я отнесу его на кладбище», — сказал Гек."
         },
         {
-          "en": "‘At midnight. A dead cat can call ghosts out of their graves.’",
-          "ru": "— «В полночь. Мертвая кошка может вызывать призраков из их могил»."
+          "en": "‘At midnight.",
+          "ru": "«В полночь."
         },
         {
-          "en": "‘I never heard that,’ said Tom.",
-          "ru": "— «Я никогда не слышал этого», — сказал Том."
+          "en": "A dead cat can call ghosts out of their graves.’ ‘I never heard that,’ said Tom.",
+          "ru": "Мертвая кошка может вызвать призраков из могил. — Я никогда такого не слышал, — сказал Том."
         },
         {
-          "en": "‘Is it true?’",
-          "ru": "— «Это правда?»"
+          "en": "‘Is it true?’ ‘Well, I don’t know,’ said Huck.",
+          "ru": "— Это правда? — Ну, я не знаю, — сказал Гек."
         },
         {
-          "en": "‘Well, I don’t know,’ said Huck.",
-          "ru": "— «Ну, я не знаю», — сказал Хэ́кльбери́."
+          "en": "‘Old Mrs Hopkins told me.",
+          "ru": "— Мне рассказала старая миссис Хопкинс."
         },
         {
-          "en": "‘Old Mrs Hopkins told me. Come with me, and see. Or are you afraid of ghosts?’",
-          "ru": "— «Старая миссис Хопкинс рассказала мне. Приди со мной и посмотри. Или ты боишься призраков?»"
+          "en": "Come with me, and see.",
+          "ru": "Пойдем со мной и посмотрим."
         },
         {
-          "en": "‘Of course not!’ said Tom.",
-          "ru": "— «Конечно нет!» — сказал Том."
+          "en": "Or are you afraid of ghosts?’ ‘Of course not!’ said Tom.",
+          "ru": "Или ты боишься привидений? — Конечно, нет! — сказал Том."
         },
         {
-          "en": "‘Come and meow for me at my window at eleven o’clock.’",
-          "ru": "— «Приди и мяучи для меня у моего окна в одиннадцать часов»."
-        },
-        {
-          "en": "After this, Tom was late for school, and the teacher looked at him angrily.",
-          "ru": "После этого Том опоздал в школу, и учитель посмотрел на него гневно."
+          "en": "‘Come and meow for me at my window at eleven o’clock.’ After this, Tom was late for school, and the teacher looked at him angrily.",
+          "ru": "«Приходи и мяукай для меня у моего окна в одиннадцать часов». После этого Том опоздал в школу, и учительница сердито посмотрела на него."
         },
         {
           "en": "‘Thomas Sawyer, why are you late again?’ he said.",
-          "ru": "— «Томас Сэ́йер, почему ты опять опоздал?» — сказал он."
+          "ru": "«Томас Сойер, почему ты снова опоздал?» — сказал он."
         },
         {
           "en": "Tom began to speak, and then stopped.",
-          "ru": "Том начал говорить, а потом остановился."
+          "ru": "Том начал говорить, а затем остановился."
         },
         {
           "en": "There was a new girl in the schoolroom - a beautiful girl with blue eyes and long yellow hair.",
-          "ru": "В классной комнате появилась новая девочка — красивая девочка с голубыми глазами и длинными желтыми волосами."
+          "ru": "В классе появилась новая девочка — красивая девушка с голубыми глазами и длинными желтыми волосами."
         },
         {
           "en": "Tom looked and looked.",
           "ru": "Том смотрел и смотрел."
         },
         {
-          "en": "‘A dead cat can call ghosts out of their graves.’",
-          "ru": "— «Мертвая кошка может вызывать призраков из их могил»."
-        },
-        {
-          "en": "Oh, how beautiful she was!",
-          "ru": "О, как она прекрасна!"
+          "en": "‘A dead cat can call ghosts out of their graves.’ Oh, how beautiful she was!",
+          "ru": "«Мертвая кошка может вызвать призраков из могил». О, как она была прекрасна!"
         },
         {
           "en": "And in two seconds Tom was in love!",
-          "ru": "И за две секунды Том влюбился!"
+          "ru": "И через две секунды Том влюбился!"
         },
         {
           "en": "He must sit next to her.",
-          "ru": "Ему нужно сидеть рядом с ней."
+          "ru": "Он должен сидеть рядом с ней."
         },
         {
           "en": "But how?",
@@ -325,19 +297,119 @@
         },
         {
           "en": "In the girls’ half of the room there was only one empty chair, and it was next to the new girl.",
-          "ru": "В женской половине класса было только одно свободное кресло, и оно было рядом с новой девочкой."
+          "ru": "В девичьей половине комнаты был только один пустой стул, и он стоял рядом с новенькой."
         },
         {
           "en": "Tom thought quickly, and then looked at the teacher.",
           "ru": "Том быстро подумал, а затем посмотрел на учителя."
         },
         {
-          "en": "‘I stopped to talk with Huckleberry Finn!’ he said. The teacher was very, very angry. Boys were often late for school. That was bad, but talking with Huckleberry Finn was worse, much worse! The teacher took his stick, and two minutes later Tom’s trousers were very hot and the teacher’s arm was very tired. ‘Now, Tom Sawyer, you go and sit with the girls.’ Some of the children laughed. Tom walked to the chair next to the new girl, sat down and opened his book. The other children began to work again. After ten minutes, the girl looked up. There was an apple on the table in front of her. She put it back on Tom’s half of the table. A minute later the apple was in front of her again. Now it stayed. Next, Tom drew a picture of a house and put it in front of her. ‘That’s nice,’ the girl said. ‘Now draw a man.’ Tom drew a man next to the house. The man was taller than the house, and he had very big hands and very long legs. But the girl liked him. ‘Can you draw me now?’ she asked. Tom drew a girl next to the man. ‘You draw beautifully. I can’t draw pictures.’ ‘I can teach you,’ said Tom. ‘After school.’ ‘Oh, please!’ ‘What’s your name?’ Tom asked. ‘Becky. Becky Thatcher.’ Just then Tom felt a hand on his head. It was the teacher.",
-          "ru": "‘Я остановился поболтать с Гекльберри Финном!’ - сказал он. Учитель был очень, очень сердит. Мальчики часто опаздывали в школу. Это было плохо, но болтать с Гекльберри Финном было хуже, гораздо хуже! Учитель схватил свою палку, и через две минуты штаны Тома стали очень горячими, а рука учителя была очень усталой. ‘Теперь, Том Сойер, иди и посиди с девочками.’ Некоторые дети засмеялись. Том подошел к стулу рядом с новой девочкой, сел и открыл свою книгу. Другие дети снова начали работать. Через десять минут девочка подняла голову. На столе перед ней лежал яблоко. Она положила его обратно на половину стола Тома. Через минуту яблоко снова оказалось перед ней. Теперь оно осталось. Затем Том нарисовал рисунок дома и поставил его перед ней. ‘Это мило,’ - сказала девочка. ‘Теперь нарисуй мужчину.’ Том нарисовал мужчину рядом с домом. Мужчина был выше дома, и у него были очень большие руки и очень длинные ноги. Но девочке он понравился. ‘Ты можешь нарисовать меня?’ - спросила она. Том нарисовал девочку рядом с мужчиной. ‘Ты прекрасно рисуешь. Я не умею рисовать.’ ‘Я могу научить тебя,’ - сказал Том. ‘После школы.’ ‘О, пожалуйста!’ ‘Как тебя зовут?’ - спросил Том. ‘Бекки. Бекки Тэтчер.’ В этот момент Том почувствовал руку на своей голове. Это был учитель."
+          "en": "‘I stopped to talk with Huckleberry Finn!’ he said.",
+          "ru": "«Я остановился, чтобы поговорить с Гекльберри Финном!» — сказал он."
+        },
+        {
+          "en": "The teacher was very, very angry.",
+          "ru": "Учитель был очень, очень зол."
+        },
+        {
+          "en": "Boys were often late for school.",
+          "ru": "Мальчики часто опаздывали в школу."
+        },
+        {
+          "en": "That was bad, but talking with Huckleberry Finn was worse, much worse!",
+          "ru": "Это было плохо, но говорить с Гекльберри Финном было еще хуже, намного хуже!"
+        },
+        {
+          "en": "The teacher took his stick, and two minutes later Tom’s trousers were very hot and the teacher’s arm was very tired.",
+          "ru": "Учитель взял свою палку, и через две минуты брюки Тома были очень горячими, а рука учителя очень устала."
+        },
+        {
+          "en": "‘Now, Tom Sawyer, you go and sit with the girls.’ Some of the children laughed.",
+          "ru": "«А теперь, Том Сойер, иди и посиди с девочками». Некоторые дети засмеялись."
+        },
+        {
+          "en": "Tom walked to the chair next to the new girl, sat down and opened his book.",
+          "ru": "Том подошел к стулу рядом с новой девушкой, сел и открыл книгу."
+        },
+        {
+          "en": "The other children began to work again.",
+          "ru": "Остальные дети снова начали работать."
+        },
+        {
+          "en": "After ten minutes, the girl looked up.",
+          "ru": "Через десять минут девушка подняла глаза."
+        },
+        {
+          "en": "There was an apple on the table in front of her.",
+          "ru": "Перед ней на столе лежало яблоко."
+        },
+        {
+          "en": "She put it back on Tom’s half of the table.",
+          "ru": "Она положила его обратно на половину стола Тома."
+        },
+        {
+          "en": "A minute later the apple was in front of her again.",
+          "ru": "Через минуту яблоко снова было перед ней."
+        },
+        {
+          "en": "Now it stayed.",
+          "ru": "Теперь оно осталось."
+        },
+        {
+          "en": "Next, Tom drew a picture of a house and put it in front of her.",
+          "ru": "Затем Том нарисовал дом и положил его перед ней."
+        },
+        {
+          "en": "‘That’s nice,’ the girl said.",
+          "ru": "«Это приятно», — сказала девушка."
+        },
+        {
+          "en": "‘Now draw a man.’ Tom drew a man next to the house.",
+          "ru": "«Теперь нарисуй человека». Том нарисовал мужчину рядом с домом."
+        },
+        {
+          "en": "The man was taller than the house, and he had very big hands and very long legs.",
+          "ru": "Мужчина был выше дома, у него были очень большие руки и очень длинные ноги."
+        },
+        {
+          "en": "But the girl liked him.",
+          "ru": "Но девушке он понравился."
+        },
+        {
+          "en": "‘Can you draw me now?’ she asked.",
+          "ru": "«Можете ли вы нарисовать меня сейчас?» — спросила она."
+        },
+        {
+          "en": "Tom drew a girl next to the man.",
+          "ru": "Том нарисовал девушку рядом с мужчиной."
+        },
+        {
+          "en": "‘You draw beautifully.",
+          "ru": "«Ты прекрасно рисуешь."
+        },
+        {
+          "en": "I can’t draw pictures.’ ‘I can teach you,’ said Tom.",
+          "ru": "Я не умею рисовать. — Я могу тебя научить, — сказал Том."
+        },
+        {
+          "en": "‘After school.’ ‘Oh, please!’ ‘What’s your name?’ Tom asked.",
+          "ru": "– После школы. – О, пожалуйста! – Как тебя зовут? – спросил Том."
+        },
+        {
+          "en": "‘Becky.",
+          "ru": "'Бекки."
+        },
+        {
+          "en": "Becky Thatcher.’ Just then Tom felt a hand on his head.",
+          "ru": "Бекки Тэтчер. В этот момент Том почувствовал руку на своей голове."
+        },
+        {
+          "en": "It was the teacher.",
+          "ru": "Это был учитель."
         },
         {
           "en": "He took Tom by the ear and moved him back to his chair in the boys’ half of the room.",
-          "ru": "Он схватил Тома за ухо и вернул его на место в мальчишеской половине комнаты."
+          "ru": "Он взял Тома за ухо и посадил его обратно на стул в половине комнаты для мальчиков."
         },
         {
           "en": "‘You draw beautifully, ’ said the girl.",
@@ -345,15 +417,15 @@
         },
         {
           "en": "That night Tom went to bed at half past nine.",
-          "ru": "Той ночью Том лег спать в половине десятого."
+          "ru": "В тот вечер Том лег спать в половине десятого."
         },
         {
           "en": "He waited for Huck’s meow, and at eleven o’clock it came.",
-          "ru": "Он ждал мяуканья Хака, и в одиннадцать часов оно прозвучало."
+          "ru": "Он ждал мяуканья Гека, и оно раздалось в одиннадцать часов."
         },
         {
           "en": "He climbed quietly out of the bedroom window, and then he and Huck walked out of the village with the dead cat.",
-          "ru": "Он тихо поднялся из спальни в окно, и он с Хаком вышел из деревни с мертвой кошкой."
+          "ru": "Он тихо вылез из окна спальни, а затем они с Геком вышли из деревни с мертвой кошкой."
         },
         {
           "en": "The graveyard was on a hill, about a mile from St Petersburg.",
@@ -361,11 +433,11 @@
         },
         {
           "en": "When the boys got there, they put the dead cat on a grave, and sat down behind some trees.",
-          "ru": "Когда мальчики туда добрались, они положили мертвую кошку на могилу и сели за деревьями."
+          "ru": "Когда мальчики приехали, они положили мертвого кота на могилу и сели за деревьями."
         },
         {
           "en": "They watched, and waited.",
-          "ru": "Они наблюдали и ждали."
+          "ru": "Они смотрели и ждали."
         },
         {
           "en": "It was very dark, and very quiet.",
@@ -373,155 +445,159 @@
         },
         {
           "en": "‘Do you see that new grave there?’ whispered Huck.",
-          "ru": "«Не видишь ли ты ту новую могилу?» — прошептал Хак."
+          "ru": "— Ты видишь там ту новую могилу? — прошептал Гек."
         },
         {
-          "en": "‘That’s Hoss Williams’ grave. He died last week.’",
-          "ru": "«Это могила Хосса Уильямса. Он умер на прошлой неделе»."
+          "en": "‘That’s Hoss Williams’ grave.",
+          "ru": "«Это могила Хосса Уильямса."
         },
         {
-          "en": "‘Perhaps he can hear us,’ Tom whispered back.",
-          "ru": "«Может быть, он нас слышит», — прошептал Том в ответ."
+          "en": "He died last week.’ ‘Perhaps he can hear us,’ Tom whispered back.",
+          "ru": "Он умер на прошлой неделе. — Возможно, он нас слышит, — прошептал Том в ответ."
         },
         {
-          "en": "‘Do you think he can, Huck?’",
-          "ru": "«Думаешь, он может, Хак?»"
+          "en": "‘Do you think he can, Huck?’ ‘I don’t know, but I—’ ‘Shr ‘Oh, Tom, what is it?’ ‘Shr whispered Tom.",
+          "ru": "«Как ты думаешь, Гек?» «Я не знаю, но я…» «Шр: «О, Том, что такое?» «Шр прошептал Том."
         },
         {
-          "en": "‘I don’t know, but I—’",
-          "ru": "«Я не знаю, но я —"
+          "en": "‘I can see something.",
+          "ru": "«Я кое-что вижу."
         },
         {
-          "en": "‘Shr ‘Oh, Tom, what is it?’",
-          "ru": "«Shr «О, Том, что случилось?»"
-        },
-        {
-          "en": "‘Shr whispered Tom.",
-          "ru": "«Shr прошептал Том."
-        },
-        {
-          "en": "‘I can see something. Look!’",
-          "ru": "«Я вижу что-то. Посмотри!»"
-        },
-        {
-          "en": "Huck moved nearer to Tom.",
-          "ru": "Хак подошел ближе к Тому."
+          "en": "Look!’ Huck moved nearer to Tom.",
+          "ru": "Смотри! Гек придвинулся ближе к Тому."
         },
         {
           "en": "‘Ghosts!’ he said.",
-          "ru": "«Призраки!» — сказал он."
+          "ru": "— Призраки! — сказал он."
         },
         {
-          "en": "‘Three of them! They’re coming here, Tom! Oh, let’s go home!’",
-          "ru": "«Три из них! Они идут сюда, Том! О, давай домой!»"
+          "en": "‘Three of them!",
+          "ru": "— Их трое!"
         },
         {
-          "en": "‘They can’t see us,’ Tom whispered.",
-          "ru": "«Они нас не видят», — прошептал Том."
+          "en": "They’re coming here, Tom!",
+          "ru": "Они идут сюда, Том!"
         },
         {
-          "en": "‘Not here.’",
-          "ru": "«Не здесь»."
+          "en": "Oh, let’s go home!’ ‘They can’t see us,’ Tom whispered.",
+          "ru": "О, пойдем домой! — Они нас не видят, — прошептал Том."
         },
         {
-          "en": "‘Ghosts can see through trees,’ said Huck unhappily.",
-          "ru": "«Призраки могут видеть сквозь деревья», — грустно сказал Хак."
+          "en": "‘Not here.’ ‘Ghosts can see through trees,’ said Huck unhappily.",
+          "ru": "— Не здесь. — Призраки видят сквозь деревья, — несчастно сказал Гек."
         },
         {
-          "en": "‘They can see through everything!’",
-          "ru": "«Они могут видеть сквозь все!»"
-        },
-        {
-          "en": "The ghosts moved quietly through the graveyard and ‘They’re not ghosts. ’ came nearer to the trees.",
-          "ru": "Призраки тихо двигались по кладбищу и «Они не призраки». подошли ближе к деревьям."
+          "en": "‘They can see through everything!’ The ghosts moved quietly through the graveyard and ‘They’re not ghosts. ’ came nearer to the trees.",
+          "ru": "«Они видят насквозь!» Призраки тихо бродили по кладбищу и «Они не призраки. — подошел ближе к деревьям."
         },
         {
           "en": "Huck and Tom watched, very afraid.",
-          "ru": "Хак и Том смотрели, очень испугавшись."
+          "ru": "Гек и Том наблюдали, очень испугавшись."
         },
         {
-          "en": "Then, after a minute, Huck said: ‘Tom! They’re not ghosts. That’s Muff Potter.’",
-          "ru": "Затем, через минуту, Хак сказал: «Том! Они не призраки. Это Муфф Поттер»."
+          "en": "Then, after a minute, Huck said: ‘Tom!",
+          "ru": "Затем, через минуту, Гек сказал: «Том!"
         },
         {
-          "en": "‘So it is. And that’s Injun Joe. And the other man is Doctor Robinson.’",
-          "ru": "«Так оно и есть. А это Индиан Джо. А другой мужчина — доктор Робинсон»."
+          "en": "They’re not ghosts.",
+          "ru": "Они не призраки."
+        },
+        {
+          "en": "That’s Muff Potter.’ ‘So it is.",
+          "ru": "Это Мафф Поттер. — Так и есть."
+        },
+        {
+          "en": "And that’s Injun Joe.",
+          "ru": "И это индеец Джо."
+        },
+        {
+          "en": "And the other man is Doctor Robinson.’",
+          "ru": "А другой человек — доктор Робинсон."
         },
         {
           "en": "The moment the knife in Injun Joe’s hand went into the doctor’s back.",
-          "ru": "В тот момент, когда нож в руке Инъю Джо вонзился в спину доктора."
+          "ru": "В тот момент, когда нож в руке индейца Джо вошел в спину доктора."
         },
         {
           "en": "The doctor fell to the ground, on top of Muff Potter, and he did not move again.",
-          "ru": "Доктор упал на землю, на Муффа Поттера, и больше не шевелился."
+          "ru": "Доктор упал на землю прямо на Маффа Поттера и больше не шевелился."
         },
         {
           "en": "The two boys could watch no more.",
-          "ru": "Двое мальчиков не могли больше смотреть."
+          "ru": "Оба мальчика больше не могли смотреть."
         },
         {
           "en": "Very quietly, they moved away from the trees, and then ran out of the graveyard and back to the village.",
-          "ru": "Очень тихо они отошли от деревьев, а затем убежали из кладбища и обратно в деревню."
+          "ru": "Очень тихо они отошли от деревьев, а затем выбежали из кладбища и вернулись в деревню."
         },
         {
           "en": "Injun Joe stood by Hoss Williams’ grave and looked down at the two men.",
-          "ru": "Инъю Джо стоял у могилы Хосса Уильямса и смотрел на двух мужчин."
+          "ru": "Индеец Джо стоял у могилы Хосса Уильямса и смотрел на двоих мужчин."
         },
         {
           "en": "Then he put the knife into Muff Potter’s hand and sat down.",
-          "ru": "Затем он положил нож в руку Муффа Поттера и сел."
+          "ru": "Затем он вложил нож в руку Маффа Поттера и сел."
         },
         {
           "en": "Three - four - five minutes went by.",
-          "ru": "Прошло три - четыре - пять минут."
+          "ru": "Прошло три-четыре-пять минут."
         },
         {
           "en": "Potter moved a little and opened his eyes.",
           "ru": "Поттер немного пошевелился и открыл глаза."
         },
         {
-          "en": "'What - what happened, Joe?' he asked.",
-          "ru": "«Что - что случилось, Джо?» - спросил он."
+          "en": "‘What - what happened, Joe?’ he asked.",
+          "ru": "– Что… что случилось, Джо? – спросил он."
         },
         {
-          "en": "'This is bad, Muff,' said Joe.",
-          "ru": "«Это плохо, Муфф», - сказал Джо."
+          "en": "‘This is bad, Muff,’ said Joe.",
+          "ru": "— Это плохо, Мафф, — сказал Джо."
         },
         {
-          "en": "'Why did you kill him?'",
-          "ru": "«Почему ты его убил?»"
+          "en": "‘Why did you kill him?’ Muff looked at the doctor’s dead body, then at the knife in his hand.",
+          "ru": "— Почему вы его убили? — Мафф посмотрел на труп доктора, затем на нож в его руке."
         },
         {
-          "en": "Muff looked at the doctor’s dead body, then at the knife in his hand.",
-          "ru": "Муфф посмотрел на мертвое тело доктора, а затем на нож в своей руке."
+          "en": "‘Me?",
+          "ru": "'Мне?"
         },
         {
-          "en": "'Me? Did I kill him?'",
-          "ru": "«Я? Я его убил?»"
+          "en": "Did I kill him?’ His face went white, and the knife fell from his hand.",
+          "ru": "Я убил его? Его лицо побледнело, и нож выпал из его руки."
         },
         {
-          "en": "His face went white, and the knife fell from his hand.",
-          "ru": "Его лицо побелело, и нож выпал из его руки."
+          "en": "‘It’s the whiskey, Joe!",
+          "ru": "«Это виски, Джо!»"
         },
         {
-          "en": "'It’s the whiskey, Joe! I never fight with knives usually. Oh, why did I drink all that whiskey tonight? I don’t remember anything!'",
-          "ru": "«Это виски, Джо! Я обычно не дракусь ножом. О, почему я сегодня вечером выпил столько виски? Я ничего не помню!»"
+          "en": "I never fight with knives usually.",
+          "ru": "Обычно я никогда не дерусь ножами."
         },
         {
-          "en": "'It’s OK, Muff,' said Joe.",
-          "ru": "«Всё в порядке, Муфф», - сказал Джо."
+          "en": "Oh, why did I drink all that whiskey tonight?",
+          "ru": "О, зачем я сегодня вечером выпил столько виски?"
         },
         {
-          "en": "'I’m not going to tell anyone. You get away quickly. Go on - go now!'",
-          "ru": "«Я никому не скажу. Уходи быстро. Иди - иди сейчас!»"
+          "en": "I don’t remember anything!’ ‘It’s OK, Muff,’ said Joe.",
+          "ru": "Я ничего не помню! — Все в порядке, Мафф, — сказал Джо."
         },
         {
-          "en": "Muff Potter got up and ran away.",
-          "ru": "Муфф Поттер поднялся и убежал."
+          "en": "‘I’m not going to tell anyone.",
+          "ru": "«Я никому не скажу."
+        },
+        {
+          "en": "You get away quickly.",
+          "ru": "Ты быстро уходишь."
+        },
+        {
+          "en": "Go on - go now!’ Muff Potter got up and ran away.",
+          "ru": "Давай, давай немедленно! Мафф Поттер встал и убежал."
         },
         {
           "en": "Joe watched him for a minute, then he carefully put the knife next to the doctor’s body.",
-          "ru": "Джо смотрел на него минуту, а затем аккуратно положил нож рядом с телом доктора."
+          "ru": "Джо наблюдал за ним минуту, затем осторожно приложил нож к телу доктора."
         },
         {
           "en": "Then he, too, left the graveyard.",
@@ -529,79 +605,95 @@
         },
         {
           "en": "The next day the Sheriff’s men found the doctor’s body in the graveyard - and Muff Potter’s knife.",
-          "ru": "На следующий день люди шерифа нашли тело доктора на кладбище - и нож Муффа Поттера."
+          "ru": "На следующий день люди шерифа нашли на кладбище тело доктора и нож Маффа Поттера."
         },
         {
-          "en": "That night Muff came to the graveyard to get his knife. But the And there Muff waited for his trial.",
-          "ru": "Той ночью Муфф пришел на кладбище, чтобы забрать свой нож. Но там..."
+          "en": "That night Muff came to the graveyard to get his knife.",
+          "ru": "Той ночью Мафф пришел на кладбище за ножом."
+        },
+        {
+          "en": "But the And there Muff waited for his trial.",
+          "ru": "Но И вот Мафф ждал своего суда."
         },
         {
           "en": "Sheriff’s men were there, and they took Muff to St Petersburg’s little jail.",
-          "ru": "Шеррифские люди были там, и они отвезли Муффа в маленькую тюрьму Санкт-Петербурга."
+          "ru": "Там были люди шерифа, и они отвезли Маффа в маленькую тюрьму Санкт-Петербурга."
         },
         {
           "en": "And there Muff sat for four weeks, and waited for his trial.",
-          "ru": "И там Муфф сидел четыре недели и ждал своего суда."
+          "ru": "И там Мафф сидел четыре недели и ждал суда."
         },
         {
           "en": "Tom and Huck could not forget that night in the graveyard.",
-          "ru": "Том и Хак не могли забыть ту ночь на кладбище."
+          "ru": "Том и Гек не могли забыть ту ночь на кладбище."
         },
         {
           "en": "They were very unhappy, and very afraid.",
-          "ru": "Они были очень несчастны и очень боялись."
+          "ru": "Они были очень несчастны и очень напуганы."
         },
         {
           "en": "‘What’re we going to do?’ said Tom.",
-          "ru": "«Что нам делать?» - сказал Том."
+          "ru": "«Что будем делать?» — спросил Том."
         },
         {
-          "en": "‘Muff Potter didn’t kill the doctor - Injun Joe did. We saw him!’",
-          "ru": "«Муф Поттер не убивал доктора - это сделал Индиан Джо. Мы видели его!»"
+          "en": "‘Muff Potter didn’t kill the doctor - Injun Joe did.",
+          "ru": "— Доктора убивал не Мафф Поттер, а индеец Джо."
         },
         {
-          "en": "‘I know,’ Huck said.",
-          "ru": "«Я знаю», - сказал Хак."
+          "en": "We saw him!’ ‘I know,’ Huck said.",
+          "ru": "Мы его видели! — Я знаю, — сказал Гек."
         },
         {
-          "en": "‘But what can we do? We can’t tell anyone. I’m afraid of Injun Joe. He’s dangerous. And he’s a killer. Do you want a knife in your back?’",
-          "ru": "«Но что мы можем сделать? Мы не можем сказать никому. Я боюсь Индиан Джо. Он опасен. И он убийца. Ты хочешь, чтобы у тебя был нож в спине?»"
+          "en": "‘But what can we do?",
+          "ru": "«Но что мы можем сделать?"
         },
         {
-          "en": "‘Yes, I’m afraid of him, too,’ Tom said.",
-          "ru": "«Да, я тоже боюсь его», - сказал Том."
+          "en": "We can’t tell anyone.",
+          "ru": "Мы не можем никому рассказать."
+        },
+        {
+          "en": "I’m afraid of Injun Joe.",
+          "ru": "Я боюсь индейца Джо."
+        },
+        {
+          "en": "He’s dangerous.",
+          "ru": "Он опасен."
+        },
+        {
+          "en": "And he’s a killer.",
+          "ru": "И он убийца."
+        },
+        {
+          "en": "Do you want a knife in your back?’ ‘Yes, I’m afraid of him, too,’ Tom said.",
+          "ru": "Хочешь нож в спину? — Да, я тоже его боюсь, — сказал Том."
         },
         {
           "en": "He thought for a minute.",
           "ru": "Он подумал минуту."
         },
         {
-          "en": "‘I’m sorry for Muff Potter, but you’re right, Huck. We can’t tell anyone about Injun Joe.’",
-          "ru": "«Мне жаль Муффа Поттера, но ты прав, Хак. Мы не можем рассказать никому о Индиан Джо»."
+          "en": "‘I’m sorry for Muff Potter, but you’re right, Huck.",
+          "ru": "– Мне жаль Маффа Поттера, но ты прав, Гек."
         },
         {
-          "en": "On Jackson’s Island",
-          "ru": "На острове Джексона"
-        },
-        {
-          "en": "The summer holidays came, and there was no school.",
-          "ru": "Пришли летние каникулы, и не было школы."
+          "en": "We can’t tell anyone about Injun Joe.’ On Jackson’s Island The summer holidays came, and there was no school.",
+          "ru": "Мы никому не можем рассказать об индейце Джо». На острове Джексона Наступили летние каникулы, а школы не было."
         },
         {
           "en": "Tom didn’t want to think about Muff Potter and Injun Joe, but it wasn’t easy.",
-          "ru": "Том не хотел думать о Муффе Поттере и Индиан Джо, но это было нелегко."
+          "ru": "Тому не хотелось думать о Маффе Поттере и индейце Джо, но это было нелегко."
         },
         {
           "en": "At night, when he was in bed, he saw Injun Joe’s face in the dark, and he couldn’t sleep.",
-          "ru": "Ночью, когда он лежал в постели, он видел лицо Индиан Джо в темноте, и не мог уснуть."
+          "ru": "Ночью, лежа в постели, он увидел в темноте лицо индейца Джо и не мог заснуть."
         },
         {
           "en": "But he couldn’t talk to anyone about it.",
-          "ru": "Но он не мог говорить никому об этом."
+          "ru": "Но он не мог ни с кем об этом поговорить."
         },
         {
           "en": "One hot summer’s day he and Joe Harper were down by the Mississippi River.",
-          "ru": "Однажды жарким летним днем он и Джо Харпер были у реки Миссисипи."
+          "ru": "В один жаркий летний день он и Джо Харпер были на берегу реки Миссисипи."
         },
         {
           "en": "They sat and watched the boats, and fished and talked.",
@@ -609,35 +701,31 @@
         },
         {
           "en": "‘Let’s get away from here!’ said Tom, suddenly.",
-          "ru": "«Давай уйдем отсюда!» - внезапно сказал Том."
+          "ru": "— Давай уйдем отсюда! — внезапно сказал Том."
         },
         {
-          "en": "‘Let’s go and do something exciting somewhere.’",
-          "ru": "«Давай сделаем что-нибудь интересное где-нибудь»."
+          "en": "‘Let’s go and do something exciting somewhere.’ ‘OK,’ said Joe.",
+          "ru": "«Пойдем и сделаем что-нибудь интересное». «Хорошо», — сказал Джо."
         },
         {
-          "en": "‘OK,’ said Joe.",
-          "ru": "«Хорошо», - сказал Джо."
+          "en": "‘But what?",
+          "ru": "«Но что?»"
         },
         {
-          "en": "‘But what? And where?’",
-          "ru": "«Но что? И куда?»"
+          "en": "And where?’ ‘I know,’ Tom said.",
+          "ru": "И где? — Я знаю, — сказал Том."
         },
         {
-          "en": "‘I know,’ Tom said.",
-          "ru": "«Я знаю», - сказал Том."
+          "en": "‘Let’s run away.",
+          "ru": "'Давай убежим."
         },
         {
-          "en": "‘Let’s run away. Let’s go and live on Jackson’s Island.’",
-          "ru": "«Давай убежим. Давай жить на острове Джексона»."
+          "en": "Let’s go and live on Jackson’s Island.’",
+          "ru": "Пойдем и поживем на острове Джексона»."
         },
         {
-          "en": "We can sleep out, under the trees.",
-          "ru": "Мы можем спать на открытом воздухе, под деревьями."
-        },
-        {
-          "en": "Jackson’s Island was in the Mississippi, three miles south of St Petersburg.",
-          "ru": "Остров Джексона находился на реке Миссисипи, в трех милях к югу от Санкт-Петербурга."
+          "en": "We can sleep out, under the trees.’ Jackson’s Island was in the Mississippi, three miles south of St Petersburg.",
+          "ru": "Мы можем переночевать под деревьями». Остров Джексона находился в Миссисипи, в трех милях к югу от Санкт-Петербурга."
         },
         {
           "en": "Nobody lived there.",
@@ -645,39 +733,35 @@
         },
         {
           "en": "‘Let’s ask Huck Finn, too,’ said Tom.",
-          "ru": "«Давай спросим у Хакка Финна», сказал Том."
+          "ru": "— Давай спросим и Гека Финна, — сказал Том."
         },
         {
           "en": "‘But don’t tell your mother or father or anyone.",
-          "ru": "«Но не говори ни матери, ни отцу, ни кому-либо."
+          "ru": "— Но не говори ни матери, ни отцу, ни кому-либо еще."
         },
         {
-          "en": "Go home and get some things to eat, and meet me here at midnight.’",
-          "ru": "Иди домой, возьми немного еды и встреть меня здесь в полночь»."
-        },
-        {
-          "en": "They cooked some of the meat over the fire.",
-          "ru": "Они приготовили немного мяса на костре."
+          "en": "Go home and get some things to eat, and meet me here at midnight.’ They cooked some of the meat over the fire.",
+          "ru": "Идите домой, приготовьте что-нибудь поесть и встретимся здесь в полночь». Они приготовили немного мяса на огне."
         },
         {
           "en": "So that night three boys in a small boat went down the river to Jackson’s Island.",
-          "ru": "Так что в ту ночь трое мальчиков в маленькой лодке отправились по реке к острову Джексона."
+          "ru": "Той ночью трое мальчиков на маленькой лодке отправились вниз по реке к острову Джексона."
         },
         {
           "en": "They had some bread and some meat, and Huck had his pipe, too.",
-          "ru": "У них было немного хлеба и мяса, а у Хакка была еще и его трубка."
+          "ru": "У них было немного хлеба и мяса, и у Гека тоже была трубка."
         },
         {
           "en": "When they got there, they carried everything on to the island and made a fire, under a big old tree.",
-          "ru": "Когда они добрались до острова, они перенесли все на остров и развели костер под большим старым деревом."
+          "ru": "Добравшись туда, они перенесли все на остров и развели костер под большим старым деревом."
         },
         {
           "en": "Then they cooked some of the meat over the fire, and oh, that meat was good - the best dinner in the world!",
-          "ru": "Затем они приготовили немного мяса на костре, и, о, это мясо было вкусным - лучший ужин в мире!"
+          "ru": "Потом приготовили немного мяса на огне, и ох, мясо было хорошее — лучший ужин на свете!"
         },
         {
           "en": "Soon, they stopped talking, their eyes closed, and they slept.",
-          "ru": "Вскоре они перестали разговаривать, глаза закрылись, и они уснули."
+          "ru": "Вскоре они перестали говорить, закрыли глаза и уснули."
         },
         {
           "en": "The next morning Tom woke up with the sun on his head and a smile on his face.",
@@ -685,79 +769,71 @@
         },
         {
           "en": "Then Huck and Joe woke up, and the three boys ran down to the river to swim.",
-          "ru": "Затем проснулись Хакк и Джо, и трое мальчиков побежали к реке, чтобы поплавать."
+          "ru": "Потом Гек и Джо проснулись, и трое мальчиков побежали к реке купаться."
         },
         {
           "en": "After that, they fished, and soon they had about six big fish for their breakfast.",
-          "ru": "После этого они рыбачили, и вскоре у них было около шести больших рыб на завтрак."
+          "ru": "После этого они ловили рыбу, и вскоре на завтрак у них было около шести больших рыб."
         },
         {
           "en": "They cooked the fish on their fire and ate them all.",
-          "ru": "Они приготовили рыбу на костре и съели ее все."
+          "ru": "Они приготовили рыбу на костре и съели ее всю."
         },
         {
           "en": "They were very hungry.",
           "ru": "Они были очень голодны."
         },
         {
-          "en": "‘That,’ said Joe happily, ‘was a wonderful breakfast!’",
-          "ru": "«Это», - сказал Джо счастливо, - «был чудесный завтрак!»"
-        },
-        {
-          "en": "After breakfast they walked through the island, swam some more, talked, fished, and swam again.",
-          "ru": "После завтрака они прошли по острову, еще немного поплавали, поговорили, порыбачили и снова поплавали."
+          "en": "‘That,’ said Joe happily, ‘was a wonderful breakfast!’ After breakfast they walked through the island, swam some more, talked, fished, and swam again.",
+          "ru": "«Это, — радостно сказал Джо, — это был чудесный завтрак!» После завтрака они прогулялись по острову, еще немного поплавали, поговорили, порыбачили и снова поплавали."
         },
         {
           "en": "They came back to their fire in the afternoon.",
-          "ru": "Они вернулись к своему костру по вечерам."
+          "ru": "Днем они вернулись к костру."
         },
         {
           "en": "Suddenly, Tom looked up and said, ‘Listen.",
-          "ru": "Вдруг Том поднял голову и сказал: «Слушай."
+          "ru": "Внезапно Том поднял голову и сказал: «Послушай."
         },
         {
-          "en": "Can you hear boats?’",
-          "ru": "— слышите, как плывут лодки? — спросили они на острове Джексона."
-        },
-        {
-          "en": "On Jackson’s Island They listened, and then ran across the island to look down the river.",
-          "ru": "Мальчики выслушали и побежали на другой конец острова, чтобы посмотреть вниз по реке."
+          "en": "Can you hear boats?’ On Jackson’s Island They listened, and then ran across the island to look down the river.",
+          "ru": "Вы слышите лодки?» На острове Джексона Они прислушались, а затем побежали через остров, чтобы посмотреть на реку."
         },
         {
           "en": "There were twenty or more boats on the water.",
-          "ru": "На воде было двадцать или более лодок."
+          "ru": "На воде было двадцать или больше лодок."
         },
         {
           "en": "Every boat in St Petersburg was out.",
-          "ru": "Все лодки из Санкт-Петербурга были на воде."
+          "ru": "Все лодки в Санкт-Петербурге вышли из строя."
         },
         {
           "en": "‘What are they doing?’ asked Joe.",
-          "ru": "— Что они делают? — спросил Джо."
+          "ru": "«Что они делают?» — спросил Джо."
         },
         {
           "en": "‘They’re looking for a dead body, I think,’ said Huck.",
-          "ru": "— Думаю, они ищут труп, — сказал Хак."
+          "ru": "— Я думаю, они ищут труп, — сказал Гек."
         },
         {
-          "en": "‘They did that last summer when Bill Turner fell in the river and drowned.’",
-          "ru": "— Так они делали прошлым летом, когда Билл Тернер упал в реку и утонул."
-        },
-        {
-          "en": "‘Who’s dead, do you think?’ asked Joe.",
-          "ru": "— Кто, по-твоему, умер? — спросил Джо."
+          "en": "‘They did that last summer when Bill Turner fell in the river and drowned.’ ‘Who’s dead, do you think?’ asked Joe.",
+          "ru": "— Они сделали это прошлым летом, когда Билл Тернер упал в реку и утонул. — Как вы думаете, кто умер? — спросил Джо."
         },
         {
           "en": "The boys watched the boats.",
           "ru": "Мальчики наблюдали за лодками."
         },
         {
-          "en": "Suddenly, Tom cried, ‘I know who’s dead! It’s us! They’re looking for us!’",
-          "ru": "Вдруг Том закричал: — Я знаю, кто умер! Это мы! Они ищут нас!"
+          "en": "Suddenly, Tom cried, ‘I know who’s dead!",
+          "ru": "Внезапно Том закричал: «Я знаю, кто мертв!»"
         },
         {
-          "en": "This was wonderful.",
-          "ru": "Это было замечательно."
+          "en": "It’s us!",
+          "ru": "Это мы!"
+        },
+        {
+          "en": "They’re looking for us!’ This was wonderful.",
+          "ru": "Они нас ищут!» Это было чудесно."
         },
         {
           "en": "Tom looked at his friends.",
@@ -765,15 +841,15 @@
         },
         {
           "en": "‘We’re famous!’ he said.",
-          "ru": "— Мы знамениты! — сказал он."
+          "ru": "«Мы знамениты!» — сказал он."
         },
         {
-          "en": "‘Everybody in St Petersburg is talking about us. And they all feel sorry for us!’",
-          "ru": "— Все в Санкт-Петербурге говорят о нас. И все жалеют нас!"
+          "en": "‘Everybody in St Petersburg is talking about us.",
+          "ru": "«В Петербурге все говорят о нас."
         },
         {
-          "en": "Night came, and the boys went to sleep.",
-          "ru": "Наступила ночь, и мальчики легли спать."
+          "en": "And they all feel sorry for us!’ Night came, and the boys went to sleep.",
+          "ru": "И им всем нас жалко!» Наступила ночь, и мальчики пошли спать."
         },
         {
           "en": "But Tom did not sleep, and when morning came, he wasn’t there!",
@@ -781,111 +857,103 @@
         },
         {
           "en": "‘Huck, where’s Tom?’ cried Joe.",
-          "ru": "— Хак, где Том? — закричал Джо."
+          "ru": "- Гек, где Том? - воскликнул Джо."
         },
         {
-          "en": "‘I don’t know,’ Huck began, ‘but—Look! There he is. He’s swimming across to the island now. Hey, Tom!’",
-          "ru": "— Не знаю, — начал Хак, — но — смотри! Вот он. Он плывет к острову. Эй, Том!"
+          "en": "‘I don’t know,’ Huck began, ‘but—Look!",
+          "ru": "— Не знаю, — начал Гек, — но… Смотри!"
         },
         {
-          "en": "At breakfast Tom told his story.",
-          "ru": "На завтраке Том рассказал свою историю."
+          "en": "There he is.",
+          "ru": "Вот он."
+        },
+        {
+          "en": "He’s swimming across to the island now.",
+          "ru": "Сейчас он плывет на остров."
+        },
+        {
+          "en": "Hey, Tom!’ At breakfast Tom told his story.",
+          "ru": "Привет, Том! За завтраком Том рассказал свою историю."
         },
         {
           "en": "‘I went home last night,’ he said, ‘and listened at the window.",
-          "ru": "— Я вчера вечером пошел домой, — сказал он, — и прислушался к окну."
+          "ru": "«Вчера вечером я пошел домой, — сказал он, — и слушал у окна."
         },
         {
           "en": "Joe, your mother was there, too, and she and Aunt Polly cried and cried.",
-          "ru": "Джо, твоя мать тоже была там, и она с тётей Полли плакали и плакали."
+          "ru": "Джо, твоя мать тоже была там, и они с тетей Полли плакали и плакали."
         },
         {
           "en": "I heard some very interesting things.",
-          "ru": "Я услышал кое-что очень интересное."
+          "ru": "Я услышал несколько очень интересных вещей."
         },
         {
           "en": "On Sunday there’s going to be a big funeral at the church - for us!",
-          "ru": "В воскресенье в церкви будет большой похорон — за нас!"
+          "ru": "В воскресенье в церкви будут большие отпевания – по нам!"
         },
         {
-          "en": "And listen - I’ve got a wonderful idea.’",
-          "ru": "И слушай — у меня есть замечательная идея."
-        },
-        {
-          "en": "Huck and Joe listened and laughed, and yes, it was a wonderful idea.",
-          "ru": "Хак и Джо слушали и смеялись, и да, это была замечательная идея."
+          "en": "And listen - I’ve got a wonderful idea.’ Huck and Joe listened and laughed, and yes, it was a wonderful idea.",
+          "ru": "И послушайте — у меня есть замечательная идея». Гек и Джо слушали и смеялись, и да, это была замечательная идея."
         },
         {
           "en": "That night the boys cooked some more fish, and after dinner Huck got out his pipe and began to smoke.",
-          "ru": "В ту ночь мальчики пожарили еще немного рыбы, а после ужина Хак начал курить свою трубку."
+          "ru": "Вечером мальчики приготовили еще рыбу, а после ужина Гек достал трубку и начал курить."
         },
         {
           "en": "‘Can we smoke, too?’ asked Tom.",
-          "ru": "«А мы тоже можем курить?» — спросил Том."
+          "ru": "«Можем ли мы тоже покурить?» — спросил Том."
         },
         {
-          "en": "‘I want to learn.’",
-          "ru": "«Я хочу научиться»"
-        },
-        {
-          "en": "So Huck made pipes for Tom and Joe, and the three boys sat and smoked.",
-          "ru": "Хак сделал трубки для Тома и Джо, и трое мальчиков уселись и покурили."
+          "en": "‘I want to learn.’ So Huck made pipes for Tom and Joe, and the three boys sat and smoked.",
+          "ru": "«Я хочу научиться». Итак, Гек сделал трубки для Тома и Джо, и трое мальчиков сели и курили."
         },
         {
           "en": "‘Hey, I like smoking,’ said Tom.",
-          "ru": "«Эй, мне нравится курить», — сказал Том."
+          "ru": "«Эй, я люблю курить», — сказал Том."
         },
         {
-          "en": "‘It’s easy!’",
-          "ru": "«Это просто!»"
+          "en": "‘It’s easy!’ ‘It’s nothing! ’ said Joe.",
+          "ru": "«Это легко!» «Ничего! — сказал Джо."
         },
         {
-          "en": "‘It’s nothing! ’ said Joe.",
-          "ru": "«Ничего особенного!», — сказал Джо."
-        },
-        {
-          "en": "‘I’m going to smoke every day.’",
-          "ru": "«Я буду курить каждый день»"
-        },
-        {
-          "en": "But after ten minutes Tom and Joe got quieter and quieter and their faces went an interesting colour.",
-          "ru": "Но через десять минут Том и Джо все тише и тише, и их лица приобрели интересный цвет."
+          "en": "‘I’m going to smoke every day.’ But after ten minutes Tom and Joe got quieter and quieter and their faces went an interesting colour.",
+          "ru": "«Я буду курить каждый день». Но через десять минут Том и Джо становились все тише и тише, а их лица приобрели интересный цвет."
         },
         {
           "en": "Tom and joe got quieter and quieter.",
-          "ru": "Том и Джо все тише и тише."
+          "ru": "Том и Джо становились все тише и тише."
         },
         {
           "en": "‘I’m going for a little walk now,’ said Tom.",
-          "ru": "«Я сейчас немного прогуляюсь», — сказал Том."
+          "ru": "«Сейчас я собираюсь немного прогуляться», — сказал Том."
         },
         {
           "en": "He stood up, carefully, and walked away into the trees.",
-          "ru": "Он осторожно встал и пошел в деревья."
+          "ru": "Он осторожно встал и пошел прочь к деревьям."
         },
         {
           "en": "‘Me too,’ said Joe, quickly.",
-          "ru": "«И я тоже», — быстро сказал Джо."
+          "ru": "– Я тоже, – быстро сказал Джо."
         },
         {
           "en": "The two boys came back an hour later.",
-          "ru": "Через час мальчики вернулись."
+          "ru": "Мальчики вернулись через час."
         },
         {
           "en": "But they didn’t smoke their pipes again.",
-          "ru": "Но больше они не курили свои трубки."
+          "ru": "Но они больше не курили трубки."
         },
         {
           "en": "On Sunday morning there were no happy faces in St Petersburg.",
-          "ru": "В воскресенье утром в Сент-Петербурге не было счастливых лиц."
+          "ru": "В воскресенье утром в Петербурге не было счастливых лиц."
         },
         {
           "en": "Aunt Polly and Joe’s mother and father were in the church, and all the boys’ friends.",
-          "ru": "Тётя Полли, мать Джо и отец, а также все друзья мальчиков были в церкви."
+          "ru": "В церкви были мать и отец тети Полли и Джо, а также все друзья мальчиков."
         },
         {
           "en": "The minister said On Jackson’s Island some very nice things about the three boys, and the boys’ families cried and cried.",
-          "ru": "Пастор сказал на острове Джексон очень хорошие вещи о трех мальчиках, и семьи мальчиков плакали и плакали."
+          "ru": "Священник сказал на острове Джексона несколько очень хороших слов о трех мальчиках, и семьи мальчиков плакали и плакали."
         },
         {
           "en": "Everybody cried.",
@@ -893,107 +961,111 @@
         },
         {
           "en": "And little Becky Thatcher did not stop crying for one second.",
-          "ru": "И маленькая Бекки Тэтчер не переставала плакать ни на секунду."
+          "ru": "А маленькая Бекки Тэтчер не переставала плакать ни на секунду."
         },
         {
           "en": "There was a small noise at the back of the church, but at first nobody heard it.",
-          "ru": "Сзади церкви раздался небольшой шум, но сначала никто его не услышал."
+          "ru": "За церковью послышался небольшой шум, но сначала его никто не услышал."
         },
         {
           "en": "Then the minister looked up - and suddenly stopped speaking.",
-          "ru": "Затем пастор поднял голову — и внезапно перестал говорить."
+          "ru": "Потом министр поднял глаза — и вдруг замолчал."
         },
         {
           "en": "Everybody turned to look.",
-          "ru": "Все повернулись посмотреть."
+          "ru": "Все обернулись посмотреть."
         },
         {
           "en": "Their mouths opened, and stayed open.",
-          "ru": "Их рты открылись и застыли."
+          "ru": "Их рты открылись и остались открытыми."
         },
         {
           "en": "And into the church came the three dead boys - Tom first, Joe next, and then Huck.",
-          "ru": "И в церковь вошли трое мертвых мальчиков — сначала Том, затем Джо, а затем Хак."
+          "ru": "И в церковь вошли трое мертвых мальчиков: сначала Том, затем Джо, а затем Гек."
         },
         {
           "en": "For a second nobody moved or spoke, and then the noise began.",
-          "ru": "На мгновение никто не двигался и не spoke, а потом раздался шум."
+          "ru": "Секунду никто не двигался и не говорил, а затем начался шум."
         },
         {
           "en": "Aunt Polly and Joe’s mother ran to the boys, and took them in their arms.",
-          "ru": "Тётя Полли и мать Джо побежали к мальчикам и обняли их."
+          "ru": "Тетя Полли и мать Джо подбежали к мальчикам и взяли их на руки."
         },
         {
           "en": "Aunt Polly cried, and laughed, and cried again.",
-          "ru": "Тётя Полли заплакала, рассмеялась и снова заплакала."
+          "ru": "Тетя Полли плакала, смеялась и снова плакала."
         },
         {
-          "en": "'Oh, Tom!' she said.",
-          "ru": "«О, Том!» - сказала она."
+          "en": "‘Oh, Tom!’ she said.",
+          "ru": "«О, Том!» — сказала она."
         },
         {
-          "en": "‘You’re a bad boy, but I love you!’",
-          "ru": "«Ты плохой мальчик, но я люблю тебя!»"
+          "en": "‘You’re a bad boy, but I love you!’ Suddenly, the minister called out, ‘Oh, happy days!",
+          "ru": "«Ты плохой мальчик, но я люблю тебя!» Внезапно министр воскликнул: «О, счастливые дни!»"
         },
         {
-          "en": "Suddenly, the minister called out, ‘Oh, happy days! Sing, good people of St Petersburg! Sing and be happy!’",
-          "ru": "Внезапно министр крикнул: «О, счастливые дни! Пойте, добрые люди Санкт-Петербурга! Пойте и будьте счастливы!»"
+          "en": "Sing, good people of St Petersburg!",
+          "ru": "Пойте, добрые петербуржцы!"
         },
         {
-          "en": "And everybody sang, and smiled, and laughed for a long time.",
-          "ru": "И все пели, улыбались и смеялись долгое время."
+          "en": "Sing and be happy!’ And everybody sang, and smiled, and laughed for a long time.",
+          "ru": "Пойте и будьте счастливы!» И все долго пели, улыбались и смеялись."
         },
         {
           "en": "It was St Petersburg’s happiest funeral.",
-          "ru": "Это был самый счастливый похорон в Санкт-Петербурге."
+          "ru": "Это были самые счастливые похороны в Петербурге."
         },
         {
           "en": "The weeks went by, and the judge came to St Petersburg.",
-          "ru": "Недели пролетели, и судья приехал в Санкт-Петербург."
+          "ru": "Прошли недели, и судья приехал в Петербург."
         },
         {
           "en": "On the day before Muff Potter’s trial, Huck and Tom met in the street near Tom’s house.",
-          "ru": "В день перед судом над Муффом Поттером Хак и Том встретились на улице возле дома Тома."
+          "ru": "За день до суда над Маффом Поттером Гек и Том встретились на улице возле дома Тома."
         },
         {
           "en": "Huck was unhappy.",
-          "ru": "Хак был несчастлив."
+          "ru": "Гек был недоволен."
         },
         {
-          "en": "'Tom, you didn’t tell anyone about - you know?'",
-          "ru": "«Том, ты не рассказал никому о - ты знаешь?»"
+          "en": "‘Tom, you didn’t tell anyone about - you know?’ ‘No, I didn’t.",
+          "ru": "– Том, ты никому не рассказывал… ты знаешь? – Нет, я не рассказывал."
         },
         {
-          "en": "'No, I didn’t. But Huck, what about Muff? People are saying he’s the killer. And he’s going to die!'",
-          "ru": "«Нет, я не рассказал. Но, Хак, что же с Муффом? Говорят, что он убийца. И его собираются казнить!»"
+          "en": "But Huck, what about Muff?",
+          "ru": "Но Гек, а что насчет Маффа?"
         },
         {
-          "en": "'But we can’t tell anyone about Injun Joe,’ said Huck.",
-          "ru": "«Но мы не можем рассказать никому о Индианском Джо», - сказал Хак."
+          "en": "People are saying he’s the killer.",
+          "ru": "Люди говорят, что он убийца."
         },
         {
-          "en": "'I don’t want to die, too! Do you?'",
-          "ru": "«Я тоже не хочу умереть! А ты?»"
+          "en": "And he’s going to die!’ ‘But we can’t tell anyone about Injun Joe,’ said Huck.",
+          "ru": "И он умрет! — Но мы никому не можем рассказать об индейце Джо, — сказал Гек."
         },
         {
-          "en": "No, Tom didn’t want to die.",
-          "ru": "Нет, Том не хотел умирать."
+          "en": "‘I don’t want to die, too!",
+          "ru": "— Я тоже не хочу умирать!"
+        },
+        {
+          "en": "Do you?’ No, Tom didn’t want to die.",
+          "ru": "А ты?» Нет, Том не хотел умирать."
         },
         {
           "en": "But he couldn’t forget Muff Potter’s face in the jail - old, tired, and unhappy.",
-          "ru": "Но он не мог забыть лицо Муффа Поттера в тюрьме - старое, уставшее и несчастное."
+          "ru": "Но он не мог забыть лицо Маффа Поттера в тюрьме — старого, усталого и несчастного."
         },
         {
           "en": "And Injun Joe was a free man.",
-          "ru": "А Индианский Джо был свободным человеком."
+          "ru": "А индеец Джо был свободным человеком."
         },
         {
           "en": "It wasn’t right.",
-          "ru": "Это было несправедливо."
+          "ru": "Это было неправильно."
         },
         {
           "en": "That night Tom came home late, and very excited.",
-          "ru": "Той ночью Том вернулся домой поздно и очень возбужденный."
+          "ru": "В тот вечер Том вернулся домой поздно и очень взволнованный."
         },
         {
           "en": "He could not sleep for two or three hours.",
@@ -1001,19 +1073,19 @@
         },
         {
           "en": "The next morning all the village was at Muff Potter’s trial.",
-          "ru": "На следующее утро все село собралось на суде над Муффом Поттером."
+          "ru": "На следующее утро вся деревня была на суде над Маффом Поттером."
         },
         {
           "en": "Injun Joe was there, too.",
-          "ru": "Там был и Индианский Джо."
+          "ru": "Индеец Джо тоже был там."
         },
         {
           "en": "Muff waited, a tired old man with a dirty face.",
-          "ru": "Муфф ждал, старый, грязный мужчина."
+          "ru": "Мафф ждал, усталый старик с грязным лицом."
         },
         {
           "en": "The judge began the trial.",
-          "ru": "Судья начал суд."
+          "ru": "Судья начал судебное разбирательство."
         },
         {
           "en": "Questions, questions, questions.",
@@ -1025,31 +1097,23 @@
         },
         {
           "en": "And the answers were all bad for Muff Potter.",
-          "ru": "Ответы были плохими для Муффа Поттера."
+          "ru": "И все ответы были плохими для Маффа Поттера."
         },
         {
-          "en": "'Yes, I found the knife in the graveyard, next to Doctor Robinson’s body.'",
-          "ru": "'Да, я нашел нож на кладбище, рядом с телом доктора Робинсона'."
+          "en": "‘Yes, I found the knife in the graveyard, next to Doctor Robinson’s body.’ ‘Yes, that’s Muff Potter’s knife.",
+          "ru": "— Да, я нашел нож на кладбище, рядом с телом доктора Робинсона. — Да, это нож Маффа Поттера."
         },
         {
-          "en": "'Yes, that’s Muff Potter’s knife. He always carries it.'",
-          "ru": "'Да, это нож Муффа Поттера. Он всегда его носит'."
+          "en": "He always carries it.’ ‘Yes, I saw Muff Potter in the village that afternoon.",
+          "ru": "Он всегда носит его с собой. — Да, в тот день я видел Маффа Поттера в деревне."
         },
         {
-          "en": "'Yes, I saw Muff Potter in the village that afternoon. He had the knife with him then.'",
-          "ru": "'Да, я видел Муффа Поттера в деревне в тот послеполуден. У него был нож'."
+          "en": "He had the knife with him then.’ Questions, questions, questions...",
+          "ru": "Тогда у него с собой был нож. Вопросы, вопросы, вопросы..."
         },
         {
-          "en": "Questions, questions, questions...",
-          "ru": "Вопросы, вопросы, вопросы..."
-        },
-        {
-          "en": "Then the judge said: ‘Call Thomas Sawyer!’",
-          "ru": "Затем судья сказал: «Позовите Тома Сойера!»."
-        },
-        {
-          "en": "St Petersburg sat up.",
-          "ru": "Сент-Питерсберг вскочил."
+          "en": "Then the judge said: ‘Call Thomas Sawyer!’ St Petersburg sat up.",
+          "ru": "Тогда судья сказал: «Позвоните Томасу Сойеру!» Санкт-Петербург сел."
         },
         {
           "en": "What did young Tom Sawyer know?",
@@ -1060,64 +1124,44 @@
           "ru": "Все смотрели на него и ждали."
         },
         {
-          "en": "'Thomas Sawyer, where were you on the seventeenth of June, at the hour of midnight?'",
-          "ru": "'Том Сойер, где вы были 17 июня, в полночь?'"
+          "en": "‘Thomas Sawyer, where were you on the seventeenth of June, at the hour of midnight?’ ‘In the graveyard.’ ‘Why?’ ‘I went there to see ghosts.",
+          "ru": "— Томас Сойер, где ты был семнадцатого июня, в полночь? — На кладбище. — Почему? — Я ходил туда, чтобы увидеть призраков."
         },
         {
-          "en": "'In the graveyard.'",
-          "ru": "'На кладбище'."
+          "en": "With a - a - dead cat.’ St Petersburg laughed, and the judge looked angry.",
+          "ru": "С дохлой кошкой». Санкт-Петербург засмеялся, а судья выглядел рассерженным."
         },
         {
-          "en": "'Why?'",
-          "ru": "'Почему?'"
+          "en": "‘And where were you in the graveyard, Thomas?’ ‘Behind the trees near Hoss Williams’ grave.’ Injun Joe’s face suddenly went white.",
+          "ru": "— А где ты был на кладбище, Томас? — За деревьями возле могилы Хосса Уильямса. Лицо индейца Джо внезапно побледнело."
         },
         {
-          "en": "'I went there to see ghosts. With a - a - dead cat.'",
-          "ru": "'Я пошел туда, чтобы увидеть призраков. С - с - мертвой кошкой'."
+          "en": "‘Now, my boy,’ said the judge.",
+          "ru": "— Итак, мой мальчик, — сказал судья."
         },
         {
-          "en": "St Petersburg laughed, and the judge looked angry.",
-          "ru": "Сент-Питерсберг рассмеялся, а судья рассердился."
+          "en": "‘Tell us your story.’ And so Tom told his story, and St Petersburg sat and listened to him with open mouths.",
+          "ru": "«Расскажи нам свою историю». И Том рассказал свою историю, а Санкт-Петербург сидел и слушал его с открытыми ртами."
         },
         {
-          "en": "'And where were you in the graveyard, Thomas?'",
-          "ru": "'А где вы были на кладбище, Том?'"
+          "en": "‘. .. and then Muff Potter fell, and Injun Joe jumped with the knife and—’ Crash!",
+          "ru": "‘. ...а потом Мафф Поттер упал, а индеец Джо прыгнул с ножом и... Крэш!"
         },
         {
-          "en": "'Behind the trees near Hoss Williams’ grave.'",
-          "ru": "'За деревьями, возле могилы Хосса Уильямса'."
-        },
-        {
-          "en": "Injun Joe’s face suddenly went white.",
-          "ru": "Лицо Инъю Джо вдруг побелело."
-        },
-        {
-          "en": "'Now, my boy,’ said the judge. ‘Tell us your story.’",
-          "ru": "'Теперь, мальчик», - сказал судья. «Расскажите нам свою историю'."
-        },
-        {
-          "en": "And so Tom told his story, and St Petersburg sat and listened to him with open mouths.",
-          "ru": "И Том рассказал свою историю, а Сент-Питерсберг сидел и слушал его с открытыми ртами."
-        },
-        {
-          "en": "'. .. and then Muff Potter fell, and Injun Joe jumped with the knife and—’",
-          "ru": "'...и тогда Муфф Поттер упал, и Инъю Джо прыгнул с ножом и —’"
-        },
-        {
-          "en": "Crash! Injun Joe jumped through the window, and was out and away in a second.",
-          "ru": "С грохотом! Инъю Джо выпрыгнул в окно и исчез за секунду."
+          "en": "Injun Joe jumped through the window, and was out and away in a second.",
+          "ru": "Индеец Джо прыгнул в окно и через секунду исчез."
         },
         {
           "en": "St Petersburg loved Tom for a week.",
-          "ru": "Сент-Питерсберг любил Тома в течение недели."
+          "ru": "Санкт-Петербург полюбил Тома на неделю."
         },
         {
           "en": "But Tom was not happy.",
-          "ru": "Но Том был не счастлив."
+          "ru": "Но Том не был счастлив."
         },
         {
           "en": "Injun Joe was not in jail, and he was a dangerous man.",
-          "ru": "Инъю Джо не был в тюрьме, и он был опасным человеком."
+          "ru": "Индеец Джо не сидел в тюрьме и был опасным человеком."
         },
         {
           "en": "Tom slept badly for weeks.",
@@ -1125,83 +1169,75 @@
         },
         {
           "en": "The slow summer days went by.",
-          "ru": "Медленные летние дни шли своим чередом."
+          "ru": "Медленно шли летние дни."
         },
         {
           "en": "Injun Joe did not come back to St Petersburg, and Tom began to forget.",
-          "ru": "Инъю Джо не вернулся в Сент-Питерсберг, и Том начал забывать."
+          "ru": "Индеец Джо не вернулся в Петербург, и Том начал забывать."
         },
         {
           "en": "There is a time in every boy’s life when he wants to go and dig for treasure.",
-          "ru": "В жизни каждого мальчика наступает время, когда он хочет пойти и поискать сокровища."
+          "ru": "В жизни каждого мальчика бывает время, когда ему хочется пойти и откопать сокровища."
         },
         {
           "en": "And that time came for Tom.",
-          "ru": "И для Тома настало это время."
+          "ru": "И это время пришло для Тома."
         },
         {
           "en": "So, one hot summer’s day, he went to find Huck.",
-          "ru": "Так вот, однажды жарким летним днем он отправился на поиски Хака."
+          "ru": "Итак, в один жаркий летний день он отправился на поиски Гека."
         },
         {
           "en": "Huck liked the idea of treasure.",
-          "ru": "Хаку понравилась идея сокровищ."
+          "ru": "Геку понравилась идея сокровищ."
         },
         {
-          "en": "'Where are we going to dig?' he asked.",
-          "ru": "«Куда мы пойдем копать?» — спросил он."
+          "en": "‘Where are we going to dig?’ he asked.",
+          "ru": "«Где мы будем копать?» — спросил он."
         },
         {
-          "en": "'An old dead tree is best.'",
-          "ru": "«Лучше всего копать под старым мертвым деревом»."
+          "en": "‘An old dead tree is best.’ ‘Who puts the treasure under old trees?’ ‘Robbers,’ said Tom.",
+          "ru": "— Лучше всего старое сухое дерево. — Кто кладет сокровища под старые деревья? — Грабители, — сказал Том."
         },
         {
-          "en": "'Who puts the treasure under old trees?'",
-          "ru": "«Кто прячет сокровища под старыми деревьями?»"
+          "en": "‘And then they go away, or they forget to come back for the treasure.’ ‘There’s a dead tree on Cardiff Hill,’ said Huck.",
+          "ru": "— А потом они уходят или забывают вернуться за сокровищами. — На Кардиффском холме есть сухое дерево, — сказал Гек."
         },
         {
-          "en": "'Robbers,’ said Tom.",
-          "ru": "«Разбойники», — сказал Том."
+          "en": "‘Let’s go there!",
+          "ru": "«Пойдем туда!»"
         },
         {
-          "en": "'And then they go away, or they forget to come back for the treasure.'",
-          "ru": "«А потом они уходят, или забывают вернуться за сокровищами»."
-        },
-        {
-          "en": "'There’s a dead tree on Cardiff Hill,’ said Huck.",
-          "ru": "«На Кардифф-Хилл есть старое дерево», — сказал Хаку."
-        },
-        {
-          "en": "'Let’s go there! I’ve got an old pick and shovel.'",
-          "ru": "«Давай туда! У меня есть старый кирка и лопата»."
-        },
-        {
-          "en": "It was three miles to the old tree, and the boys arrived tired and hot.",
-          "ru": "До старого дерева было три мили, и мальчики приехали уставшими и потеющими."
+          "en": "I’ve got an old pick and shovel.’ It was three miles to the old tree, and the boys arrived tired and hot.",
+          "ru": "У меня есть старая кирка и лопата». До старого дерева было три мили, и мальчики приехали усталые и разгоряченные."
         },
         {
           "en": "They dug for an hour or two, but they didn’t find any treasure.",
-          "ru": "Они копали час или два, но не нашли никаких сокровищ."
+          "ru": "Копали час или два, но клада так и не нашли."
         },
         {
           "en": "Then they stopped, and Tom looked down at an old house at the foot of the hill.",
-          "ru": "Потом они остановились, и Том посмотрел вниз на старый дом у подножия холма."
+          "ru": "Затем они остановились, и Том посмотрел на старый дом у подножия холма."
         },
         {
-          "en": "'Hey, look!’ he said.",
-          "ru": "«Эй, посмотри!», — сказал он."
+          "en": "‘Hey, look!’ he said.",
+          "ru": "«Эй, смотри!» — сказал он."
         },
         {
-          "en": "'Nobody lives in that old house. Let’s go there. Old houses are always good for treasure.'",
-          "ru": "«В этом старом доме никто не живет. Давай туда. Старые дома всегда хороши для сокровищ»."
+          "en": "‘Nobody lives in that old house.",
+          "ru": "«В этом старом доме никто не живет."
         },
         {
-          "en": "'Good for ghosts, too!’ said Huck.",
-          "ru": "«Хороши и для призраков!» — сказал Хаку."
+          "en": "Let’s go there.",
+          "ru": "Пойдем туда."
+        },
+        {
+          "en": "Old houses are always good for treasure.’ ‘Good for ghosts, too!’ said Huck.",
+          "ru": "Старые дома всегда хороши для сокровищ. — Призраков тоже! — сказал Гек."
         },
         {
           "en": "They took the pick and shovel with them, went down the hill, and into the old house.",
-          "ru": "Они взяли с собой кирку и лопату, спустились по склону холма и вошли в старый дом."
+          "ru": "Они взяли с собой кирку и лопату, спустились с холма и вошли в старый дом."
         },
         {
           "en": "They looked in all the rooms downstairs, and then went upstairs.",
@@ -1209,159 +1245,155 @@
         },
         {
           "en": "But there was no treasure, and no ghosts.",
-          "ru": "Но там не было ни сокровищ, ни призраков."
+          "ru": "Но не было ни сокровищ, ни призраков."
         },
         {
           "en": "Then they heard a noise.",
-          "ru": "Потом они услышали шум."
+          "ru": "Затем они услышали шум."
         },
         {
-          "en": "'Sh!’ said Tom, suddenly.",
-          "ru": "«Тише!», — вдруг сказал Том."
+          "en": "‘Sh!’ said Tom, suddenly.",
+          "ru": "— Тсс! — внезапно сказал Том."
         },
         {
-          "en": "'What’s that?’",
-          "ru": "«Что это?»"
-        },
-        {
-          "en": "'Ghosts,’ whispered Huck.",
-          "ru": "«Призраки», — прошептал Хаку."
+          "en": "‘What’s that?’ ‘Ghosts,’ whispered Huck.",
+          "ru": "— Что это? — Призраки, — прошептал Гек."
         },
         {
           "en": "There were holes in the floor, and through them the boys could see into the rooms downstairs.",
-          "ru": "В полу были отверстия, и мальчики могли видеть в комнаты внизу."
+          "ru": "В полу были дыры, и через них мальчики могли видеть комнаты внизу."
         },
         {
-          "en": "'No,’ Tom whispered.",
-          "ru": "«Нет», — прошептал Том."
+          "en": "‘No,’ Tom whispered.",
+          "ru": "— Нет, — прошептал Том."
         },
         {
-          "en": "'It’s two men. One is the old Treasure Spaniard.’",
-          "ru": "«Это два человека. Один — старый испанский сокровищник.»"
+          "en": "‘It’s two men.",
+          "ru": "«Это двое мужчин."
+        },
+        {
+          "en": "One is the old Treasure Spaniard.’",
+          "ru": "Один из них — старый испанец-сокровище."
         },
         {
           "en": "Injun Joe put his hand into the box.",
-          "ru": "Индиан Джо положил руку в ящик."
+          "ru": "Индеец Джо сунул руку в коробку."
         },
         {
           "en": "‘There are thousands of dollars here!’ he said, and the two men looked at the money with happy smiles.",
-          "ru": "«Здесь тысячи долларов!» - сказал он, и двое мужчин посмотрели на деньги с счастливыми улыбками."
+          "ru": "«Здесь тысячи долларов!» — сказал он, и двое мужчин посмотрели на деньги со счастливыми улыбками."
         },
         {
           "en": "‘But who—’ began Injun Joe’s friend.",
-          "ru": "«Но кто… - начал друг Индиан Джо."
+          "ru": "— Но кто… — начал друг индейца Джо."
         },
         {
           "en": "‘Don’t ask,’ Injun Joe said.",
-          "ru": "«Не спрашивай», - сказал Индиан Джо."
+          "ru": "— Не спрашивай, — сказал индеец Джо."
         },
         {
-          "en": "‘It’s our money now.’",
-          "ru": "«Это теперь наша деньги»."
+          "en": "‘It’s our money now.’ ‘We can’t take it with us today,’ said his friend.",
+          "ru": "«Теперь это наши деньги». «Сегодня мы не можем взять их с собой», — сказал его друг."
         },
         {
-          "en": "‘We can’t take it with us today,’ said his friend.",
-          "ru": "«Мы не можем взять это с собой сегодня», - сказал его друг."
+          "en": "‘What can we do with it?",
+          "ru": "«Что мы можем с этим сделать?»"
         },
         {
-          "en": "‘What can we do with it? Put it back under the floor?’",
-          "ru": "«Что мы с этим сделаем? Вернуть под пол?»"
+          "en": "Put it back under the floor?’ ‘Yes,’ said Injun Joe.",
+          "ru": "Положить его обратно под пол? — Да, — сказал индеец Джо."
         },
         {
-          "en": "‘Yes,’ said Injun Joe.",
-          "ru": "«Да», - сказал Индиан Джо."
+          "en": "‘No!",
+          "ru": "'Нет!"
         },
         {
-          "en": "‘No! Let’s put it under the cross - nobody goes there. We can take it there tonight.’",
-          "ru": "«Нет! Давайте спрячем его под крестом - туда никто не ходит. Мы можем забрать его туда сегодня ночью»."
+          "en": "Let’s put it under the cross - nobody goes there.",
+          "ru": "Поставим под крест – туда никто не ходит."
         },
         {
-          "en": "When night came, the two men carried all the money away.",
-          "ru": "Когда наступила ночь, двое мужчин унесли все деньги."
+          "en": "We can take it there tonight.’ When night came, the two men carried all the money away.",
+          "ru": "Мы можем отвезти их туда сегодня вечером». Когда наступила ночь, двое мужчин унесли все деньги."
         },
         {
           "en": "The boys did not go after them because they were afraid of Injun Joe.",
-          "ru": "Мальчики не пошли за ними, потому что боялись Индиан Джо."
+          "ru": "Мальчики не пошли за ними, потому что боялись индейца Джо."
         },
         {
           "en": "But they wanted very much to find that ‘cross’.",
-          "ru": "Но они очень хотели найти этот «крест»."
+          "ru": "Но им очень хотелось найти этот «крест»."
         },
         {
           "en": "For a week the two boys thought and thought about the treasure.",
-          "ru": "В течение недели двое мальчиков думали и думали о сокровище."
+          "ru": "Неделю мальчики думали и думали о сокровище."
         },
         {
           "en": "It was ‘under the cross’, but where was the cross?",
-          "ru": "Оно было «под крестом», но где же крест?"
+          "ru": "Это было «под крестом», но где был крест?"
         },
         {
           "en": "In St Petersburg the boys watched the ‘Spaniard’ carefully, but they didn’t see a cross, and they didn’t find the treasure.",
-          "ru": "В Санкт-Петербурге мальчики внимательно следили за «Испанцем», но не увидели креста, и не нашли сокровища."
+          "ru": "В Петербурге мальчики внимательно наблюдали за «испанцем», но креста не увидели, а сокровища не нашли."
         },
         {
           "en": "The next Saturday was Becky Thatcher’s birthday, and all Becky’s friends were very excited.",
-          "ru": "На следующую субботу был день рождения Бекки Тэтчер, и все друзья Бекки были очень взволнованы."
+          "ru": "В следующую субботу был день рождения Бекки Тэтчер, и все друзья Бекки были очень взволнованы."
         },
         {
           "en": "‘It’s going to be a wonderful day,’ Becky told Tom.",
-          "ru": "«Сегодня будет чудесный день», - сказала Бекки Тому."
+          "ru": "«Это будет чудесный день», — сказала Бекки Тому."
         },
         {
-          "en": "‘We’re going to have a picnic by the river, and after that, we can visit McDougal’s Cave.’",
-          "ru": "«Мы будем пикниковать у реки, а потом мы сможем посетить пещеру МакДугала»."
-        },
-        {
-          "en": "So in the morning, a big boat took Becky, Tom, and all their friends down the river.",
-          "ru": "Так что утром большая лодка отвезла Бекки, Тома и всех их друзей по реке."
+          "en": "‘We’re going to have a picnic by the river, and after that, we can visit McDougal’s Cave.’ So in the morning, a big boat took Becky, Tom, and all their friends down the river.",
+          "ru": "«Мы собираемся устроить пикник на берегу реки, а после этого сможем посетить пещеру Макдугала». Итак, утром большая лодка отвезла Бекки, Тома и всех их друзей вниз по реке."
         },
         {
           "en": "There were some older children on the boat too, but all the mothers and fathers stayed at home.",
-          "ru": "На лодке были и некоторые старшие дети, но все матери и отцы остались дома."
+          "ru": "На лодке были и дети постарше, но все мамы и папы остались дома."
         },
         {
           "en": "Picnics are better without them!",
-          "ru": "Пикники лучше без них!"
+          "ru": "Пикники без них лучше!"
         },
         {
           "en": "And it was a very happy, noisy picnic.",
-          "ru": "Это был очень веселый и шумный пикник."
+          "ru": "И это был очень веселый, шумный пикник."
         },
         {
           "en": "The children walked and ran through the cave for hours.",
-          "ru": "Дети провели в пещере часы, бегая и играя."
+          "ru": "Дети часами гуляли и бегали по пещере."
         },
         {
           "en": "After the picnic, they took out their candles and ran up the hill to the cave.",
-          "ru": "После пикника они достали свечи и побежали наверх к пещере."
+          "ru": "После пикника они вытащили свечи и побежали на холм к пещере."
         },
         {
           "en": "The mouth of the cave was dark, and some of the children were afraid at first.",
-          "ru": "Вход в пещеру был темным, и некоторые дети сначала испугались."
+          "ru": "У входа в пещеру было темно, и некоторые дети сначала испугались."
         },
         {
           "en": "But caves are exciting, so in the end everybody went in.",
-          "ru": "Но пещеры захватывающие, поэтому в конце концов все пошли внутрь."
+          "ru": "Но пещеры интересны, поэтому в конце концов туда зашли все."
         },
         {
           "en": "McDougal’s Cave was very, very big, with hundreds of tunnels and rooms.",
-          "ru": "Пещера МакДугала была очень, очень большой, с сотнями туннелей и комнат."
+          "ru": "Пещера Макдугала была очень, очень большой, с сотнями туннелей и комнат."
         },
         {
           "en": "The tunnels went up, down, and into the hill for miles.",
-          "ru": "Туннели тянулись вверх, вниз и в гору на многие мили."
+          "ru": "Туннели шли вверх, вниз и вглубь холма на многие мили."
         },
         {
           "en": "You could walk for days in McDougal’s Cave.",
-          "ru": "В пещере МакДугала можно было ходить днями."
+          "ru": "По пещере Макдугала можно гулять целыми днями."
         },
         {
           "en": "Nobody knew all the cave, but many people knew the tunnels near the door.",
-          "ru": "Никто не знал всю пещеру, но многие люди знали туннели возле входа."
+          "ru": "Никто не знал всю пещеру, но многие знали туннели возле двери."
         },
         {
           "en": "You could play all day in these tunnels.",
-          "ru": "В этих туннелях можно было играть целый день."
+          "ru": "В этих туннелях можно играть целый день."
         },
         {
           "en": "Tom, of course, knew them well.",
@@ -1369,39 +1401,47 @@
         },
         {
           "en": "In the cave they walked and ran through the cave, up and down the tunnels, in and out of the rooms.",
-          "ru": "В пещере они бегали и играли в пещере, поднимаясь и спускаясь по туннелям, заходя и выходя из комнат."
+          "ru": "В пещере они ходили и бегали по пещере, вверх и вниз по туннелям, входили и выходили из комнат."
         },
         {
           "en": "In the evening they came out, and walked down the hill to the boat, tired but happy.",
-          "ru": "Вечером они вышли и спустились по склону к лодке, уставшие, но счастливые."
+          "ru": "Вечером они вышли и спустились с холма к лодке, усталые, но счастливые."
         },
         {
           "en": "When the boat arrived back in St Petersburg, it was dark.",
-          "ru": "Когда лодка вернулась в Санкт-Петербург, было темно."
+          "ru": "Когда пароход вернулся в Петербург, было темно."
         },
         {
           "en": "Huck Finn saw the boat, but he did not know about the picnic.",
-          "ru": "Хак Финн увидел лодку, но он не знал о пикнике."
+          "ru": "Гек Финн видел лодку, но не знал о пикнике."
         },
         {
           "en": "He did not go to birthday picnics, of course, because the mothers of St Petersburg did not like him.",
-          "ru": "Конечно, он не ходил на пикники по случаю дня рождения, потому что матери из Санкт-Петербурга не любили его."
+          "ru": "На именинные пикники он, конечно, не ходил, потому что питерские мамы его не любили."
         },
         {
           "en": "But tonight Huck was only interested in treasure - Injun Joe’s treasure.",
-          "ru": "Но сегодня вечером Хак был заинтересован только в сокровищах - сокровищах Инжн Джо."
+          "ru": "Но сегодня вечером Гека интересовало только сокровище – сокровище индейца Джо."
         },
         {
           "en": "Injun Joe was in an old building by the river, and Huck waited in the street near the building.",
-          "ru": "Инжн Джо был в старом здании у реки, и Хак ждал на улице возле здания."
+          "ru": "Индеец Джо находился в старом здании у реки, а Гек ждал на улице возле здания."
         },
         {
-          "en": "'Perhaps,’ he thought, ‘Injun Joe’s cross is in there. And the box of money. I must wait and watch.’",
-          "ru": "«Может быть», - подумал он, - «крест Инжн Джо там. И ящик с деньгами. Я должен подождать и наблюдать.»"
+          "en": "‘Perhaps,’ he thought, ‘Injun Joe’s cross is in there.",
+          "ru": "«Возможно, — подумал он, — там находится крест индейца Джо»."
+        },
+        {
+          "en": "And the box of money.",
+          "ru": "И коробочка с деньгами."
+        },
+        {
+          "en": "I must wait and watch.’",
+          "ru": "Я должен ждать и наблюдать."
         },
         {
           "en": "The children ran and ran through the tunnels, and at last they got away from the bats.",
-          "ru": "Дети бежали и бежали по тоннелям, и наконец избавились от летучих мышей."
+          "ru": "Дети бегали и бегали по туннелям, и наконец им удалось уйти от летучих мышей."
         },
         {
           "en": "They stopped and sat down.",
@@ -1409,131 +1449,147 @@
         },
         {
           "en": "Suddenly, it was very, very quiet.",
-          "ru": "Вдруг стало очень, очень тихо."
+          "ru": "Внезапно стало очень, очень тихо."
         },
         {
-          "en": "'Where are we now, Tom?' Becky whispered, afraid.",
-          "ru": "«Где мы теперь, Том?» — прошептала Бекки, испуганная."
+          "en": "‘Where are we now, Tom?’ Becky whispered, afraid.",
+          "ru": "– Где мы сейчас, Том? – испуганно прошептала Бекки."
         },
         {
-          "en": "'I don’t know,' said Tom.",
-          "ru": "«Не знаю», — сказал Том."
+          "en": "‘I don’t know,’ said Tom.",
+          "ru": "— Я не знаю, — сказал Том."
         },
         {
-          "en": "'I think it’s time to go back. But we can’t go through that big room because of the bats. Let’s go down this tunnel.'",
-          "ru": "«Думаю, пора возвращаться. Но мы не можем пройти через большую комнату из-за летучих мышей. Давай пойдем по этому тоннелю»."
+          "en": "‘I think it’s time to go back.",
+          "ru": "«Думаю, пришло время вернуться."
         },
         {
-          "en": "They went down one tunnel, then a second, a third, a fourth . . .",
-          "ru": "Они спустились по одному тоннелю, затем по второму, третьему, четвертому..."
+          "en": "But we can’t go through that big room because of the bats.",
+          "ru": "Но мы не можем пройти через эту большую комнату из-за летучих мышей."
+        },
+        {
+          "en": "Let’s go down this tunnel.’ They went down one tunnel, then a second, a third, a fourth . . .",
+          "ru": "Пойдем по этому туннелю». Они прошли по одному туннелю, затем по второму, третьему, четвертому. . ."
         },
         {
           "en": "Then they wanted to find the big room with the bats again, but they couldn’t.",
-          "ru": "Потом они захотели снова найти большую комнату с летучими мышами, но не смогли."
+          "ru": "Потом они хотели снова найти большую комнату с летучими мышами, но не смогли."
         },
         {
-          "en": "Becky began to cry: ‘Tom, we can’t get out. We’re lost, Tom, we’re lost!’",
-          "ru": "Бекки заплакала: «Том, мы не можем выбраться. Мы потерялись, Том, мы потерялись!»"
+          "en": "Becky began to cry: ‘Tom, we can’t get out.",
+          "ru": "Бекки заплакала: «Том, мы не можем выбраться»."
         },
         {
-          "en": "They walked, and walked.",
-          "ru": "Они шли и шли."
+          "en": "We’re lost, Tom, we’re lost!’ They walked, and walked.",
+          "ru": "Мы заблудились, Том, мы заблудились!» Они шли и шли."
         },
         {
           "en": "When they were tired, they sat down.",
-          "ru": "Когда устали, они садились."
+          "ru": "Когда они устали, они сели."
         },
         {
           "en": "Then they got up and walked again.",
-          "ru": "Потом вставали и снова шли."
+          "ru": "Потом они встали и снова пошли."
         },
         {
           "en": "Time went by.",
           "ru": "Время шло."
         },
         {
-          "en": "Was it day, or night? They didn’t know.",
-          "ru": "Было ли днем или ночью? Они не знали."
+          "en": "Was it day, or night?",
+          "ru": "Был ли это день или ночь?"
+        },
+        {
+          "en": "They didn’t know.",
+          "ru": "Они не знали."
         },
         {
           "en": "Then Tom wanted to find water.",
-          "ru": "Потом Том захотел найти воду."
+          "ru": "Тогда Том захотел найти воду."
         },
         {
           "en": "They had nothing to eat, and they must have something to drink.",
-          "ru": "У них не было ничего, чтобы поесть, и им нужно было что-то выпить."
+          "ru": "Им нечего было есть, и им нужно было что-нибудь выпить."
         },
         {
           "en": "They found a very small river and sat down next to it.",
-          "ru": "Они нашли очень маленький ручей и сели рядом с ним."
+          "ru": "Они нашли очень маленькую речку и сели рядом с ней."
         },
         {
-          "en": "'Becky,’ said Tom. ‘We must stay here. Near this river. This is our last candle, and .. He did not finish, but Becky understood.",
-          "ru": "«Бекки», — сказал Том. «Мы должны остаться здесь. Рядом с этим ручьем. Это наша последняя свеча, и... » Он не закончил, но Бекки поняла."
+          "en": "‘Becky,’ said Tom.",
+          "ru": "— Бекки, — сказал Том."
         },
         {
-          "en": "'Tom?’",
-          "ru": "«Том?»"
+          "en": "‘We must stay here.",
+          "ru": "— Мы должны остаться здесь."
         },
         {
-          "en": "'Yes, Becky.’",
-          "ru": "«Да, Бекки»."
+          "en": "Near this river.",
+          "ru": "Рядом с этой рекой."
         },
         {
-          "en": "'Are they going to come and look for us?’",
-          "ru": "«Они будут искать нас?»"
+          "en": "This is our last candle, and ..",
+          "ru": "Это наша последняя свеча, и.."
         },
         {
-          "en": "'Of course! When the boat gets to St Petersburg—’",
-          "ru": "«Конечно! Когда лодка доберется до Санкт-Петербурга —»"
+          "en": "He did not finish, but Becky understood.",
+          "ru": "Он не договорил, но Бекки поняла."
         },
         {
-          "en": "'But how can they find us, in these hundreds of tunnels? Oh, Tom, Tom, we’re going to die in here!’",
-          "ru": "«Но как они найдут нас в этих сотнях тоннелей? О, Том, Том, мы умрем здесь!»"
+          "en": "‘Tom?’ ‘Yes, Becky.’ ‘Are they going to come and look for us?’ ‘Of course!",
+          "ru": "– Том? – Да, Бекки. – Они собираются приехать и искать нас? – Конечно!"
         },
         {
-          "en": "Becky began to cry again.",
-          "ru": "Бекки снова заплакала."
+          "en": "When the boat gets to St Petersburg—’ ‘But how can they find us, in these hundreds of tunnels?",
+          "ru": "Когда пароход доберется до Петербурга… — Но как нас найдут в этих сотнях тоннелей?"
+        },
+        {
+          "en": "Oh, Tom, Tom, we’re going to die in here!’ Becky began to cry again.",
+          "ru": "Ох, Том, Том, мы умрем здесь! Бекки снова заплакала."
         },
         {
           "en": "Then the candle went out and the two children were in the dark.",
-          "ru": "Потом свеча погасла, и двое детей оказались в темноте."
+          "ru": "Затем свеча погасла, и двое детей оказались в темноте."
         },
         {
           "en": "They sat for hours and hours.",
-          "ru": "Они сидели часами и часами."
+          "ru": "Они сидели часами."
         },
         {
           "en": "They slept a little, then woke up, then slept again.",
-          "ru": "Они немного поспали, потом проснулись и снова уснули."
+          "ru": "Они немного поспали, потом проснулись, потом снова заснули."
         },
         {
-          "en": "Was it Sunday now? Or Monday?",
-          "ru": "Сейчас воскресенье или понедельник?"
+          "en": "Was it Sunday now?",
+          "ru": "Было ли сейчас воскресенье?"
+        },
+        {
+          "en": "Or Monday?",
+          "ru": "Или понедельник?"
         },
         {
           "en": "Suddenly Tom sat up.",
-          "ru": "Вдруг Том сел."
+          "ru": "Внезапно Том сел."
         },
         {
-          "en": "'Listen! Somebody’s calling!'",
-          "ru": "«Слушайте! Кто-то зовет!»"
+          "en": "‘Listen!",
+          "ru": "'Слушать!"
         },
         {
-          "en": "The two children listened.",
-          "ru": "Двое детей прислушались."
+          "en": "Somebody’s calling!’ The two children listened.",
+          "ru": "Кто-то звонит! Дети слушали."
         },
         {
           "en": "They heard it again, a little nearer.",
-          "ru": "Они услышали это снова, поближе."
+          "ru": "Они услышали это снова, немного ближе."
         },
         {
           "en": "They called back; then they began to walk down the tunnel in the dark, with their hands on the wall.",
-          "ru": "Они ответили; затем начали спускаться по тоннелю в темноте, держась за стенку."
+          "ru": "Они перезвонили; затем они начали идти по туннелю в темноте, держась руками за стену."
         },
         {
           "en": "They stopped and listened again, but now they couldn’t hear anything.",
-          "ru": "Они остановились и снова прислушались, но теперь ничего не слышали."
+          "ru": "Они остановились и снова прислушались, но теперь уже ничего не услышали."
         },
         {
           "en": "Slowly, they went back to their river.",
@@ -1541,195 +1597,199 @@
         },
         {
           "en": "They slept again, and woke up very, very hungry.",
-          "ru": "Они снова уснули и проснулись очень, очень голодными."
+          "ru": "Они снова заснули и проснулись очень, очень голодными."
         },
         {
-          "en": "'Perhaps it’s Tuesday now,’ Tom thought.",
-          "ru": "«Может быть, сейчас вторник?» — подумал Том."
+          "en": "‘Perhaps it’s Tuesday now,’ Tom thought.",
+          "ru": "«Наверное, сейчас вторник», — подумал Том."
         },
         {
-          "en": "'What can I do? I must do something!'",
-          "ru": "«Что я могу сделать? Мне нужно что-то сделать!»"
+          "en": "‘What can I do?",
+          "ru": "'Что я могу сделать?"
         },
         {
-          "en": "Then he had an idea.",
-          "ru": "Тогда у него появилась идея."
+          "en": "I must do something!’ Then he had an idea.",
+          "ru": "Я должен что-то сделать!» Тогда ему в голову пришла идея."
         },
         {
-          "en": "'Becky, listen. I’ve got a long string in my pocket. I can go down some of the small tunnels and get back to you with the string. You wait here.'",
-          "ru": "«Бекки, слушай. У меня в кармане длинная веревка. Я могу спуститься по некоторым маленьким тоннелям и вернуться к тебе с веревкой. Ты жди здесь»"
+          "en": "‘Becky, listen.",
+          "ru": "— Бекки, послушай."
         },
         {
-          "en": "Slowly and carefully, Tom went down the first tunnel on his hands and knees.",
-          "ru": "Медленно и осторожно Том спустился по первому тоннелю на коленях."
+          "en": "I’ve got a long string in my pocket.",
+          "ru": "У меня в кармане длинная веревка."
+        },
+        {
+          "en": "I can go down some of the small tunnels and get back to you with the string.",
+          "ru": "Я могу пройти через несколько небольших туннелей и вернуться к вам с веревкой."
+        },
+        {
+          "en": "You wait here.’ Slowly and carefully, Tom went down the first tunnel on his hands and knees.",
+          "ru": "Жди здесь. Медленно и осторожно Том на четвереньках спустился по первому туннелю."
         },
         {
           "en": "Then the tunnel wall on his right finished, and there was nothing.",
-          "ru": "Затем стена тоннеля справа закончилась, и ничего не было."
+          "ru": "Затем стена туннеля справа от него закончилась, и ничего не осталось."
         },
         {
           "en": "Tom put out his hand to feel the floor.",
-          "ru": "Том протянул руку, чтобы пощупать пол."
+          "ru": "Том протянул руку, чтобы ощупать пол."
         },
         {
           "en": "And just then, away to his right, he saw a hand - a hand with a candle.",
-          "ru": "И в тот же момент, вправо от него, он увидел руку — руку с свечой."
+          "ru": "И в этот момент справа от себя он увидел руку — руку со свечой."
         },
         {
           "en": "Tom went down the first tunnel on his hands and knees.",
-          "ru": "Том спустился по первому тоннелю на коленях."
+          "ru": "Том спустился по первому туннелю на четвереньках."
         },
         {
           "en": "At once Tom called out.",
-          "ru": "Вдруг Том закричал."
+          "ru": "Том сразу же позвал."
         },
         {
-          "en": "'Help!’ he cried.",
-          "ru": "«Помогите!» — крикнул он."
+          "en": "‘Help!’ he cried.",
+          "ru": "«Помогите!» — кричал он."
         },
         {
           "en": "The hand moved, and Tom saw an arm and a face.",
-          "ru": "Рука дрогнула, и Том увидел руку и лицо."
+          "ru": "Рука двинулась, и Том увидел руку и лицо."
         },
         {
           "en": "It was Injun Joe!",
-          "ru": "Это был Индиан Джо!"
+          "ru": "Это был индеец Джо!"
         },
         {
           "en": "Tom was very afraid, but Injun Joe was afraid too, and he quickly ran away down the tunnel.",
-          "ru": "Том очень испугался, но Индиан Джо тоже испугался, и он быстро убежал по тоннелю."
+          "ru": "Том очень боялся, но и индеец Джо тоже боялся и быстро убежал по туннелю."
         },
         {
           "en": "Tom went back to Becky, but he did not tell her about Injun Joe.",
-          "ru": "Том вернулся к Бекки, но не рассказал ей о Индиан Джо."
+          "ru": "Том вернулся к Бекки, но не рассказал ей об индейце Джо."
         },
         {
           "en": "Tom waited for an hour, then went into a different tunnel with his string.",
-          "ru": "Том ждал час, а затем вошел в другой тоннель со своей веревкой."
+          "ru": "Том подождал час, а затем пошел со своей веревкой в ​​другой туннель."
         },
         {
-          "en": "Then a third tunnel . . .",
-          "ru": "Тогда ещё один туннель . . ."
+          "en": "Then a third tunnel. . .",
+          "ru": "Затем третий туннель. . ."
         },
         {
           "en": "It was Tuesday evening, and St Petersburg waited.",
-          "ru": "Было вторник вечером, и Санкт-Петербург ждал."
+          "ru": "Был вечер вторника, и Санкт-Петербург ждал."
         },
         {
           "en": "Many of the villagers were in the cave, and they looked for the children day and night.",
-          "ru": "Многие из жителей деревни были в пещере, и они искали детей день и ночь."
+          "ru": "Многие жители деревни находились в пещере и день и ночь искали детей."
         },
         {
           "en": "But they heard nothing, saw nothing, and found nothing.",
-          "ru": "Но они ничего не слышали, ничего не видели и ничего не находили."
+          "ru": "Но они ничего не слышали, ничего не видели и ничего не нашли."
         },
         {
           "en": "Then, late that evening, there was a sudden noise in the streets.",
-          "ru": "Потом, поздним вечером, в улицах раздался внезапный шум."
+          "ru": "Затем, поздно вечером, на улице послышался внезапный шум."
         },
         {
           "en": "People began to run to the Thatchers’ house.",
-          "ru": "Люди стали бежать к дому Тэтчеров."
+          "ru": "Люди начали бежать к дому Тэтчер."
         },
         {
-          "en": "'They’re here! Becky and Tom are here!'",
-          "ru": "«Они здесь! Бекки и Том здесь!»"
+          "en": "‘They’re here!",
+          "ru": "«Они здесь!»"
         },
         {
-          "en": "Most of the village came to listen to Tom’s story.",
-          "ru": "Большинство жителей деревни пришли послушать историю Тома."
+          "en": "Becky and Tom are here!’ Most of the village came to listen to Tom’s story.",
+          "ru": "Бекки и Том здесь!» Большая часть деревни пришла послушать рассказ Тома."
         },
         {
-          "en": "'It was in the sixth tunnel,' he told them.",
-          "ru": "«Это было в шестом туннеле», - рассказал он им."
+          "en": "‘It was in the sixth tunnel,’ he told them.",
+          "ru": "«Это было в шестом туннеле», — сказал он им."
         },
         {
-          "en": "'I went to the end of my string, and suddenly, I could see daylight!'",
-          "ru": "«Я дошел до конца своей верёвки, и вдруг я увидел свет!»"
+          "en": "‘I went to the end of my string, and suddenly, I could see daylight!",
+          "ru": "«Я дошел до конца своей веревки и вдруг увидел дневной свет!»"
         },
         {
           "en": "There was a little hole in the cave wall.",
-          "ru": "В стене пещеры был маленький проход."
+          "ru": "В стене пещеры было небольшое отверстие."
         },
         {
           "en": "I put my head out, and there was the river, right under my nose!",
-          "ru": "Я высунул голову, и там была река, прямо у меня под носом!"
+          "ru": "Я высунул голову, а там река прямо у меня под носом!"
         },
         {
           "en": "I went back and got Becky, and we climbed out through the hole.",
-          "ru": "Я вернулся и позвал Бекки, и мы выбрались через проход."
+          "ru": "Я вернулся и взял Бекки, и мы вылезли через дыру."
         },
         {
           "en": "Then we stopped a boat on the river.",
           "ru": "Потом мы остановили лодку на реке."
         },
         {
-          "en": "We were five miles from the mouth of the cave!'",
-          "ru": "Мы находились в пяти милях от устья пещеры!"
-        },
-        {
-          "en": "- Tom was very tired after his three days in the cave, and he went to bed and stayed there for two days.",
-          "ru": "- Том был очень уставшим после трёх дней в пещере, и он лёг спать и пролежал там два дня."
+          "en": "We were five miles from the mouth of the cave!’ — Tom was very tired after his three days in the cave, and he went to bed and stayed there for two days.",
+          "ru": "Мы были в пяти милях от входа в пещеру!» — Том очень устал после трех дней, проведенных в пещере, лег спать и пробыл там два дня."
         },
         {
           "en": "He heard about Huck and went to see him on Sunday, and then every day.",
-          "ru": "Он услышал о Хакке и решил его навестить в воскресенье, а потом каждый день."
+          "ru": "Он услышал о Геке и приходил к нему в воскресенье, а потом и каждый день."
         },
         {
           "en": "But Mrs Douglas was always in the room.",
-          "ru": "Но миссис Даглас всегда была в комнате."
+          "ru": "Но миссис Дуглас всегда была в комнате."
         },
         {
-          "en": "'You can just say hello,' she told Tom.",
-          "ru": "«Ты можешь просто поздороваться», - сказала она Тому."
+          "en": "‘You can just say hello,’ she told Tom.",
+          "ru": "«Ты можешь просто поздороваться», — сказала она Тому."
         },
         {
-          "en": "'And then you must go. Huck is very ill, and he needs to sleep.'",
-          "ru": "«А потом тебе нужно уйти. Хакк очень болен, и ему нужно спать»."
+          "en": "‘And then you must go.",
+          "ru": "— И тогда ты должен идти."
         },
         {
-          "en": "So Tom could not talk about anything exciting, and he could not tell Huck about Injun Joe.",
-          "ru": "Так что Том не мог говорить о чём-нибудь интересном, и он не мог рассказать Хакку о Индиан Джо."
+          "en": "Huck is very ill, and he needs to sleep.’ So Tom could not talk about anything exciting, and he could not tell Huck about Injun Joe.",
+          "ru": "Гек очень болен, и ему нужно поспать». Поэтому Том не мог говорить ни о чем интересном, и он не мог рассказать Геку об индейце Джо."
         },
         {
           "en": "One day, about two weeks after the picnic, Tom was in Becky’s house, and her father came in.",
-          "ru": "Однажды, примерно через две недели после пикника, Том был в доме Бекки, и ее отец вошел."
+          "ru": "Однажды, примерно через две недели после пикника, Том был в доме Бекки, и вошел ее отец."
         },
         {
-          "en": "'Well, Tom,' Mr Thatcher said. 'Would you like to go back to the cave again, one day?'",
-          "ru": "«Ну, Том,» сказал мистер Тэтчер. «Хочешь вернуться в пещеру снова, когда-нибудь?»"
+          "en": "‘Well, Tom,’ Mr Thatcher said.",
+          "ru": "«Ну, Том, — сказал мистер Тэтчер."
         },
         {
-          "en": "'I'm not afraid of that cave,' said Tom.",
-          "ru": "«Я не боюсь этой пещеры», - сказал Том."
+          "en": "‘Would you like to go back to the cave again, one day?’ ‘I’m not afraid of that cave,’ said Tom.",
+          "ru": "— Хотели бы вы однажды снова вернуться в пещеру? — Я не боюсь этой пещеры, — сказал Том."
         },
         {
           "en": "Mr Thatcher laughed.",
           "ru": "Мистер Тэтчер рассмеялся."
         },
         {
-          "en": "'There are a lot of people like you, Tom. But nobody’s going into the cave again. There are big doors across the cave mouth now - and nobody can open them!'",
-          "ru": "«Много людей, как ты, Том. Но никто больше не войдет в пещеру. Там большие двери перекрывают вход в пещеру - и никто не может их открыть!»"
+          "en": "‘There are a lot of people like you, Tom.",
+          "ru": "— Таких, как ты, Том, много."
         },
         {
-          "en": "Tom’s face went white.",
-          "ru": "Лицо Тома побелело."
+          "en": "But nobody’s going into the cave again.",
+          "ru": "Но больше в пещеру никто не пойдет."
         },
         {
-          "en": "'But Mr Thatcher - Injun Joe’s in that cave!'",
-          "ru": "«Но мистер Тэтчер - Индиан Джо в этой пещере!»"
+          "en": "There are big doors across the cave mouth now - and nobody can open them!’ Tom’s face went white.",
+          "ru": "У входа в пещеру теперь большие двери, и никто не может их открыть! Лицо Тома побледнело."
         },
         {
-          "en": "An hour later, fifty men were at the cave and they opened the doors.",
-          "ru": "Через час у пещеры собрались пятьдесят мужчин, и они открыли двери."
+          "en": "‘But Mr Thatcher - Injun Joe’s in that cave!’ An hour later, fifty men were at the cave and they opened the doors.",
+          "ru": "«Но мистер Тэтчер – в этой пещере индеец Джо!» Час спустя пятьдесят человек оказались в пещере и открыли двери."
         },
         {
           "en": "Injun Joe was on the ground, dead, his face to the door and his knife in his hand.",
-          "ru": "Индиан Джо лежал на земле, мертвый, лицом к двери, с ножом в руке."
+          "ru": "Индеец Джо лежал на земле мертвый, лицом к двери и с ножом в руке."
         },
         {
           "en": "The day after Injun Joe’s funeral, Huck was out of bed.",
-          "ru": "На следующий день после похорон Индиан Джо, Хак был в постели."
+          "ru": "На следующий день после похорон индейца Джо Гек встал с постели."
         },
         {
           "en": "He and Tom walked slowly out of the village.",
@@ -1737,43 +1797,67 @@
         },
         {
           "en": "They had a good, long talk, and Huck heard all about the picnic, the cave, and Injun Joe.",
-          "ru": "Они долго разговаривали, и Хак узнал обо всем: о пикнике, о пещере и о Индиан Джо."
+          "ru": "У них состоялся хороший, долгий разговор, и Гек услышал все о пикнике, пещере и индейце Джо."
         },
         {
-          "en": "'We’re never going to find the money now,' said Huck.",
-          "ru": "«Мы никогда не найдем денег теперь», - сказал Хак."
+          "en": "‘We’re never going to find the money now,’ said Huck.",
+          "ru": "«Теперь мы никогда не найдем денег», — сказал Гек."
         },
         {
-          "en": "'Huck,' said Tom. 'The money isn’t in St Petersburg. It’s in the cave - I know it is! Why was Injun Joe in the cave? Because he took the box of money there! Right?'",
-          "ru": "«Хак», - сказал Том. «Деньги не в Сент-Питерсбурге. Они в пещере - я знаю это! Почему Индиан Джо был в пещере? Потому что он взял туда ящик с деньгами! Верно?»"
+          "en": "‘Huck,’ said Tom.",
+          "ru": "— Гек, — сказал Том."
         },
         {
-          "en": "Huck looked excited.",
-          "ru": "Хак выглядел возбужденным."
+          "en": "‘The money isn’t in St Petersburg.",
+          "ru": "«Деньги не в Петербурге."
         },
         {
-          "en": "'Say that again, Tom!'",
-          "ru": "«Повтори это, Том!»"
+          "en": "It’s in the cave - I know it is!",
+          "ru": "Оно в пещере – я знаю это!"
         },
         {
-          "en": "'The money’s in the cave! And we can get to it easily. Let’s go there now! I’ve got some candles and a long string. We can take a boat and put it back later.'",
-          "ru": "«Деньги в пещере! И мы можем легко добраться до них. Давай туда сейчас! У меня есть свечи и длинная веревка. Мы можем взять лодку и потом вернуть ее.»"
+          "en": "Why was Injun Joe in the cave?",
+          "ru": "Почему индеец Джо оказался в пещере?"
         },
         {
-          "en": "Twenty minutes later the boys were in a boat on the Mississippi.",
-          "ru": "Через двадцать минут мальчики были в лодке на Миссисипи."
+          "en": "Because he took the box of money there!",
+          "ru": "Потому что он взял там коробку с деньгами!"
+        },
+        {
+          "en": "Right?’ Huck looked excited.",
+          "ru": "Верно? — Гек выглядел взволнованным."
+        },
+        {
+          "en": "‘Say that again, Tom!’ ‘The money’s in the cave!",
+          "ru": "— Скажи это еще раз, Том! — Деньги в пещере!"
+        },
+        {
+          "en": "And we can get to it easily.",
+          "ru": "И мы легко к этому доберемся."
+        },
+        {
+          "en": "Let’s go there now!",
+          "ru": "Пойдем туда сейчас!"
+        },
+        {
+          "en": "I’ve got some candles and a long string.",
+          "ru": "У меня есть несколько свечей и длинная веревка."
+        },
+        {
+          "en": "We can take a boat and put it back later.’ Twenty minutes later the boys were in a boat on the Mississippi.",
+          "ru": "Мы можем взять лодку и вернуть ее позже». Двадцать минут спустя мальчики уже были в лодке по Миссисипи."
         },
         {
           "en": "They went eight miles down the river, and then Tom stopped by some small trees.",
-          "ru": "Они проплыли восемь миль по реке, и затем Том остановился у нескольких небольших деревьев."
+          "ru": "Они прошли восемь миль вниз по реке, а затем Том остановился у небольших деревьев."
         },
         {
           "en": "‘Here we are!’ he said.",
-          "ru": "«Вот мы и здесь!» - сказал он."
+          "ru": "«Вот и мы!» — сказал он."
         },
         {
           "en": "Tom’s hole was just behind the trees.",
-          "ru": "Нора Тома была прямо за деревьями."
+          "ru": "Нора Тома находилась прямо за деревьями."
         },
         {
           "en": "Tom took a candle and climbed in.",
@@ -1781,63 +1865,59 @@
         },
         {
           "en": "Huck climbed in after him.",
-          "ru": "Хак влез за ним."
+          "ru": "Гек залез вслед за ним."
         },
         {
           "en": "‘Injun Joe never found this hole,’ said Tom.",
-          "ru": "«Индианский Джо никогда не находил эту нору», - сказал Том."
+          "ru": "«Индеец Джо так и не нашел эту дыру», — сказал Том."
         },
         {
-          "en": "‘Or he did find it and couldn’t get through it. It’s very small.’",
-          "ru": "«Или он ее нашел, но не смог пробраться. Она очень маленькая»."
+          "en": "‘Or he did find it and couldn’t get through it.",
+          "ru": "— Или он нашел это и не смог пройти через это."
         },
         {
-          "en": "The boys went carefully through the tunnels with their string.",
-          "ru": "Мальчики осторожно прошли по тоннелям с веревкой."
+          "en": "It’s very small.’ The boys went carefully through the tunnels with their string.",
+          "ru": "Он очень маленький. Мальчики осторожно прошли по туннелям на веревке."
         },
         {
           "en": "Then Tom stopped.",
-          "ru": "Затем Том остановился."
+          "ru": "Потом Том остановился."
         },
         {
           "en": "‘I saw Injun Joe about here,’ he said.",
-          "ru": "«Я видел Индианского Джо где-то здесь», - сказал он."
+          "ru": "«Я видел здесь индейца Джо», — сказал он."
         },
         {
-          "en": "‘And look, Huck -there’s the cross!’",
-          "ru": "«И смотри, Хак - вот крест!»"
-        },
-        {
-          "en": "There was a big smoke cross on the tunnel wall.",
-          "ru": "На стене тоннеля был большой дымный крест."
+          "en": "‘And look, Huck -there’s the cross!’ There was a big smoke cross on the tunnel wall.",
+          "ru": "— И посмотри, Гек, вон крест! На стене туннеля висел большой дымчатый крест."
         },
         {
           "en": "The boys looked up and down the tunnel, but there was no box of money.",
-          "ru": "Мальчики посмотрели вверх и вниз по тоннелю, но ящика с деньгами не было."
+          "ru": "Мальчики осмотрели туннель, но коробки с деньгами там не было."
         },
         {
           "en": "‘Injun Joe said under the cross,’ said Tom.",
-          "ru": "«Индианский Джо говорил, что под крестом», - сказал Том."
+          "ru": "— Индеец Джо сказал под крестом, — сказал Том."
         },
         {
-          "en": "‘Perhaps it’s under the ground. Look, we can move these stones.’",
-          "ru": "«Может быть, он под землей. Посмотри, мы можем сдвинуть эти камни»."
+          "en": "‘Perhaps it’s under the ground.",
+          "ru": "«Возможно, он находится под землей."
         },
         {
-          "en": "The boys took their knives and began to dig by the tunnel wall.",
-          "ru": "Мальчики взяли свои ножи и начали копать у стены тоннеля."
+          "en": "Look, we can move these stones.’ The boys took their knives and began to dig by the tunnel wall.",
+          "ru": "Смотри, мы можем сдвинуть эти камни. Мальчики взяли ножи и начали копать у стены туннеля."
         },
         {
           "en": "Very soon, they found a second, smaller tunnel under the wall.",
-          "ru": "Очень скоро они нашли второй, более узкий тоннель под стеной."
+          "ru": "Очень скоро они нашли под стеной второй туннель, поменьше."
         },
         {
           "en": "They climbed down into it, and came into a small room.",
-          "ru": "Они спустились в него и попали в маленькую комнату."
+          "ru": "Они спустились в него и вошли в небольшую комнату."
         },
         {
           "en": "There was a bed, two whiskey bottles, some old shoes - and the box of money.",
-          "ru": "Там была кровать, две бутылки виски, старые ботинки - и ящик с деньгами."
+          "ru": "Там была кровать, две бутылки виски, старые туфли и коробка с деньгами."
         },
         {
           "en": "There were twelve thousand dollars in that box.",
@@ -1845,7 +1925,7 @@
         },
         {
           "en": "And suddenly, Tom Sawyer and Huckleberry Finn were the richest people in St Petersburg.",
-          "ru": "И вдруг Том Сойер и Гекльберри Финн стали самыми богатыми людьми в Сент-Питерсбурге."
+          "ru": "И вдруг Том Сойер и Гекльберри Финн оказались самыми богатыми людьми Петербурга."
         }
       ]
     }
@@ -1857,12 +1937,12 @@
       "gram": ""
     },
     "about": {
-      "tr": "около",
+      "tr": "о, около",
       "ipa": "/əˈbaʊt/",
       "gram": ""
     },
     "across": {
-      "tr": "насквозь",
+      "tr": "через, поперёк",
       "ipa": "/əˈkrɔs/",
       "gram": ""
     },
@@ -2002,7 +2082,7 @@
       "gram": ""
     },
     "back": {
-      "tr": "назад",
+      "tr": "назад, спина",
       "ipa": "/bæk/",
       "gram": ""
     },
@@ -2192,7 +2272,7 @@
       "gram": ""
     },
     "by": {
-      "tr": "рядом с",
+      "tr": "у, мимо, по",
       "ipa": "/baɪ/",
       "gram": ""
     },
@@ -2557,7 +2637,7 @@
       "gram": ""
     },
     "even": {
-      "tr": "даже",
+      "tr": "даже, ровный",
       "ipa": "/ˈivɪn/",
       "gram": ""
     },
@@ -3172,7 +3252,7 @@
       "gram": ""
     },
     "just": {
-      "tr": "только",
+      "tr": "только что, просто",
       "ipa": "/ʤɪst/",
       "gram": ""
     },
@@ -3217,7 +3297,7 @@
       "gram": ""
     },
     "late": {
-      "tr": "поздний",
+      "tr": "поздний, поздно",
       "ipa": "/leɪt/",
       "gram": ""
     },
@@ -3242,7 +3322,7 @@
       "gram": ""
     },
     "left": {
-      "tr": "левый",
+      "tr": "левый, ушёл",
       "ipa": "/lɛft/",
       "gram": "от leave"
     },
@@ -3632,7 +3712,7 @@
       "gram": ""
     },
     "off": {
-      "tr": "от",
+      "tr": "с, от, прочь",
       "ipa": "/ɔf/",
       "gram": ""
     },
@@ -3707,12 +3787,12 @@
       "gram": ""
     },
     "out": {
-      "tr": "внешний",
+      "tr": "наружу, из",
       "ipa": "/aʊt/",
       "gram": ""
     },
     "over": {
-      "tr": "над",
+      "tr": "над, через",
       "ipa": "/ˈoʊvər/",
       "gram": ""
     },
@@ -3737,7 +3817,7 @@
       "gram": "от paint"
     },
     "past": {
-      "tr": "прошлый",
+      "tr": "мимо, прошлый",
       "ipa": "/pæst/",
       "gram": ""
     },
@@ -3887,7 +3967,7 @@
       "gram": ""
     },
     "right": {
-      "tr": "правильный",
+      "tr": "правильный, правый",
       "ipa": "/raɪt/",
       "gram": ""
     },
@@ -4147,7 +4227,7 @@
       "gram": ""
     },
     "sorry": {
-      "tr": "извините",
+      "tr": "извините, жаль",
       "ipa": "/ˈsɑri/",
       "gram": ""
     },
@@ -4477,7 +4557,7 @@
       "gram": ""
     },
     "through": {
-      "tr": "через",
+      "tr": "через, сквозь",
       "ipa": "/θru/",
       "gram": ""
     },
@@ -4727,7 +4807,7 @@
       "gram": ""
     },
     "watch": {
-      "tr": "часы",
+      "tr": "смотреть, часы",
       "ipa": "/wɔʧ/",
       "gram": ""
     },
@@ -4757,7 +4837,7 @@
       "gram": ""
     },
     "well": {
-      "tr": "хорошо",
+      "tr": "хорошо, колодец",
       "ipa": "/wɛl/",
       "gram": ""
     },
